@@ -10,7 +10,7 @@ function soloMatches(value,expected,ignoreParenthesis=false){
  return aliases.some(a=>soloNorm(a)===v&&soloNorm(a)!=="");
 }
 function soloNumber(v){const s=String(v??"").trim().replace(/\s/g,"").replace(/\.(?=\d{3}(?:\D|$))/g,"").replace(",",".");return /^-?\d+(?:\.\d+)?$/.test(s)?Number(s):NaN;}
-function soloGrade(r,s,i,q,a={}){
+function soloAutoGrade(r,s,i,q,a={}){
  const code=ROUNDS[r].sections[s].code,max=pointsFor(r,s,i),v=a.values||[];
  let points=0;
  if(code==="abc")points=v[0]===q.correct?max:0;
@@ -28,6 +28,35 @@ function soloGrade(r,s,i,q,a={}){
  }else points=soloMatches(v[0],q.answer,code==="povezano")?max:0;
  return points;
 }
+function soloManualChoices(r,s,i,q,a={}){
+ const code=ROUNDS[r].sections[s].code,v=a.values||[];
+ if(code==="pjevaj")return [0,1].filter(j=>soloNorm(v[j])&&!soloMatches(v[j],j===0?q.answer:q.answer2));
+ if(code==="nabroji"){
+  const remaining=(q.five||[]).filter(Boolean).slice(),used=new Set(),choices=[];
+  for(let j=0;j<5;j++){
+   const norm=soloNorm(v[j]);if(!norm||used.has(norm))continue;used.add(norm);
+   const idx=remaining.findIndex(x=>soloMatches(v[j],x));
+   if(idx>=0)remaining.splice(idx,1);else choices.push(j);
+  }
+  return choices;
+ }
+ const max=code==="kocka"&&!a.risk?1:pointsFor(r,s,i);
+ return String(v[0]||"").trim()&&soloAutoGrade(r,s,i,q,a)<max?[0]:[];
+}
+function soloGrade(r,s,i,q,a={}){
+ const auto=soloAutoGrade(r,s,i,q,a),code=ROUNDS[r].sections[s].code;
+ const accepted=soloManualChoices(r,s,i,q,a).filter(j=>a.manual?.[j]).length;
+ if(!accepted)return auto;
+ if(code==="pjevaj"||code==="nabroji")return Math.min(pointsFor(r,s,i),auto+accepted);
+ return code==="kocka"?(a.risk?2:1):pointsFor(r,s,i);
+}
+function soloManualMarkup(x){
+ if(!x.choices.length)return "";
+ return '<div class="solo-manual"><p>Mislite da je odgovor trebalo priznati? Kliknite i potvrdite kao točno.</p>'+x.choices.map(j=>{
+ const active=!!x.manual[j],label=x.multi?" · "+esc(x.values[j]):"";
+ return '<button type="button" class="solo-manual-btn'+(active?' accepted':'')+'" data-solo-manual="'+esc(x.key)+'" data-part="'+j+'" aria-pressed="'+active+'">'+(active?'✓ Priznato kao točno · Poništi':'Potvrdi kao točno')+label+'</button>';
+ }).join("")+'</div>';
+}
 function soloExpected(r,s,i,q){
  const code=ROUNDS[r].sections[s].code;
  return createAnswer(r,s,i,q)+(code==="procjena"&&estimateAcceptedRange(q)?" "+estimateAcceptedRange(q):"");
@@ -41,7 +70,8 @@ function soloGiven(r,s,i,a,q){
 function soloRoundRows(r){
  return ROUNDS[r].sections.flatMap((s,si)=>s.count?Array.from({length:s.count},(_,i)=>{
   const q=itemAt(r,si,i),a=soloAnswers[keyOf(r,si,i)]||{};
-  return {label:rubricDisplayName(s.name)+" · "+labelItem(r,si,i),given:soloGiven(r,si,i,a,q),expected:soloExpected(r,si,i,q),score:soloGrade(r,si,i,q,a),max:pointsFor(r,si,i)};
+  const choices=soloManualChoices(r,si,i,q,a),manual=a.manual||{};
+  return {key:keyOf(r,si,i),label:rubricDisplayName(s.name)+" · "+labelItem(r,si,i),given:soloGiven(r,si,i,a,q),expected:soloExpected(r,si,i,q),score:soloGrade(r,si,i,q,a),max:pointsFor(r,si,i),choices,manual,values:a.values||[],multi:["pjevaj","nabroji"].includes(s.code),accepted:choices.some(j=>manual[j])};
  }):[]);
 }
 function soloInputMarkup(slide,q,a){
@@ -71,7 +101,7 @@ function renderSolo(){
   const done=soloDone.has(sl.r),root=$("soloReview");
   if(!done){root.innerHTML='<h2>Kraj '+(sl.r+1)+'. kruga</h2><p>Provjeri svoje odgovore prije otkrivanja. Nakon prikaza više ih ne možeš mijenjati.</p>';return;}
   const rows=soloRoundRows(sl.r),total=rows.reduce((sum,x)=>sum+x.score,0);soloTotals[sl.r]=total;
-  root.innerHTML='<h2>Rezultati '+(sl.r+1)+'. kruga</h2>'+rows.map(x=>'<div class="solo-result"><div class="solo-result-title"><strong>'+esc(x.label)+'</strong><span class="solo-points '+(x.score<=0?"zero":"")+'">'+esc(x.score)+" / "+esc(x.max)+' b</span></div><div class="solo-result-columns"><div><small>Tvoj odgovor</small>'+esc(x.given)+'</div><div><small>Točan odgovor</small>'+esc(x.expected)+'</div></div></div>').join("")+'<div class="solo-total">Bodovi kruga: '+total+' / '+roundMax(sl.r)+'<br>Ukupno: '+Object.values(soloTotals).reduce((a,b)=>a+b,0)+' / '+ROUNDS.slice(0,sl.r+1).reduce((sum,_,r)=>sum+roundMax(r),0)+'</div>';
+  root.innerHTML='<h2>Rezultati '+(sl.r+1)+'. kruga</h2>'+rows.map(x=>'<div class="solo-result"><div class="solo-result-title"><strong>'+esc(x.label)+'</strong><span class="solo-points '+(x.score<=0?"zero":"")+'">'+esc(x.score)+" / "+esc(x.max)+' b</span></div><div class="solo-result-columns"><div class="'+(x.accepted||x.score>0?'solo-given-correct':'solo-given-wrong')+'"><small>Tvoj odgovor</small>'+esc(x.given)+'</div><div><small>Točan odgovor</small>'+esc(x.expected)+'</div></div>'+soloManualMarkup(x)+'</div>').join("")+'<div class="solo-total">Bodovi kruga: '+total+' / '+roundMax(sl.r)+'<br>Ukupno: '+Object.values(soloTotals).reduce((a,b)=>a+b,0)+' / '+ROUNDS.slice(0,sl.r+1).reduce((sum,_,r)=>sum+roundMax(r),0)+'</div>';
   return;
  }
  const data=sharedSlide(soloAt);
@@ -112,6 +142,18 @@ function bindPubModes(){
  $("soloStart").addEventListener("click",()=>{
   if(!soloStarted||confirm("Započeti novu samostalnu igru?")){soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
+ });
+ $("soloReview").addEventListener("click",e=>{
+  const btn=e.target.closest("button[data-solo-manual]"),sl=SLIDES[soloAt];
+  if(!btn||sl.kind!=="score"||!soloDone.has(sl.r))return;
+  const key=btn.dataset.soloManual,[r,s,i]=key.split("-").map(Number),part=Number(btn.dataset.part);
+  if(r!==sl.r)return;
+  const q=itemAt(r,s,i),a=soloAnswers[key];
+  if(!q||!a||!soloManualChoices(r,s,i,q,a).includes(part))return;
+  a.manual=a.manual||{};a.manual[part]=!a.manual[part];
+  renderSolo();
+  const replacement=[...$("soloReview").querySelectorAll("button[data-solo-manual]")].find(b=>b.dataset.soloManual===key&&Number(b.dataset.part)===part);
+  replacement?.focus({preventScroll:true});
  });
  $("soloNext").addEventListener("click",()=>soloMove(1));
  $("soloPrev").addEventListener("click",()=>soloMove(-1));
