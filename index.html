@@ -352,6 +352,44 @@ a {
     margin: 0 auto;
 }
 
+
+/* Profesionalna izrada kvizova: originalna grafika, dva zasebna linka. */
+.custom-quiz-promo {
+    position: relative;
+    width: 100%;
+    max-width: 840px;
+    margin: 0.75rem auto;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--page-bg);
+}
+.custom-quiz-promo[hidden] { display: none; }
+.custom-quiz-promo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.custom-quiz-promo .promo-contact {
+    position: absolute;
+    top: 79.7%;
+    height: 13.5%;
+    border-radius: 0.8rem;
+    display: block;
+    cursor: pointer;
+    -webkit-tap-highlight-color: rgba(255,255,255,.16);
+}
+.custom-quiz-promo .promo-contact--email { left: 4%; width: 46%; }
+.custom-quiz-promo .promo-contact--instagram { left: 52%; width: 44.5%; }
+.custom-quiz-promo .promo-contact:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -4px;
+}
+@media (hover: hover) {
+    .custom-quiz-promo .promo-contact:hover {
+        background: rgba(255,255,255,.10);
+    }
+}
+
 .map-section {
     position: relative;
     overflow: hidden;
@@ -1593,6 +1631,15 @@ select option {
                 <p data-i18n="testCtaSub">Odgovaraj na raznovrsna kviz pitanja, provjeri svoje znanje i otkrij nove zanimljivosti kroz pitanja za kviz iz brojnih tema.</p>
             </div>
             <button class="btn" id="test-knowledge-btn" type="button" data-i18n="btnTest">Pokreni kviz</button>
+        </section>
+
+        <!-- PROFESIONALNA IZRADA KVIZOVA -->
+        <section class="custom-quiz-promo" id="custom-quiz-promo" aria-label="Profesionalna izrada kvizova" hidden>
+            <img src="./images/kvizovi-po-mjeri.webp" width="1429" height="1101"
+                 alt="Vi birate temu. Mi stvaramo kviz. Kvizovi po mjeri za team building, pub kvizove, proslave i događaje, s vizualnim, zvučnim i video pitanjima."
+                 decoding="async" onload="this.parentElement.hidden = false;">
+            <a class="promo-contact promo-contact--email" href="mailto:info@kviztogo.com" aria-label="Zatražite ponudu e-poštom"></a>
+            <a class="promo-contact promo-contact--instagram" href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener noreferrer" aria-label="Pišite nam na Instagramu"></a>
         </section>
 
         <!-- ========================================================= -->
