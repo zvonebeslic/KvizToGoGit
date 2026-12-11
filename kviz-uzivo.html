@@ -70,6 +70,19 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
  #soloScreen .studio-header .eyebrow{display:none}
 }
 
+#soloPlaybackAnswer{background:#162235;border:1px solid #2f80ff55;border-radius:12px;padding:8px 10px;overflow-wrap:anywhere}
+.solo-playback-label{font-size:.75rem;color:#a8b3c7}
+.solo-playback-line{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:26px}
+#soloTypedAnswer{white-space:pre-wrap;font-weight:750;flex:1;min-width:0}
+#soloPlaybackStatus{font-size:.85rem;font-weight:850;white-space:nowrap}
+.solo-playback-positive{color:#22c55e}.solo-playback-negative{color:#f87171}.solo-playback-partial{color:#fbbf24}
+#soloPlaybackAnswer .solo-manual{margin:4px 0}
+#soloPlaybackAnswer .solo-manual p{font-size:.72rem}
+#soloPlaybackAnswer .solo-manual-btn{margin:3px 0;padding:5px 7px}
+#soloReview.solo-round-end{display:flex;flex-direction:column;justify-content:safe center;align-items:center;text-align:center;gap:10px}
+.solo-round-end h2{font-size:clamp(22px,5vw,38px);line-height:1.15}
+.solo-round-score{font-size:clamp(32px,9vw,66px);color:#22c55e;font-weight:900;line-height:1.1}
+.solo-round-end button{width:min(100%,350px)}
 #printPubSheets{display:none}
 @media print{
  @page{size:A4 portrait;margin:13mm}
@@ -226,6 +239,7 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
     <div class="host-display" id="soloDisplay"><div class="screen" id="soloPreview"></div></div>
     <div id="soloAnswerSlot">
       <div id="soloAnswer" class="solo-answer" hidden></div>
+      <div id="soloPlaybackAnswer" class="solo-playback-answer" hidden></div>
       <p id="soloMediaNotice" class="muted tiny" hidden></p>
     </div>
     <section id="soloReview" class="solo-review" hidden></section>
@@ -270,7 +284,7 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=8" defer></script>
-<script src="pub-quiz-modes.js?v=4" defer></script>
-<script src="kviz-uzivo.js?v=pub-preview-3" defer></script>
+<script src="pub-quiz-modes.js?v=5" defer></script>
+<script src="kviz-uzivo.js?v=pub-preview-4" defer></script>
 </body>
 </html>

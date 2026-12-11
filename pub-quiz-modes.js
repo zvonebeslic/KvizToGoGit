@@ -2,6 +2,7 @@
 "use strict";
 let hostReviewRound=null;
 let soloAt=0,soloAnswers={},soloDone=new Set(),soloTotals={},soloStarted=false;
+let soloPlayback=null,soloPlaybackTimer=null;
 const soloNorm=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/đ/g,"dj").replace(/ı/g,"i").replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function soloMatches(value,expected,ignoreParenthesis=false){
  const v=soloNorm(value);if(!v)return false;
@@ -85,8 +86,129 @@ function soloInputMarkup(slide,q,a){
  if(code==="kocka")return field(0,"Tvoj odgovor")+'<label class="solo-risk"><input type="checkbox" id="soloRisk"'+(a.risk?' checked':'')+'> Zaokruži odgovor (+2 ako je točan, −1 ako je netočan)</label>';
  return field(0,code==="procjena"?"Tvoja brojčana procjena":"Tvoj odgovor");
 }
+
+function soloQuestionIndices(r){
+ return SLIDES.map((sl,index)=>({sl,index})).filter(x=>x.sl.kind==="question"&&x.sl.r===r).map(x=>x.index);
+}
+function soloRoundTotal(r){return soloRoundRows(r).reduce((sum,row)=>sum+row.score,0);}
+function soloPlaybackRow(){
+ const p=soloPlayback;if(!p)return null;
+ const sl=SLIDES[p.indices[p.cursor]];if(!sl)return null;
+ return soloRoundRows(sl.r).find(row=>row.key===keyOf(sl.r,sl.s,sl.i));
+}
+function soloReviewVerdict(row,sl){
+ const code=ROUNDS[sl.r].sections[sl.s].code;
+ const q=itemAt(sl.r,sl.s,sl.i);
+ const full=code==="kocka"&&!soloAnswers[row.key]?.risk?1:row.max;
+ if(row.score>0&&row.score<full)return {label:"Djelomično točno",cls:"solo-playback-partial"};
+ if(row.score<=0)return {label:row.given==="Bez odgovora"?"Bez odgovora":"Netočno",cls:"solo-playback-negative"};
+ const approximate=!["abc","vjerovali","pjevaj","nabroji","procjena"].includes(code)&&String(row.values[0]||"").trim().toLowerCase()!==String(q.answer||"").trim().toLowerCase();
+ return {label:row.accepted||approximate?"Prihvaćeno (≈)":"Točno",cls:"solo-playback-positive"};
+}
+function stopSoloPlayback(){
+ clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;soloPlayback=null;
+}
+function soloPlaybackSchedule(fn,ms){
+ clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;
+ const p=soloPlayback;if(!p)return;
+ p.pending=fn;p.delay=ms;
+ if(p.paused)return;
+ soloPlaybackTimer=setTimeout(()=>{
+  if(soloPlayback!==p||currentView!=="solo"||p.paused)return;
+  soloPlaybackTimer=null;p.pending=null;fn();
+ },ms);
+}
+function soloPlaybackControls(){
+ if(!soloPlayback)return;
+ $("soloPrev").disabled=false;
+ $("soloPrev").textContent=soloPlayback.paused?"Nastavi ▶":"Pauziraj ⏸";
+ $("soloNext").textContent="Sljedeći odgovor →";
+ $("soloNext").disabled=soloPlayback.phase!=="hold";
+}
+function soloTogglePlayback(){
+ const p=soloPlayback;if(!p)return;
+ p.paused=!p.paused;
+ clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;
+ if(!p.paused&&p.pending)soloPlaybackSchedule(p.pending,p.delay);
+ soloPlaybackControls();
+}
+function soloPlaybackFeedback(){
+ const p=soloPlayback,row=soloPlaybackRow();if(!p||!row)return;
+ const sl=SLIDES[p.indices[p.cursor]],v=soloReviewVerdict(row,sl);
+ $("soloTypedAnswer").textContent=row.given;
+ $("soloTypedAnswer").className=v.cls;
+ $("soloPlaybackStatus").className=v.cls;
+ $("soloPlaybackStatus").textContent=v.label+" · "+row.score+" / "+row.max+" b";
+ $("soloPlaybackManual").innerHTML=soloManualMarkup(row);
+ p.scores[row.key]=row.score;
+ p.phase="hold";soloPlaybackControls();
+}
+function soloPlaybackNext(){
+ const p=soloPlayback;if(!p)return;
+ if(p.phase!=="hold")return;
+ clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;p.pending=null;
+ p.cursor++;
+ if(p.cursor>=p.indices.length){
+  const r=p.round;
+  soloTotals[r]=Object.values(p.scores).reduce((a,b)=>a+b,0);
+  soloDone.add(r);stopSoloPlayback();renderSolo();return;
+ }
+ soloPlaybackShow();
+}
+function soloPlaybackShow(){
+ const p=soloPlayback;if(!p)return;
+ const index=p.indices[p.cursor],sl=SLIDES[index],row=soloPlaybackRow();if(!sl||!row)return;
+ p.phase="typing";
+ slideIndex=index;revealed=true;showBoard=false;
+ $("soloProgress").textContent=(p.round+1)+". krug · Pregled odgovora "+(p.cursor+1)+"/"+p.indices.length;
+ $("soloDisplay").hidden=false;$("soloReview").hidden=true;$("soloAnswerSlot").hidden=false;
+ $("soloAnswerSlot").classList.remove("is-empty");
+ $("soloAnswer").hidden=true;$("soloMediaNotice").hidden=true;$("soloPlaybackAnswer").hidden=false;
+ $("soloAnswerSlot").scrollTop=0;
+ const data=sharedSlide(index);
+ renderSharedSlide($("soloPreview"),data,{localMedia:true,mediaKind:"solo"});
+ revealed=false;
+ $("soloPlaybackAnswer").innerHTML='<div class="solo-playback-label">Tvoj odgovor</div><div class="solo-playback-line"><span id="soloTypedAnswer"></span><span id="soloPlaybackStatus" role="status"></span></div><div id="soloPlaybackManual"></div>';
+ soloPlaybackControls();
+ const chars=Array.from(row.given);
+ let n=0;
+ const step=()=>{
+  if(soloPlayback!==p)return;
+  const batch=Math.max(1,Math.ceil(chars.length/55));
+  n=Math.min(chars.length,n+batch);
+  $("soloTypedAnswer").textContent=chars.slice(0,n).join("");
+  if(n<chars.length)soloPlaybackSchedule(step,26);
+  else{
+   soloPlaybackFeedback();
+   soloPlaybackSchedule(soloPlaybackNext,row.choices.length?4300:2600);
+  }
+ };
+ soloPlaybackSchedule(step,900);
+}
+function startSoloPlayback(r){
+ stopSoloPlayback();
+ soloDone.add(r); // Lock all answers as soon as review begins.
+ soloPlayback={round:r,indices:soloQuestionIndices(r),cursor:0,paused:false,pending:null,delay:0,phase:"typing",scores:{}};
+ soloPlaybackShow();
+}
+function renderSoloRoundEnd(r){
+ const root=$("soloReview"),done=Object.prototype.hasOwnProperty.call(soloTotals,r);
+ root.classList.add("solo-round-end");
+ const total=done?soloRoundTotal(r):0;
+ if(done)soloTotals[r]=total;
+ root.innerHTML='<span class="eyebrow">'+(r+1)+'. KRUG</span><h2>Prikaži mi odgovore</h2>'+
+  (done?'<div class="solo-round-score">'+total+' / '+roundMax(r)+'</div><p>Osvojeni bodovi u '+(r+1)+'. krugu</p><p class="muted">Ukupno: '+Object.values(soloTotals).reduce((a,b)=>a+b,0)+' / '+ROUNDS.slice(0,r+1).reduce((sum,_,i)=>sum+roundMax(i),0)+'</p>':'<p>Pogledaj sva pitanja s točnim odgovorima i provjeri svoje odgovore.</p>')+
+  '<button id="soloPlayReview" type="button" class="success">'+(done?"Ponovno prikaži odgovore":"Prikaži odgovore")+'</button>'+
+  (done?'<button id="soloContinueRound" type="button" class="primary">'+(r===2?"Završi kviz":"Započni "+(r===0?"drugi":"treći")+" krug")+'</button>':'');
+ $("soloPrev").hidden=soloDone.has(r);$("soloNext").hidden=true;
+}
+
 function renderSolo(){
+ if(soloPlayback){soloPlaybackShow();return;}
  const sl=SLIDES[soloAt];if(!sl)return;
+ $("soloPlaybackAnswer").hidden=true;
+ $("soloReview").classList.remove("solo-round-end");
+ $("soloPrev").hidden=false;$("soloNext").hidden=false;$("soloPrev").textContent="← Prethodno";
  slideIndex=soloAt;revealed=false;showBoard=false;
  $("soloTitle").textContent=project.title;
  $("soloProgress").textContent=sl.r===undefined?"Početak":(sl.r+1)+". krug";
@@ -100,11 +222,7 @@ function renderSolo(){
  $("soloNext").textContent=sl.kind==="thanks"?"Završi kviz":isScore?(soloDone.has(sl.r)?(sl.r===2?"Završi kviz":"Sljedeći krug →"):"Prikaži odgovore"):"Sljedeće →";
  if(isScore){
   releaseMedia("solo");mediaSeq.solo=(mediaSeq.solo||0)+1;
-  const done=soloDone.has(sl.r),root=$("soloReview");
-  if(!done){root.innerHTML='<h2>Kraj '+(sl.r+1)+'. kruga</h2><p>Provjeri svoje odgovore prije otkrivanja. Nakon prikaza više ih ne možeš mijenjati.</p>';return;}
-  const rows=soloRoundRows(sl.r),total=rows.reduce((sum,x)=>sum+x.score,0);soloTotals[sl.r]=total;
-  root.innerHTML='<h2>Rezultati '+(sl.r+1)+'. kruga</h2>'+rows.map(x=>'<div class="solo-result"><div class="solo-result-title"><strong>'+esc(x.label)+'</strong><span class="solo-points '+(x.score<=0?"zero":"")+'">'+esc(x.score)+" / "+esc(x.max)+' b</span></div><div class="solo-result-columns"><div class="'+(x.accepted||x.score>0?'solo-given-correct':'solo-given-wrong')+'"><small>Tvoj odgovor</small>'+esc(x.given)+'</div><div><small>Točan odgovor</small>'+esc(x.expected)+'</div></div>'+soloManualMarkup(x)+'</div>').join("")+'<div class="solo-total">Bodovi kruga: '+total+' / '+roundMax(sl.r)+'<br>Ukupno: '+Object.values(soloTotals).reduce((a,b)=>a+b,0)+' / '+ROUNDS.slice(0,sl.r+1).reduce((sum,_,r)=>sum+roundMax(r),0)+'</div>';
-  return;
+  renderSoloRoundEnd(sl.r);return;
  }
  const data=sharedSlide(soloAt);
  if(sl.kind==="welcome"){data.rules=["Kviz ima 3 kruga.","Upisuj odgovore ispod pitanja.","Na kraju svakog kruga možeš provjeriti sve odgovore i bodove."];data.ending="Sretno!";}
@@ -119,8 +237,9 @@ function renderSolo(){
  }else $("soloAnswer").replaceChildren();
 }
 function soloMove(delta){
+ if(soloPlayback){if(delta<0)soloTogglePlayback();else soloPlaybackNext();return;}
  const sl=SLIDES[soloAt];
- if(delta>0&&sl.kind==="score"&&!soloDone.has(sl.r)){soloDone.add(sl.r);renderSolo();return;}
+ if(delta>0&&sl.kind==="score"&&!Object.prototype.hasOwnProperty.call(soloTotals,sl.r)){startSoloPlayback(sl.r);return;}
  if(delta>0&&sl.kind==="score"&&sl.r===2){soloStarted=false;showView("home");return;}
  if(delta>0&&sl.kind==="thanks"){soloStarted=false;showView("home");return;}
  if(delta<0&&$("soloPrev").disabled)return;
@@ -179,22 +298,25 @@ function bindPubSwipe(root,canMove,move){
 
 function bindPubModes(){
  bindPubSwipe($("previewPane").closest(".host-display"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
- bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode,delta=>soloMove(delta));
+ bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode&&!soloPlayback,delta=>soloMove(delta));
  $("soloStart").addEventListener("click",()=>{
-  if(!soloStarted||confirm("Započeti novu samostalnu igru?")){soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
+  if(!soloStarted||confirm("Započeti novu samostalnu igru?")){stopSoloPlayback();soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
  });
  $("soloReview").addEventListener("click",e=>{
-  const btn=e.target.closest("button[data-solo-manual]"),sl=SLIDES[soloAt];
-  if(!btn||sl.kind!=="score"||!soloDone.has(sl.r))return;
-  const key=btn.dataset.soloManual,[r,s,i]=key.split("-").map(Number),part=Number(btn.dataset.part);
-  if(r!==sl.r)return;
-  const q=itemAt(r,s,i),a=soloAnswers[key];
-  if(!q||!a||!soloManualChoices(r,s,i,q,a).includes(part))return;
+  const sl=SLIDES[soloAt];if(sl.kind!=="score")return;
+  if(e.target.closest("#soloPlayReview"))startSoloPlayback(sl.r);
+  else if(e.target.closest("#soloContinueRound")&&Object.prototype.hasOwnProperty.call(soloTotals,sl.r))soloMove(1);
+ });
+ $("soloPlaybackAnswer").addEventListener("click",e=>{
+  const btn=e.target.closest("button[data-solo-manual]"),p=soloPlayback;
+  if(!btn||!p||p.phase!=="hold")return;
+  const row=soloPlaybackRow(),part=Number(btn.dataset.part);
+  if(!row||btn.dataset.soloManual!==row.key||!row.choices.includes(part))return;
+  const a=soloAnswers[row.key];if(!a)return;
   a.manual=a.manual||{};a.manual[part]=!a.manual[part];
-  renderSolo();
-  const replacement=[...$("soloReview").querySelectorAll("button[data-solo-manual]")].find(b=>b.dataset.soloManual===key&&Number(b.dataset.part)===part);
-  replacement?.focus({preventScroll:true});
+  p.paused=true;clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;
+  soloPlaybackFeedback();soloPlaybackSchedule(soloPlaybackNext,2600);
  });
  $("soloNext").addEventListener("click",()=>soloMove(1));
  $("soloPrev").addEventListener("click",()=>soloMove(-1));

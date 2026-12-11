@@ -1257,6 +1257,7 @@ function showView(view){
   });
   refreshSongButtons();
  }
+ if(currentView==="solo"&&view!=="solo")stopSoloPlayback();
  currentView=view;
  document.documentElement.classList.toggle("pub-solo-active",view==="solo");
  document.body.classList.toggle("pub-solo-active",view==="solo");
