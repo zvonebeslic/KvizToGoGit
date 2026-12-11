@@ -2542,6 +2542,30 @@ function bindEditor(){
  });
  window.addEventListener("beforeunload",()=>{if(saveTimer&&project&&!project.unsavedDraft)storePut("quizzes",project).catch(()=>{});});
 }
+
+async function loadWebEdition(vol){
+ const path="kviz-uzivo-vol"+vol+"-komplet.json";
+ const response=await fetch(path,{cache:"no-store"});
+ if(response.status===404||response.status===410)return null;
+ if(!response.ok)throw Error("Komplet kviza nije dostupan: "+response.status);
+ const raw=await response.text();
+ if(/^\s*</.test(raw))return null; // Static hosting may return an HTML 404 page.
+ const payload=JSON.parse(raw);
+ if(payload.format!=="kviztogo-web-1"||payload.volume!==Number(vol))throw Error("Pogrešan format kompleta "+path);
+ const copy=structuredClone(payload.quiz);validateImported(copy);
+ const ids=new Set();walkItems(copy,q=>{if(q.mediaId)ids.add(q.mediaId);for(const id of q.optionMediaIds||[])if(id)ids.add(id);});
+ const remap=new Map();
+ for(const old of ids){
+  const a=payload.assets?.[old];
+  if(!a||typeof a.data!=="string"||!/^data:(image|audio|video)\//.test(a.data))throw Error("Komplet ne sadrži medij "+old);
+  const blob=await (await fetch(a.data)).blob();
+  const id="web-vol"+vol+"-"+uid();
+  await storePut("assets",{id,name:a.name||"Medij",type:blob.type,blob});remap.set(old,id);
+ }
+ walkItems(copy,q=>{if(q.mediaId)q.mediaId=remap.get(q.mediaId);if(Array.isArray(q.optionMediaIds))q.optionMediaIds=q.optionMediaIds.map(id=>id?remap.get(id):"");});
+ copy.id=uid();copy.teams=[];return copy;
+}
+
 async function init(){
  try{
   const params=new URLSearchParams(location.search);
@@ -2557,8 +2581,8 @@ async function init(){
    ensureChannel();renderStage();
   }else{
    const vol=params.get("vol")==="2"?"2":"1";
-   project=vol==="2"?await makeVolTwoQuiz():await makeExampleQuiz();
-   await ktgMediaHydrate(project);
+   project=await loadWebEdition(vol);
+   if(!project){project=vol==="2"?await makeVolTwoQuiz():await makeExampleQuiz();await ktgMediaHydrate(project);}
    await persist();
    bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;showView("home");
    $("saveStatus").textContent="Odaberi način igranja.";
