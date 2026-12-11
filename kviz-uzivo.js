@@ -1324,10 +1324,10 @@ function changeQuestionSize(action){
 }
 
 /* Durable private media: account + quiz + round/rubric/question + media slot. */
-const KTG_MEDIA_BUCKET="pub-quiz-media",KTG_MEDIA_TABLE="pub_quiz_media";
+const KTG_MEDIA_BUCKET="pub-quiz-media",KTG_MEDIA_TABLE="pub_quiz_media",KTG_MEDIA_OWNER="ba151311-739e-4995-ba4d-f0c60c50eaf3";
 let ktgMediaClient=null,ktgMediaBusy=false;
 function ktgMediaApi(){
- if(!ktgMediaClient)ktgMediaClient=window.supabase?.createClient("https://hssfjguysejbosvholqu.supabase.co","sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy",{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"implicit"}});
+ if(!ktgMediaClient)ktgMediaClient=window.supabase?.createClient("https://hssfjguysejbosvholqu.supabase.co","sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy",{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false,storageKey:"ktg-public-pub-player"}});
  if(!ktgMediaClient)throw Error("Supabase nije dostupan.");
  return ktgMediaClient;
 }
@@ -1379,8 +1379,8 @@ async function ktgMediaHydrate(p){
  }catch(e){toast("Mediji sa Supabasea nisu učitani: "+e.message,true);return false;}
 }
 async function ktgMediaRead(id){
- const user=await ktgMediaUser(true),path=id.slice(6);
- if(!path.startsWith(user.id+"/"))throw Error("Ovaj medij pripada drugom računu.");
+ const path=id.slice(6);
+ if(!path.startsWith(KTG_MEDIA_OWNER+"/vol1/")&&!path.startsWith(KTG_MEDIA_OWNER+"/vol2/"))throw Error("Medij nije dio objavljenih pub kvizova.");
  const cached=await ktgLocalGet("assets",id);if(cached?.blob)return cached;
  const {data,error}=await ktgMediaApi().storage.from(KTG_MEDIA_BUCKET).download(path);
  if(error)throw error;
@@ -2557,6 +2557,10 @@ async function loadWebEdition(vol){
  const remap=new Map();
  for(const old of ids){
   const a=payload.assets?.[old];
+  if(a?.object_path){
+   if(!a.object_path.startsWith(KTG_MEDIA_OWNER+"/vol"+vol+"/"))throw Error("Neispravna putanja medija "+old);
+   remap.set(old,"cloud:"+a.object_path);continue;
+  }
   if(!a||typeof a.data!=="string"||!/^data:(image|audio|video)\//.test(a.data))throw Error("Komplet ne sadrži medij "+old);
   const blob=await (await fetch(a.data)).blob();
   const id="web-vol"+vol+"-"+uid();
