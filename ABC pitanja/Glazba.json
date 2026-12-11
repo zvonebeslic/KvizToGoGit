@@ -1,0 +1,2599 @@
+[
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "S kojim prirodnim satelitom možemo povezati Michaela Jacksona?",
+    "answers": {
+      "A": "Mjesecom",
+      "B": "Suncem",
+      "C": "Marsom"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koje ime nosi prvi studijski album Led Zeppelina?",
+    "answers": {
+      "A": "Led Zeppelin",
+      "B": "Hindenburg",
+      "C": "Coda"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Ime kojeg benda nije ispravno napisano?",
+    "answers": {
+      "A": "Lynyrd Skynyrd",
+      "B": "Black Sabath",
+      "C": "Led Zeppelin"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Posljednja postava rock sastava 'The New Yardbirds' ujedno je bila i početna postava kojeg drugog benda?",
+    "answers": {
+      "A": "The Doorsa",
+      "B": "Oasisa",
+      "C": "Led Zeppelina"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Fotografija kojeg cepelina u plamenu je poslužila kao motiv na omotu prvog albuma rock sastava Led Zeppelin?",
+    "answers": {
+      "A": "Brandenburg",
+      "B": "Hindenburg",
+      "C": "Fallenburg"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Jimmy Page je u Rock and Roll kuću slavnih uvršten dva puta. Prvo kao član Yardbirdsa a zatim i kao član...?",
+    "answers": {
+      "A": "Led Zeppelina",
+      "B": "Black Sabbatha",
+      "C": "Sex Pistolsa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "U kojem je engleskom gradu osnovan rock sastav Led Zeppelin?",
+    "answers": {
+      "A": "Liverpoolu",
+      "B": "Manchesteru",
+      "C": "Londonu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'Kashmir', 'Whole Lotta Love' i 'Stairway to Heaven' neki su od najvećih hitova kojeg legendarnog britanskog rock sastava?",
+    "answers": {
+      "A": "Beatlesa",
+      "B": "Pistolsa",
+      "C": "Zeppelinsa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Dok AC/DC putuje autocestom koja vodi u pakao, Led Zeppelin korača čime na putu prema raju?",
+    "answers": {
+      "A": "Stepenicama",
+      "B": "Nogostupom",
+      "C": "Alejom"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Glazbeni repertoar kojeg je europskog sastava poslužio kao temelj za mjuzikl 'Mamma Mia!'?",
+    "answers": {
+      "A": "Boney M.",
+      "B": "ABBA",
+      "C": "Roxette"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako se naziva vrsta mjuzikla poput 'Mamma Mia!', čija je radnja izgrađena oko već postojećih popularnih pjesama?",
+    "answers": {
+      "A": "Konceptualni mjuzikl",
+      "B": "Jukebox mjuzikl",
+      "C": "Revijalni mjuzikl"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja je meksička pop skupina nastala tijekom snimanja telenovele 'Rebelde'?",
+    "answers": {
+      "A": "RLE",
+      "B": "EEE",
+      "C": "RBD"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Oblik kojeg uređaja ima kipić koji se dodjeljuje dobitnicima prestižne glazbene nagrade Grammy?",
+    "answers": {
+      "A": "Gramofona",
+      "B": "Mikrofona",
+      "C": "Metronoma"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je bio kralj Chicago bluesa, prema čijoj su pjesmi i Rolling Stonesi odabrali svoje ime?",
+    "answers": {
+      "A": "B. B. King",
+      "B": "Muddy Waters",
+      "C": "Robert Johnson"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Članovi prvotnog sastava grupe The Rolling Stones bili su svi redom:",
+    "answers": {
+      "A": "Amerikanci",
+      "B": "Kanađani",
+      "C": "Britanci"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji Rolling Stone ima vitešku titulu 'sir'",
+    "answers": {
+      "A": "Mick Jagger",
+      "B": "Keith Richards",
+      "C": "Brian Jones"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'Tongue and Lip Design' je čuveni logotip koji je postao zaštitni znak koje rock grupe?",
+    "answers": {
+      "A": "The Beatlesa",
+      "B": "The Rolling Stonesa",
+      "C": "AC/DC-a"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji rock sastav svojem prvom albumu nije dao vlastito ime?",
+    "answers": {
+      "A": "The Rolling Stones",
+      "B": "Led Zeppelin",
+      "C": "The Beatles"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji od navedenih rock sastava nije osnovan u Londonu?",
+    "answers": {
+      "A": "Pink Floyd",
+      "B": "The Beatles",
+      "C": "The Who"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "U ovom su legendarnom londonskom klubu, u listopadu 1968.g. novinari i gosti po prvi put u cijelosti mogli čuti kultni album 'Electric Ladyland' Jimija Hendrixa, bend Black Sabbath je tu u studenom 1969.g. potpisao svoj prvi diskografski ugovor, a još 1962.g. upravo na njegovoj pozornici svoj prvi javni nastup održali su The Rolling Stonesi. Klub je dva puta mijenjao adresu prije nego je zatvoren 1996. godine, a uvijek se zvao kako?",
+    "answers": {
+      "A": "Marquee Club",
+      "B": "100 Club",
+      "C": "Ronnie Scott's Jazz Club"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Singl 'Come On' je zapravo bila obrada istoimene pjesme Chucka Berryja, a ujedno i prva pjesma...",
+    "answers": {
+      "A": "Oasisa",
+      "B": "The Rolling Stonesa",
+      "C": "Sex Pistolsa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tekst pjesme 'I Wanna Be Your Man', napisali su John Lennon i Paul McCartney a  prvi uglazbili i otpjevali...",
+    "answers": {
+      "A": "Aerosmithsi",
+      "B": "The Beatlesi",
+      "C": "The Rolling Stonesi"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Prvi put na vrh britanske ljestvice singlova, Rolling Stonesi su zasjeli sa pjesmom...",
+    "answers": {
+      "A": "Paint It Black",
+      "B": "It's All Over Now",
+      "C": "(I Can't Get No) Satisfaction"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Pod nadimkom 'The Glimmer Twins' poznati su...",
+    "answers": {
+      "A": "Richards/Jagger",
+      "B": "Page/Plant",
+      "C": "Lennon/McCartney"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Pjesme Paint It Black, Angie i It's All Over Now su sve uspješnice kojeg benda?",
+    "answers": {
+      "A": "Black Sabbatha",
+      "B": "Red Hot Chili Peppersa",
+      "C": "The Rolling Stonesa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Članove Opće opasnosti da se vrate nazad, zovu...",
+    "answers": {
+      "A": "Planine dvi",
+      "B": "Rijeke tri",
+      "C": "Grada četiri"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Na kojem se albumu Rolling Stonesa prvi put pojavio njihov prepoznatljivi logotip s crvenim usnama i isplaženim jezikom?",
+    "answers": {
+      "A": "Sticky Fingers",
+      "B": "Beggars Banquet",
+      "C": "Let It Bleed"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'I tučedu nas nevere i kiše,\ni svaki dan smo zgrbljeni sve više,\nipak, više od sveg i od svih lipota,\ncilega života mi volimo more.' ...su stihovi koje balade Vice Vukova?",
+    "answers": {
+      "A": "Bračke",
+      "B": "Dalmatinske",
+      "C": "Bodulske"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'Ako kreneš gori samo par koraka', Dalmatino kaže 'S Gornjeg Grada čut ćeš zvona...'",
+    "answers": {
+      "A": "Svetog Donata",
+      "B": "Svetog Marka",
+      "C": "Svetog Vlaha"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Keith Richards, gitarist Rolling Stonesa, u dva se navrata pojavio u ulozi kapetana Edwarda Teaguea u kojem filmskom serijalu?",
+    "answers": {
+      "A": "Pirati s Kariba",
+      "B": "Indiana Jones",
+      "C": "Mumija"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "U kojem je 'klubu' 1969.g. tragično završio Brian Jones, osnivač Rolling Stonesa?",
+    "answers": {
+      "A": "17",
+      "B": "27",
+      "C": "37"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je rock sastav 2009. godine na zagrebačkom Maksimiru održao dva koncerta u sklopu turneje '360°', prepoznatljive po golemoj pozornici s rotirajućim mostovima?",
+    "answers": {
+      "A": "Coldplay",
+      "B": "Bon Jovi",
+      "C": "U2"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Na zagrebačkom Hipodromu nikada nisu nastupali...",
+    "answers": {
+      "A": "U2",
+      "B": "Metallica",
+      "C": "Red Hot Chili Peppers"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Za potrebe reklamne kampanje operacijskog sustava Windows 95, Microsoft je koristio pjesmu 'Start Me Up' kojeg rock sastava?",
+    "answers": {
+      "A": "Dire Straits",
+      "B": "The Rolling Stones",
+      "C": "Aerosmith"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'Voodoo Lounge' je album koji je 1995. godine nagrađen Grammyjem za najbolji rock album, a snimio ga je koji rock sastav?",
+    "answers": {
+      "A": "Aerosmith",
+      "B": "Bon Jovi",
+      "C": "The Rolling Stones"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji zajednički naslov nose pjesma Chucka Berryja, samostalni album Carlosa Santane i koncertni film Rolling Stonesa?",
+    "answers": {
+      "A": "Havana Moon",
+      "B": "Caribbean Nights",
+      "C": "Cuban Sunset"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "'Havana Moon' naziv je koncertnog filma koji prikazuje nastup kojeg rock sastava u kubanskoj prijestolnici 2016. godine?",
+    "answers": {
+      "A": "The Rolling Stones",
+      "B": "Guns N’ Roses",
+      "C": "AC/DC"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koliko se balona spominje u naslovu antiratne pjesme 'Luftballons', kojom je njemačka pjevačica Nena 1983. godine ostvarila svjetski glazbeni hit?",
+    "answers": {
+      "A": "77",
+      "B": "88",
+      "C": "99"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Iako bi se na prvi pogled moglo zaključiti da je riječ o panorami New Yorka, njegovi su neboderi zapravo izrađeni od kuhinjskog pribora i ambalaže prehrambenih proizvoda. Na omotu albuma „\n'Breakfast in America' kojeg se glazbenog sastava nalazi ovaj neobičan prikaz?",
+    "answers": {
+      "A": "Supertramp",
+      "B": "Electric Light Orchestra",
+      "C": "The Alan Parsons Project"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja se životinja pojavljuje između dimnjaka londonske elektrane Battersea na omotu albuma 'Animals' grupe Pink Floyd?",
+    "answers": {
+      "A": "Ovca",
+      "B": "Svinja",
+      "C": "Krava"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Bijele valovite linije na omotu albuma 'Unknown Pleasures' grupe Joy Division prikazuju signale kojeg nebeskog tijela?",
+    "answers": {
+      "A": "Pulsara",
+      "B": "Kvazara",
+      "C": "Crne rupe"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja se domaća životinja nalazi na omotu albuma 'Atom Heart Mother' grupe Pink Floyd?",
+    "answers": {
+      "A": "Krava",
+      "B": "Koza",
+      "C": "Konj"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Na omotu kojeg albuma grupe Pink Floyd vidimo dvojicu muškaraca koji se rukuju, pri čemu je jedan zahvaćen plamenom?",
+    "answers": {
+      "A": "The Wall",
+      "B": "The Division Bell",
+      "C": "Wish You Were Here"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Dizajn omota albuma 'London Calling' grupe The Clash inspiriran je omotom debitantskog albuma kojeg glazbenika?",
+    "answers": {
+      "A": "Elvisa Presleyja",
+      "B": "Chucka Berryja",
+      "C": "Little Richarda"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koje optičko tijelo rastavlja bijelu svjetlost na omotu albuma 'The Dark Side of the Moon' grupe Pink Floyd?",
+    "answers": {
+      "A": "Leća",
+      "B": "Prizma",
+      "C": "Zrcalo"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je član Beatlesa jedini bosonog na legendarnom omotu albuma 'Abbey Road'?",
+    "answers": {
+      "A": "John Lennon",
+      "B": "George Harrison",
+      "C": "Paul McCartney"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je umjetnik dizajnirao omot albuma 'The Velvet Underground &amp; Nico', na kojem se nalazi banana koja se na izvornom izdanju mogla i oguliti?",
+    "answers": {
+      "A": "Roy Lichtenstein",
+      "B": "Keith Haring",
+      "C": "Andy Warhol"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji se dio odjeće nalazi na omotu albuma 'Sticky Fingers' grupe The Rolling Stones, a na izvornom se izdanju mogao i otkopčati?",
+    "answers": {
+      "A": "Remen",
+      "B": "Patentni zatvarač",
+      "C": "Gumb"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Američki blues glazbenici prezimena Anderson i Council nisu stekli svjetsku slavu, ali zato itekako jest rock sastav koji je ime dobio spajanjem osobnih imena te dvojice glazbenika. O kojem je rock sastavu riječ?",
+    "answers": {
+      "A": "Bon Jovi",
+      "B": "Pink Floyd",
+      "C": "Fleetwood Mac"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "U kojem je hrvatskom gradu David Gilmour u rujnu 2015. godine službeno započeo svjetsku turneju kojom je promovirao svoj četvrti samostalni album 'Rattle That Lock'?",
+    "answers": {
+      "A": "Splitu",
+      "B": "Zagrebu",
+      "C": "Puli"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je glazbenik 1968. godine, odlaskom Syda Barretta, preuzeo njegovu ulogu gitarista i pjevača grupe Pink Floyd?",
+    "answers": {
+      "A": "Roger Waters",
+      "B": "David Gilmour",
+      "C": "Richard Wright"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja je hrvatska pjevačica iz Sinja, koja je još kao sedmogodišnjakinja osvojila nagradu za duet s Vinkom Cocom, 2026. godine stigla do finala televizijskog showa 'Tvoje lice zvuči poznato'?",
+    "answers": {
+      "A": "Antonija Šola",
+      "B": "Iva Ajduković",
+      "C": "Ivana Marić"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koje prezime dijele dvojica splitskih pjevača, Luka, izvođač hita 'Proljeće', i Alen, izvođač pjesme 'Ja sam te volio'?",
+    "answers": {
+      "A": "Nižetić",
+      "B": "Grdović",
+      "C": "Belan"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koje prezime potpisuje pjesmu 'Ponekad poželim', ali i pjesmu 'Trebaju mi noći lude'?",
+    "answers": {
+      "A": "Nižetić",
+      "B": "Cetinski",
+      "C": "Kovač"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Meri Jaman + Anita Valo = koji glazbeni sastav?",
+    "answers": {
+      "A": "Frajle",
+      "B": "Divas",
+      "C": "Meritas"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja je od navedenih pjesama još 1901. godine snimljena na gramofonskoj ploči u izvedbi baritona Albina Lukascha?",
+    "answers": {
+      "A": "Miruj, miruj, srce moje",
+      "B": "Fala",
+      "C": "Marijana"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je hrvatski pjevač, skladatelj i saksofonist, rođen 1937. godine u Sinju, autor evergreena 'Još samo večeras' i 'Oprosti, volim te'?",
+    "answers": {
+      "A": "Ivo Robić",
+      "B": "Drago Diklić",
+      "C": "Zvonko Špišić"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je hrvatski pjevač, poznat i pod nadimkom 'Mister Morgen', otpjevao jedan od najpoznatijih domaćih evergreena 'Samo jednom se ljubi'?",
+    "answers": {
+      "A": "Drago Diklić",
+      "B": "Ivo Robić",
+      "C": "Vice Vukov"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Što se samo jednom radi u poznatom evergreenu Ive Robića?",
+    "answers": {
+      "A": "Ljubi",
+      "B": "Voli",
+      "C": "Živi"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja se hrvatska pjevačica iz Vela Luke na glazbenoj sceni 2017. godine predstavila pjesmom 'Kad sam s tobom', a iste godine ostvarila veliki hit 'Vidi se iz aviona'?",
+    "answers": {
+      "A": "Zsa Zsa",
+      "B": "Domenica",
+      "C": "Mia Dimšić"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Odakle se, prema stihovima poznate Domenicine pjesme, vidi da se volimo na sva zvona? (U ovom slučaju, vi i ovo kviz-pitanje.)",
+    "answers": {
+      "A": "S Mjeseca",
+      "B": "S neba",
+      "C": "Iz aviona"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "X32, MG10XU, SQ-5 i digiLive nazivi su modela ili serija kojih uređaja?",
+    "answers": {
+      "A": "Sintisajzera",
+      "B": "Tonskih mikseta",
+      "C": "Elektroničkih bubnjeva"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja tradicionalna božićna pjesma velškog podrijetla, za koju je škotski glazbenik Thomas Oliphant 1862. godine napisao engleski tekst, a koju je izvodio i Nat King Cole, sadrži prepoznatljivo 'Fa-la-la-la-la, la-la-la-la'?",
+    "answers": {
+      "A": "Jingle Bells",
+      "B": "Deck the Halls",
+      "C": "Let It Snow"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je američki pjevač 1950. godine uz pratnju vokalnog kvarteta B. Swanson snimio jednu od najpoznatijih izvedbi božićnog klasika 'Let It Snow! Let It Snow! Let It Snow!'?",
+    "answers": {
+      "A": "Bing Crosby",
+      "B": "Dean Martin",
+      "C": "Frank Sinatra"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je američki pjevač 1946. godine sa svojim glazbenim triom prvi snimio 'The Christmas Song', danas jednu od najpoznatijih božićnih pjesama, čiji su autori Mel Tormé i Robert Wells?",
+    "answers": {
+      "A": "Louis Armstrong",
+      "B": "Nat King Cole",
+      "C": "Bing Crosby"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Na kojem je glazbenom instrumentu Nat King Cole izgradio svoju glazbenu karijeru prije nego što je svjetsku slavu stekao kao pjevač?",
+    "answers": {
+      "A": "Klaviru",
+      "B": "Trubi",
+      "C": "Saksofonu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Lalisa Manobal, tajlandska pjevačica poznatija pod umjetničkim imenom Lisa, svjetsku je slavu stekla kao članica kojeg južnokorejskog glazbenog sastava?",
+    "answers": {
+      "A": "TWICE",
+      "B": "BLACKPINK",
+      "C": "Red Velvet"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Violinu koja se 2013.g. na aukciji prodala za 900 000 funti, je Wallace Hartley svirao 1912.g. na kojem brodu?",
+    "answers": {
+      "A": "Britannicu",
+      "B": "Titaniku",
+      "C": "Olympicu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je član hip-hop grupe Niggaz Wit Attitudes glumio u filmskoj franšizi Triple X (xXx)?",
+    "answers": {
+      "A": "Dr. Dre",
+      "B": "Eazy-E",
+      "C": "Ice Cube"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Za koje su glazbalo napisana '4 godišnja doba', ciklus od 4 koncerta Antonija Vivaldija?",
+    "answers": {
+      "A": "Violinu",
+      "B": "Violončelo",
+      "C": "Flautu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji se arhaizam za violinu danas koristi kao naziv jednog narodnog instrumenta?",
+    "answers": {
+      "A": "Gajde",
+      "B": "Gusle",
+      "C": "Lira"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je pjevač grčko-ciparskog podrijetla bio u bendu Wham!?",
+    "answers": {
+      "A": "Prince",
+      "B": "Freddie Mercury",
+      "C": "George Michael"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je bend snimio album 'A Night at the Opera'?",
+    "answers": {
+      "A": "Queen",
+      "B": "Led Zeppelin",
+      "C": "Pink Floyd"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je pjevač grupe Coldplay?",
+    "answers": {
+      "A": "Bono Vox",
+      "B": "Chris Martin",
+      "C": "Brandon Flowers"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko pjeva hit 'Rolling in the Deep'?",
+    "answers": {
+      "A": "Pink",
+      "B": "Amy Winehouse",
+      "C": "Adele"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Purple Rain'?",
+    "answers": {
+      "A": "Prince",
+      "B": "David Bowie",
+      "C": "Lenny Kravitz"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "'Bože pravde' je ime himne koje balkanske države?",
+    "answers": {
+      "A": "Crne Gore",
+      "B": "Srbije",
+      "C": "Sjeverne Makedonije"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako se zove pjevačica hita 'Thank U, Next'?",
+    "answers": {
+      "A": "Selena Gomez",
+      "B": "Dua Lipa",
+      "C": "Ariana Grande"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji instrument svira Elton John?",
+    "answers": {
+      "A": "Klavir",
+      "B": "Gitara",
+      "C": "Saksofon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koje ime Oliver Dragojević ponavlja čak 38 puta u jednoj od svojih pjesama?",
+    "answers": {
+      "A": "Magdalena",
+      "B": "Nadalina",
+      "C": "Olivera"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koja je najuglednija glazbena nagrada u Republici Hrvatskoj?",
+    "answers": {
+      "A": "Palma",
+      "B": "Dora",
+      "C": "Porin"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je bend poznat po pjesmi 'Don't Stop Believin''?",
+    "answers": {
+      "A": "Journey",
+      "B": "Foreigner",
+      "C": "Boston"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koji bosanskohercegovački reper potpisuje pjesme 'Prikaze' i 'No sikiriki no'?",
+    "answers": {
+      "A": "Frenkie",
+      "B": "Edo Maajka",
+      "C": "Marčelo"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji instrument svira Yo-Yo Ma, Amerikanac, kineskog podrijetla, rođen u Parizu?",
+    "answers": {
+      "A": "Violinu",
+      "B": "Klavir",
+      "C": "Čelo"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je legendarni frontmen Rolling Stonesa?",
+    "answers": {
+      "A": "Mick Jagger",
+      "B": "Robert Plant",
+      "C": "Steven Tyler"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je kompozitor skladao glazbu za Ratove zvijezda?",
+    "answers": {
+      "A": "Hans Zimmer",
+      "B": "John Williams",
+      "C": "Ennio Morricone"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je njemački skladatelj i orguljaš bio poznat i kao 'Peti Evanđelist'?",
+    "answers": {
+      "A": "Georg Friedrich Händel",
+      "B": "Georg Philipp Telemann",
+      "C": "Johann Sebastian Bach"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Flowers', hit iz 2023. godine?",
+    "answers": {
+      "A": "Miley Cyrus",
+      "B": "Dua Lipa",
+      "C": "Ariana Grande"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je bio čuveni bubnjar Beatlesa?",
+    "answers": {
+      "A": "Charlie Watts",
+      "B": "Ringo Starr",
+      "C": "Roger Taylor"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako se zove pjevačica koja je objavila album 'Future Nostalgia'?",
+    "answers": {
+      "A": "Ariana Grande",
+      "B": "Miley Cyrus",
+      "C": "Dua Lipa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Ako je za bubnjevima Emil Kranjčić, za klavijaturama Damjan Deurić, sa gitarom Andraš Išpan a pjeva Livio Berak, onda smo na koncertu koje grupe?",
+    "answers": {
+      "A": "Divljih Jagoda",
+      "B": "Bijelog Dugmeta",
+      "C": "Parnog Valjka"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je glazbenik imenima svojih albuma dao znakove zbrajanja, množenja, dijeljenja i jednakosti?",
+    "answers": {
+      "A": "Bruno Mars",
+      "B": "Ed Sheeran",
+      "C": "The Weeknd"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Kako se zove alter ego pjevača Davida Bowieja?",
+    "answers": {
+      "A": "Slim Shady",
+      "B": "Sasha Fierce",
+      "C": "Ziggy Stardust"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je pjevač grupe Radiohead?",
+    "answers": {
+      "A": "Thom Yorke",
+      "B": "Matt Bellamy",
+      "C": "Chris Martin"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Bebek, Tifa i Islamović su se izmijenili kao vokalisti koje rock grupe?",
+    "answers": {
+      "A": "Crvene jabuke",
+      "B": "Bijelog Dugmeta",
+      "C": "Divljih Jagoda"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je skladao 'Četiri godišnja doba'?",
+    "answers": {
+      "A": "Johann Sebastian Bach",
+      "B": "Georg Friedrich Händel",
+      "C": "Antonio Vivaldi"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Wonderwall' iz 1995.?",
+    "answers": {
+      "A": "Oasis",
+      "B": "Blur",
+      "C": "Pulp"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako zovemo djelo koje sadrži riječi za glazbenu izvedbu kao što je opera, opereta ili mjuzikl?",
+    "answers": {
+      "A": "Partitura",
+      "B": "Libreto",
+      "C": "Sinopsis"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koje glazbalo spominjemo nakon električna, akustična, bas i klasična?",
+    "answers": {
+      "A": "Violina",
+      "B": "Klavir",
+      "C": "Gitara"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je pjevač grupe Arctic Monkeys?",
+    "answers": {
+      "A": "Alex Turner",
+      "B": "Julian Casablancas",
+      "C": "Brandon Flowers"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako se zove album pjevačice Beyoncé iz 2024. godine?",
+    "answers": {
+      "A": "Renaissance",
+      "B": "Cowboy Carter",
+      "C": "Lemonade"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je pjevačica hita 'Bad Guy'?",
+    "answers": {
+      "A": "Lorde",
+      "B": "Dua Lipa",
+      "C": "Billie Eilish"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koja je zemlja pobijedila na Euroviziji s pjesmom 'Euphoria'?",
+    "answers": {
+      "A": "Švedska",
+      "B": "Norveška",
+      "C": "Danska"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Poker Face'?",
+    "answers": {
+      "A": "Katy Perry",
+      "B": "Lady Gaga",
+      "C": "Rihanna"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Kontra kojeg grada Dino Dvornik ne želi čuti ništa?",
+    "answers": {
+      "A": "Zadra",
+      "B": "Dubrovnika",
+      "C": "Splita"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Prije nego je osnovao Foo Fighters, Dave Grohl je bio bubnjar u kojoj grupi?",
+    "answers": {
+      "A": "Nirvani",
+      "B": "Pearl Jamu",
+      "C": "Soundgardenu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "S kojim singlom je debitirala Britney Spears te se odmah vinula na vrhove svjetskih ljestvica?",
+    "answers": {
+      "A": "Toxic",
+      "B": "Baby One More Time",
+      "C": "Oops!... I Did It Again"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je reper poznat i po nadimku 'Slim Shady'?",
+    "answers": {
+      "A": "Jay-Z",
+      "B": "50 Cent",
+      "C": "Eminem"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je bend 1977. izdao album 'Rumours'?",
+    "answers": {
+      "A": "Fleetwood Mac",
+      "B": "Eagles",
+      "C": "Bee Gees"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je reper objavio album 'The College Dropout'?",
+    "answers": {
+      "A": "Jay-Z",
+      "B": "Kanye West",
+      "C": "Nas"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Single Ladies' iz 2008.?",
+    "answers": {
+      "A": "Rihanna",
+      "B": "Alicia Keys",
+      "C": "Beyonce"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Pjesme 'Jedan dan' i 'Noćna muzika'  otpjevala je koja hrvatska, vokalno-instrumentalna skupina?",
+    "answers": {
+      "A": "Dubrovački Trubaduri",
+      "B": "Pro arte",
+      "C": "Indexi"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesme 'Born to Run', 'Dancing in the Dark' i 'Born in the U.S.A.?",
+    "answers": {
+      "A": "Tom Petty",
+      "B": "Bruce Springsteen",
+      "C": "Billy Joel"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Čije se ime nalazi u imenu prvog albuma Taylor Swift?",
+    "answers": {
+      "A": "Adele",
+      "B": "Madonna",
+      "C": "Taylor Swift"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koji je instrument svirao Jimi Hendrix?",
+    "answers": {
+      "A": "Gitara",
+      "B": "Bas-gitara",
+      "C": "Klavir"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Iz koje zemlje dolazi grupa ABBA?",
+    "answers": {
+      "A": "Norveške",
+      "B": "Švedske",
+      "C": "Danske"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je otpjevao uvodnu pjesmu hrvatske verzije crtane serije Spužvabob Skockani?",
+    "answers": {
+      "A": "Goran Bare",
+      "B": "Davorin Bogović",
+      "C": "Davor Gobac"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je sa Justinom Bieberom otpjevao pjesmu 'Stay'?",
+    "answers": {
+      "A": "The Kid Laroi",
+      "B": "Post Malone",
+      "C": "Shawn Mendes"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je instrument svirao Miles Davis?",
+    "answers": {
+      "A": "Saksofon",
+      "B": "Trubu",
+      "C": "Klavir"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je vokalist grupe Maroon 5?",
+    "answers": {
+      "A": "Brandon Flowers",
+      "B": "Chris Martin",
+      "C": "Adam Levine"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koja je pjevačica poznata kao 'Kraljica Soula'?",
+    "answers": {
+      "A": "Aretha Franklin",
+      "B": "Diana Ross",
+      "C": "Tina Turner"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Vampire' iz 2023.?",
+    "answers": {
+      "A": "Billie Eilish",
+      "B": "Olivia Rodrigo",
+      "C": "Sabrina Carpenter"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koje ime nosi drugi studijski album pjevačice Madonne?",
+    "answers": {
+      "A": "True Blue",
+      "B": "Erotica",
+      "C": "Like a Virgin"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": "golden",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Koji glazbeni instrument u kristalnom izadnju šalje Claude Laurent, Jamesu Madisonu za njegov drugi mandat predsjednika SAD-a?",
+    "answers": {
+      "A": "Flautu",
+      "B": "Violinu",
+      "C": "Klarinet"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji bend potpisuje pjesmu 'Dancing Queen'?",
+    "answers": {
+      "A": "Bee Gees",
+      "B": "ABBA",
+      "C": "Boney M."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je ženski bend otpjevao pjesmu 'Wannabe'?",
+    "answers": {
+      "A": "TLC",
+      "B": "Destiny’s Child",
+      "C": "Spice Girls"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Shape of You'?",
+    "answers": {
+      "A": "Ed Sheeran",
+      "B": "Sam Smith",
+      "C": "Shawn Mendes"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Što su na pozornici svirali Phil Collins, Lars Ulrich i Ringo Starr?",
+    "answers": {
+      "A": "Gitare",
+      "B": "Bubnjeve",
+      "C": "Klavijature"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Domingo, Carreras i Pavarotti čine skupinu opernih pjevača kojeg imena?",
+    "answers": {
+      "A": "Tri baritona",
+      "B": "Tri soprana",
+      "C": "Tri tenora"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je bend objavio album 'Appetite for Destruction'?",
+    "answers": {
+      "A": "Guns N’ Roses",
+      "B": "Aerosmith",
+      "C": "Bon Jovi"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Pjevačica Stefani Joanne Angelina Germanotta je poznatija pod kojim imenom?",
+    "answers": {
+      "A": "Katy Perry",
+      "B": "Lady Gaga",
+      "C": "Pink"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Ime koje pjevačice potječe od staronordijskog 'Adalheidis' što znači 'plemenita'?",
+    "answers": {
+      "A": "Agnes",
+      "B": "Alice",
+      "C": "Adele"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "'Kost u grlu' je prvi studijski album kojeg srpskog rock sastava?",
+    "answers": {
+      "A": "Riblja čorba",
+      "B": "Električni orgazam",
+      "C": "Idoli"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je bend 1991. objavio album 'Nevermind'?",
+    "answers": {
+      "A": "Pearl Jam",
+      "B": "Nirvana",
+      "C": "Soundgarden"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": "platinum",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Andrea Amati, slavni tvorac violina iz Cremone, 1560. godine pravi 24 violine za kojeg francuskog kralja?",
+    "answers": {
+      "A": "Henrika II.",
+      "B": "Franju II.",
+      "C": "Karla IX."
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji instrument svira Saul Hudson, poznatiji kao Slash?",
+    "answers": {
+      "A": "Gitaru",
+      "B": "Bas-gitaru",
+      "C": "Bubnjeve"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je skladao glazbu za film 'Kralj lavova' (The Lion King)?",
+    "answers": {
+      "A": "John Williams",
+      "B": "Hans Zimmer",
+      "C": "James Horner"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Čiji glas ćemo čuti ako slušamo pjesmu 'All I Want for Christmas Is You'?",
+    "answers": {
+      "A": "Whitney Houston",
+      "B": "Céline Dion",
+      "C": "Mariah Carey"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je instrument svirao Louis Armstrong?",
+    "answers": {
+      "A": "Trubu",
+      "B": "Saksofon",
+      "C": "Trombon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Pod kojim umjetničkim imenom je poznatiji reper Calvin Cordozar Broadus, Jr?",
+    "answers": {
+      "A": "Dr. Dre",
+      "B": "Snoop Dogg",
+      "C": "Ice Cube"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko je pjevačica pjesme 'Hips Don't Lie'?",
+    "answers": {
+      "A": "Beyoncé",
+      "B": "Jennifer Lopez",
+      "C": "Shakira"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "U kojem gradu je osnovana pop-rock grupa Silente?",
+    "answers": {
+      "A": "Dubrovniku",
+      "B": "Splitu",
+      "C": "Zadru"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je talijanski grad bio dom obiteljima Amati, Guarneri i Stradivari?",
+    "answers": {
+      "A": "Milano",
+      "B": "Cremona",
+      "C": "Brescia"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je pjevačica hita 'Houdini' iz 2023.?",
+    "answers": {
+      "A": "Ava Max",
+      "B": "Rita Ora",
+      "C": "Dua Lipa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja je pjevačica poznata po pjesmi 'Genie in a Bottle'?",
+    "answers": {
+      "A": "Christina Aguilera",
+      "B": "Britney Spears",
+      "C": "Jessica Simpson"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Truveri su sjevernjačka verzija kojih južnjačkih pjesnika-glazbenika iz srednjovjekovne francuske?",
+    "answers": {
+      "A": "Trubača",
+      "B": "Trubadura",
+      "C": "Trubijanera"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Lose Yourself' iz 2002.?",
+    "answers": {
+      "A": "50 Cent",
+      "B": "Jay-Z",
+      "C": "Eminem"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je glazbenik srednjeg imena 'Frederick Joseph' poznat i kao 'The Boss'?",
+    "answers": {
+      "A": "Bruce Springsteen",
+      "B": "Billy Joel",
+      "C": "Tom Petty"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je grad rodno mjesto Beatlesa?",
+    "answers": {
+      "A": "Manchester",
+      "B": "Liverpool",
+      "C": "Birmingham"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kako se zove poznati glazbeni festival koji se održava u pustinji u Kaliforniji?",
+    "answers": {
+      "A": "Lollapalooza",
+      "B": "Bonnaroo",
+      "C": "Coachella"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je bio pjevač grupe 'The Doors' sve do svoje smrti 1971. u Parizu?",
+    "answers": {
+      "A": "Jim Morrison",
+      "B": "Roger Daltrey",
+      "C": "Robert Plant"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko je skladao 'Devetu simfoniju'?",
+    "answers": {
+      "A": "Antonio Vivaldi",
+      "B": "Ludwig van Beethoven",
+      "C": "Johannes Brahms"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Watermelon Sugar'?",
+    "answers": {
+      "A": "Niall Horan",
+      "B": "Zayn Malik",
+      "C": "Harry Styles"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja se pjevačica glazbom počela baviti pod pseudonimom Lizzy Grant a svjetsku slavu stekla pjesmom 'Video Games'?",
+    "answers": {
+      "A": "Lana Del Rey",
+      "B": "Florence Welch",
+      "C": "Marina Diamandis"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je pjevač i gitarist grupe Foo Fighters?",
+    "answers": {
+      "A": "Eddie Vedder",
+      "B": "Dave Grohl",
+      "C": "Chris Cornell"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je pjevač poznat kao 'The Thin White Duke'?",
+    "answers": {
+      "A": "Elton John",
+      "B": "Freddie Mercury",
+      "C": "David Bowie"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je bend objavio album 'The Dark Side of the Moon'?",
+    "answers": {
+      "A": "Pink Floyd",
+      "B": "Genesis",
+      "C": "Yes"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji bend pjeva 'Sweet Child O' Mine'?",
+    "answers": {
+      "A": "Aerosmith",
+      "B": "Guns N’ Roses",
+      "C": "Bon Jovi"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je otpjevao pjesme 'Uptown Funk' i 'Grenade'?",
+    "answers": {
+      "A": "The Weeknd",
+      "B": "Justin Timberlake",
+      "C": "Bruno Mars"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesmu 'Blinding Lights' iz 2020.?",
+    "answers": {
+      "A": "The Weeknd",
+      "B": "Post Malone",
+      "C": "Bruno Mars"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koja pjevačica je poznata kao 'Riri'?",
+    "answers": {
+      "A": "Beyoncé",
+      "B": "Rihanna",
+      "C": "Alicia Keys"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "'La Marseillaise' je himna koje države?",
+    "answers": {
+      "A": "Italije",
+      "B": "Belgije",
+      "C": "Francuske"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko je pjevač grupe U2?",
+    "answers": {
+      "A": "Bono Vox",
+      "B": "Michael Stipe",
+      "C": "Michael Hutchence"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Koji američki pjevač je poznat i kao 'Kralj popa'?",
+    "answers": {
+      "A": "Prince",
+      "B": "Michael Jackson",
+      "C": "Stevie Wonder"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je reper suprug pjevačice Beyoncé?",
+    "answers": {
+      "A": "Kanye West",
+      "B": "Drake",
+      "C": "Jay-Z"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je pjevač poznat po pjesmama 'Purple Haze' i 'Hey Joe'?",
+    "answers": {
+      "A": "Jimi Hendrix",
+      "B": "Eric Clapton",
+      "C": "Jimmy Page"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koja je pjevačica izvela pjesmu 'My Heart Will Go On'?",
+    "answers": {
+      "A": "Whitney Houston",
+      "B": "Celine Dion",
+      "C": "Mariah Carey"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koje ime nosi najprodavaniji glazbeni album svih vremena?",
+    "answers": {
+      "A": "Back in Black",
+      "B": "The Dark Side of the Moon",
+      "C": "Thriller"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Bartolomeo Cristofori je talijanski izrađivač glazbala kojemu se pripisuje izum kojeg, danas popularnog glazbenog instrumenta?",
+    "answers": {
+      "A": "Klavira",
+      "B": "Harmonike",
+      "C": "Saksofona"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Kako se zove pjevačica grupe Blondie?",
+    "answers": {
+      "A": "Patti Smith",
+      "B": "Debbie Harry",
+      "C": "Chrissie Hynde"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": "golden",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Emanuel Schikaneder je napisao libreto za koju operu praizvedenu 30.9.1791.?",
+    "answers": {
+      "A": "Don Giovanni",
+      "B": "Figarov pir",
+      "C": "Čarobna frula"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko pjeva pjesme 'Shape of You' i 'Thinking Out Loud'?",
+    "answers": {
+      "A": "Ed Sheeran",
+      "B": "Sam Smith",
+      "C": "Shawn Mendes"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je otpjevao pjesmu 'Imagine' koja se našla i na istoimenom albumu iz 1971.?",
+    "answers": {
+      "A": "Paul McCartney",
+      "B": "John Lennon",
+      "C": "George Harrison"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koju se ženu, iz ugledne slavonske plemićke obitelji smatra prvom hrvatskom skladateljicom?",
+    "answers": {
+      "A": "Ivana Lang",
+      "B": "Skladana Atanasijević",
+      "C": "Dora Pejačević"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je žanr glazbe proslavio Boba Marleya?",
+    "answers": {
+      "A": "Reggae",
+      "B": "Ska",
+      "C": "Calypso"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Koji američki skladatelj i dirigent potpisuje napete i zastrašujuće note filma 'Ralje' za koje je dobio i Oscara?",
+    "answers": {
+      "A": "Hans Zimmer",
+      "B": "John Williams",
+      "C": "Ennio Morricone"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji bend je osmislio svoj logo po uzoru na hinduističku božicu Kali, koju se većinom prikazuje isplažena jezika?",
+    "answers": {
+      "A": "Aerosmith",
+      "B": "The Who",
+      "C": "The Rolling Stones"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji je reper objavio album 'DAMN.' iz 2017.?",
+    "answers": {
+      "A": "Kendrick Lamar",
+      "B": "J. Cole",
+      "C": "Drake"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Tko je autor glazbe za poznati hrvatski mjuzikl Jalta, Jalta iz 1971.?",
+    "answers": {
+      "A": "Đelo Jusić",
+      "B": "Alfi Kabiljo",
+      "C": "Arsen Dedić"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Tko je bio otac Lise Marie, prve žene Michaela Jacksona?",
+    "answers": {
+      "A": "Johnny Cash",
+      "B": "Jerry Lee Lewis",
+      "C": "Elvis Presley"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Kako se zove kćer Billyja Raya Cyrusa?",
+    "answers": {
+      "A": "Miley Cyrus",
+      "B": "Selena Gomez",
+      "C": "Demi Lovato"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koja pjevačica pjeva pjesme 'Espresso' i 'Nonsense'?",
+    "answers": {
+      "A": "Olivia Rodrigo",
+      "B": "Sabrina Carpenter",
+      "C": "Billie Eilish"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Glazba",
+    "question": "Tko je bio frontmen grupe Queen?",
+    "answers": {
+      "A": "David Bowie",
+      "B": "Elton John",
+      "C": "Freddie Mercury"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Iz kojeg grada dolazi hip-hop grupa Wu-Tang Clan?",
+    "answers": {
+      "A": "New Yorka",
+      "B": "Los Angelesa",
+      "C": "Chicaga"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Iz koje rock grupe je nastala rock grupa Bijelo Dugme?",
+    "answers": {
+      "A": "Večeri",
+      "B": "Jutra",
+      "C": "Zore"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je bend snimio pjesmu 'Smells Like Teen Spirit'?",
+    "answers": {
+      "A": "Pearl Jam",
+      "B": "Soundgarden",
+      "C": "Nirvana"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": "golden",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Koji je ruski skladatelj iz 19.st napisao operu 'Boris Godunov' i klavirski ciklus 'Slike s izložbe'?",
+    "answers": {
+      "A": "Modest Petrovič Musorgski",
+      "B": "Nikolaj Rimski-Korsakov",
+      "C": "Petar Iljič Čajkovski"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je napisao operu 'Čarobna frula'?",
+    "answers": {
+      "A": "Joseph Haydn",
+      "B": "Wolfgang Mozart",
+      "C": "Ludwig van Beethoven"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Tko je osvojio Euroviziju 2024. s pjesmom 'The Code'?",
+    "answers": {
+      "A": "Baby Lasagna",
+      "B": "Slimane",
+      "C": "Nemo"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Radnja mjuzikla Jalta, Jalta odvija se za vrijeme konferencije u Jalti, kada su tamo boravili Churchill, Staljin i tko još?",
+    "answers": {
+      "A": "Roosevelt",
+      "B": "Truman",
+      "C": "Eisenhower"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Iz koje države dolazi Rihanna?",
+    "answers": {
+      "A": "Jamajke",
+      "B": "Barbadosa",
+      "C": "Trinidada i Tobaga"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji bend potpisuje pjesmu 'Stairway to Heaven'?",
+    "answers": {
+      "A": "Deep Purple",
+      "B": "Black Sabbath",
+      "C": "Led Zeppelin"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koji je glazbenik poznat po hitu 'Rocket Man'?",
+    "answers": {
+      "A": "Elton John",
+      "B": "Billy Joel",
+      "C": "Rod Stewart"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Koja je pjevačica osvojila najviše Grammyja u povijesti, ukupno 35?",
+    "answers": {
+      "A": "Taylor Swift",
+      "B": "Beyonce",
+      "C": "Adele"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Glazba",
+    "question": "Koji je ruski skladatelj napisao glazbu za balete Labuđe jezero i Orašar?",
+    "answers": {
+      "A": "Sergej Rahmanjinov",
+      "B": "Igor Stravinski",
+      "C": "Petar Iljič Čajkovski"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Omotnica s prvog albuma kojeg hrvatskog benda neodoljivo podsjeća na logo Rolling Stonesa?",
+    "answers": {
+      "A": "Prljavo Kazalište",
+      "B": "Parni Valjak",
+      "C": "Azra"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Glazba",
+    "question": "Kojoj pjevačici pripadaju albumi 'Ray of Light' i 'Rebel Heart'?",
+    "answers": {
+      "A": "Cher",
+      "B": "Madonna",
+      "C": "Cyndi Lauper"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Glazba",
+    "question": "Koji instrument svira Melissa Viviane Jefferson, poznatija kao Lizzo?",
+    "answers": {
+      "A": "Klarinet",
+      "B": "Saksofon",
+      "C": "Flauta"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": "silver",
+    "difficulty": 4,
+    "topic": "Glazba",
+    "question": "Koji bend polaže autorska prava na pjesmu 'Mr. Brightside'?",
+    "answers": {
+      "A": "The Killers",
+      "B": "Franz Ferdinand",
+      "C": "Arctic Monkeys"
+    },
+    "image": null,
+    "correct_answer": "A"
+  }
+]
