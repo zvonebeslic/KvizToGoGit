@@ -3,6 +3,115 @@
 let hostReviewRound=null;
 let soloAt=0,soloAnswers={},soloDone=new Set(),soloTotals={},soloStarted=false;
 let soloPlayback=null,soloPlaybackTimer=null;
+
+/* Solo song slides: one countdown, one playback, repeat until navigation. */
+let soloSong=null,soloSongAudio=null,soloSongUnlocked=false;
+function soloSongElement(){
+ if(!soloSongAudio){
+  soloSongAudio=document.createElement("audio");
+  soloSongAudio.preload="auto";soloSongAudio.hidden=true;
+  soloSongAudio.setAttribute("aria-hidden","true");
+  document.body.append(soloSongAudio);
+ }
+ return soloSongAudio;
+}
+function unlockSoloSong(){
+ if(soloSong||soloSongUnlocked)return;
+ const audio=soloSongElement();
+ // A short silent PCM clip primes the same element during a real user gesture.
+ const buffer=new ArrayBuffer(844),v=new DataView(buffer);
+ const word=(offset,value)=>{for(let i=0;i<value.length;i++)v.setUint8(offset+i,value.charCodeAt(i));};
+ word(0,"RIFF");v.setUint32(4,836,true);word(8,"WAVE");word(12,"fmt ");
+ v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+ v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);
+ word(36,"data");v.setUint32(40,800,true);new Uint8Array(buffer,44).fill(128);
+ const url=URL.createObjectURL(new Blob([buffer],{type:"audio/wav"}));
+ audio.src=url;
+ const cleanup=()=>{URL.revokeObjectURL(url);if(!soloSong&&audio.getAttribute("src")===url){audio.removeAttribute("src");audio.load();}};
+ audio.play().then(()=>{soloSongUnlocked=true;}).catch(()=>{}).finally(cleanup);
+}
+function stopSoloSong(){
+ const s=soloSong;soloSong=null;
+ if(!s)return;
+ clearTimeout(s.timer);
+ for(const [event,handler] of s.listeners)s.audio.removeEventListener(event,handler);
+ s.audio.pause();s.audio.removeAttribute("src");s.audio.load();
+ if(s.url)URL.revokeObjectURL(s.url);
+ s.panel.remove();
+}
+function soloSongActive(s){
+ return soloSong===s&&currentView==="solo"&&!soloPlayback&&soloAt===s.index;
+}
+function soloSongStatus(s,message,count="",action=null){
+ if(!soloSongActive(s))return;
+ s.label.textContent=message;s.count.textContent=count;
+ s.button.hidden=!action;s.button.onclick=action;
+}
+function soloSongError(s,message){
+ if(!soloSongActive(s))return;
+ clearTimeout(s.timer);s.timer=null;s.phase="error";
+ soloSongStatus(s,message);
+}
+async function soloSongPlay(s){
+ if(!soloSongActive(s))return;
+ clearTimeout(s.timer);s.timer=null;s.phase="starting";
+ soloSongStatus(s,"Pokrećem pjesmu…");
+ try{
+  await s.audio.play();
+  if(!soloSongActive(s))return;
+  soloSongUnlocked=true;s.phase="playing";soloSongStatus(s,"♪ Pjesma se reproducira");
+ }catch(error){
+  if(!soloSongActive(s))return;
+  if(error.name==="NotAllowedError"){
+   s.phase="blocked";
+   soloSongStatus(s,"Preglednik traži dopuštenje za zvuk.","",()=>soloSongPlay(s));
+  }else soloSongError(s,"Pjesmu nije moguće reproducirati.");
+ }
+}
+function soloSongCountdown(s){
+ if(!soloSongActive(s))return;
+ clearTimeout(s.timer);s.audio.pause();
+ try{s.audio.currentTime=0;}catch{}
+ s.phase="countdown";
+ const deadline=performance.now()+5000;
+ const tick=()=>{
+  if(!soloSongActive(s)||s.phase!=="countdown")return;
+  const remaining=Math.ceil((deadline-performance.now())/1000);
+  if(remaining<=0){soloSongPlay(s);return;}
+  soloSongStatus(s,"Pjesma počinje za",String(remaining));
+  s.timer=setTimeout(tick,Math.max(10,deadline-performance.now()-(remaining-1)*1000));
+ };
+ tick();
+}
+async function startSoloSong(sl,q){
+ stopSoloSong();
+ const host=$("soloPreview").querySelector(".screen-media");
+ if(!host)return;
+ const panel=document.createElement("div");panel.className="solo-song-panel";
+ panel.innerHTML='<span class="solo-song-count" aria-hidden="true"></span><span class="solo-song-label" role="status" aria-live="polite">Učitavam pjesmu…</span><button type="button" class="success" hidden>▶ Omogući zvuk</button>';
+ host.append(panel);
+ const audio=soloSongElement(),s={index:soloAt,audio,panel,label:panel.querySelector(".solo-song-label"),count:panel.querySelector(".solo-song-count"),button:panel.querySelector("button"),timer:null,url:"",listeners:[],phase:"loading"};
+ soloSong=s;
+ const on=(event,handler)=>{audio.addEventListener(event,handler);s.listeners.push([event,handler]);};
+ const ready=()=>{if(soloSongActive(s)&&s.phase==="loading")soloSongCountdown(s);};
+ on("canplay",ready);
+ on("ended",()=>{if(soloSongActive(s)&&["playing","starting"].includes(s.phase))soloSongCountdown(s);});
+ on("error",()=>soloSongError(s,"Glazbeni isječak nije moguće učitati."));
+ try{
+  let src="";
+  if(q.mediaId){
+   const asset=await storeGet("assets",q.mediaId);
+   if(!soloSongActive(s))return;
+   if(!asset?.blob||!/^(audio|video)\//.test(asset.type||asset.blob.type||""))throw Error("Glazbeni prilog nije dostupan.");
+   s.url=URL.createObjectURL(asset.blob);src=s.url;
+  }else if(songSourceType(q)!=="youtube")src=safeUrl(q.mediaUrl);
+  if(!soloSongActive(s))return;
+  if(!src)throw Error("Izravna poveznica na glazbeni isječak nije dostupna.");
+  audio.pause();audio.loop=false;audio.muted=false;audio.src=src;audio.load();
+  if(audio.readyState>=3)ready();
+ }catch(error){soloSongError(s,error.message||"Glazbeni isječak nije dostupan.");}
+}
+
 const soloNorm=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/đ/g,"dj").replace(/ı/g,"i").replace(/[^\p{L}\p{N}]+/gu," ").trim();
 function soloMatches(value,expected,ignoreParenthesis=false){
  const v=soloNorm(value);if(!v)return false;
@@ -190,7 +299,7 @@ function soloPlaybackShow(){
  soloPlaybackSchedule(step,900);
 }
 function startSoloPlayback(r){
- stopSoloPlayback();
+ stopSoloSong();stopSoloPlayback();
  soloDone.add(r); // Lock all answers as soon as review begins.
  soloPlayback={round:r,indices:soloQuestionIndices(r),cursor:0,paused:false,pending:null,delay:0,phase:"typing",scores:{}};
  soloPlaybackShow();
@@ -208,6 +317,7 @@ function renderSoloRoundEnd(r){
 }
 
 function renderSolo(){
+ stopSoloSong();
  if(soloPlayback){soloPlaybackShow();return;}
  const sl=SLIDES[soloAt];if(!sl)return;
  $("soloPlaybackAnswer").hidden=true;
@@ -234,6 +344,7 @@ function renderSolo(){
  if(isQuestion){
   const q=itemAt(sl.r,sl.s,sl.i),code=ROUNDS[sl.r].sections[sl.s].code,a=soloAnswers[keyOf(sl.r,sl.s,sl.i)]||{};
   $("soloAnswer").innerHTML=soloInputMarkup(sl,q,a);
+  if(data.musicAudio)startSoloSong(sl,q);
   const needsMedia=["pjevaj","stihovi","vizualni"].includes(code)||(/dodaj.*(slik|fotografij)|dodati.*(slik|fotografij)|učitaj.*(audio|isječak)/i.test(q.note||""));
   if(needsMedia&&!q.mediaId&&!q.mediaUrl&&!q.optionImages?.some(Boolean)&&!q.optionMediaIds?.some(Boolean)){
    $("soloMediaNotice").hidden=false;$("soloMediaNotice").textContent="Za ovo pitanje izvorni multimedijski prilog još nije dostupan. Možeš ga preskočiti.";
@@ -301,9 +412,11 @@ function bindPubSwipe(root,canMove,move){
 }
 
 function bindPubModes(){
+ window.addEventListener("pagehide",stopSoloSong);
  bindPubSwipe($("previewPane").closest(".host-display"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
  bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode&&!soloPlayback,delta=>soloMove(delta));
  $("soloStart").addEventListener("click",()=>{
+  unlockSoloSong();
   if(!soloStarted||confirm("Započeti novu samostalnu igru?")){stopSoloPlayback();soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
  });
