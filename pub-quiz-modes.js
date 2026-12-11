@@ -79,7 +79,10 @@ function soloInputMarkup(slide,q,a){
  const code=ROUNDS[slide.r].sections[slide.s].code;
  const field=(i,label)=>'<label>'+esc(label)+'<input data-solo-value="'+i+'" autocomplete="off" maxlength="300" value="'+esc(a.values?.[i]||"")+'" placeholder="Upiši odgovor"></label>';
  const choice=(options)=>'<label>Tvoj odgovor<select data-solo-value="0"><option value="">Odaberi odgovor</option>'+options.map(([val,label])=>'<option value="'+esc(val)+'"'+(a.values?.[0]===val?' selected':'')+'>'+esc(label)+'</option>').join("")+'</select></label>';
- if(code==="abc")return choice((q.options||[]).map((x,i)=>[["A","B","C"][i],["A","B","C"][i]+") "+x]));
+ if(code==="abc"){
+  const imageOptions=!!q.optionMediaIds?.some(Boolean)||!!q.optionImages?.some(Boolean);
+  return choice((q.options||[]).map((x,i)=>[["A","B","C"][i],["A","B","C"][i]+")"+(imageOptions?"":" "+x)]));
+ }
  if(code==="vjerovali")return choice([["Točno","Točno"],["Netočno","Netočno"]]);
  if(code==="pjevaj")return field(0,"1a. Izvođač")+field(1,"1b. Pjesma");
  if(code==="nabroji")return Array.from({length:5},(_,i)=>field(i,"Odgovor "+(i+1))).join("");
