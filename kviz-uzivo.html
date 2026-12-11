@@ -29,6 +29,7 @@
 .solo-manual-btn.accepted{background:#22c55e26;color:#22c55e;border-color:#22c55e}
 .solo-total{font-size:1.25rem;font-weight:900;padding:1rem 0;color:#22c55e}
 #soloPreview .screen-inner{overflow-wrap:anywhere}
+#previewPane,#soloPreview{touch-action:pan-y pinch-zoom;}
 #printPubSheets{display:none}
 @media print{
  @page{size:A4 portrait;margin:13mm}
@@ -227,7 +228,7 @@
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=8" defer></script>
-<script src="pub-quiz-modes.js?v=2" defer></script>
+<script src="pub-quiz-modes.js?v=3" defer></script>
 <script src="kviz-uzivo.js?v=pub-preview-2" defer></script>
 </body>
 </html>

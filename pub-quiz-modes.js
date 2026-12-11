@@ -138,7 +138,32 @@ function printPubAnswerSheets(){
  }).join("")+'</div>').join("")+'</div></section>').join("");
  window.print();
 }
+
+// Horizontal swipe over the slide only. Vertical page scroll and pinch zoom stay native.
+function pubSwipeDirection(dx,dy){
+ return Math.abs(dx)>=55&&Math.abs(dx)>Math.abs(dy)*1.4?(dx<0?1:-1):0;
+}
+function bindPubSwipe(root,canMove,move){
+ if(!root)return;
+ let start=null;
+ const interactive=e=>e.target instanceof Element&&!!e.target.closest("button,a,input,select,textarea,label,video,audio,iframe,[contenteditable]");
+ root.addEventListener("pointerdown",e=>{
+  if(!e.isPrimary){start=null;return;}
+  if(e.pointerType!=="touch"&&e.pointerType!=="pen"||interactive(e)){start=null;return;}
+  start={id:e.pointerId,x:e.clientX,y:e.clientY};
+ },{passive:true});
+ root.addEventListener("pointercancel",()=>{start=null;},{passive:true});
+ root.addEventListener("pointerup",e=>{
+  const gesture=start;start=null;
+  if(!gesture||gesture.id!==e.pointerId||!canMove())return;
+  const delta=pubSwipeDirection(e.clientX-gesture.x,e.clientY-gesture.y);
+  if(delta)move(delta);
+ },{passive:true});
+}
+
 function bindPubModes(){
+ bindPubSwipe($("previewPane"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
+ bindPubSwipe($("soloPreview"),()=>currentView==="solo"&&!stageMode,delta=>soloMove(delta));
  $("soloStart").addEventListener("click",()=>{
   if(!soloStarted||confirm("Započeti novu samostalnu igru?")){soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
