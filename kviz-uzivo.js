@@ -38,8 +38,8 @@ const SLIDES=[
    {kind:"section",r,s:si},
    ...Array.from({length:section.count},(_,i)=>({kind:"question",r,s:si,i}))
   ]),
-  ...(r===ROUNDS.length-1?[{kind:"thanks",r}]:[]),
-  {kind:"score",r}
+  {kind:"score",r},
+  ...(r===ROUNDS.length-1?[{kind:"thanks",r}]:[])
  ])
 ];
 const SECTION_EXAMPLES={
@@ -1227,6 +1227,7 @@ function updateStudio(){
   button.classList.toggle("active",active);
   button.setAttribute("aria-pressed",active?"true":"false");
  });
+ $("hostRoundReview").hidden=slide.kind!=="score";
  $("revealBtn").disabled=slide.kind!=="question"||showBoard;
  $("revealBtn").textContent=revealed?"Sakrij odgovor":"Prikaži odgovor";
  $("prevBtn").disabled=slideIndex<=0;
@@ -1245,7 +1246,7 @@ function updateStudio(){
  updateSongPlayer();
 }
 function showView(view){
- if(stageMode||!["home","host","history"].includes(view))return;
+ if(stageMode||!["home","host","history","solo"].includes(view))return;
  const discarded=currentView!==view&&pictureSizeDrafts.size>0;
  if(currentView!==view)discardPictureSizeDrafts();
  if(view!=="host"&&songPlayer.media){
@@ -1257,10 +1258,11 @@ function showView(view){
   refreshSongButtons();
  }
  currentView=view;
- const ids={home:"homeScreen",host:"hostScreen",edit:"editScreen",manage:"manageScreen",history:"historyScreen"};
+ const ids={home:"homeScreen",host:"hostScreen",edit:"editScreen",manage:"manageScreen",history:"historyScreen",solo:"soloScreen"};
  for(const [key,id] of Object.entries(ids))$(id).hidden=key!==view;
  $("topHome").hidden=view==="home";
  if(view==="host"||view==="edit")renderAll();
+ else if(view==="solo")renderSolo();
  else if(view==="home")updateStudio();
  if(view==="manage")refreshSelect().catch(e=>toast(e.message,true));
  if(view==="history")renderHistory().catch(e=>toast("Ne mogu učitati povijest: "+e.message,true));
@@ -1274,6 +1276,7 @@ function setSlideIndex(next){
  if(next!==slideIndex)discardPictureSizeDrafts();
  slideIndex=next;
  const slide=currentSlide();
+ if(hostReviewRound!==null&&(slide.kind==="score"||slide.r!==hostReviewRound)){hostReviewRound=null;autoShowAnswers=false;}
  if(Number.isInteger(slide.r))publishTargetRound=slide.r;
  if(slide.kind==="question")position={r:slide.r,s:slide.s,i:slide.i};
  else if(slide.kind==="section")position={r:slide.r,s:slide.s,i:0};
@@ -2347,7 +2350,8 @@ async function copyLink(id){
 
 function bindEditor(){
  $("topHome").addEventListener("click",()=>showView("home"));
- $("startBtn").addEventListener("click",()=>{startPlayedSession();showView("host");});
+ $("startBtn").addEventListener("click",()=>{hostReviewRound=null;autoShowAnswers=false;revealed=false;showBoard=false;slideIndex=0;position={r:0,s:0,i:0};ensureChannel();startPlayedSession();showView("host");});
+ bindPubModes();
  $("historyBtn").addEventListener("click",()=>showView("history"));
  $("backHostHistory").addEventListener("click",()=>showView("home"));
  $("pairBtn").addEventListener("click",()=>{
@@ -2463,8 +2467,8 @@ async function init(){
    const vol=params.get("vol")==="2"?"2":"1";
    project=vol==="2"?await makeVolTwoQuiz():await makeExampleQuiz();
    await persist();
-   bindEditor();ensureChannel();startPlayedSession();showView("host");
-   $("saveStatus").textContent="Probna verzija za vođenje kviza.";
+   bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;showView("home");
+   $("saveStatus").textContent="Odaberi način igranja.";
   }
  }catch(e){
   toast("Ne mogu otvoriti lokalnu bazu: "+e.message,true);
