@@ -2582,7 +2582,15 @@ async function init(){
   }else{
    const vol=params.get("vol")==="2"?"2":"1";
    project=await loadWebEdition(vol);
-   if(!project){project=vol==="2"?await makeVolTwoQuiz():await makeExampleQuiz();await ktgMediaHydrate(project);}
+   if(!project){
+    $("selectedVolumeTitle").textContent="Trenutačno nema dostupnih kvizova";
+    $("homeQuizTitle").textContent="Nema dostupnog kviza";
+    $("startBtn").disabled=true;
+    $("soloStart").disabled=true;
+    $("historyBtn").disabled=true;
+    $("saveStatus").textContent="Novi kompletni pub kvizovi bit će dostupni nakon objave.";
+    return;
+   }
    await persist();
    bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;showView("home");
    $("saveStatus").textContent="Odaberi način igranja.";
