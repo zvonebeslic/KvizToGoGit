@@ -120,6 +120,7 @@ function soloPlaybackSchedule(fn,ms){
 }
 function soloPlaybackControls(){
  if(!soloPlayback)return;
+ $("soloPrev").hidden=false;$("soloNext").hidden=false;
  $("soloPrev").disabled=false;
  $("soloPrev").textContent=soloPlayback.paused?"Nastavi ▶":"Pauziraj ⏸";
  $("soloNext").textContent="Sljedeći odgovor →";
