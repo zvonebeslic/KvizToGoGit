@@ -29,6 +29,13 @@
 .solo-manual-btn.accepted{background:#22c55e26;color:#22c55e;border-color:#22c55e}
 .solo-total{font-size:1.25rem;font-weight:900;padding:1rem 0;color:#22c55e}
 #soloPreview .screen-inner{overflow-wrap:anywhere}
+#soloPreview .screen-media:has(.solo-song-panel){display:flex;justify-content:center;width:100%;max-width:100%;flex:0 0 auto}
+.solo-song-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:min(100%,340px);padding:10px 14px;border:1px solid #2f80ff55;border-radius:14px;background:#132b41;color:#d7eaff;text-align:center}
+.solo-song-count{font-size:clamp(30px,8vw,64px);font-weight:900;color:#68ceff;line-height:1}
+.solo-song-count:empty{display:none}
+.solo-song-label{font-size:clamp(13px,3vw,19px);font-weight:750}
+.solo-song-panel button{min-height:42px}
+.solo-song-panel button[hidden]{display:none!important}
 /* Fixed solo layout. Only long slide content, extra answer fields and reviews scroll. */
 html.pub-solo-active{scroll-behavior:auto;overflow:hidden;overscroll-behavior:none}
 body.pub-solo-active{height:100vh;height:100svh;min-height:0;overflow:hidden;overflow-anchor:none}
@@ -284,7 +291,7 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=8" defer></script>
-<script src="pub-quiz-modes.js?v=6" defer></script>
-<script src="kviz-uzivo.js?v=shared-media-vol1-vol2-2" defer></script>
+<script src="pub-quiz-modes.js?v=7" defer></script>
+<script src="kviz-uzivo.js?v=shared-media-vol1-vol2-3" defer></script>
 </body>
 </html>
