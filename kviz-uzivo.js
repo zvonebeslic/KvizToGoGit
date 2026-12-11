@@ -1578,7 +1578,7 @@ function sharedSlide(atIndex=slideIndex,preload=false){
    section.code==="vjerovali"?["Točno","Netočno"]:[],
   optionImages,
   optionMediaIds:section.code==="abc"?(q.optionMediaIds||[]).slice(0,3):[],
-  abcHideNames:section.code==="abc"&&!!q.abcHideNames,
+  abcHideNames:hasABCOptionImages,
   correct:isRevealed?(section.code==="abc"?q.correct:section.code==="vjerovali"?q.truth:""):"",
   answer:isRevealed?createAnswer(slide.r,slide.s,slide.i,q):"",
   truthExplanation:isRevealed&&section.code==="vjerovali"?String(q.note||"").trim():"",
@@ -1792,7 +1792,7 @@ function renderSharedSlide(root,slide,options={}){
    const name=String(t).replace(/^[ABC]\)\s*/,"");
    return '<div class="screen-choice image-choice'+(isCorrect?" correct":"")+'">'+
     '<div class="image-choice-heading"><strong class="image-choice-letter">'+letter+')</strong>'+
-    (!slide.abcHideNames||slide.revealed?'<span class="image-choice-caption'+(isCorrect?" image-choice-revealed":"")+'">'+esc(name)+'</span>':"")+'</div>'+
+    (slide.revealed?'<span class="image-choice-caption'+(isCorrect?" image-choice-revealed":"")+'">'+esc(name)+'</span>':"")+'</div>'+
     (img?'<div class="image-choice-viewport"><img src="'+esc(img)+'" alt="Slika ponuđenog odgovora '+letter+'" loading="eager" style="--image-scale:'+(pictureScale(slide.optionMediaScales?.[i])/100)+'"></div>':'<span class="image-choice-placeholder">Slika '+letter+' još nije učitana</span>')+
     '</div>';
   }
@@ -1814,7 +1814,7 @@ function renderSharedSlide(root,slide,options={}){
    (questionProgress?'<div class="rubric-question-progress">'+esc(questionProgress)+'</div>':"")+'</div>'+
   '<div class="screen-body'+(singleImage?' has-single-image'+imageZoomClass:'')+'" style="--question-scale:'+fontScale+'">'+
   (singleImage?'<div class="question-copy">':"")+
-  '<div class="screen-title question-fixed">'+esc(question)+'</div>'+
+  '<div class="screen-title question-fixed"'+(slide.sectionCode==="povezano"&&!singleImage?' style="text-align:center;text-wrap:balance"':"")+'>'+esc(question)+'</div>'+
   lyricBlanks+
   (choices?'<div class="screen-choices'+(slide.sectionCode==="abc"?" abc-choices":"")+(imageChoices?" image-choices":"")+'">'+choices+'</div>':"")+
   (singleImage?answerMarkup+'</div>':"")+
