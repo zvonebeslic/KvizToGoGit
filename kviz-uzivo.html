@@ -29,7 +29,47 @@
 .solo-manual-btn.accepted{background:#22c55e26;color:#22c55e;border-color:#22c55e}
 .solo-total{font-size:1.25rem;font-weight:900;padding:1rem 0;color:#22c55e}
 #soloPreview .screen-inner{overflow-wrap:anywhere}
-#previewPane,#soloPreview{touch-action:pan-y pinch-zoom;}
+/* Fixed solo layout. Only long slide content, extra answer fields and reviews scroll. */
+html.pub-solo-active{scroll-behavior:auto;overflow:hidden;overscroll-behavior:none}
+body.pub-solo-active{height:100vh;height:100svh;min-height:0;overflow:hidden;overflow-anchor:none}
+body.pub-solo-active #editorApp{display:flex;flex-direction:column;height:100%;min-height:0;overflow:hidden}
+body.pub-solo-active #editorApp>.top{flex:0 0 auto;min-height:54px;padding:4px 12px;gap:8px;flex-wrap:nowrap}
+body.pub-solo-active .top .brand-mark{height:44px;width:65px;flex:none}
+body.pub-solo-active .top .brand-mark img{width:65px;max-height:44px}
+body.pub-solo-active .top-caption{font-size:11px}
+body.pub-solo-active .top-caption small{display:none}
+body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
+#soloScreen{display:flex;flex:1 1 0;flex-direction:column;min-height:0;width:100%;max-width:1100px;padding:8px 12px max(8px,env(safe-area-inset-bottom));gap:8px;overflow:hidden;overflow-anchor:none}
+#soloScreen .studio-header{flex:0 0 auto;margin:0;gap:0}
+#soloScreen .studio-header .eyebrow{font-size:10px;margin:0}
+#soloScreen .studio-header h1{font-size:clamp(16px,3vw,24px);line-height:1.15;letter-spacing:0}
+#soloProgress{font-size:12px;line-height:1.3;margin:2px 0!important}
+#soloDisplay{flex:1 1 0;min-height:0;width:100%;max-width:none;margin:0;padding:5px;box-shadow:none;overflow:hidden;overscroll-behavior:contain}
+#soloDisplay .screen{height:100%;min-height:0;max-height:100%;aspect-ratio:auto}
+#soloDisplay .screen-inner.slide-content{min-height:0;height:100%;overscroll-behavior:contain;overflow-anchor:none}
+#soloDisplay .screen-inner:not(.slide--question){justify-content:safe center;overflow-y:auto}
+#soloDisplay .screen-body{overscroll-behavior:contain;overflow-anchor:none}
+#soloAnswerSlot{flex:0 0 108px;flex-basis:clamp(94px,19svh,140px);min-height:0;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;scrollbar-width:thin}
+#soloAnswerSlot.is-empty{visibility:hidden;pointer-events:none}
+#soloAnswerSlot[hidden]{display:none!important}
+#soloAnswer{margin:0;padding:8px;border-radius:12px}
+#soloAnswer label{margin:4px 0;gap:3px}
+#soloAnswer input:not([type=checkbox]),#soloAnswer select{font-size:16px;padding:8px}
+#soloAnswer .solo-risk input{width:auto;flex:none}
+#soloMediaNotice{margin:4px 2px}
+#soloScreen #soloReview{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;margin:0;width:100%}
+#soloScreen .host-controls{flex:0 0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+#soloScreen .host-controls button{min-height:44px;padding:8px;font-size:15px}
+#previewPane,#soloDisplay,#soloPreview,#soloDisplay .screen-inner,#soloDisplay .screen-body,#previewPane .screen-inner,#previewPane .screen-body{touch-action:pan-y pinch-zoom}
+@media(max-height:480px){
+ body.pub-solo-active #editorApp>.top{min-height:40px}
+ body.pub-solo-active .top .brand-mark{height:32px}
+ #soloScreen{gap:4px;padding:4px 8px}
+ #soloAnswerSlot{flex-basis:76px}
+ #soloScreen .host-controls button{min-height:36px}
+ #soloScreen .studio-header .eyebrow{display:none}
+}
+
 #printPubSheets{display:none}
 @media print{
  @page{size:A4 portrait;margin:13mm}
@@ -184,8 +224,10 @@
   <section id="soloScreen" class="host-screen" hidden>
     <div class="studio-header"><div><span class="eyebrow">SAMOSTALNA IGRA</span><h1 id="soloTitle"></h1><p id="soloProgress" class="muted"></p></div></div>
     <div class="host-display" id="soloDisplay"><div class="screen" id="soloPreview"></div></div>
-    <div id="soloAnswer" class="solo-answer" hidden></div>
-    <p id="soloMediaNotice" class="muted tiny" hidden></p>
+    <div id="soloAnswerSlot">
+      <div id="soloAnswer" class="solo-answer" hidden></div>
+      <p id="soloMediaNotice" class="muted tiny" hidden></p>
+    </div>
     <section id="soloReview" class="solo-review" hidden></section>
     <nav class="host-controls"><button id="soloPrev" type="button">← Prethodno</button><button id="soloNext" type="button" class="primary">Sljedeće →</button></nav>
   </section>
@@ -228,7 +270,7 @@
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=8" defer></script>
-<script src="pub-quiz-modes.js?v=3" defer></script>
-<script src="kviz-uzivo.js?v=pub-preview-2" defer></script>
+<script src="pub-quiz-modes.js?v=4" defer></script>
+<script src="kviz-uzivo.js?v=pub-preview-3" defer></script>
 </body>
 </html>

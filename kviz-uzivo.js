@@ -1258,6 +1258,8 @@ function showView(view){
   refreshSongButtons();
  }
  currentView=view;
+ document.documentElement.classList.toggle("pub-solo-active",view==="solo");
+ document.body.classList.toggle("pub-solo-active",view==="solo");
  const ids={home:"homeScreen",host:"hostScreen",edit:"editScreen",manage:"manageScreen",history:"historyScreen",solo:"soloScreen"};
  for(const [key,id] of Object.entries(ids))$(id).hidden=key!==view;
  $("topHome").hidden=view==="home";
@@ -1267,7 +1269,7 @@ function showView(view){
  if(view==="manage")refreshSelect().catch(e=>toast(e.message,true));
  if(view==="history")renderHistory().catch(e=>toast("Ne mogu učitati povijest: "+e.message,true));
  if(discarded&&view!=="host"&&view!=="edit")pushStage();
- window.scrollTo(0,0);
+ window.scrollTo({top:0,left:0,behavior:"instant"});
 }
 function setSlideIndex(next){
  if(next<0||next>=SLIDES.length){

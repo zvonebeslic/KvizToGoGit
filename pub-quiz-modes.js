@@ -92,6 +92,8 @@ function renderSolo(){
  $("soloProgress").textContent=sl.r===undefined?"Početak":(sl.r+1)+". krug";
  const isScore=sl.kind==="score",isQuestion=sl.kind==="question";
  $("soloDisplay").hidden=isScore;$("soloReview").hidden=!isScore;$("soloAnswer").hidden=!isQuestion;$("soloMediaNotice").hidden=true;
+ $("soloAnswerSlot").hidden=isScore;$("soloAnswerSlot").classList.toggle("is-empty",!isQuestion);
+ $("soloAnswerSlot").scrollTop=0;
  const min=sl.r===undefined||sl.r===0?0:SLIDES.findIndex(x=>x.kind==="round"&&x.r===sl.r);
  $("soloPrev").disabled=soloAt<=min||(isScore&&soloDone.has(sl.r))||sl.kind==="thanks";
  $("soloNext").disabled=false;
@@ -122,7 +124,10 @@ function soloMove(delta){
  if(delta>0&&sl.kind==="score"&&sl.r===2){soloStarted=false;showView("home");return;}
  if(delta>0&&sl.kind==="thanks"){soloStarted=false;showView("home");return;}
  if(delta<0&&$("soloPrev").disabled)return;
- soloAt=Math.min(SLIDES.length-1,Math.max(0,soloAt+delta));renderSolo();window.scrollTo(0,0);
+ const active=document.activeElement;
+ if(active&&$("soloAnswer").contains(active))active.blur();
+ soloAt=Math.min(SLIDES.length-1,Math.max(0,soloAt+delta));renderSolo();
+ if(SLIDES[soloAt].kind==="score")$("soloReview").scrollTop=0;
 }
 function soloStoreInput(e){
  const sl=SLIDES[soloAt];if(sl.kind!=="question"||soloDone.has(sl.r))return;
@@ -139,31 +144,42 @@ function printPubAnswerSheets(){
  window.print();
 }
 
-// Horizontal swipe over the slide only. Vertical page scroll and pinch zoom stay native.
+// Track touch at the entire slide frame. Lock early to the horizontal axis
+// so a rubric introduction behaves the same as a question.
 function pubSwipeDirection(dx,dy){
- return Math.abs(dx)>=55&&Math.abs(dx)>Math.abs(dy)*1.4?(dx<0?1:-1):0;
+ return Math.abs(dx)>=32&&Math.abs(dx)>Math.abs(dy)*1.18?(dx<0?1:-1):0;
 }
 function bindPubSwipe(root,canMove,move){
  if(!root)return;
  let start=null;
  const interactive=e=>e.target instanceof Element&&!!e.target.closest("button,a,input,select,textarea,label,video,audio,iframe,[contenteditable]");
- root.addEventListener("pointerdown",e=>{
-  if(!e.isPrimary){start=null;return;}
-  if(e.pointerType!=="touch"&&e.pointerType!=="pen"||interactive(e)){start=null;return;}
-  start={id:e.pointerId,x:e.clientX,y:e.clientY};
+ root.addEventListener("touchstart",e=>{
+  if(e.touches.length!==1||interactive(e)){start=null;return;}
+  const t=e.touches[0];start={id:t.identifier,x:t.clientX,y:t.clientY,axis:null};
  },{passive:true});
- root.addEventListener("pointercancel",()=>{start=null;},{passive:true});
- root.addEventListener("pointerup",e=>{
+ root.addEventListener("touchmove",e=>{
+  if(!start||e.touches.length!==1){start=null;return;}
+  const t=e.touches[0];if(t.identifier!==start.id){start=null;return;}
+  const dx=t.clientX-start.x,dy=t.clientY-start.y,ax=Math.abs(dx),ay=Math.abs(dy);
+  if(!start.axis&&Math.max(ax,ay)>=10){
+   if(ax>ay*1.18)start.axis="x";
+   else if(ay>ax*1.18)start.axis="y";
+  }
+  if(start.axis==="x"&&e.cancelable)e.preventDefault();
+ },{passive:false});
+ root.addEventListener("touchcancel",()=>{start=null;},{passive:true});
+ root.addEventListener("touchend",e=>{
   const gesture=start;start=null;
-  if(!gesture||gesture.id!==e.pointerId||!canMove())return;
-  const delta=pubSwipeDirection(e.clientX-gesture.x,e.clientY-gesture.y);
-  if(delta)move(delta);
- },{passive:true});
+  if(!gesture||gesture.axis==="y"||!canMove()||e.touches.length)return;
+  const t=[...e.changedTouches].find(t=>t.identifier===gesture.id);if(!t)return;
+  const delta=pubSwipeDirection(t.clientX-gesture.x,t.clientY-gesture.y);
+  if(delta){if(e.cancelable)e.preventDefault();move(delta);}
+ },{passive:false});
 }
 
 function bindPubModes(){
- bindPubSwipe($("previewPane"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
- bindPubSwipe($("soloPreview"),()=>currentView==="solo"&&!stageMode,delta=>soloMove(delta));
+ bindPubSwipe($("previewPane").closest(".host-display"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
+ bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode,delta=>soloMove(delta));
  $("soloStart").addEventListener("click",()=>{
   if(!soloStarted||confirm("Započeti novu samostalnu igru?")){soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
