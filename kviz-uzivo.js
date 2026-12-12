@@ -94,38 +94,103 @@ const tvImageCache=new Map(),tvImagePending=new Set(),tvImageErrors=new Set();
 let activeUrls={},mediaSeq={},lastPreviewKey="",currentView="home",pairing=null;
 const songPlayer={key:"",media:null,objectUrl:"",loading:false,message:"",sourceType:"",tvStatus:"",tvReady:false};
 const pictureSizeDrafts=new Map();
-// Published editions get a new session ID on every load. Keep display preferences
-// separately, keyed by volume and question position, not by that temporary ID.
-const DISPLAY_PREF_PREFIX="ktg-pub-display-v1:";
-function displayPreferenceKey(p,r,s,i){
- return DISPLAY_PREF_PREFIX+p.webEditionVolume+":"+keyOf(r,s,i);
+// Presentation settings belong to the player's durable identity, not the quiz session.
+let displayClient=null,displayOwner=null,displayWriting=false;
+const displayWrites=new Map();
+function displayApi(){
+ if(!displayClient)displayClient=window.supabase?.createClient("https://hssfjguysejbosvholqu.supabase.co","sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy",{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
+ if(!displayClient)throw Error("Supabase nije dostupan.");
+ return displayClient;
 }
-function readDisplayPreference(p,r,s,i){
- if(!p?.webEditionVolume)return null;
- try{return JSON.parse(localStorage.getItem(displayPreferenceKey(p,r,s,i))||"null");}
- catch{return null;}
+function displayStatus(message){
+ const el=document.getElementById("displaySaveStatus");
+ if(el)el.textContent=message;
+}
+function displayRandomHex(){
+ return Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,"0")).join("");
+}
+function displayGuestIdentity(){
+ const idKey="kviztogo_guest_identity_v1",secretKey="kviztogo_guest_secret_v1";
+ let identity=null,credentials=null;
+ try{identity=JSON.parse(localStorage.getItem(idKey)||"null");}catch{}
+ if(!identity||typeof identity.id!=="string"||!(/^[A-Za-z0-9-]{16,100}$/).test(identity.id)){
+  const now=new Date(),pad=(n,len=2)=>String(n).padStart(len,"0");
+  const id=crypto.randomUUID?.()||displayRandomHex().slice(0,32);
+  const timestamp=pad(now.getDate())+pad(now.getMonth()+1)+now.getFullYear()+pad(now.getHours())+pad(now.getMinutes())+pad(now.getSeconds())+pad(now.getMilliseconds(),3);
+  identity={version:1,id,createdAt:now.toISOString(),timestamp,suffix:id.replace(/[^a-z0-9]/gi,"").slice(-8).toUpperCase(),displayName:""};
+  localStorage.setItem(idKey,JSON.stringify(identity));
+ }
+ try{credentials=JSON.parse(localStorage.getItem(secretKey)||"null");}catch{}
+ if(credentials?.guestId!==identity.id||typeof credentials.secret!=="string"||!(/^[a-fA-F0-9]{32,128}$/).test(credentials.secret)){
+  credentials={guestId:identity.id,secret:displayRandomHex()};
+  localStorage.setItem(secretKey,JSON.stringify(credentials));
+ }
+ return {key:"guest:"+identity.id,secret:credentials.secret};
+}
+async function resolveDisplayOwner(){
+ const api=displayApi(),{data,error}=await api.auth.getSession();
+ if(error)throw error;
+ if(data.session){
+  const {data:userData,error:userError}=await api.auth.getUser();
+  if(userError||!userData.user)throw userError||Error("Profil nije potvrđen.");
+  return {key:"user:"+userData.user.id,secret:null};
+ }
+ return displayGuestIdentity();
+}
+function displayOwnerLabel(){
+ return displayOwner?.key.startsWith("user:")?"profil":"gostujući račun";
+}
+async function flushDisplayPreferences(){
+ if(displayWriting||!displayWrites.size)return;
+ displayWriting=true;
+ displayStatus("Spremanje postavki u Supabase…");
+ try{
+  while(displayWrites.size){
+   const [key,payload]=displayWrites.entries().next().value;
+   const {error}=await displayApi().rpc("ktg_pub_display_save",payload);
+   if(error)throw error;
+   if(displayWrites.get(key)===payload)displayWrites.delete(key);
+  }
+  displayStatus("✓ Postavke spremljene u Supabase · "+displayOwnerLabel());
+ }catch(error){
+  console.warn("Spremanje prikaza nije uspjelo",error?.message);
+  displayStatus("Postavke nisu spremljene. Provjeri vezu i pokušaj ponovno.");
+ }finally{displayWriting=false;}
 }
 function saveDisplayPreference(p,r,s,i,q,field){
  if(!p?.webEditionVolume)return;
+ if(!displayOwner){displayStatus("Račun nije prepoznat. Osvježi stranicu za spremanje.");return;}
+ const slot=keyOf(r,s,i);
+ const value=field==="questionScale"?Math.round(questionScale(q.questionScale)*100):field==="mediaScale"?pictureScale(q.mediaScale):pictureScale(q.optionMediaScales?.[Number(field.slice(-1))]);
+ const payload={p_player_key:displayOwner.key,p_guest_secret:displayOwner.secret,p_volume:Number(p.webEditionVolume),p_question_slot:slot,p_question_text:String(q.question||""),p_field:field,p_value:value};
+ displayWrites.set(payload.p_volume+":"+slot+":"+field,payload);
+ void flushDisplayPreferences();
+}
+async function restoreDisplayPreferences(p){
  try{
-  const previous=readDisplayPreference(p,r,s,i);
-  const signature=String(q.question||"");
-  const data=previous?.question===signature?previous:{question:signature};
-  data[field]=field==="optionMediaScales"?Array.from({length:3},(_,n)=>pictureScale(q.optionMediaScales?.[n])):q[field];
-  localStorage.setItem(displayPreferenceKey(p,r,s,i),JSON.stringify(data));
+  displayOwner=await resolveDisplayOwner();
+  const {data,error}=await displayApi().rpc("ktg_pub_display_read",{p_player_key:displayOwner.key,p_guest_secret:displayOwner.secret,p_volume:Number(p.webEditionVolume)});
+  if(error)throw error;
+  const questions=new Map();
+  p.rounds.forEach((round,r)=>round.sections.forEach((section,s)=>section.items.forEach((q,i)=>questions.set(keyOf(r,s,i),q))));
+  for(const row of data||[]){
+   const q=questions.get(row.question_slot);
+   if(!q||String(q.question||"")!==row.question_text)continue;
+   if(row.field==="questionScale")q.questionScale=questionScale(Number(row.value)/100);
+   else if(row.field==="mediaScale")q.mediaScale=pictureScale(row.value);
+   else if(/^optionMediaScale[0-2]$/.test(row.field)){
+    const idx=Number(row.field.slice(-1));
+    q.optionMediaScales=Array.from({length:3},(_,n)=>pictureScale(q.optionMediaScales?.[n]));
+    q.optionMediaScales[idx]=pictureScale(row.value);
+   }
+  }
+  displayStatus("Automatsko spremanje u Supabase · "+displayOwnerLabel());
  }catch(error){
-  toast("Veličina je primijenjena, ali je preglednik nije trajno spremio: "+error.message,true);
+  console.warn("Učitavanje prikaza nije uspjelo",error?.message);
+  displayStatus("Postavke nisu učitane iz Supabasea. Provjeri vezu.");
  }
 }
-function restoreDisplayPreferences(p){
- p.rounds.forEach((round,r)=>round.sections.forEach((section,s)=>section.items.forEach((q,i)=>{
-  const data=readDisplayPreference(p,r,s,i);
-  if(!data||data.question!==String(q.question||""))return;
-  if(Object.hasOwn(data,"questionScale"))q.questionScale=questionScale(data.questionScale);
-  if(Object.hasOwn(data,"mediaScale"))q.mediaScale=pictureScale(data.mediaScale);
-  if(Array.isArray(data.optionMediaScales))q.optionMediaScales=Array.from({length:3},(_,n)=>pictureScale(data.optionMediaScales[n]));
- })));
-}
+window.addEventListener("online",()=>void flushDisplayPreferences());
 let hostImageSelection="main",localStageImagePreview=null;
 let songControlSequence=0;
 const SONG_CHUNK_BYTES=48000,SONG_MAX_BYTES=60*1024*1024;
@@ -773,7 +838,7 @@ function adjustHostPictureSize(action){
   q.optionMediaScales[target.index]=value;
  }else q.mediaScale=value;
  pictureSizeDrafts.delete(pictureDraftKey(slide.r,slide.s,slide.i,target.scope,target.index));
- saveDisplayPreference(project,slide.r,slide.s,slide.i,q,target.scope==="option"?"optionMediaScales":"mediaScale");
+ saveDisplayPreference(project,slide.r,slide.s,slide.i,q,target.scope==="option"?"optionMediaScale"+target.index:"mediaScale");
  scheduleSave();
  refreshHostPictureSizeControls();
  renderScreen($("previewPane"),"preview");
@@ -2605,7 +2670,7 @@ async function loadWebEdition(vol){
  }
  walkItems(copy,q=>{if(q.mediaId)q.mediaId=remap.get(q.mediaId);if(Array.isArray(q.optionMediaIds))q.optionMediaIds=q.optionMediaIds.map(id=>id?remap.get(id):"");});
  copy.id=uid();copy.teams=[];copy.webEditionVolume=vol;
- restoreDisplayPreferences(copy);
+ await restoreDisplayPreferences(copy);
  return copy;
 }
 
