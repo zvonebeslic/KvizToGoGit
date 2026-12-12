@@ -10,6 +10,7 @@ function api(){return client||=(window.supabase.createClient(URL_BASE,KEY));}
 function status(message){const node=document.getElementById("pubShopStatus");if(node)node.textContent=message;}
 function login(){
  const next=location.pathname+location.search+location.hash;
+ try{sessionStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_after_login",next);}catch{}
  alert("Za igranje pub kvizova morate biti prijavljeni.");
  location.replace("login.html?redirect="+encodeURIComponent(next));
 }
