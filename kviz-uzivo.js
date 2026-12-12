@@ -2756,6 +2756,10 @@ async function init(){
   const remote=String(params.get("remote")||"").toUpperCase();
   if(stageMode&&room){connectAudience(room);return;}
   if(remote){connectRemoteController(remote,params.get("auth")||"");return;}
+  if(!stageMode){
+   if(params.get("shop")==="1"){await window.KTGPubShop.open();return;}
+   if(!await window.KTGPubShop.checkPlayer())return;
+  }
   db=await openDB();
   if(stageMode){
    project=await storeGet("quizzes",params.get("id")||"");
