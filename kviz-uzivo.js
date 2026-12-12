@@ -578,7 +578,7 @@ function ensureChannel(){
 function pushStage(){
  if(stageMode||!project)return;
  rememberLiveHost();
- const liveSlide=sharedSlide();
+ const liveSlide=sharedSlide(slideIndex,false,!window.KTGSync?.isHost());
  if(channel)channel.postMessage({
   type:"state",quiz:project,position,slideIndex,revealed,showBoard,
   imagePreview:liveSlide?.slideType==="question"?{
@@ -938,7 +938,7 @@ async function attachMedia(host,q,kind,displaySize){
  const el=document.createElement(type.startsWith("audio/")?"audio":type.startsWith("video/")?"video":"img");
  el.src=url;el.setAttribute("aria-label","Medijski prilog pitanja");
  if(el.tagName==="AUDIO"||el.tagName==="VIDEO"){el.controls=true;el.preload="metadata";}
- else{el.alt="Ilustracija uz pitanje";applyPictureScale(el,displaySize??q.mediaScale);}
+ else{el.alt="Ilustracija uz pitanje";el.decoding="async";applyPictureScale(el,displaySize??q.mediaScale);}
  host.append(el);
 }
 // Music playback belongs exclusively to the presenter. The audience sees no
@@ -1209,7 +1209,7 @@ async function controlSongPlayer(action){
 
 function renderScreen(root,kind){
  if(!root||!project)return;
- renderSharedSlide(root,sharedSlide(),{localMedia:true,mediaKind:kind});
+ renderSharedSlide(root,sharedSlide(slideIndex,false,true),{localMedia:true,mediaKind:kind});
 }
 function renderScores(){
  const teams=sortedTeams(),root=$("teamScores"),overview=$("roundScores");
@@ -1249,7 +1249,7 @@ function renderAll(draftScoresOnly=false){
  if(!draftScoresOnly)pushStage();
 }
 function renderStage(){
- const live=sharedSlide();
+ const live=sharedSlide(slideIndex,false,true);
  if(stageMode&&localStageImagePreview&&live?.slideType==="question"&&
     localStageImagePreview.index===live.index){
   live.mediaScale=pictureScale(localStageImagePreview.mediaScale);
@@ -1427,7 +1427,14 @@ async function ktgMediaHydrate(p){
   return true;
  }catch(e){toast("Mediji sa Supabasea nisu učitani: "+e.message,true);return false;}
 }
-async function ktgMediaRead(id){
+const ktgPendingAssetReads=new Map();
+function ktgMediaRead(id){
+ if(ktgPendingAssetReads.has(id))return ktgPendingAssetReads.get(id);
+ const task=ktgMediaReadOnce(id).finally(()=>ktgPendingAssetReads.delete(id));
+ ktgPendingAssetReads.set(id,task);
+ return task;
+}
+async function ktgMediaReadOnce(id){
  const path=id.slice(6);
  if(!path.startsWith(KTG_MEDIA_OWNER+"/vol1/")&&!path.startsWith(KTG_MEDIA_OWNER+"/vol2/"))throw Error("Medij nije dio objavljenih pub kvizova.");
  const cached=await ktgLocalGet("assets",id);if(cached?.blob)return cached;
@@ -1552,7 +1559,8 @@ async function importQuiz(file){
 }
 
 // Sharing across devices uses ephemeral Supabase Realtime messages, never database records.
-function sharedSlide(atIndex=slideIndex,preload=false){
+function sharedSlide(atIndex=slideIndex,preload=false,localOnly=false){
+ localOnly=localOnly||(!preload&&currentView==="solo");
  if(!project)return null;
  const slide=SLIDES[Math.max(0,Math.min(atIndex,SLIDES.length-1))];
  const isRevealed=!preload&&revealed,boardVisible=!preload&&showBoard;
@@ -1598,10 +1606,10 @@ function sharedSlide(atIndex=slideIndex,preload=false){
  const hasABCOptionImages=section.code==="abc"&&
   (!!q.optionMediaIds?.some(Boolean)||!!q.optionImages?.some(Boolean));
  const mainBudget=hasABCOptionImages?TV_ABC_MAIN_MAX_CHARS:TV_IMAGE_MAX_CHARS;
- const tvImage=imageIsLocal?tvImageFor(q.mediaId,mainBudget):"";
+ const tvImage=imageIsLocal&&!localOnly?tvImageFor(q.mediaId,mainBudget):"";
  const optionImages=hasABCOptionImages?Array.from({length:3},(_,i)=>{
   const localId=q.optionMediaIds?.[i];
-  return localId?tvImageFor(localId,TV_ABC_IMAGE_MAX_CHARS):String(q.optionImages?.[i]||"");
+  return localId?(localOnly?"":tvImageFor(localId,TV_ABC_IMAGE_MAX_CHARS)):String(q.optionImages?.[i]||"");
  }):[];
  // Retain the explanation for older saved copies of this specific example quiz.
  // Only show it when all four original clues still match.
@@ -1702,8 +1710,57 @@ function hasSingleQuestionImage(slide){
  if(!url||youtubeEmbed(url))return false;
  return !/\.(?:mp3|ogg|wav|m4a|mp4|webm|mov|m3u8)(?:[?#]|$)/i.test(url);
 }
+// Local player images do not need the TV broadcast JPEG conversion.
+async function loadLocalABCImages(root,slide){
+ const cards=Array.from(root.querySelectorAll(".screen-choices.image-choices .image-choice"));
+ await Promise.allSettled(cards.map(async(card,i)=>{
+  const id=slide.optionMediaIds?.[i];
+  if(!id)return;
+  const placeholder=card.querySelector(".image-choice-placeholder");
+  if(!placeholder)return;
+  placeholder.textContent="Učitavanje slike "+["A","B","C"][i]+"…";
+  try{
+   const asset=await storeGet("assets",id);
+   if(!card.isConnected||!root.contains(card))return;
+   if(!asset?.blob)throw Error("Slika nije dostupna");
+   const url=URL.createObjectURL(asset.blob);
+   const img=document.createElement("img"),viewport=document.createElement("div");
+   viewport.className="image-choice-viewport";
+   img.alt="Slika ponuđenog odgovora "+["A","B","C"][i];
+   img.loading="eager";img.decoding="async";
+   img.style.setProperty("--image-scale",pictureScale(slide.optionMediaScales?.[i])/100);
+   img.addEventListener("load",()=>URL.revokeObjectURL(url),{once:true});
+   img.addEventListener("error",()=>{URL.revokeObjectURL(url);if(viewport.isConnected){placeholder.textContent="Slika nije dostupna";viewport.replaceWith(placeholder);}},{once:true});
+   viewport.append(img);placeholder.replaceWith(viewport);img.src=url;
+  }catch(error){if(placeholder.isConnected)placeholder.textContent="Slika nije dostupna";}
+ }));
+}
+const localImagePrefetch=new WeakMap();
+function scheduleLocalImagePrefetch(root,slide){
+ const previous=localImagePrefetch.get(root);
+ if(previous)clearTimeout(previous.timer);
+ if(navigator.connection?.saveData)return;
+ const task={timer:null,projectId:project?.id};
+ localImagePrefetch.set(root,task);
+ task.timer=setTimeout(async()=>{
+  if(!root.isConnected||project?.id!==task.projectId||localImagePrefetch.get(root)!==task)return;
+  const ids=new Set();let questions=0;
+  for(let i=Number(slide.index)||0;i<SLIDES.length&&questions<2;i++){
+   const next=SLIDES[i];if(next.kind!=="question")continue;
+   questions++;
+   const q=itemAt(next.r,next.s,next.i);if(!q)continue;
+   if(q.mediaId&&String(q.mediaType||"").startsWith("image/"))ids.add(q.mediaId);
+   for(const id of q.optionMediaIds||[])if(id)ids.add(id);
+  }
+  for(const id of ids){
+   if(localImagePrefetch.get(root)!==task||project?.id!==task.projectId||root.closest("[hidden]"))break;
+   try{await storeGet("assets",id);}catch{}
+  }
+ },450);
+}
 function renderSharedSlide(root,slide,options={}){
  if(!root||!slide||slide.kind!=="ktg-slide")return;
+ if(options.localMedia)scheduleLocalImagePrefetch(root,slide);
  const type=slide.slideType||"question";
  const textNumber=n=>Number(n||0).toLocaleString("hr-HR",{maximumFractionDigits:2});
  const inner=(cls,body)=>'<div class="screen-inner slide-content '+cls+'">'+body+'</div>';
@@ -1872,6 +1929,7 @@ function renderSharedSlide(root,slide,options={}){
   (!singleImage?answerMarkup:"")+
   '</div>');
  if(options.localMedia){
+  if(imageChoices)loadLocalABCImages(root,slide).catch(()=>{});
   const current=currentSlide(),q=current.kind==="question"?itemAt(current.r,current.s,current.i):null;
   if(q&&!slide.musicAudio)attachMedia(root.querySelector(".screen-media"),q,options.mediaKind,slide.mediaScale).catch(()=>{});
   else{
