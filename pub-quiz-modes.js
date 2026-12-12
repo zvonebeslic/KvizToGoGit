@@ -287,6 +287,8 @@ function soloPlaybackShow(){
  $("soloAnswer").hidden=true;$("soloMediaNotice").hidden=true;$("soloPlaybackAnswer").hidden=false;
  $("soloAnswerSlot").scrollTop=0;
  const data=sharedSlide(index);
+ // Presenter image enlargement must not affect the original solo image size.
+ if(data.slideType==="question"&&data.sectionCode!=="abc")data.mediaScale=100;
  renderSharedSlide($("soloPreview"),data,{localMedia:true,mediaKind:"solo"});
  revealed=false;
  $("soloPlaybackAnswer").innerHTML='<div class="solo-playback-label">Tvoj odgovor</div><div class="solo-playback-line"><span id="soloTypedAnswer"></span><span id="soloPlaybackStatus" role="status"></span></div><div id="soloPlaybackManual"></div>';
@@ -352,6 +354,8 @@ function renderSolo(){
  }
  const data=sharedSlide(soloAt);
  if(sl.kind==="welcome"){data.rules=["Kviz ima 3 kruga.","Upisuj odgovore ispod pitanja.","Na kraju svakog kruga možeš provjeriti sve odgovore i bodove."];data.ending="Sretno!";}
+ // Presenter image enlargement must not affect the original solo image size.
+ if(data.slideType==="question"&&data.sectionCode!=="abc")data.mediaScale=100;
  renderSharedSlide($("soloPreview"),data,{localMedia:true,mediaKind:"solo"});
  if(isQuestion){
   const q=itemAt(sl.r,sl.s,sl.i),code=ROUNDS[sl.r].sections[sl.s].code,a=soloAnswers[keyOf(sl.r,sl.s,sl.i)]||{};
