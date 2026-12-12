@@ -381,12 +381,35 @@ function soloStoreInput(e){
  if(e.target.id==="soloRisk")a.risk=e.target.checked;
  else if(e.target.dataset.soloValue!==undefined)a.values[Number(e.target.dataset.soloValue)]=e.target.value;
 }
+function printAnswerRow(label,code){
+ const choices=code==="abc"?["A","B","C"]:code==="vjerovali"?["Točno","Netočno"]:null;
+ const answer=choices?'<div class="print-options">'+choices.map(choice=>'<span class="print-option">'+esc(choice)+'</span>').join("")+'</div>':
+  '<div class="print-answer-space">'+(code==="kocka"?'<span class="print-risk">□</span>':'&nbsp;')+'</div>';
+ return '<div class="print-row"><span class="print-number">'+esc(label)+'</span>'+answer+'<span class="print-points">&nbsp;</span></div>';
+}
+function printGameSet(r,s,rub){
+ const cells=Array.from({length:rub.count},(_,i)=>{
+  const points=scoreAllowed(r,s,i).at(-1);
+  return '<div class="print-game-cell"><div class="print-game-label"><strong>'+(i%3+1)+'. pitanje</strong><span>'+String(points).replace(".",",")+' b.</span></div><div class="print-game-answer"><span>&nbsp;</span><span class="print-points">&nbsp;</span></div></div>';
+ });
+ return '<section class="print-game"><h2>'+esc(rubricDisplayName(rub.name))+'</h2>'+[0,1].map(row=>'<div class="print-series"><div class="print-series-label">'+(row+1)+'. serija</div><div class="print-game-grid">'+cells.slice(row*3,row*3+3).join("")+'</div></div>').join("")+'</section>';
+}
+function buildPubAnswerSheets(){
+ return ROUNDS.map((round,r)=>{
+  const regular=round.sections.map((rub,s)=>({rub,s})).filter(x=>x.rub.code!=="gameset");
+  const game=round.sections.findIndex(rub=>rub.code==="gameset");
+  return '<section class="print-round'+(game>=0?' print-round-final':'')+'"><header class="print-header"><h1>'+esc(project.title)+' · '+esc(round.name)+'</h1><div class="print-meta"><span>Ekipa: <i></i></span><span>Bodovi: <i></i> / '+roundMax(r)+'</span></div></header><div class="print-grid">'+regular.map(({rub,s})=>{
+   const rows=Array.from({length:rub.count},(_,i)=>{
+    const labels=rub.code==="pjevaj"?["1a","1b"]:rub.code==="nabroji"?["1a","1b","1c","1d","1e"]:[labelItem(r,s,i)];
+    return labels.map(label=>printAnswerRow(label,rub.code)).join("");
+   }).join("");
+   return '<section class="print-rubric"><h2>'+esc(rubricDisplayName(rub.name))+'</h2><div class="print-rows">'+rows+'</div></section>';
+  }).join("")+'</div>'+(game>=0?printGameSet(r,game,round.sections[game]):"")+'</section>';
+ }).join("");
+}
 function printPubAnswerSheets(){
  let root=$("printPubSheets");if(!root){root=document.createElement("div");root.id="printPubSheets";document.body.append(root);}
- root.innerHTML=ROUNDS.map((round,r)=>'<section class="print-round"><h1>'+esc(project.title)+' · '+esc(round.name)+'</h1><p>Ekipa: ___________________________________ &nbsp; Bodovi: ______ / '+roundMax(r)+'</p><div class="print-grid">'+round.sections.map((rub,s)=>'<div class="print-rubric"><h2>'+esc(rubricDisplayName(rub.name))+'</h2>'+Array.from({length:rub.count},(_,i)=>{
-  const labels=rub.code==="pjevaj"?["1a","1b"]:rub.code==="nabroji"?["1a","1b","1c","1d","1e"]:[labelItem(r,s,i)];
-  return labels.map(label=>'<div class="print-row"><span>'+esc(label)+'</span><span>'+(rub.code==="kocka"?"□":"&nbsp;")+'</span><span>&nbsp;</span></div>').join("");
- }).join("")+'</div>').join("")+'</div></section>').join("");
+ root.innerHTML=buildPubAnswerSheets();
  window.print();
 }
 
