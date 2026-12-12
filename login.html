@@ -896,8 +896,9 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 
       // Google returns to the login callback; the original destination is preserved.
       rememberPendingContext();
-      // Keep the previously configured exact OAuth callback URL. The return cookie survives the callback even if the provider uses its fallback profile URL.
-      const redirectUrl = "https://kviztogo.com/login.html";
+      // Resolve relative to the current deployment, including the GitHub Pages repository prefix.
+      // Supabase Auth must allow this exact callback URL for both deployments.
+      const redirectUrl = new URL("login.html", window.location.href).href;
 
       const { error } = await supabaseClient.auth.signInWithOAuth({
         provider: "google",
@@ -957,7 +958,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
           email,
           password,
           options: {
-            emailRedirectTo: "https://kviztogo.com/profil.html"
+            emailRedirectTo: new URL("login.html", window.location.href).href
           }
         });
 
@@ -985,7 +986,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
       }
 
       const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
-        redirectTo: "https://kviztogo.com/reset-lozinke.html"
+        redirectTo: new URL("reset-lozinke.html", window.location.href).href
       });
 
       if (error) {
