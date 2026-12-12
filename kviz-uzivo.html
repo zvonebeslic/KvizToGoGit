@@ -214,7 +214,8 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
         <div><span class="eyebrow">POVEZNICA ZA PUBLIKU</span><input type="text" id="audienceLink" readonly><button type="button" id="copyAudience">Kopiraj vezu</button></div>
         <div><span class="eyebrow">UPRAVLJANJE S DRUGOG UREĐAJA</span><input type="text" id="controlLink" readonly><button type="button" id="copyControl">Kopiraj privatnu vezu</button></div>
       </div>
-      <p class="muted tiny">Privatnu poveznicu za upravljanje šalji samo voditelju. Publika dobiva isključivo kod ili poveznicu za ekran.</p>
+      <p class="muted tiny">Privatnu poveznicu za upravljanje šalji samo voditelju. Publika dobiva isključivo kod ili poveznicu za ekran. Veza se automatski obnavlja nakon osvježavanja.</p>
+      <button id="disconnectTV" type="button">Prekini TV vezu</button>
     </section>
     <div id="hostRoundReview" hidden class="pub-review-controls"><button id="hostReviewBtn" type="button" class="success">Prikaži odgovore kruga</button></div>
     <div class="host-display">
@@ -342,8 +343,8 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
   </div>
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
-<script src="kviz-uzivo-sync.js?v=8" defer></script>
+<script src="kviz-uzivo-sync.js?v=9" defer></script>
 <script src="pub-quiz-modes.js?v=8" defer></script>
-<script src="kviz-uzivo.js?v=host-auto-size-125" defer></script>
+<script src="kviz-uzivo.js?v=host-resume-1" defer></script>
 </body>
 </html>
