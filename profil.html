@@ -1967,7 +1967,7 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('a[h
 </script>
 
 <script src="./christmas.js" defer></script>
-<script src="pub-quiz-shop.js?v=5" defer></script>
+<script src="pub-quiz-shop.js?v=6" defer></script>
 <style id="ktg-auth-gate-css">
 #ktg-auth-gate{display:none}
 body[data-ktg-gate] > :not(#ktg-auth-gate){visibility:hidden!important;pointer-events:none!important}
@@ -2225,7 +2225,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
     <section class="card">
       <h2 data-i18n="playTitle">Igraj kviz</h2>
       <p class="section-copy" data-i18n="playCopy">Testiraj znanje i pokušaj nadmašiti vlastiti rezultat.</p>
-      <a class="btn btn--blue" href="online-kviz.html" data-i18n="playButton">Igraj kviz</a>
+      <a class="btn btn--blue" href="online-kviz.html?view=pub20261212" data-i18n="playButton">Igraj kviz</a>
     </section>
 
     <section class="card">
@@ -2421,6 +2421,25 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
     const LEGACY_AFTER_LOGIN_KEY = "kviztogo_after_login";
     const PENDING_DESTINATION_KEY = "kviztogo_pending_after_profile";
     const PENDING_INVITE_KEY = "kviztogo_pending_invite_code";
+    const RETURN_COOKIE = "ktg_auth_return_v2";
+    function returnCookie(value) {
+      try {
+        const production = /^(?:www\.)?kviztogo\.com$/i.test(location.hostname);
+        const attrs = "; Path=/; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : "") + (production ? "; Domain=kviztogo.com" : "");
+        if (value !== undefined) {
+          document.cookie = RETURN_COOKIE + "=" + (value ? encodeURIComponent(value) : "") + "; Max-Age=" + (value ? 1800 : 0) + attrs;
+          return;
+        }
+        const pair = document.cookie.split(";").map(x=>x.trim()).find(x=>x.startsWith(RETURN_COOKIE+"="));
+        return pair ? decodeURIComponent(pair.slice(RETURN_COOKIE.length+1)) : null;
+      } catch (_) { return null; }
+    }
+    function freshDestination(value) {
+      const url = new URL(value, location.href);
+      url.searchParams.set("_fresh", Date.now().toString());
+      return url.pathname + url.search + url.hash;
+    }
+
 
     function redirectToLogin() {
       localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
@@ -2881,16 +2900,22 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
     }
 
     function resumePendingDestination() {
-      const destination = safePendingDestination(sessionStorage.getItem(PENDING_DESTINATION_KEY)) ||
-        safePendingDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
+      const destination = safePendingDestination(new URLSearchParams(location.search).get("redirect")) ||
+        safePendingDestination(returnCookie()) ||
+        safePendingDestination(sessionStorage.getItem(PENDING_DESTINATION_KEY)) ||
+        safePendingDestination(localStorage.getItem(PENDING_DESTINATION_KEY)) ||
+        safePendingDestination(localStorage.getItem(LEGACY_AFTER_LOGIN_KEY));
       localStorage.removeItem(PENDING_DESTINATION_KEY);
       sessionStorage.removeItem(PENDING_DESTINATION_KEY);
+      localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
+      returnCookie(null);
       if (!destination) return false;
       const url = new URL(destination, window.location.href);
       // Already on the explicitly requested profile page.
-      if (url.pathname === window.location.pathname && url.search === window.location.search && url.hash === window.location.hash) return false;
-      if (url.pathname === window.location.pathname && !url.search && !url.hash) return false;
-      window.location.replace(destination);
+      const pathKey=p=>p.replace(/\.html$/i,"").replace(/\/$/,"");
+      url.searchParams.delete("_fresh");
+      if(pathKey(url.pathname)===pathKey(location.pathname)&&!url.search&&!url.hash)return false;
+      window.location.replace(freshDestination(destination));
       return true;
     }
 
@@ -2950,7 +2975,8 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
         }
 
         currentUser = verifiedUser;
-        localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
+        // OAuth can land here directly: resume the requested route before loading the dashboard.
+        if (!/^[A-Za-z0-9]{6,32}$/.test(localStorage.getItem(PENDING_INVITE_KEY)||"") && resumePendingDestination()) return;
         emailValue.textContent = currentUser.email || "—";
         emailInput.value = currentUser.email || "";
 
@@ -2973,8 +2999,8 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
         usernameInput.value = username === "KvizToGo korisnik" ? "" : username;
 
         await acceptPendingInvite();
-        await loadAndMigratePlayerProgress(currentUser);
         if (resumePendingDestination()) return;
+        await loadAndMigratePlayerProgress(currentUser);
         window.KTGAuthGate?.release();
         await loadProfileMultiplayerStats(currentUser);
         renderProfileDashboard();
