@@ -97,6 +97,7 @@ const pictureSizeDrafts=new Map();
 // Published editions get a new session ID on every load. Keep display preferences
 // separately, keyed by volume and question position, not by that temporary ID.
 const DISPLAY_PREF_PREFIX="ktg-pub-display-v1:";
+const MAIN_IMAGE_DEFAULT_REVISION=2;
 function displayPreferenceKey(p,r,s,i){
  return DISPLAY_PREF_PREFIX+p.webEditionVolume+":"+keyOf(r,s,i);
 }
@@ -112,6 +113,7 @@ function saveDisplayPreference(p,r,s,i,q,field){
   const signature=String(q.question||"");
   const data=previous?.question===signature?previous:{question:signature};
   data[field]=field==="optionMediaScales"?Array.from({length:3},(_,n)=>pictureScale(q.optionMediaScales?.[n])):q[field];
+  if(field==="mediaScale")data.mainImageDefaultRevision=MAIN_IMAGE_DEFAULT_REVISION;
   localStorage.setItem(displayPreferenceKey(p,r,s,i),JSON.stringify(data));
  }catch(error){
   toast("Veličina je primijenjena, ali je preglednik nije trajno spremio: "+error.message,true);
@@ -122,7 +124,7 @@ function restoreDisplayPreferences(p){
   const data=readDisplayPreference(p,r,s,i);
   if(!data||data.question!==String(q.question||""))return;
   if(Object.hasOwn(data,"questionScale"))q.questionScale=questionScale(data.questionScale);
-  if(Object.hasOwn(data,"mediaScale"))q.mediaScale=pictureScale(data.mediaScale);
+  if(Object.hasOwn(data,"mediaScale")&&(ROUNDS[r]?.sections?.[s]?.code==="abc"||data.mainImageDefaultRevision===MAIN_IMAGE_DEFAULT_REVISION))q.mediaScale=pictureScale(data.mediaScale);
   if(Array.isArray(data.optionMediaScales))q.optionMediaScales=Array.from({length:3},(_,n)=>pictureScale(data.optionMediaScales[n]));
  })));
 }
@@ -621,7 +623,10 @@ function field(name,label,value,opts={}){
  return '<label>'+esc(label)+(type==="textarea"?'<textarea'+attr+extra+'>'+esc(value)+'</textarea>':'<input'+attr+extra+' value="'+esc(value)+'"'+(opts.inputType?' type="'+esc(opts.inputType)+'"':'')+'>')+'</label>';
 }
 // Picture zoom is saved PER QUESTION, independently of the playback session.
-// Old Vol. 1/2 questions do not have these fields; they default to 100%.
+// Published ordinary question images default to 125%; all ABC images default to 100%.
+function defaultPictureScale(r,s,scope="main"){
+ return scope==="option"||ROUNDS[r]?.sections?.[s]?.code==="abc"?100:125;
+}
 function pictureScale(value){
  const n=Number(value);
  return value===undefined||value===null||value===""||!Number.isFinite(n)?100:
@@ -729,7 +734,7 @@ async function updatePictureScale(event){
   await commitPictureSize(q,position.r,position.s,position.i,scope,index);
  }else{
   const current=previewPictureScale(q,position.r,position.s,position.i,scope,index);
-  const next=button.hasAttribute("data-picture-reset")?100:current+Number(button.dataset.pictureChange||0);
+  const next=button.hasAttribute("data-picture-reset")?defaultPictureScale(position.r,position.s,scope):current+Number(button.dataset.pictureChange||0);
   changePictureDraft(q,position.r,position.s,position.i,scope,index,next);
  }
  renderEditor();
@@ -757,7 +762,10 @@ function refreshHostPictureSizeControls(){
  $("imageSizeValue").textContent=value+"%";
  $("imageSmaller").disabled=value<=10;
  $("imageLarger").disabled=value>=300;
- $("imageSizeReset").disabled=value===100;
+ const defaultSize=defaultPictureScale(slide.r,slide.s,target.scope);
+ $("imageSizeReset").disabled=value===defaultSize;
+ $("imageSizeReset").textContent=defaultSize+"%";
+ $("imageSizeReset").title="Vrati i spremi sliku na "+defaultSize+" posto";
  $("imageSizeState").textContent=value===saved?"Automatsko spremanje":"Privremena veličina";
 }
 function adjustHostPictureSize(action){
@@ -765,7 +773,7 @@ function adjustHostPictureSize(action){
  if(!target||showBoard)return;
  const q=itemAt(slide.r,slide.s,slide.i);
  const current=previewPictureScale(q,slide.r,slide.s,slide.i,target.scope,target.index);
- const next=action==="reset"?100:current+(action==="up"?1:-1);
+ const next=action==="reset"?defaultPictureScale(slide.r,slide.s,target.scope):current+(action==="up"?1:-1);
  const value=pictureScale(next);
  if(value===current)return;
  if(target.scope==="option"){
@@ -2590,6 +2598,9 @@ async function loadWebEdition(vol){
  const payload=JSON.parse(raw);
  if(payload.format!=="kviztogo-web-1"||payload.volume!==Number(vol))throw Error("Pogrešan format kompleta "+path);
  const copy=structuredClone(payload.quiz);validateImported(copy);
+ copy.rounds.forEach((round,r)=>round.sections.forEach((section,s)=>section.items.forEach(q=>{
+  if(q.mediaScale===undefined||q.mediaScale===null||q.mediaScale==="")q.mediaScale=defaultPictureScale(r,s);
+ })));
  const ids=new Set();walkItems(copy,q=>{if(q.mediaId)ids.add(q.mediaId);for(const id of q.optionMediaIds||[])if(id)ids.add(id);});
  const remap=new Map();
  for(const old of ids){
