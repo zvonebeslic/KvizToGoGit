@@ -3266,7 +3266,7 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
 
       const { error } = await supabaseClient.auth.updateUser(
         { email },
-        { emailRedirectTo: "https://kviztogo.com/profil.html" }
+        { emailRedirectTo: new URL("profil.html", window.location.href).href }
       );
 
       if (error) {
