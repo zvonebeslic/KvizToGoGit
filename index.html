@@ -4182,7 +4182,6 @@ function showLoginNotice({ returnPage, message }) {
   if (!notice || !messageEl || !cancelBtn || !loginBtn) return;
 
   messageEl.textContent = message;
-  localStorage.setItem("kviztogo_after_login", returnPage);
 
   notice.classList.remove("hidden");
   document.body.style.overflow = "hidden";
@@ -4199,6 +4198,7 @@ function showLoginNotice({ returnPage, message }) {
   };
 
   loginBtn.onclick = () => {
+    localStorage.setItem("kviztogo_after_login", returnPage);
     window.location.href = `login.html?redirect=${encodeURIComponent(returnPage)}`;
   };
 }
