@@ -36,6 +36,7 @@ const SLIDES=[
   {kind:"round",r},
   ...round.sections.flatMap((section,si)=>[
    {kind:"section",r,s:si},
+   ...(section.code==="povezano"?[{kind:"connectionHint",r,s:si}]:[]),
    ...Array.from({length:section.count},(_,i)=>({kind:"question",r,s:si,i}))
   ]),
   {kind:"score",r},
@@ -56,6 +57,11 @@ const WELCOME_RULES=[
  "Prvo upozorenje: −10 bodova. Drugo upozorenje: diskvalifikacija."
 ];
 const currentSlide=()=>SLIDES[Math.max(0,Math.min(slideIndex,SLIDES.length-1))];
+const CONNECTION_HINT_INDEX=SLIDES.findIndex(sl=>sl.kind==="connectionHint");
+function connectionHintText(){
+ const vol=Number(project?.webEditionVolume)||(isVolTwoQuiz(project)?2:isVolOneQuiz(project)?1:0);
+ return vol===1?"Svi odgovori u sebi kriju tipku sa standardne tastature.":vol===2?'Svaki odgovor počinje sa ista tri slova "Bug".':"";
+}
 
 /* Only display typography changes here: original rubric names and descriptions remain untouched. */
 const RUBRIC_DISPLAY_NAMES={
@@ -569,7 +575,7 @@ function ensureChannel(){
     }
     project=m.quiz;position=m.position||position;
     slideIndex=Number.isInteger(m.slideIndex)?Math.max(0,Math.min(m.slideIndex,SLIDES.length-1)):slideIndex;
-    revealed=!!m.revealed;showBoard=!!m.showBoard;renderStage();
+    revealed=!!m.revealed;showBoard=!!m.showBoard;autoShowAnswers=!!m.autoShowAnswers;renderStage();
    }
   }else if(m.type==="hello")pushStage();
  };
@@ -580,7 +586,7 @@ function pushStage(){
  rememberLiveHost();
  const liveSlide=sharedSlide(slideIndex,false,!window.KTGSync?.isHost());
  if(channel)channel.postMessage({
-  type:"state",quiz:project,position,slideIndex,revealed,showBoard,
+  type:"state",quiz:project,position,slideIndex,revealed,showBoard,autoShowAnswers,
   imagePreview:liveSlide?.slideType==="question"?{
    index:liveSlide.index,mediaScale:liveSlide.mediaScale,
    optionMediaScales:liveSlide.optionMediaScales
@@ -963,7 +969,7 @@ function songKeyFor(slide,q){
 // The preload revision covers quiz text and attachments, but not live scores.
 function quizPreloadGeneration(){
  if(!project)return "";
- const data=JSON.stringify([project.id,project.title,project.rounds]);
+ const data=JSON.stringify(["connection-hint-v1",project.id,project.title,project.rounds]);
  let hash=2166136261;
  for(let i=0;i<data.length;i++){hash^=data.charCodeAt(i);hash=Math.imul(hash,16777619);}
  return project.id+"/"+(hash>>>0).toString(36);
@@ -1263,7 +1269,8 @@ function updateStudio(){
  const slide=currentSlide();
  const label=slide.kind==="welcome"?"Dobrodošli · pravila i početak":
   slide.kind==="round"?ROUNDS[slide.r].name+" · početak kruga":
-  slide.kind==="section"?ROUNDS[slide.r].name+" · "+ROUNDS[slide.r].sections[slide.s].name+" · najava rubrike":
+  slide.kind==="connectionHint"?"1. KRUG · Povezano (ne)znanje · objašnjenje poveznice":
+   slide.kind==="section"?ROUNDS[slide.r].name+" · "+ROUNDS[slide.r].sections[slide.s].name+" · najava rubrike":
   slide.kind==="score"?ROUNDS[slide.r].name+" · ljestvica":
   slide.kind==="thanks"?"Završetak · Hvala vam na igri":
   ROUNDS[slide.r].name+" · "+ROUNDS[slide.r].sections[slide.s].name+
@@ -1322,6 +1329,7 @@ function showView(view){
  window.scrollTo({top:0,left:0,behavior:"instant"});
 }
 function setSlideIndex(next){
+ if(SLIDES[next]?.kind==="connectionHint"&&(!autoShowAnswers||!connectionHintText()))next+=next<slideIndex?-1:1;
  if(next<0||next>=SLIDES.length){
   toast(next<0?"Ovo je prvi slajd.":"Stigao si do kraja kviza.");return;
  }
@@ -1331,7 +1339,7 @@ function setSlideIndex(next){
  if(hostReviewRound!==null&&(slide.kind==="score"||slide.r!==hostReviewRound)){hostReviewRound=null;autoShowAnswers=false;}
  if(Number.isInteger(slide.r))publishTargetRound=slide.r;
  if(slide.kind==="question")position={r:slide.r,s:slide.s,i:slide.i};
- else if(slide.kind==="section")position={r:slide.r,s:slide.s,i:0};
+ else if(slide.kind==="section"||slide.kind==="connectionHint")position={r:slide.r,s:slide.s,i:0};
  else if(slide.kind==="round")position={r:slide.r,s:0,i:0};
  else if(slide.kind==="score"){
   const last=ROUNDS[slide.r].sections.length-1,items=ROUNDS[slide.r].sections[last].count;
@@ -1594,6 +1602,8 @@ function sharedSlide(atIndex=slideIndex,preload=false,localOnly=false){
   ...base,title:"Hvala vam na igri!",website:"KvizToGo.com"
  };
  const section=ROUNDS[slide.r].sections[slide.s];
+ if(slide.kind==="connectionHint")return {...base,slideType:"connectionHint",sectionTitle:rubricDisplayName(section.name),roundName:ROUNDS[slide.r].name,
+  connectionText:!preload&&(autoShowAnswers||(currentView==="solo"&&revealed))?connectionHintText():""};
  if(slide.kind==="section")return {
   ...base,roundName:ROUNDS[slide.r].name,sectionTitle:rubricDisplayName(section.name),
   sectionCode:section.code,description:section.desc,example:SECTION_EXAMPLES[section.code]||"",
@@ -1797,6 +1807,10 @@ function renderSharedSlide(root,slide,options={}){
    '<div class="slide-rule-meta">'+esc(slide.sectionsCount||"")+' rubrika</div></div>');
   return;
  }
+ if(type==="connectionHint"){
+  root.innerHTML=inner("slide--connection-hint",'<div class="slide-center"><div class="slide-kicker">'+esc(slide.roundName||"")+'</div><div class="rubric-hero">'+esc(slide.sectionTitle||"")+'</div><div class="screen-title" style="text-align:center;text-wrap:balance">'+esc(slide.connectionText||"")+'</div></div>');
+  return;
+ }
  if(type==="section"){
   // Recognize the rubric also from its visible title: remote displays may receive older slide data.
   const kaladontSlide=slide.sectionCode==="kaladont"||/KA\s*-\s*LA\s*-\s*DONT/i.test(slide.sectionTitle||"");
@@ -1957,7 +1971,7 @@ function rememberLiveHost(){
  if(stageMode||!project?.webEditionVolume||!pairing)return;
  try{
   localStorage.setItem(liveHostKey(project.webEditionVolume),JSON.stringify({
-   id:project.id,info:pairing,savedAt:Date.now(),slideIndex,position,revealed,showBoard,autoShowAnswers,
+   id:project.id,info:pairing,savedAt:Date.now(),slideLayoutRevision:1,slideIndex,position,revealed,showBoard,autoShowAnswers,
    publishTargetRound,hostReviewRound,teams:project.teams||[],publishedBoards:project.publishedBoards||{},
    scoreResetVersion:project.scoreResetVersion||0,playSession:project.playSession||null
   }));
@@ -1969,7 +1983,7 @@ function restoreLiveHost(x){
  project.publishedBoards=x.publishedBoards||{};
  project.scoreResetVersion=Number(x.scoreResetVersion)||0;
  project.playSession=x.playSession||null;
- slideIndex=x.slideIndex;
+ slideIndex=x.slideIndex+(!x.slideLayoutRevision&&x.slideIndex>=CONNECTION_HINT_INDEX?1:0);
  position=x.position||{r:0,s:0,i:0};
  revealed=!!x.revealed;showBoard=!!x.showBoard;autoShowAnswers=!!x.autoShowAnswers;
  publishTargetRound=Number.isInteger(x.publishTargetRound)?Math.max(0,Math.min(2,x.publishTargetRound)):0;
@@ -2647,6 +2661,7 @@ function bindEditor(){
  $("songStop").addEventListener("click",()=>controlSongPlayer("stop"));
  $("autoShowAnswers").addEventListener("change",e=>{
   autoShowAnswers=e.target.checked;
+  if(!autoShowAnswers&&currentSlide().kind==="connectionHint"){setSlideIndex(slideIndex+1);return;}
   if(currentSlide().kind==="question")revealed=autoShowAnswers;
   renderAll();
  });
