@@ -117,6 +117,9 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 #soloScreen #soloReview{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;margin:0;width:100%}
 #soloScreen .host-controls{flex:0 0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
 #soloScreen .host-controls button{min-height:44px;padding:8px;font-size:15px}
+#soloScreen .host-controls:has(#soloReviewPrev:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#soloScreen .host-controls:has(#soloReviewPrev:not([hidden])) button{font-size:clamp(12px,3.4vw,15px);padding:6px 3px}
+#soloReviewPrev[hidden]{display:none!important}
 #previewPane,#soloDisplay,#soloPreview,#soloDisplay .screen-inner,#soloDisplay .screen-body,#previewPane .screen-inner,#previewPane .screen-body{touch-action:pan-y pinch-zoom}
 @media(max-height:480px){
  body.pub-solo-active #editorApp>.top{min-height:40px}
@@ -299,7 +302,7 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
       <p id="soloMediaNotice" class="muted tiny" hidden></p>
     </div>
     <section id="soloReview" class="solo-review" hidden></section>
-    <nav class="host-controls"><button id="soloPrev" type="button">← Prethodno</button><button id="soloNext" type="button" class="primary">Sljedeće →</button></nav>
+    <nav class="host-controls"><button id="soloReviewPrev" type="button" hidden>← Prethodno</button><button id="soloPrev" type="button">← Prethodno</button><button id="soloNext" type="button" class="primary">Sljedeće →</button></nav>
   </section>
   <section id="remoteScreen" class="remote-screen" hidden>
     <span class="eyebrow">DALJINSKO UPRAVLJANJE</span>
@@ -340,7 +343,7 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 <div id="toast" role="status" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=8" defer></script>
-<script src="pub-quiz-modes.js?v=7" defer></script>
+<script src="pub-quiz-modes.js?v=8" defer></script>
 <script src="kviz-uzivo.js?v=shared-media-vol1-vol2-4" defer></script>
 </body>
 </html>
