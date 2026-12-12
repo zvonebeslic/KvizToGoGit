@@ -1346,7 +1346,15 @@ function hostAutoTick(){
    hostAutoMediaAttempt=true;stopHostAuto("Video pitanje: pokreni video, zatim nastavi automatski.");return;
   }
  }
- if(Date.now()>=hostAutoDeadline)setSlideIndex(slideIndex+1);else refreshHostAuto();
+ if(Date.now()>=hostAutoDeadline){
+  // Never cut a playing local audio/video clip at the timer boundary.
+  const media=songPlayer.media;
+  const video=$("previewPane")?.querySelector("video");
+  if((media&&!media.paused&&!media.ended)||(video&&!video.paused&&!video.ended)){
+   hostAutoDeadline=Date.now()+1000;refreshHostAuto();return;
+  }
+  setSlideIndex(slideIndex+1);
+ }else refreshHostAuto();
 }
 function bindHostTiming(){
  loadHostTiming();$("hostAutoEnabled").checked=hostTiming.enabled;$("hostAutoSeconds").value=hostTiming.seconds;$("hostBreakMinutes").value=hostTiming.breakMinutes;
