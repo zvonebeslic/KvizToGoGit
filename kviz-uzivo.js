@@ -900,7 +900,7 @@ function tvImageFor(mediaId,maxChars=TV_IMAGE_MAX_CHARS){
   if(!project||project.id!==startingQuiz)return;
   const slide=currentSlide(),q=slide.kind==="question"?itemAt(slide.r,slide.s,slide.i):null;
   if(!q||(q.mediaId!==mediaId&&!q.optionMediaIds?.includes(mediaId)))return;
-  if(q.optionMediaIds?.includes(mediaId)&&!stageMode)renderScreen($("previewPane"),"preview");
+  // Local ABC images load independently; only the paired TV needs this update.
   if(window.KTGSync?.isHost())pushStage();
  };
  storeGet("assets",mediaId).then(asset=>{
