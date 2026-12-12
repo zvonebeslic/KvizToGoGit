@@ -94,6 +94,38 @@ const tvImageCache=new Map(),tvImagePending=new Set(),tvImageErrors=new Set();
 let activeUrls={},mediaSeq={},lastPreviewKey="",currentView="home",pairing=null;
 const songPlayer={key:"",media:null,objectUrl:"",loading:false,message:"",sourceType:"",tvStatus:"",tvReady:false};
 const pictureSizeDrafts=new Map();
+// Published editions get a new session ID on every load. Keep display preferences
+// separately, keyed by volume and question position, not by that temporary ID.
+const DISPLAY_PREF_PREFIX="ktg-pub-display-v1:";
+function displayPreferenceKey(p,r,s,i){
+ return DISPLAY_PREF_PREFIX+p.webEditionVolume+":"+keyOf(r,s,i);
+}
+function readDisplayPreference(p,r,s,i){
+ if(!p?.webEditionVolume)return null;
+ try{return JSON.parse(localStorage.getItem(displayPreferenceKey(p,r,s,i))||"null");}
+ catch{return null;}
+}
+function saveDisplayPreference(p,r,s,i,q,field){
+ if(!p?.webEditionVolume)return;
+ try{
+  const previous=readDisplayPreference(p,r,s,i);
+  const signature=String(q.question||"");
+  const data=previous?.question===signature?previous:{question:signature};
+  data[field]=field==="optionMediaScales"?Array.from({length:3},(_,n)=>pictureScale(q.optionMediaScales?.[n])):q[field];
+  localStorage.setItem(displayPreferenceKey(p,r,s,i),JSON.stringify(data));
+ }catch(error){
+  toast("Veličina je primijenjena, ali je preglednik nije trajno spremio: "+error.message,true);
+ }
+}
+function restoreDisplayPreferences(p){
+ p.rounds.forEach((round,r)=>round.sections.forEach((section,s)=>section.items.forEach((q,i)=>{
+  const data=readDisplayPreference(p,r,s,i);
+  if(!data||data.question!==String(q.question||""))return;
+  if(Object.hasOwn(data,"questionScale"))q.questionScale=questionScale(data.questionScale);
+  if(Object.hasOwn(data,"mediaScale"))q.mediaScale=pictureScale(data.mediaScale);
+  if(Array.isArray(data.optionMediaScales))q.optionMediaScales=Array.from({length:3},(_,n)=>pictureScale(data.optionMediaScales[n]));
+ })));
+}
 let hostImageSelection="main",localStageImagePreview=null;
 let songControlSequence=0;
 const SONG_CHUNK_BYTES=48000,SONG_MAX_BYTES=60*1024*1024;
@@ -595,8 +627,7 @@ function pictureScale(value){
  return value===undefined||value===null||value===""||!Number.isFinite(n)?100:
   Math.max(10,Math.min(300,Math.round(n)));
 }
-// Image size adjustments are LIVE previews only until explicitly saved.
-// No draft is ever put into the quiz object, IndexedDB, export, or quiz preload.
+// Legacy editor drafts stay temporary; presenter size controls save directly.
 function pictureDraftKey(r,s,i,scope,index=-1){
  return String(project?.id||"")+"/"+r+"/"+s+"/"+i+"/"+scope+"/"+index;
 }
@@ -727,7 +758,7 @@ function refreshHostPictureSizeControls(){
  $("imageSmaller").disabled=value<=10;
  $("imageLarger").disabled=value>=300;
  $("imageSizeReset").disabled=value===100;
- $("imageSizeState").textContent=value===saved?"Zadana veličina":"Privremena veličina";
+ $("imageSizeState").textContent=value===saved?"Automatsko spremanje":"Privremena veličina";
 }
 function adjustHostPictureSize(action){
  const slide=currentSlide(),target=selectedPictureTarget(slide);
@@ -735,7 +766,15 @@ function adjustHostPictureSize(action){
  const q=itemAt(slide.r,slide.s,slide.i);
  const current=previewPictureScale(q,slide.r,slide.s,slide.i,target.scope,target.index);
  const next=action==="reset"?100:current+(action==="up"?1:-1);
- changePictureDraft(q,slide.r,slide.s,slide.i,target.scope,target.index,next);
+ const value=pictureScale(next);
+ if(value===current)return;
+ if(target.scope==="option"){
+  q.optionMediaScales=Array.from({length:3},(_,n)=>savedPictureScale(q,"option",n));
+  q.optionMediaScales[target.index]=value;
+ }else q.mediaScale=value;
+ pictureSizeDrafts.delete(pictureDraftKey(slide.r,slide.s,slide.i,target.scope,target.index));
+ saveDisplayPreference(project,slide.r,slide.s,slide.i,q,target.scope==="option"?"optionMediaScales":"mediaScale");
+ scheduleSave();
  refreshHostPictureSizeControls();
  renderScreen($("previewPane"),"preview");
  pushStage();
@@ -1317,6 +1356,7 @@ function changeQuestionSize(action){
   Math.max(0.7,Math.min(1.5,Math.round((current+(action==="larger"?0.1:-0.1))*10)/10));
  if(next===current)return;
  q.questionScale=next;
+ saveDisplayPreference(project,slide.r,slide.s,slide.i,q,"questionScale");
  scheduleSave();
  renderAll();
 }
@@ -2564,7 +2604,9 @@ async function loadWebEdition(vol){
   await storePut("assets",{id,name:a.name||"Medij",type:blob.type,blob});remap.set(old,id);
  }
  walkItems(copy,q=>{if(q.mediaId)q.mediaId=remap.get(q.mediaId);if(Array.isArray(q.optionMediaIds))q.optionMediaIds=q.optionMediaIds.map(id=>id?remap.get(id):"");});
- copy.id=uid();copy.teams=[];return copy;
+ copy.id=uid();copy.teams=[];copy.webEditionVolume=vol;
+ restoreDisplayPreferences(copy);
+ return copy;
 }
 
 async function init(){
