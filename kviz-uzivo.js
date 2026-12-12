@@ -370,11 +370,12 @@ function startPlayedSession(){
   scheduleSave();
  }
 }
-async function archiveIfFinished(r){
+async function archiveIfFinished(r,allowEmpty=false){
  if(r!==2||!project||archivingSession)return;
  const final=publishedBoard(2);
- if(!final||!final.rows?.length)return;
- if(final.mode==="gradual"&&Number(final.revealedCount)<final.rows.length)return;
+ const complete=!!final?.rows?.length&&(final.mode!=="gradual"||Number(final.revealedCount)>=final.rows.length);
+ if(!complete&&!allowEmpty)return;
+ const finalRows=complete?final.rows:[];
  const current=project;
  if(!current.playSession?.id){
   current.playSession={id:uid(),startedAt:Date.now(),completedAt:null};
@@ -391,7 +392,7 @@ async function archiveIfFinished(r){
    title:current.title||"Kviz Općeg Znanja",
    startedAt:session.startedAt||completedAt,
    completedAt,
-   teams:final.rows.map(row=>({name:row.name,rounds:row.rounds,score:row.score}))
+   teams:finalRows.map(row=>({name:row.name,rounds:row.rounds,score:row.score}))
   });
   // A reset during the archive write must not leave resurrected standings.
   if(current.playSession!==session||Number(current.scoreResetVersion||0)!==scoreRevision){
@@ -403,7 +404,7 @@ async function archiveIfFinished(r){
    scheduleSave();
    updatePublishControls();
   }
-  toast("Kviz je spremljen u povijest s datumom i završnom ljestvicom.");
+  toast(finalRows.length?"Kviz je spremljen u povijest s datumom i završnom ljestvicom.":"Kviz je spremljen u povijest bez rezultata ekipa.");
  }catch(error){toast("Povijest nije spremljena: "+error.message,true);}
  finally{archivingSession=false;}
 }
@@ -412,7 +413,7 @@ async function renderHistory(){
  if(!container||!db)return;
  const entries=(await storeAll("history")).sort((a,b)=>(Number(b.completedAt)||0)-(Number(a.completedAt)||0));
  if(!entries.length){
-  container.innerHTML='<p class="history-empty">Još nema završenih kvizova. Prvi zapis nastaje nakon objave konačne ljestvice 3. kruga.</p>';
+  container.innerHTML='<p class="history-empty">Još nema završenih kvizova. Prvi zapis nastaje nakon završetka kviza.</p>';
   return;
  }
  const fmt=v=>Number(v||0).toLocaleString("hr-HR",{maximumFractionDigits:2});
@@ -575,7 +576,7 @@ function ensureChannel(){
     }
     project=m.quiz;position=m.position||position;
     slideIndex=Number.isInteger(m.slideIndex)?Math.max(0,Math.min(m.slideIndex,SLIDES.length-1)):slideIndex;
-    revealed=!!m.revealed;showBoard=!!m.showBoard;autoShowAnswers=!!m.autoShowAnswers;renderStage();
+    revealed=!!m.revealed;showBoard=!!m.showBoard;autoShowAnswers=!!m.autoShowAnswers;hostBreakDeadline=Number(m.hostBreakDeadline)||0;renderStage();
    }
   }else if(m.type==="hello")pushStage();
  };
@@ -586,7 +587,7 @@ function pushStage(){
  rememberLiveHost();
  const liveSlide=sharedSlide(slideIndex,false,!window.KTGSync?.isHost());
  if(channel)channel.postMessage({
-  type:"state",quiz:project,position,slideIndex,revealed,showBoard,autoShowAnswers,
+  type:"state",quiz:project,position,slideIndex,revealed,showBoard,autoShowAnswers,hostBreakDeadline,
   imagePreview:liveSlide?.slideType==="question"?{
    index:liveSlide.index,mediaScale:liveSlide.mediaScale,
    optionMediaScales:liveSlide.optionMediaScales
@@ -1300,11 +1301,68 @@ function updateStudio(){
  $("questionSizeValue").textContent=Math.round(size*100)+" %";
  refreshHostPictureSizeControls();
  updateSongPlayer();
+ refreshHostAuto();
 }
+
+// Host-only pacing. No changes to slide order or solo playback.
+const HOST_AUTO_KEY="ktg-pub-host-timing-v1";
+let hostTiming={enabled:false,seconds:30,breakMinutes:10},hostAutoRunning=false,hostAutoDeadline=0,hostAutoRemaining=0,hostBreakDeadline=0,hostAutoNote="",hostAutoTickId=null,hostAutoMediaAttempt=false;
+function clampHostNumber(value,min,max,fallback){const n=Number(value);return String(value).trim()!==""&&Number.isFinite(n)?Math.max(min,Math.min(max,Math.round(n))):fallback;}
+function hostClock(ms){const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+function loadHostTiming(){try{const x=JSON.parse(localStorage.getItem(HOST_AUTO_KEY)||"null");if(x)hostTiming={enabled:!!x.enabled,seconds:clampHostNumber(x.seconds,5,600,30),breakMinutes:clampHostNumber(x.breakMinutes,0,60,10)};}catch{}}
+function saveHostTiming(){try{localStorage.setItem(HOST_AUTO_KEY,JSON.stringify(hostTiming));}catch{}}
+function hostAutoEligible(){const kind=currentSlide().kind;return currentView==="host"&&!stageMode&&!showBoard&&!autoShowAnswers&&hostReviewRound===null&&["welcome","round","section","question"].includes(kind);}
+function hostAutoDelay(){const kind=currentSlide().kind;return (kind==="question"?hostTiming.seconds:kind==="welcome"?12:8)*1000;}
+function stopHostAuto(note="",keepRemaining=false){if(keepRemaining&&hostAutoDeadline)hostAutoRemaining=Math.max(0,hostAutoDeadline-Date.now());else if(!keepRemaining)hostAutoRemaining=0;hostAutoRunning=false;hostAutoDeadline=0;hostAutoNote=note;refreshHostAuto();}
+function scheduleHostAuto(){hostAutoDeadline=0;hostAutoRemaining=0;hostAutoMediaAttempt=false;
+ if(!hostAutoRunning)return;
+ if(!hostAutoEligible()){stopHostAuto(currentSlide().kind==="score"?"Krug je završen. Pregledaj odgovore ili pokreni pauzu.":"Automatsko listanje je zaustavljeno.");return;}
+ hostAutoDeadline=Date.now()+hostAutoDelay();hostAutoNote="";refreshHostAuto();}
+function startHostAuto(){if(!hostTiming.enabled||!hostAutoEligible()||hostBreakDeadline)return;hostAutoRunning=true;hostAutoNote="";hostAutoDeadline=Date.now()+(hostAutoRemaining||hostAutoDelay());hostAutoRemaining=0;refreshHostAuto();}
+function refreshHostAuto(){
+ const toggle=$("hostAutoToggle");if(!toggle)return;
+ const sl=currentSlide(),atEnd=sl.kind==="score"&&currentView==="host"&&hostReviewRound===null&&!showBoard;
+ toggle.disabled=!hostTiming.enabled||!hostAutoEligible()||!!hostBreakDeadline;
+ toggle.textContent=hostAutoRunning?"⏸ Pauziraj listanje":"▶ "+(hostAutoRemaining?"Nastavi automatski":"Pokreni automatski");
+ $("hostBreakStart").hidden=!atEnd||sl.r>=ROUNDS.length-1||!!hostBreakDeadline;
+ $("hostFinishBreak").hidden=!hostBreakDeadline;
+ const status=$("hostAutoStatus");
+ status.textContent=hostBreakDeadline?"Pauza · "+hostClock(hostBreakDeadline-Date.now()):hostAutoRunning?"Sljedeći slajd za "+hostClock(hostAutoDeadline-Date.now()):hostAutoNote||(atEnd?"Krug završen. Ljestvica nije obavezna.":hostTiming.enabled?"Automatika spremna.":"Ručno listanje.");
+}
+function finishHostBreak(){if(!hostBreakDeadline)return;const sl=currentSlide();hostBreakDeadline=0;hostAutoNote="";if(sl.kind!=="score"||sl.r>=ROUNDS.length-1){renderAll();return;}hostAutoRunning=hostTiming.enabled;setSlideIndex(slideIndex+1);}
+function startHostBreak(){const sl=currentSlide();if(currentView!=="host"||sl.kind!=="score"||sl.r>=ROUNDS.length-1)return;stopHostAuto();hostBreakDeadline=Date.now()+hostTiming.breakMinutes*60000;renderAll();if(!hostTiming.breakMinutes)finishHostBreak();}
+function hostAutoTick(){
+ document.querySelectorAll("[data-host-break-until]").forEach(el=>{el.textContent=hostClock(Number(el.dataset.hostBreakUntil)-Date.now());});
+ if(stageMode||currentView!=="host")return;
+ if(hostBreakDeadline){if(Date.now()>=hostBreakDeadline)finishHostBreak();else refreshHostAuto();return;}
+ if(!hostAutoRunning)return;
+ if(!hostAutoEligible()){stopHostAuto("Automatsko listanje pauzirano.",true);return;}
+ const sl=currentSlide();
+ if(sl.kind==="question"){
+  const q=itemAt(sl.r,sl.s,sl.i),song=isSongRubric(ROUNDS[sl.r].sections[sl.s].code);
+  if(song&&q&&(q.mediaId||q.mediaUrl)){
+   if(!hostAutoMediaAttempt){hostAutoMediaAttempt=true;stopHostAuto("Glazbeni isječak: pokreni ga ručno, zatim nastavi automatski.");return;}
+  }else if(q&&(/^video\//i.test(q.mediaType||"")||/youtube\.com|youtu\.be/i.test(q.mediaUrl||""))&&!hostAutoMediaAttempt){
+   hostAutoMediaAttempt=true;stopHostAuto("Video pitanje: pokreni video, zatim nastavi automatski.");return;
+  }
+ }
+ if(Date.now()>=hostAutoDeadline)setSlideIndex(slideIndex+1);else refreshHostAuto();
+}
+function bindHostTiming(){
+ loadHostTiming();$("hostAutoEnabled").checked=hostTiming.enabled;$("hostAutoSeconds").value=hostTiming.seconds;$("hostBreakMinutes").value=hostTiming.breakMinutes;
+ $("hostAutoEnabled").addEventListener("change",e=>{hostTiming.enabled=e.target.checked;saveHostTiming();if(!hostTiming.enabled)stopHostAuto();else refreshHostAuto();});
+ $("hostAutoSeconds").addEventListener("change",e=>{hostTiming.seconds=clampHostNumber(e.target.value,5,600,30);e.target.value=hostTiming.seconds;saveHostTiming();if(hostAutoRunning)scheduleHostAuto();});
+ $("hostBreakMinutes").addEventListener("change",e=>{hostTiming.breakMinutes=clampHostNumber(e.target.value,0,60,10);e.target.value=hostTiming.breakMinutes;saveHostTiming();});
+ $("hostAutoToggle").addEventListener("click",()=>{if(hostAutoRunning)stopHostAuto("Listanje pauzirano.",true);else startHostAuto();});
+ $("hostBreakStart").addEventListener("click",startHostBreak);$("hostFinishBreak").addEventListener("click",finishHostBreak);
+ refreshHostAuto();
+}
+
 function showView(view){
  if(stageMode||!["home","host","history","solo"].includes(view))return;
  const discarded=currentView!==view&&pictureSizeDrafts.size>0;
  if(currentView!==view)discardPictureSizeDrafts();
+ if(currentView==="host"&&view!=="host"){hostBreakDeadline=0;stopHostAuto();}
  if(view!=="host"&&songPlayer.media){
   songPlayer.media.pause();
   if(pairing&&window.KTGSync?.isHost())KTGSync.broadcastSongControl({
@@ -1333,7 +1391,7 @@ function setSlideIndex(next){
  if(next<0||next>=SLIDES.length){
   toast(next<0?"Ovo je prvi slajd.":"Stigao si do kraja kviza.");return;
  }
- if(next!==slideIndex)discardPictureSizeDrafts();
+ if(next!==slideIndex){discardPictureSizeDrafts();hostBreakDeadline=0;hostAutoRemaining=0;hostAutoMediaAttempt=false;}
  slideIndex=next;
  const slide=currentSlide();
  if(hostReviewRound!==null&&(slide.kind==="score"||slide.r!==hostReviewRound)){hostReviewRound=null;autoShowAnswers=false;}
@@ -1345,7 +1403,9 @@ function setSlideIndex(next){
   const last=ROUNDS[slide.r].sections.length-1,items=ROUNDS[slide.r].sections[last].count;
   position={r:slide.r,s:last,i:items-1};
  }else position={r:0,s:0,i:0};
- revealed=autoShowAnswers&&slide.kind==="question";showBoard=false;renderAll();
+ revealed=autoShowAnswers&&slide.kind==="question";showBoard=false;
+ scheduleHostAuto();renderAll();
+ if(slide.kind==="thanks")archiveIfFinished(2,true).catch(error=>toast("Povijest nije spremljena: "+error.message,true));
 }
 function selectPosition(r,s,i){
  if(!itemAt(r,s,i))return;
@@ -1353,6 +1413,8 @@ function selectPosition(r,s,i){
  if(idx>=0)setSlideIndex(idx);
 }
 function changePosition(delta){setSlideIndex(slideIndex+delta);}
+// The same countdown updates local preview and every connected TV without per-second network traffic.
+setInterval(hostAutoTick,250);
 function changeReveal(){
  if(currentSlide().kind!=="question"||showBoard)return;
  revealed=!revealed;
@@ -1581,6 +1643,9 @@ function sharedSlide(atIndex=slideIndex,preload=false,localOnly=false){
   preloadGeneration:quizPreloadGeneration(),
   revealed:false,showBoard:boardVisible||slide.kind==="score"
  };
+ if(!preload&&!boardVisible&&slide.kind==="score"&&currentView!=="solo"&&(hostBreakDeadline||!publishedBoard(slide.r))){
+  return {...base,slideType:"roundEnd",roundIndex:slide.r,breakUntil:hostBreakDeadline||0,showBoard:false};
+ }
  if(boardVisible||slide.kind==="score"){
   const r=slide.r??0;
   return {...base,slideType:"score",roundIndex:r,
@@ -1855,6 +1920,11 @@ function renderSharedSlide(root,slide,options={}){
    (slide.sectionCode==="abc"?'<div class="rubric-instruction">Zaokruži slovo na pitanju za odgovor koji misliš da je točan.</div>':"")+
    (slide.sectionCode==="asocijacija"?'<div class="rubric-association-note">Konačno rješenje može biti bilo što.</div>':"")+
    (specialExamples|| (slide.example?'<div class="rubric-example">'+esc(slide.example)+'</div>':""))+'</div>');
+  return;
+ }
+ if(type==="roundEnd"){
+  const until=Number(slide.breakUntil)||0;
+  root.innerHTML=inner("slide--round",'<div class="slide-center"><div class="slide-kicker">KVIZTOGO · '+(Number(slide.roundIndex)+1)+'. KRUG</div><div class="slide-hero">'+(until?"Pauza":"Krug završen!")+'</div>'+(until?'<div class="host-break-count" data-host-break-until="'+until+'">'+hostClock(until-Date.now())+'</div><div class="slide-subtitle">Nastavljamo nakon pauze</div>':'<div class="slide-subtitle">Uskoro nastavljamo.</div>')+'</div>');
   return;
  }
  if(type==="score"){
@@ -2613,8 +2683,9 @@ async function copyLink(id){
 }
 
 function bindEditor(){
+ bindHostTiming();
  $("topHome").addEventListener("click",()=>showView("home"));
- $("startBtn").addEventListener("click",()=>{if(pairing){showView("host");return;}hostReviewRound=null;autoShowAnswers=false;revealed=false;showBoard=false;slideIndex=0;position={r:0,s:0,i:0};ensureChannel();startPlayedSession();showView("host");});
+ $("startBtn").addEventListener("click",()=>{if(pairing){showView("host");return;}hostBreakDeadline=0;stopHostAuto();hostAutoMediaAttempt=false;hostReviewRound=null;autoShowAnswers=false;revealed=false;showBoard=false;slideIndex=0;position={r:0,s:0,i:0};ensureChannel();startPlayedSession();showView("host");});
  bindPubModes();
  $("historyBtn").addEventListener("click",()=>showView("history"));
  $("backHostHistory").addEventListener("click",()=>showView("home"));
