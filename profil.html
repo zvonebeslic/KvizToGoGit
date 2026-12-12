@@ -1967,6 +1967,7 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('a[h
 </script>
 
 <script src="./christmas.js" defer></script>
+<script src="pub-quiz-shop.js?v=2" defer></script>
 </head>
 
 <body>
@@ -2205,6 +2206,12 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('a[h
       <button class="btn btn--disabled" type="button" disabled data-i18n="comingButton">Uskoro</button>
     </section>
 
+    <section class="card" id="owned-pub-quiz-section">
+      <h2>Moji kupljeni kvizovi</h2>
+      <p class="section-copy">Svi kompleti pub kvizova kupljeni na ovom računu.</p>
+      <div id="owned-pub-quizzes" style="display:grid;gap:8px"><p class="empty-state">Učitavanje…</p></div>
+      <a class="btn btn--soft" href="kviz-uzivo.html?shop=1">Pogledaj kompletne pub kvizove</a>
+    </section>
     <section class="card" id="my-quizzes-section">
       <div class="card-head">
         <h2 data-i18n="myQuizzesTitle">Moji objavljeni kvizovi</h2>
@@ -2943,6 +2950,7 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
         await loadProfileMultiplayerStats(currentUser);
         renderProfileDashboard();
         await loadMyQuizzes();
+        await window.KTGPubShop?.loadProfile(supabaseClient,currentUser);
       } catch (error) {
         console.error("Profile loading error:", error);
 
