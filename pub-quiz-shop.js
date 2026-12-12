@@ -4,6 +4,7 @@
 const URL_BASE="https://hssfjguysejbosvholqu.supabase.co";
 const KEY="sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy";
 const ids={1:"aefcb21f-8145-48bd-8eb0-37549924b337",2:"23b121c2-97cb-4a71-a52d-844cb162b7bf"};
+const names={1:"Kviz Općeg Znanja Vol. 1",2:"Kviz Općeg Znanja Vol. 2"};
 let client;
 function api(){return client||=(window.supabase.createClient(URL_BASE,KEY));}
 function status(message){const node=document.getElementById("pubShopStatus");if(node)node.textContent=message;}
@@ -19,6 +20,40 @@ async function checkPlayer(){
   return data.user;
  }catch(error){alert("Nije moguće provjeriti prijavu. Pokušajte ponovno.");return null;}
 }
+async function paidRows(db,user){
+ const {data,error}=await db.from("purchases").select("id,product_id,payment_status,purchased_at").eq("user_id",user.id).eq("payment_status","paid").in("product_id",Object.values(ids));
+ if(error)throw error;
+ return data||[];
+}
+function successPopup(rows,user){
+ const unseen=rows.filter(row=>{
+  try{return !localStorage.getItem("ktg-pub-purchase-shown:"+user.id+":"+row.id)}catch{return false}
+ });
+ if(!unseen.length||document.getElementById("ktgPubPurchaseSuccess"))return;
+ const dialog=document.createElement("dialog");dialog.id="ktgPubPurchaseSuccess";
+ dialog.style.cssText="box-sizing:border-box;width:min(92vw,440px);max-width:440px;padding:28px 22px;text-align:center;background:linear-gradient(#081a2b,#102e40) padding-box,linear-gradient(110deg,#1674ff,#ffe09a,#14e058) border-box;color:#fff;border:3px solid transparent;border-radius:20px;box-shadow:0 0 50px #e9c97055;z-index:10000";
+ const style=document.createElement("style");style.textContent="#ktgPubPurchaseSuccess::backdrop{background:#020916c9;backdrop-filter:blur(3px)}";document.head.append(style);
+ const star=document.createElement("div");star.textContent="✦  ★  ✦";star.style.cssText="color:#ffe09a;font-size:34px;text-shadow:0 0 18px #f5bc64";
+ const heading=document.createElement("h2");heading.textContent="Kupnja kviza uspješna!";heading.style.cssText="font-size:25px;margin:10px 0;color:#ffe09a";
+ const body=document.createElement("p");body.textContent=unseen.map(row=>names[Object.keys(ids).find(vol=>ids[vol]===row.product_id)]).filter(Boolean).join(", ")+" spremljen je na tvoj profil.";
+ const close=document.createElement("button");close.type="button";close.textContent="Odlično!";close.style.cssText="border:1px solid #6be7be;border-radius:12px;padding:11px 28px;background:#12674e;color:#fff;font-weight:850;cursor:pointer";
+ function acknowledge(){try{for(const row of unseen)localStorage.setItem("ktg-pub-purchase-shown:"+user.id+":"+row.id,"1")}catch{}dialog.remove()}
+ close.addEventListener("click",acknowledge);dialog.addEventListener("cancel",acknowledge);
+ dialog.append(star,heading,body,close);document.body.append(dialog);if(dialog.showModal)dialog.showModal();else dialog.open=true;
+}
+async function loadProfile(db,user){
+ const root=document.getElementById("owned-pub-quizzes");if(!root||!user)return;
+ try{
+  const rows=await paidRows(db,user),owned=new Set(rows.map(row=>row.product_id));
+  root.replaceChildren();
+  for(const vol of [1,2]){
+   if(!owned.has(ids[vol]))continue;
+   const a=document.createElement("a");a.className="btn btn--blue";a.href="kviz-uzivo.html?vol="+vol;a.textContent=names[vol]+" →";a.style.margin="5px 0";root.append(a);
+  }
+  if(!owned.size){const p=document.createElement("p");p.className="empty-state";p.textContent="Još nemaš kupljenih pub kvizova.";root.append(p)}
+  successPopup(rows,user);
+ }catch(error){root.textContent="Kupljene kvizove nije moguće učitati.";}
+}
 async function open(){
  const panel=document.getElementById("pubShop"),editor=document.getElementById("editorApp");
  panel.hidden=false;editor.inert=true;editor.setAttribute("aria-hidden","true");
@@ -30,8 +65,7 @@ async function open(){
   location.href="kviz-uzivo.html?stage=1&room="+encodeURIComponent(room);
  });
  try{
-  const {data:rows,error}=await api().from("purchases").select("product_id,payment_status").eq("user_id",user.id).eq("payment_status","paid").in("product_id",Object.values(ids));
-  if(error)throw error;
+  const rows=await paidRows(api(),user);
   const owned=new Set((rows||[]).map(x=>x.product_id));
   for(const button of panel.querySelectorAll("[data-pub-volume]")){
    const vol=Number(button.dataset.pubVolume);
@@ -41,7 +75,8 @@ async function open(){
    }
   }
   status("Kupnja novih kvizova još nije aktivirana.");
+  successPopup(rows,user);
  }catch(e){status("Nije moguće provjeriti kupljene kvizove. Pokušaj ponovno.");}
 }
-window.KTGPubShop={checkPlayer,open};
+window.KTGPubShop={checkPlayer,open,loadProfile};
 })();
