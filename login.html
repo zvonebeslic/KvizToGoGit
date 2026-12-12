@@ -594,6 +594,25 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
     const LEGACY_AFTER_LOGIN_KEY = "kviztogo_after_login";
     const PENDING_DESTINATION_KEY = "kviztogo_pending_after_profile";
     const PENDING_INVITE_KEY = "kviztogo_pending_invite_code";
+    const RETURN_COOKIE = "ktg_auth_return_v2";
+    function returnCookie(value) {
+      try {
+        const production = /^(?:www\.)?kviztogo\.com$/i.test(location.hostname);
+        const attrs = "; Path=/; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : "") + (production ? "; Domain=kviztogo.com" : "");
+        if (value !== undefined) {
+          document.cookie = RETURN_COOKIE + "=" + (value ? encodeURIComponent(value) : "") + "; Max-Age=" + (value ? 1800 : 0) + attrs;
+          return;
+        }
+        const pair = document.cookie.split(";").map(x=>x.trim()).find(x=>x.startsWith(RETURN_COOKIE+"="));
+        return pair ? decodeURIComponent(pair.slice(RETURN_COOKIE.length+1)) : null;
+      } catch (_) { return null; }
+    }
+    function freshDestination(value) {
+      const url = new URL(value, location.href);
+      url.searchParams.set("_fresh", Date.now().toString());
+      return url.pathname + url.search + url.hash;
+    }
+
 
     function safeLocalDestination(value) {
       if (!value) return null;
@@ -620,9 +639,11 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
       if (requested) {
         localStorage.setItem(PENDING_DESTINATION_KEY, requested);
         sessionStorage.setItem(PENDING_DESTINATION_KEY, requested);
+        returnCookie(requested);
       } else if (params.has("redirect")) {
         localStorage.removeItem(PENDING_DESTINATION_KEY);
         sessionStorage.removeItem(PENDING_DESTINATION_KEY);
+        returnCookie(null);
       }
 
       const inviteCode = (params.get("ref") || "").trim();
@@ -770,18 +791,22 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 
       if (Date.now() - loginTime < THREE_DAYS_MS) {
         const destination = safeLocalDestination(new URLSearchParams(window.location.search).get("redirect")) ||
+          safeLocalDestination(returnCookie()) ||
           safeLocalDestination(sessionStorage.getItem(PENDING_DESTINATION_KEY)) ||
-          safeLocalDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
+          safeLocalDestination(localStorage.getItem(PENDING_DESTINATION_KEY)) ||
+          safeLocalDestination(localStorage.getItem(LEGACY_AFTER_LOGIN_KEY));
         localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
         // Invitations are redeemed on the profile page before the automatic onward redirect.
         const pendingInvite = localStorage.getItem(PENDING_INVITE_KEY) || "";
         if (/^[A-Za-z0-9]{6,32}$/.test(pendingInvite)) {
-          window.location.replace(POST_LOGIN_DESTINATION);
+          if(destination)returnCookie(destination);
+          window.location.replace(freshDestination(POST_LOGIN_DESTINATION));
           return;
         }
         localStorage.removeItem(PENDING_DESTINATION_KEY);
         sessionStorage.removeItem(PENDING_DESTINATION_KEY);
-        window.location.replace(destination || POST_LOGIN_DESTINATION);
+        returnCookie(null);
+        window.location.replace(freshDestination(destination || POST_LOGIN_DESTINATION));
         return;
       }
 
@@ -832,6 +857,8 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
     supabaseClient.auth.onAuthStateChange((event, session) => {
       // INITIAL_SESSION namjerno ignoriramo jer može biti stara spremljena sesija.
       if (event === "SIGNED_IN" && session) {
+        const signedInAt = Date.parse(session.user?.last_sign_in_at || "");
+        if (Number.isFinite(signedInAt) && signedInAt > Number(localStorage.getItem(SESSION_TIME_KEY)||0)) localStorage.setItem(SESSION_TIME_KEY,String(signedInAt));
         window.setTimeout(() => {
           goToProfile(session);
         }, 0);
@@ -869,6 +896,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 
       // Google returns to the login callback; the original destination is preserved.
       rememberPendingContext();
+      // Keep the previously configured exact OAuth callback URL. The return cookie survives the callback even if the provider uses its fallback profile URL.
       const redirectUrl = "https://kviztogo.com/login.html";
 
       const { error } = await supabaseClient.auth.signInWithOAuth({
