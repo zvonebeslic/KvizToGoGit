@@ -1906,6 +1906,7 @@ function renderSharedSlide(root,slide,options={}){
   return '<div class="screen-choice'+(isCorrect?" correct":"")+'">'+esc(t)+'</div>';
  }).join("");
  const singleImage=hasSingleQuestionImage(slide);
+ const textOnly=!singleImage&&!imageChoices&&!slide.musicAudio&&!slide.mediaUrl&&!slide.preloadMediaId&&!slide.preloadAssetKey&&!slide.mediaMissing&&!slide.mediaType;
  const imageZoomClass=singleImage&&pictureScale(slide.mediaScale)>=175?" zoom-image-xl":
   singleImage&&pictureScale(slide.mediaScale)>=125?" zoom-image-large":"";
  const answerMarkup=
@@ -1919,7 +1920,7 @@ function renderSharedSlide(root,slide,options={}){
  root.innerHTML=inner("slide--question",
   '<div class="screen-head"><span>'+esc(slide.roundName||"")+'</span><strong>'+esc(slide.sectionTitle||"")+'</strong>'+
    (questionProgress?'<div class="rubric-question-progress">'+esc(questionProgress)+'</div>':"")+'</div>'+
-  '<div class="screen-body'+(singleImage?' has-single-image'+imageZoomClass:'')+'" style="--question-scale:'+fontScale+'">'+
+  '<div class="screen-body'+(singleImage?' has-single-image'+imageZoomClass:textOnly?' text-only-question':'')+'" style="--question-scale:'+fontScale+'">'+
   (singleImage?'<div class="question-copy">':"")+
   '<div class="screen-title question-fixed"'+(slide.sectionCode==="povezano"&&!singleImage?' style="text-align:center;text-wrap:balance"':"")+'>'+esc(question)+'</div>'+
   lyricBlanks+
