@@ -320,6 +320,7 @@ async function cleanQuizLibrary(all,wantedId){
 function toast(text,bad=false){const el=$("toast");el.textContent=text;el.style.background=bad?"#723242":"#24425e";el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,4200);}
 function scheduleSave(){
  if(stageMode||!project)return;
+ rememberLiveHost();
  if(project.unsavedDraft){$("saveStatus").textContent="Novi kviz još nije spremljen.";return;}
  $("saveStatus").textContent="Spremam promjene…";
  clearTimeout(saveTimer);
@@ -575,6 +576,7 @@ function ensureChannel(){
 }
 function pushStage(){
  if(stageMode||!project)return;
+ rememberLiveHost();
  const liveSlide=sharedSlide();
  if(channel)channel.postMessage({
   type:"state",quiz:project,position,slideIndex,revealed,showBoard,
@@ -1877,6 +1879,42 @@ function renderSharedSlide(root,slide,options={}){
   }
  }else sharedMedia(root,slide);
 }
+// An active TV session survives a host reload or accidental navigation.
+const LIVE_HOST_PREFIX="ktg-active-live-host-v1:";
+const LIVE_HOST_MAX_AGE=24*60*60*1000;
+function liveHostKey(vol){return LIVE_HOST_PREFIX+String(vol);}
+function readLiveHost(vol){
+ try{
+  const x=JSON.parse(localStorage.getItem(liveHostKey(vol))||"null");
+  if(!x||Date.now()-Number(x.savedAt)>LIVE_HOST_MAX_AGE||!x.id||
+   !window.KTGSync?.validRoom(x.info?.room)||!(/^[0-9a-f]{48}$/).test(x.info?.secret||"")||
+   !Number.isInteger(x.slideIndex)||x.slideIndex<0||x.slideIndex>=SLIDES.length)return null;
+  return x;
+ }catch{return null;}
+}
+function rememberLiveHost(){
+ if(stageMode||!project?.webEditionVolume||!pairing)return;
+ try{
+  localStorage.setItem(liveHostKey(project.webEditionVolume),JSON.stringify({
+   id:project.id,info:pairing,savedAt:Date.now(),slideIndex,position,revealed,showBoard,autoShowAnswers,
+   publishTargetRound,hostReviewRound,teams:project.teams||[],publishedBoards:project.publishedBoards||{},
+   scoreResetVersion:project.scoreResetVersion||0,playSession:project.playSession||null
+  }));
+ }catch(e){console.warn("Aktivna TV sesija nije spremljena:",e.message);}
+}
+function restoreLiveHost(x){
+ project.id=x.id;
+ project.teams=Array.isArray(x.teams)?x.teams:[];
+ project.publishedBoards=x.publishedBoards||{};
+ project.scoreResetVersion=Number(x.scoreResetVersion)||0;
+ project.playSession=x.playSession||null;
+ slideIndex=x.slideIndex;
+ position=x.position||{r:0,s:0,i:0};
+ revealed=!!x.revealed;showBoard=!!x.showBoard;autoShowAnswers=!!x.autoShowAnswers;
+ publishTargetRound=Number.isInteger(x.publishTargetRound)?Math.max(0,Math.min(2,x.publishTargetRound)):0;
+ hostReviewRound=Number.isInteger(x.hostReviewRound)?x.hostReviewRound:null;
+ pairing=x.info;
+}
 function pairingForCurrentQuiz(){
  if(!project||!window.KTGSync)throw Error("Povezivanje nije dostupno.");
  const storageKey="ktg-room-"+project.id;
@@ -1889,9 +1927,11 @@ function pairingForCurrentQuiz(){
 }
 function audienceUrl(room){return new URL("kviz-uzivo.html?stage=1&room="+encodeURIComponent(room),location.href).href;}
 function controllerUrl(room,secret){return new URL("kviz-uzivo.html?remote="+encodeURIComponent(room)+"&auth="+encodeURIComponent(secret),location.href).href;}
-function startPairing(){
+function startPairing(restoredInfo=null){
  if(!project||!window.KTGSync)throw Error("Za povezivanje uređaja potrebna je dostupna internetska usluga.");
- const info=pairingForCurrentQuiz();pairing=info;
+ if(pairing&&window.KTGSync.isHost()&&!restoredInfo){$("pairPanel").hidden=false;return;}
+ const info=restoredInfo||pairingForCurrentQuiz();pairing=info;
+ rememberLiveHost();
  $("pairPanel").hidden=false;
  $("roomCode").textContent=info.room;
  $("audienceLink").value=audienceUrl(info.room);
@@ -1899,7 +1939,10 @@ function startPairing(){
  lastPreloadAnnounced="";
  KTGSync.startHost({
   room:info.room,controlSecret:info.secret,getState:()=>sharedSlide(),
-  onStatus:s=>$("pairStatus").textContent=s==="Povezano"?"Veza spremna. Čekam TV…":s,
+  onStatus:s=>{
+   $("pairStatus").textContent=s==="Povezano"?"Veza spremna. Čekam TV…":s;
+   if(s==="Povezano"){rememberLiveHost();sendQuizPreloadManifest(true);}
+  },
   onAudienceHello:()=>{
    $("pairStatus").textContent="TV je povezan. Pripremam cijeli kviz…";
    sendQuizPreloadManifest(true);
@@ -1938,6 +1981,12 @@ function startPairing(){
  refreshSongButtons();
 }
 function endPairing(){
+ if(pairing&&project){
+  try{
+   if(project.webEditionVolume)localStorage.removeItem(liveHostKey(project.webEditionVolume));
+   localStorage.removeItem("ktg-room-"+project.id);
+  }catch{}
+ }
  if(songPlayer.media)songPlayer.media.muted=false;
  songPlayer.tvStatus="";
  songPlayer.tvReady=false;
@@ -2429,9 +2478,11 @@ function connectAudience(room){
   onSongControl:command=>applyAudienceSongControl(command),
   onStatus:status=>{
    if(status==="Povezano"&&!lastSlide)$("stageCanvas").textContent="Ekran je povezan. Čekam voditelja kviza…";
-   else if(status!=="Povezano"){
-    $("stageCanvas").textContent=status;lastSlide="";lastAudienceLiveSlide=null;
-    resetAudienceSong();clearQuizPreload();clearQuizAudioPreload();
+   else if(status!=="Povezano"&&!lastSlide){
+    $("stageCanvas").textContent=status;
+   }else if(status==="Povezano"&&lastSlide){
+    KTGSync.requestPreloadManifest();
+    reportQuizPreloadProgress();
    }
   }
  });
@@ -2488,7 +2539,7 @@ async function copyLink(id){
 
 function bindEditor(){
  $("topHome").addEventListener("click",()=>showView("home"));
- $("startBtn").addEventListener("click",()=>{hostReviewRound=null;autoShowAnswers=false;revealed=false;showBoard=false;slideIndex=0;position={r:0,s:0,i:0};ensureChannel();startPlayedSession();showView("host");});
+ $("startBtn").addEventListener("click",()=>{if(pairing){showView("host");return;}hostReviewRound=null;autoShowAnswers=false;revealed=false;showBoard=false;slideIndex=0;position={r:0,s:0,i:0};ensureChannel();startPlayedSession();showView("host");});
  bindPubModes();
  $("historyBtn").addEventListener("click",()=>showView("history"));
  $("backHostHistory").addEventListener("click",()=>showView("home"));
@@ -2496,6 +2547,7 @@ function bindEditor(){
   try{startPairing();toast("Poveži TV pomoću koda, a mobitel privatnom poveznicom.");}
   catch(e){toast(e.message,true);}
  });
+ $("disconnectTV").addEventListener("click",()=>{endPairing();toast("TV veza je prekinuta.");});
  $("copyAudience").addEventListener("click",()=>copyLink("audienceLink"));
  $("copyControl").addEventListener("click",()=>copyLink("controlLink"));
  $("joinAudience").addEventListener("click",()=>{
@@ -2585,7 +2637,8 @@ function bindEditor(){
   else if(e.key==="ArrowLeft"){e.preventDefault();changePosition(-1);}
   else if(e.code==="Space"){e.preventDefault();changeReveal();}
  });
- window.addEventListener("beforeunload",()=>{if(saveTimer&&project&&!project.unsavedDraft)storePut("quizzes",project).catch(()=>{});});
+ window.addEventListener("pagehide",rememberLiveHost);
+ window.addEventListener("beforeunload",()=>{rememberLiveHost();if(saveTimer&&project&&!project.unsavedDraft)storePut("quizzes",project).catch(()=>{});});
 }
 
 async function loadWebEdition(vol){
@@ -2645,9 +2698,16 @@ async function init(){
     $("saveStatus").textContent="Novi kompletni pub kvizovi bit će dostupni nakon objave.";
     return;
    }
+   const active=readLiveHost(vol);
+   if(active)restoreLiveHost(active);
    await persist();
-   bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;showView("home");
-   $("saveStatus").textContent="Odaberi način igranja.";
+   bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;
+   if(active){
+    showView("host");
+    try{startPairing(active.info);pushStage();}catch(e){toast("Automatsko povezivanje: "+e.message,true);}
+   }else{
+    showView("home");$("saveStatus").textContent="Odaberi način igranja.";
+   }
   }
  }catch(e){
   toast("Ne mogu otvoriti lokalnu bazu: "+e.message,true);
