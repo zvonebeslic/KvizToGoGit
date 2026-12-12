@@ -1037,7 +1037,24 @@ const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,
 
 function myName(){return mpIdentityName||''}
 function uuid(){return crypto.randomUUID()}
-function token(){let t=localStorage.getItem('kviztogo_mp_token_v3');if(!t||!/^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(t)){t=uuid()+'.'+uuid();localStorage.setItem('kviztogo_mp_token_v3',t)}return t}
+const MP_LEGACY_TOKEN='kviztogo_mp_token_v3',MP_LEGACY_OWNER=MP_LEGACY_TOKEN+':owner';
+const validMpToken=t=>typeof t==='string'&&/^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(t);
+function mpTokenScope(){return mpIdentityIsGuest?'guest:'+ensureMpGuestIdentity().id:'user:'+mpIdentityUserId}
+function token(){
+  const scope=mpTokenScope(),key=MP_LEGACY_TOKEN+':'+scope;
+  let t=localStorage.getItem(key);
+  if(validMpToken(t))return t;
+  const legacy=localStorage.getItem(MP_LEGACY_TOKEN),owner=localStorage.getItem(MP_LEGACY_OWNER);
+  if(validMpToken(legacy)&&(!owner||owner===scope)){t=legacy;localStorage.setItem(MP_LEGACY_OWNER,scope)}
+  else t=uuid()+'.'+uuid();
+  localStorage.setItem(key,t);return t
+}
+function recoverMpToken(failedToken,scope){
+  if(mpTokenScope()!==scope)throw new Error('Multiplayer identity changed. Reload the page.');
+  const key=MP_LEGACY_TOKEN+':'+scope,current=token();
+  if(current!==failedToken)return current;
+  const fresh=uuid()+'.'+uuid();localStorage.setItem(key,fresh);return fresh
+}
 function recent(){try{let a=JSON.parse(localStorage.getItem(RECENT)||'[]');return Array.isArray(a)?a.slice(-2000):[]}catch{return[]}}
 function remember(ids){try{localStorage.setItem(RECENT,JSON.stringify(recent().concat(ids).slice(-2000)))}catch{}}
 function loadThemeRecentMap(){try{const x=JSON.parse(localStorage.getItem(MP_THEME_RECENT_KEY)||'{}');return x&&typeof x==='object'&&!Array.isArray(x)?x:{}}catch{return{}}}
@@ -1256,17 +1273,26 @@ async function api(action,payload={}){
     if(!supabaseClient)throw new Error('Prijava nije dostupna.');
     if(!mpAccessToken||Date.now()>mpAccessExpiresAt-60000){
       const {data,error}=await supabaseClient.auth.getSession();
-      if(error||!data?.session?.access_token)throw new Error('Prijava je istekla.');
+      if(error||!data?.session?.access_token||data.session.user?.id!==mpIdentityUserId)throw new Error('Prijava je istekla ili je račun promijenjen. Osvježi stranicu.');
       mpAccessToken=data.session.access_token;
       mpAccessExpiresAt=Number(data.session.expires_at||0)*1000;
     }
     headers.Authorization='Bearer '+mpAccessToken;
   }
-  const r=await fetch(SB+'/rest/v1/rpc/multiplayer_v3',{
+  const scope=mpTokenScope(),usedToken=token();
+  const request=playerToken=>fetch(SB+'/rest/v1/rpc/multiplayer_v3',{
     method:'POST',headers,
-    body:JSON.stringify({p_token:token(),p_action:action,p_payload:requestPayload})
+    body:JSON.stringify({p_token:playerToken,p_action:action,p_payload:requestPayload})
   });
-  if(!r.ok)throw new Error(await r.text());
+  let r=await request(usedToken);
+  if(!r.ok){
+    const message=await r.text();
+    const recoverable=['join','create_invite','join_invite','turn_create_random','turn_create_invite','turn_join_invite','active_list','turn_list','disconnect_list'].includes(action);
+    if(r.status===400&&recoverable&&!state?.match_id&&!turnState&&/Wrong account|Guest identity cannot be changed for this multiplayer token/i.test(message)){
+      r=await request(recoverMpToken(usedToken,scope));
+      if(!r.ok)throw new Error(await r.text());
+    }else throw new Error(message);
+  }
   return r.json()
 }
 function stopPoll(){clearInterval(pollTimer);pollTimer=null}
