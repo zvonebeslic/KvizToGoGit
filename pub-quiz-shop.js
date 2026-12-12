@@ -12,7 +12,8 @@ function login(){
  const next=location.pathname+location.search+location.hash;
  try{sessionStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_after_login",next);}catch{}
  window.KTGAuthGate?.show("Preusmjeravanje na prijavu…");
- location.replace("login.html?reason=pub-quiz&redirect="+encodeURIComponent(next));
+ try{const domain=/^(?:www\.)?kviztogo\.com$/i.test(location.hostname)?"; Domain=kviztogo.com":"";document.cookie="ktg_auth_return_v2="+encodeURIComponent(next)+"; Path=/; Max-Age=1800; SameSite=Lax"+(location.protocol==="https:"?"; Secure":"")+domain;}catch{}
+ location.replace("login.html?reason=pub-quiz&redirect="+encodeURIComponent(next)+"&_fresh="+Date.now());
 }
 async function checkPlayer(){
  try{
