@@ -1967,7 +1967,7 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('a[h
 </script>
 
 <script src="./christmas.js" defer></script>
-<script src="pub-quiz-shop.js?v=2" defer></script>
+<script src="pub-quiz-shop.js?v=3" defer></script>
 </head>
 
 <body>
@@ -2833,37 +2833,23 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
         const url = new URL(value, window.location.href);
         if (url.origin !== window.location.origin) return null;
         const file = url.pathname.split("/").pop() || "";
-        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file)) return null;
-        return `${file}${url.search}${url.hash}`;
+        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file) || /^(login|reset-lozinke)\.html$/i.test(file)) return null;
+        return `${url.pathname}${url.search}${url.hash}`;
       } catch (_) {
         return null;
       }
     }
 
-    function initPendingDestinationCard() {
-      const card = document.getElementById("post-login-continue-card");
-      const link = document.getElementById("post-login-continue-link");
-      const dismiss = document.getElementById("post-login-dismiss-btn");
-      if (!card || !link || !dismiss) return;
-
+    function resumePendingDestination() {
       const destination = safePendingDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
-      if (!destination || destination === PROFILE_PAGE) {
-        localStorage.removeItem(PENDING_DESTINATION_KEY);
-        card.hidden = true;
-        return;
-      }
-
-      link.href = destination;
-      card.hidden = false;
-
-      link.addEventListener("click", () => {
-        localStorage.removeItem(PENDING_DESTINATION_KEY);
-      }, { once: true });
-
-      dismiss.addEventListener("click", () => {
-        localStorage.removeItem(PENDING_DESTINATION_KEY);
-        card.hidden = true;
-      }, { once: true });
+      localStorage.removeItem(PENDING_DESTINATION_KEY);
+      if (!destination) return false;
+      const url = new URL(destination, window.location.href);
+      // Already on the explicitly requested profile page.
+      if (url.pathname === window.location.pathname && url.search === window.location.search && url.hash === window.location.hash) return false;
+      if (url.pathname === window.location.pathname && !url.search && !url.hash) return false;
+      window.location.replace(destination);
+      return true;
     }
 
     async function acceptPendingInvite() {
@@ -2945,8 +2931,8 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
         usernameInput.value = username === "KvizToGo korisnik" ? "" : username;
 
         await acceptPendingInvite();
-        initPendingDestinationCard();
         await loadAndMigratePlayerProgress(currentUser);
+        if (resumePendingDestination()) return;
         await loadProfileMultiplayerStats(currentUser);
         renderProfileDashboard();
         await loadMyQuizzes();
