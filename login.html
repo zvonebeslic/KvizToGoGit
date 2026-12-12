@@ -563,8 +563,10 @@
       try {
         const url = new URL(value, window.location.href);
         if (url.origin !== window.location.origin) return null;
-        const file = url.pathname.split("/").pop() || "";
-        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file) || /^(login|reset-lozinke)\.html$/i.test(file)) return null;
+        // Hosting uses extensionless routes; GitHub can use the original .html paths.
+        if (url.username || url.password || !/^\/(?:[A-Za-z0-9_-]+\/)*(?:[A-Za-z0-9_-]+(?:\.html)?\/?)?$/i.test(url.pathname)) return null;
+        const file = url.pathname.replace(/\/$/, "").split("/").pop() || "";
+        if (/^(login|reset-lozinke)(?:\.html)?$/i.test(file)) return null;
         return `${url.pathname}${url.search}${url.hash}`;
       } catch (_) {
         return null;
@@ -573,16 +575,17 @@
 
     function rememberPendingContext() {
       const params = new URLSearchParams(window.location.search);
-      const requested = safeLocalDestination(
-        params.get("redirect") || localStorage.getItem(LEGACY_AFTER_LOGIN_KEY)
-      );
+      const requested = safeLocalDestination(params.get("redirect")) ||
+        (!params.has("redirect") ? safeLocalDestination(localStorage.getItem(LEGACY_AFTER_LOGIN_KEY)) : null);
 
       // Keep the requested same-origin page, including query and hash,
       // across the Google OAuth callback and email confirmation.
       if (requested) {
         localStorage.setItem(PENDING_DESTINATION_KEY, requested);
+        sessionStorage.setItem(PENDING_DESTINATION_KEY, requested);
       } else if (params.has("redirect")) {
         localStorage.removeItem(PENDING_DESTINATION_KEY);
+        sessionStorage.removeItem(PENDING_DESTINATION_KEY);
       }
 
       const inviteCode = (params.get("ref") || "").trim();
@@ -728,7 +731,9 @@
       if (!savedLoginTime) localStorage.setItem(SESSION_TIME_KEY, String(loginTime));
 
       if (Date.now() - loginTime < THREE_DAYS_MS) {
-        const destination = safeLocalDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
+        const destination = safeLocalDestination(new URLSearchParams(window.location.search).get("redirect")) ||
+          safeLocalDestination(sessionStorage.getItem(PENDING_DESTINATION_KEY)) ||
+          safeLocalDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
         localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
         // Invitations are redeemed on the profile page before the automatic onward redirect.
         const pendingInvite = localStorage.getItem(PENDING_INVITE_KEY) || "";
@@ -737,6 +742,7 @@
           return;
         }
         localStorage.removeItem(PENDING_DESTINATION_KEY);
+        sessionStorage.removeItem(PENDING_DESTINATION_KEY);
         window.location.replace(destination || POST_LOGIN_DESTINATION);
         return;
       }
