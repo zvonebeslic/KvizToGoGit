@@ -553,7 +553,7 @@
 
     const SESSION_TIME_KEY = "kviztogo_login_time";
     const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000;
-    const POST_LOGIN_DESTINATION = "https://kviztogo.com/profil.html";
+    const POST_LOGIN_DESTINATION = "profil.html";
     const LEGACY_AFTER_LOGIN_KEY = "kviztogo_after_login";
     const PENDING_DESTINATION_KEY = "kviztogo_pending_after_profile";
     const PENDING_INVITE_KEY = "kviztogo_pending_invite_code";
@@ -564,8 +564,8 @@
         const url = new URL(value, window.location.href);
         if (url.origin !== window.location.origin) return null;
         const file = url.pathname.split("/").pop() || "";
-        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file)) return null;
-        return `${file}${url.search}${url.hash}`;
+        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file) || /^(login|reset-lozinke)\.html$/i.test(file)) return null;
+        return `${url.pathname}${url.search}${url.hash}`;
       } catch (_) {
         return null;
       }
@@ -577,10 +577,12 @@
         params.get("redirect") || localStorage.getItem(LEGACY_AFTER_LOGIN_KEY)
       );
 
-      // Uspješna prijava uvijek završava na profilu. Ako je korisnik prije
-      // prijave započeo neku radnju, profil će ponuditi gumb za nastavak.
-      if (requested && requested !== POST_LOGIN_DESTINATION) {
+      // Keep the requested same-origin page, including query and hash,
+      // across the Google OAuth callback and email confirmation.
+      if (requested) {
         localStorage.setItem(PENDING_DESTINATION_KEY, requested);
+      } else if (params.has("redirect")) {
+        localStorage.removeItem(PENDING_DESTINATION_KEY);
       }
 
       const inviteCode = (params.get("ref") || "").trim();
@@ -716,6 +718,7 @@
 
     async function goToProfile(session) {
       if (!session || redirectingToProfile) return;
+      redirectingToProfile = true;
 
       await syncPendingDaily30AfterLogin(session);
 
@@ -725,14 +728,22 @@
       if (!savedLoginTime) localStorage.setItem(SESSION_TIME_KEY, String(loginTime));
 
       if (Date.now() - loginTime < THREE_DAYS_MS) {
-        redirectingToProfile = true;
+        const destination = safeLocalDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
         localStorage.removeItem(LEGACY_AFTER_LOGIN_KEY);
-        window.location.replace(POST_LOGIN_DESTINATION);
+        // Invitations are redeemed on the profile page before the automatic onward redirect.
+        const pendingInvite = localStorage.getItem(PENDING_INVITE_KEY) || "";
+        if (/^[A-Za-z0-9]{6,32}$/.test(pendingInvite)) {
+          window.location.replace(POST_LOGIN_DESTINATION);
+          return;
+        }
+        localStorage.removeItem(PENDING_DESTINATION_KEY);
+        window.location.replace(destination || POST_LOGIN_DESTINATION);
         return;
       }
 
       await supabaseClient.auth.signOut();
       localStorage.removeItem(SESSION_TIME_KEY);
+      redirectingToProfile = false;
     }
 
     async function checkExistingSession() {
@@ -811,8 +822,7 @@
       messageEl.textContent = "";
       googleLoginBtn.disabled = true;
 
-      // Google se vraća na login callback, a nakon uspješne prijave
-      // korisnik se uvijek preusmjerava na profil.html.
+      // Google returns to the login callback; the original destination is preserved.
       rememberPendingContext();
       const redirectUrl = "https://kviztogo.com/login.html";
 
