@@ -1229,8 +1229,6 @@ function updateStudio(){
   button.setAttribute("aria-pressed",active?"true":"false");
  });
  $("hostRoundReview").hidden=slide.kind!=="score";
- $("revealBtn").disabled=slide.kind!=="question"||showBoard;
- $("revealBtn").textContent=revealed?"Sakrij odgovor":"Prikaži odgovor";
  $("prevBtn").disabled=slideIndex<=0;
  $("nextBtn").disabled=slideIndex>=SLIDES.length-1;
  $("firstSlideBtn").disabled=slideIndex===0&&!showBoard;
@@ -2458,7 +2456,6 @@ function bindEditor(){
   location.href=audienceUrl(room);
  });
  $("joinRoom").addEventListener("keydown",e=>{if(e.key==="Enter")$("joinAudience").click();});
- $("revealBtn").addEventListener("click",changeReveal);
  $("prevBtn").addEventListener("click",()=>changePosition(-1));
  $("nextBtn").addEventListener("click",()=>changePosition(1));
  $("hostRoundJump").addEventListener("click",e=>{
