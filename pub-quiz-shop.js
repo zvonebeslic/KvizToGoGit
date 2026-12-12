@@ -9,7 +9,7 @@ let client;
 function api(){return client||=(window.supabase.createClient(URL_BASE,KEY));}
 function status(message){const node=document.getElementById("pubShopStatus");if(node)node.textContent=message;}
 function login(){
- const next="kviz-uzivo.html?shop=1";
+ const next=location.pathname+location.search+location.hash;
  alert("Za igranje pub kvizova morate biti prijavljeni.");
  location.replace("login.html?redirect="+encodeURIComponent(next));
 }
