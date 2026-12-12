@@ -2754,17 +2754,18 @@ async function init(){
   const params=new URLSearchParams(location.search);
   const room=String(params.get("room")||"").toUpperCase();
   const remote=String(params.get("remote")||"").toUpperCase();
-  if(stageMode&&room){connectAudience(room);return;}
-  if(remote){connectRemoteController(remote,params.get("auth")||"");return;}
+  if(stageMode&&room){connectAudience(room);window.KTGAuthGate?.release();return;}
+  if(remote){connectRemoteController(remote,params.get("auth")||"");window.KTGAuthGate?.release();return;}
   if(!stageMode){
    if(params.get("shop")==="1"){await window.KTGPubShop.open();return;}
    if(!await window.KTGPubShop.checkPlayer())return;
   }
+  window.KTGAuthGate?.show("Učitavanje kviza…");
   db=await openDB();
   if(stageMode){
    project=await storeGet("quizzes",params.get("id")||"");
    $("editorApp").hidden=true;$("stageApp").hidden=false;
-   if(!project){$("stageCanvas").textContent="Nema spremljenog kviza na ovom uređaju.";return;}
+   if(!project){$("stageCanvas").textContent="Nema spremljenog kviza na ovom uređaju.";window.KTGAuthGate?.release();return;}
    ensureChannel();renderStage();
   }else{
    const vol=params.get("vol")==="2"?"2":"1";
@@ -2776,7 +2777,7 @@ async function init(){
     $("soloStart").disabled=true;
     $("historyBtn").disabled=true;
     $("saveStatus").textContent="Novi kompletni pub kvizovi bit će dostupni nakon objave.";
-    return;
+    window.KTGAuthGate?.release();return;
    }
    const active=readLiveHost(vol);
    if(active)restoreLiveHost(active);
@@ -2789,7 +2790,9 @@ async function init(){
     showView("home");$("saveStatus").textContent="Odaberi način igranja.";
    }
   }
+  window.KTGAuthGate?.release();
  }catch(e){
+  window.KTGAuthGate?.fail("Kviz nije moguće učitati. Pokušaj ponovno.");
   toast("Ne mogu otvoriti lokalnu bazu: "+e.message,true);
   if(stageMode)$("stageCanvas").textContent="Greška: "+e.message;
   else $("saveStatus").textContent="Spremanje nije dostupno";
