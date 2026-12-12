@@ -106,6 +106,23 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 #soloDisplay .screen-inner.slide-content{min-height:0;height:100%;overscroll-behavior:contain;overflow-anchor:none}
 #soloDisplay .screen-inner:not(.slide--question){justify-content:safe center;overflow-y:auto}
 #soloDisplay .screen-body{overscroll-behavior:contain;overflow-anchor:none}
+/* Center text-only questions in the local host and solo panels, not the TV. */
+#previewPane .slide--question .screen-body.text-only-question,
+#soloPreview .slide--question .screen-body.text-only-question{
+ justify-content:center;
+ justify-content:safe center;
+ align-items:center;
+ text-align:center;
+ padding-block:12px;
+}
+#previewPane .text-only-question .screen-title,
+#soloPreview .text-only-question .screen-title{
+ width:100%;
+ text-align:center;
+}
+#previewPane .text-only-question>.screen-media:empty,
+#soloPreview .text-only-question>.screen-media:empty{display:none}
+
 #soloAnswerSlot{flex:0 0 108px;flex-basis:clamp(94px,19svh,140px);min-height:0;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;scrollbar-width:thin}
 #soloAnswerSlot.is-empty{visibility:hidden;pointer-events:none}
 #soloAnswerSlot[hidden]{display:none!important}
@@ -365,6 +382,6 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=9" defer></script>
 <script src="pub-quiz-modes.js?v=solo-image-100" defer></script>
-<script src="kviz-uzivo.js?v=local-image-fast-2" defer></script>
+<script src="kviz-uzivo.js?v=center-text-1" defer></script>
 </body>
 </html>
