@@ -114,6 +114,7 @@ function saveDisplayPreference(p,r,s,i,q,field){
   const data=previous?.question===signature?previous:{question:signature};
   data[field]=field==="optionMediaScales"?Array.from({length:3},(_,n)=>pictureScale(q.optionMediaScales?.[n])):q[field];
   if(field==="mediaScale")data.mainImageDefaultRevision=MAIN_IMAGE_DEFAULT_REVISION;
+  if(field==="questionScale")data.defaultQuestionScale=questionScale(q.defaultQuestionScale);
   localStorage.setItem(displayPreferenceKey(p,r,s,i),JSON.stringify(data));
  }catch(error){
   toast("Veličina je primijenjena, ali je preglednik nije trajno spremio: "+error.message,true);
@@ -123,7 +124,7 @@ function restoreDisplayPreferences(p){
  p.rounds.forEach((round,r)=>round.sections.forEach((section,s)=>section.items.forEach((q,i)=>{
   const data=readDisplayPreference(p,r,s,i);
   if(!data||data.question!==String(q.question||""))return;
-  if(Object.hasOwn(data,"questionScale"))q.questionScale=questionScale(data.questionScale);
+  if(Object.hasOwn(data,"questionScale")&&questionScale(data.defaultQuestionScale)===questionScale(q.defaultQuestionScale))q.questionScale=questionScale(data.questionScale);
   if(Object.hasOwn(data,"mediaScale")&&(ROUNDS[r]?.sections?.[s]?.code==="abc"||data.mainImageDefaultRevision===MAIN_IMAGE_DEFAULT_REVISION))q.mediaScale=pictureScale(data.mediaScale);
   if(Array.isArray(data.optionMediaScales))q.optionMediaScales=Array.from({length:3},(_,n)=>pictureScale(data.optionMediaScales[n]));
  })));
@@ -1288,7 +1289,7 @@ function updateStudio(){
  const size=canSize?questionScale(itemAt(slide.r,slide.s,slide.i)?.questionScale):1;
  $("questionSmaller").disabled=!canSize||size<=0.7;
  $("questionLarger").disabled=!canSize||size>=1.5;
- $("questionSizeReset").disabled=!canSize||size===1;
+ $("questionSizeReset").disabled=!canSize||size===questionScale(itemAt(slide.r,slide.s,slide.i)?.defaultQuestionScale);
  $("questionSizeValue").textContent=Math.round(size*100)+" %";
  refreshHostPictureSizeControls();
  updateSongPlayer();
@@ -1362,7 +1363,7 @@ function changeQuestionSize(action){
  const q=itemAt(slide.r,slide.s,slide.i);
  if(!q)return;
  const current=questionScale(q.questionScale);
- const next=action==="reset"?1:
+ const next=action==="reset"?questionScale(q.defaultQuestionScale):
   Math.max(0.7,Math.min(1.5,Math.round((current+(action==="larger"?0.1:-0.1))*10)/10));
  if(next===current)return;
  q.questionScale=next;
@@ -1619,6 +1620,7 @@ function sharedSlide(atIndex=slideIndex,preload=false){
   lyricWordLengths:section.code==="stihovi"?lyricWordLengths(q.answer):[],
   question:q.question?.trim()||(section.code==="asocijacija"&&slide.i===4?"Koje je konačno rješenje?":"Ovdje upiši pitanje."),
   questionScale:questionScale(q.questionScale),
+  defaultQuestionScale:questionScale(q.defaultQuestionScale),
   mediaScale:preload?pictureScale(q.mediaScale):previewPictureScale(q,slide.r,slide.s,slide.i,"main"),
   optionMediaScales:section.code==="abc"?Array.from({length:3},(_,i)=>
    preload?pictureScale(q.optionMediaScales?.[i]):previewPictureScale(q,slide.r,slide.s,slide.i,"option",i)):[],
@@ -2513,7 +2515,7 @@ function connectRemoteController(room,secret){
    const size=questionScale(slide.questionScale);
    $("remoteQuestionSmaller").disabled=!canChangeSize||size<=0.7;
    $("remoteQuestionLarger").disabled=!canChangeSize||size>=1.5;
-   $("remoteQuestionAuto").disabled=!canChangeSize||size===1;
+   $("remoteQuestionAuto").disabled=!canChangeSize||size===questionScale(slide.defaultQuestionScale);
    $("remoteQuestionSizeValue").textContent=Math.round(size*100)+" %";
    $("remotePrev").disabled=slide.index<=1;
    $("remoteNext").disabled=slide.index>=slide.total;
