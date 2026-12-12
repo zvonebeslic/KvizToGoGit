@@ -1967,7 +1967,7 @@ document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll('a[h
 </script>
 
 <script src="./christmas.js" defer></script>
-<script src="pub-quiz-shop.js?v=3" defer></script>
+<script src="pub-quiz-shop.js?v=4" defer></script>
 </head>
 
 <body>
@@ -2832,8 +2832,10 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
       try {
         const url = new URL(value, window.location.href);
         if (url.origin !== window.location.origin) return null;
-        const file = url.pathname.split("/").pop() || "";
-        if (!/^[A-Za-z0-9._-]+\.html$/i.test(file) || /^(login|reset-lozinke)\.html$/i.test(file)) return null;
+        // Hosting uses extensionless routes; GitHub can use the original .html paths.
+        if (url.username || url.password || !/^\/(?:[A-Za-z0-9_-]+\/)*(?:[A-Za-z0-9_-]+(?:\.html)?\/?)?$/i.test(url.pathname)) return null;
+        const file = url.pathname.replace(/\/$/, "").split("/").pop() || "";
+        if (/^(login|reset-lozinke)(?:\.html)?$/i.test(file)) return null;
         return `${url.pathname}${url.search}${url.hash}`;
       } catch (_) {
         return null;
@@ -2841,8 +2843,10 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
     }
 
     function resumePendingDestination() {
-      const destination = safePendingDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
+      const destination = safePendingDestination(sessionStorage.getItem(PENDING_DESTINATION_KEY)) ||
+        safePendingDestination(localStorage.getItem(PENDING_DESTINATION_KEY));
       localStorage.removeItem(PENDING_DESTINATION_KEY);
+      sessionStorage.removeItem(PENDING_DESTINATION_KEY);
       if (!destination) return false;
       const url = new URL(destination, window.location.href);
       // Already on the explicitly requested profile page.
