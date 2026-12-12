@@ -278,10 +278,20 @@ function soloPlaybackNext(){
 }
 function soloPlaybackShow(){
  const p=soloPlayback;if(!p)return;
- const index=p.indices[p.cursor],sl=SLIDES[index],row=soloPlaybackRow();if(!sl||!row)return;
+ const index=p.indices[p.cursor],sl=SLIDES[index];if(!sl)return;
+ if(sl.kind==="connectionHint"){
+  slideIndex=index;revealed=true;showBoard=false;
+  $("soloProgress").textContent="1. krug · Objašnjenje poveznice";
+  $("soloDisplay").hidden=false;$("soloReview").hidden=true;$("soloAnswerSlot").hidden=true;
+  $("soloAnswer").hidden=true;$("soloMediaNotice").hidden=true;$("soloPlaybackAnswer").hidden=true;
+  renderSharedSlide($("soloPreview"),sharedSlide(index),{localMedia:true,mediaKind:"solo"});
+  revealed=false;p.phase="hold";soloPlaybackControls();soloPlaybackSchedule(soloPlaybackNext,4500);return;
+ }
+ const row=soloPlaybackRow();if(!row)return;
  p.phase="typing";
  slideIndex=index;revealed=true;showBoard=false;
- $("soloProgress").textContent=(p.round+1)+". krug · Pregled odgovora "+(p.cursor+1)+"/"+p.indices.length;
+ const hintCount=SLIDES[p.indices[0]]?.kind==="connectionHint"?1:0;
+ $("soloProgress").textContent=(p.round+1)+". krug · Pregled odgovora "+(p.cursor+1-hintCount)+"/"+(p.indices.length-hintCount);
  $("soloDisplay").hidden=false;$("soloReview").hidden=true;$("soloAnswerSlot").hidden=false;
  $("soloAnswerSlot").classList.remove("is-empty");
  $("soloAnswer").hidden=true;$("soloMediaNotice").hidden=true;$("soloPlaybackAnswer").hidden=false;
@@ -314,7 +324,7 @@ function soloPlaybackShow(){
 function startSoloPlayback(r){
  stopSoloSong();stopSoloPlayback();
  soloDone.add(r); // Lock all answers as soon as review begins.
- soloPlayback={round:r,indices:soloQuestionIndices(r),cursor:0,paused:false,pending:null,delay:0,phase:"typing",scores:{}};
+ soloPlayback={round:r,indices:[...(r===0&&connectionHintText()?[CONNECTION_HINT_INDEX]:[]),...soloQuestionIndices(r)],cursor:0,paused:false,pending:null,delay:0,phase:"typing",scores:{}};
  soloPlaybackShow();
 }
 function renderSoloRoundEnd(r){
@@ -376,7 +386,9 @@ function soloMove(delta){
  if(delta<0&&$("soloPrev").disabled)return;
  const active=document.activeElement;
  if(active&&$("soloAnswer").contains(active))active.blur();
- soloAt=Math.min(SLIDES.length-1,Math.max(0,soloAt+delta));renderSolo();
+ soloAt=Math.min(SLIDES.length-1,Math.max(0,soloAt+delta));
+ if(SLIDES[soloAt]?.kind==="connectionHint")soloAt+=delta<0?-1:1;
+ renderSolo();
  if(SLIDES[soloAt].kind==="score")$("soloReview").scrollTop=0;
 }
 function soloStoreInput(e){
@@ -480,6 +492,6 @@ function bindPubModes(){
  $("soloAnswer").addEventListener("input",soloStoreInput);
  $("soloAnswer").addEventListener("change",soloStoreInput);
  $("soloAnswer").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches("input:not([type=checkbox])")){e.preventDefault();const fields=[...$("soloAnswer").querySelectorAll("input:not([type=checkbox])")];const idx=fields.indexOf(e.target);if(idx>=0&&idx<fields.length-1)fields[idx+1].focus();else soloMove(1);}});
- $("hostReviewBtn").addEventListener("click",()=>{const sl=currentSlide();if(sl.kind!=="score")return;hostReviewRound=sl.r;autoShowAnswers=true;setSlideIndex(SLIDES.findIndex(x=>x.kind==="question"&&x.r===sl.r));});
+ $("hostReviewBtn").addEventListener("click",()=>{const sl=currentSlide();if(sl.kind!=="score")return;hostReviewRound=sl.r;autoShowAnswers=true;setSlideIndex(sl.r===0&&connectionHintText()?CONNECTION_HINT_INDEX:SLIDES.findIndex(x=>x.kind==="question"&&x.r===sl.r));});
  $("printSheets").addEventListener("click",printPubAnswerSheets);
 }
