@@ -233,9 +233,11 @@ function soloPlaybackSchedule(fn,ms){
 function soloPlaybackControls(){
  if(!soloPlayback)return;
  $("soloPrev").hidden=false;$("soloNext").hidden=false;
+ $("soloReviewPrev").hidden=false;
+ $("soloReviewPrev").disabled=soloPlayback.cursor===0;
  $("soloPrev").disabled=false;
  $("soloPrev").textContent=soloPlayback.paused?"Nastavi ▶":"Pauziraj ⏸";
- $("soloNext").textContent="Sljedeći odgovor →";
+ $("soloNext").textContent="Sljedeće →";
  $("soloNext").disabled=soloPlayback.phase!=="hold";
 }
 function soloTogglePlayback(){
@@ -255,6 +257,12 @@ function soloPlaybackFeedback(){
  $("soloPlaybackManual").innerHTML=soloManualMarkup(row);
  p.scores[row.key]=row.score;
  p.phase="hold";soloPlaybackControls();
+}
+function soloPlaybackPrevious(){
+ const p=soloPlayback;if(!p||p.cursor<=0)return;
+ clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;p.pending=null;
+ // Returning to an answer pauses auto-advance so the player can read it.
+ p.paused=true;p.cursor--;soloPlaybackShow();
 }
 function soloPlaybackNext(){
  const p=soloPlayback;if(!p)return;
@@ -296,7 +304,10 @@ function soloPlaybackShow(){
    soloPlaybackSchedule(soloPlaybackNext,row.choices.length?4300:2600);
   }
  };
- soloPlaybackSchedule(step,900);
+ if(p.paused){
+  soloPlaybackFeedback();
+  soloPlaybackSchedule(soloPlaybackNext,row.choices.length?4300:2600);
+ }else soloPlaybackSchedule(step,900);
 }
 function startSoloPlayback(r){
  stopSoloSong();stopSoloPlayback();
@@ -321,6 +332,7 @@ function renderSolo(){
  if(soloPlayback){soloPlaybackShow();return;}
  const sl=SLIDES[soloAt];if(!sl)return;
  $("soloPlaybackAnswer").hidden=true;
+ $("soloReviewPrev").hidden=true;
  $("soloReview").classList.remove("solo-round-end");
  $("soloPrev").hidden=false;$("soloNext").hidden=false;$("soloPrev").textContent="← Prethodno";
  slideIndex=soloAt;revealed=false;showBoard=false;
@@ -437,6 +449,7 @@ function bindPubModes(){
  });
  $("soloNext").addEventListener("click",()=>soloMove(1));
  $("soloPrev").addEventListener("click",()=>soloMove(-1));
+ $("soloReviewPrev").addEventListener("click",soloPlaybackPrevious);
  $("soloAnswer").addEventListener("input",soloStoreInput);
  $("soloAnswer").addEventListener("change",soloStoreInput);
  $("soloAnswer").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches("input:not([type=checkbox])")){e.preventDefault();const fields=[...$("soloAnswer").querySelectorAll("input:not([type=checkbox])")];const idx=fields.indexOf(e.target);if(idx>=0&&idx<fields.length-1)fields[idx+1].focus();else soloMove(1);}});
