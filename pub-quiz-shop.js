@@ -11,15 +11,16 @@ function status(message){const node=document.getElementById("pubShopStatus");if(
 function login(){
  const next=location.pathname+location.search+location.hash;
  try{sessionStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_pending_after_profile",next);localStorage.setItem("kviztogo_after_login",next);}catch{}
- alert("Za igranje pub kvizova morate biti prijavljeni.");
- location.replace("login.html?redirect="+encodeURIComponent(next));
+ window.KTGAuthGate?.show("Preusmjeravanje na prijavu…");
+ location.replace("login.html?reason=pub-quiz&redirect="+encodeURIComponent(next));
 }
 async function checkPlayer(){
  try{
   const {data,error}=await api().auth.getUser();
-  if(error||!data.user||data.user.is_anonymous){login();return null;}
+  if(error&&error.name!=="AuthSessionMissingError"&&error.status!==401&&error.status!==403){window.KTGAuthGate?.fail("Nije moguće provjeriti prijavu. Pokušaj ponovno.");return null;}
+  if(error||!data?.user||data.user.is_anonymous){login();return null;}
   return data.user;
- }catch(error){alert("Nije moguće provjeriti prijavu. Pokušajte ponovno.");return null;}
+ }catch(error){window.KTGAuthGate?.fail("Nije moguće provjeriti prijavu. Pokušaj ponovno.");return null;}
 }
 async function paidRows(db,user){
  const {data,error}=await db.from("purchases").select("id,product_id,payment_status,purchased_at").eq("user_id",user.id).eq("payment_status","paid").in("product_id",Object.values(ids));
@@ -57,12 +58,12 @@ async function loadProfile(db,user){
 }
 async function open(){
  const panel=document.getElementById("pubShop"),editor=document.getElementById("editorApp");
+ const user=await checkPlayer();if(!user)return;
  panel.hidden=false;editor.inert=true;editor.setAttribute("aria-hidden","true");
  document.getElementById("saveStatus").textContent="Odaberi način igranja.";
- const user=await checkPlayer();if(!user)return;
  const form=document.getElementById("pubShopJoin");form.addEventListener("submit",e=>{
   e.preventDefault();const room=String(new FormData(form).get("room")||"").trim().toUpperCase();
-  if(!window.KTGSync?.validRoom(room)){alert("Unesi valjani kod ekrana.");return;}
+  if(!window.KTGSync?.validRoom(room)){status("Unesi valjani kod ekrana.");return;}
   location.href="kviz-uzivo.html?stage=1&room="+encodeURIComponent(room);
  });
  try{
@@ -78,6 +79,7 @@ async function open(){
   status("Kupnja novih kvizova još nije aktivirana.");
   successPopup(rows,user);
  }catch(e){status("Nije moguće provjeriti kupljene kvizove. Pokušaj ponovno.");}
+ window.KTGAuthGate?.release();
 }
 window.KTGPubShop={checkPlayer,open,loadProfile};
 })();
