@@ -217,6 +217,18 @@ body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
 .pub-shop-join .join-line{display:flex;gap:7px;flex-wrap:wrap}
 .pub-shop-join input{flex:1;min-width:110px}
 </style>
+<style>
+.host-auto-panel{margin:.8rem 0;padding:12px 14px;border:1px solid #2f80ff66;border-radius:16px;background:#12243a}
+.host-auto-heading,.host-auto-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.host-auto-heading label{display:flex;align-items:center;gap:6px;font-size:.85rem}
+.host-auto-settings{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.host-auto-settings label{font-size:.8rem;color:#cbd5e1;display:grid;gap:4px}
+.host-auto-settings input{width:100%;min-width:0;box-sizing:border-box;padding:8px;border:1px solid #39617f;border-radius:9px;background:#0c1c2e;color:#fff;font:inherit}
+.host-auto-actions button{flex:1 1 130px}
+.host-auto-actions button[hidden]{display:none!important}
+#hostAutoStatus{color:#86efac;font-weight:750;margin:.65rem 0 .3rem}
+.host-break-count{font-size:clamp(36px,12vw,116px);font-weight:900;font-variant-numeric:tabular-nums;color:#bce8ff;text-shadow:0 0 22px #2f80ff66}
+</style>
 <style id="ktg-auth-gate-css">
 #ktg-auth-gate{display:none}
 body[data-ktg-gate] > :not(#ktg-auth-gate){visibility:hidden!important;pointer-events:none!important}
@@ -317,6 +329,16 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
         <button id="printSheets" type="button">Ispiši listove za odgovore</button>
       </div>
     </div>
+    <section class="host-auto-panel" aria-label="Automatsko vođenje kviza">
+      <div class="host-auto-heading"><strong>Automatsko vođenje</strong><label><input type="checkbox" id="hostAutoEnabled"> Uključi</label></div>
+      <div class="host-auto-settings">
+        <label>Vrijeme po pitanju (s)<input id="hostAutoSeconds" type="number" min="5" max="600" step="1" value="30" inputmode="numeric"></label>
+        <label>Pauza između krugova (min)<input id="hostBreakMinutes" type="number" min="0" max="60" step="1" value="10" inputmode="numeric"></label>
+      </div>
+      <div class="host-auto-actions"><button id="hostAutoToggle" type="button" class="primary" disabled>▶ Pokreni automatski</button><button id="hostBreakStart" type="button" hidden>Pokreni pauzu</button><button id="hostFinishBreak" type="button" hidden>Nastavi odmah</button></div>
+      <p id="hostAutoStatus" class="muted tiny" role="status">Ručno listanje. Postavke možeš promijeniti prije početka.</p>
+      <p class="muted tiny">Najave rubrika traju 8 sekundi. Na kraju kruga možeš pregledati odgovore i neobavezno objaviti ljestvicu, pa pokrenuti pauzu.</p>
+    </section>
     <section class="pair-panel" id="pairPanel" hidden>
       <div class="pair-heading"><strong>🔗 Povezani uređaji</strong><span id="pairStatus" class="muted">Nije povezano</span></div>
       <p class="muted tiny">TV otvara ekran za publiku, a mobitel ili laptop mogu upravljati kvizom. Potrebna je internetska veza.</p>
@@ -382,7 +404,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
         <div><span class="eyebrow">BODOVI EKIPA</span><h2>Ljestvica po krugovima</h2></div>
         <div class="teams"><input id="teamName" type="text" placeholder="Naziv ekipe" maxlength="60"><button id="addTeam" type="button" class="success">+ Dodaj ekipu</button></div>
       </div>
-      <p class="muted tiny">Unesi bodove za svaki krug. Publika ne vidi izmjene dok ne klikneš na objavu ljestvice.</p>
+      <p class="muted tiny">Unos bodova i ljestvica nisu obavezni. Možete voditi rezultate izvan KvizToGo. Publika ne vidi izmjene dok ne objaviš ljestvicu.</p>
       <div id="roundScores" class="round-scores"></div>
       <div class="publish-controls">
         <label for="publishRound">Ljestvica nakon kruga
@@ -402,7 +424,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
       </details>
       <button id="resetScores" type="button" class="danger">Obriši ekipe, bodove i ljestvice</button>
     </section>
-    <p class="host-hint">Na projektoru nema kontrola. Prvo ide dobrodošlica, zatim najave krugova i rubrika. Odgovor se otkriva samo na slajdu pitanja; na kraju svakog kruga dolazi ljestvica.</p>
+    <p class="host-hint">Na projektoru nema kontrola. Prvo ide dobrodošlica, zatim najave krugova i rubrika. Odgovor se otkriva samo na slajdu pitanja; na kraju svakog kruga možeš pregledati odgovore, objaviti ljestvicu ili nastaviti bez rezultata.</p>
   </section>
 
   <section id="soloScreen" class="host-screen" hidden>
@@ -457,6 +479,6 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 <script src="kviz-uzivo-sync.js?v=9" defer></script>
 <script src="pub-quiz-modes.js?v=connection-hint-1" defer></script>
 <script src="pub-quiz-shop.js?v=6" defer></script>
-<script src="kviz-uzivo.js?v=auth-gate-1" defer></script>
+<script src="kviz-uzivo.js?v=host-auto-1" defer></script>
 </body>
 </html>
