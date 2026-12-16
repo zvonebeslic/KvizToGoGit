@@ -12,7 +12,9 @@ function login(){
  try{const domain=/^(?:www\.)?kviztogo\.com$/i.test(location.hostname)?"; Domain=kviztogo.com":"";document.cookie="ktg_auth_return_v2="+encodeURIComponent(next)+"; Path=/; Max-Age=1800; SameSite=Lax"+(location.protocol==="https:"?"; Secure":"")+domain;}catch{}
  location.replace("login.html?reason=pub-quiz&redirect="+encodeURIComponent(next)+"&_fresh="+Date.now());
 }
+const REQUIRE_PUB_LOGIN=false; // Temporary guest access for complete pub quizzes only.
 async function checkPlayer(){
+ if(!REQUIRE_PUB_LOGIN)return {guest:true};
  try{
   const {data,error}=await api().auth.getUser();
   if(error&&error.name!=="AuthSessionMissingError"&&error.status!==401&&error.status!==403){window.KTGAuthGate?.fail("Nije moguće provjeriti prijavu. Pokušaj ponovno.");return null;}
