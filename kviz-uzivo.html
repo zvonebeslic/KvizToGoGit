@@ -238,7 +238,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
  <div class="ktg-gate-card">
   <div class="ktg-gate-logo">Kviz<b>To</b><strong>Go</strong></div>
   <div class="ktg-gate-spinner" aria-hidden="true"></div>
-  <p id="ktg-gate-status">Provjeravamo prijavu…</p>
+  <p id="ktg-gate-status">Učitavanje kviza…</p>
   <div id="ktg-gate-actions" hidden><button type="button" onclick="location.reload()">Pokušaj ponovno</button><a class="ktg-back-btn" href="online-kviz.html">← Natrag</a></div>
  </div>
 </div>
@@ -246,13 +246,13 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 (function(){
  const body=document.body,status=document.getElementById("ktg-gate-status"),actions=document.getElementById("ktg-gate-actions");
  const english=localStorage.getItem("kviztogo_lang")==="en";
- status.textContent=english?"Checking sign-in…":"Provjeravamo prijavu…";
+ status.textContent=english?"Loading quiz…":"Učitavanje kviza…";
  function show(text){body.dataset.ktgGate="pending";actions.hidden=true;if(text)status.textContent=text}
  function release(){delete body.dataset.ktgGate;actions.hidden=true}
  function fail(text){body.dataset.ktgGate="error";status.textContent=text||(english?"Unable to load. Please try again.":"Učitavanje nije uspjelo. Pokušaj ponovno.");actions.hidden=false}
  window.KTGAuthGate={show,release,fail};
  window.addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
- window.addEventListener("pagehide",e=>{if(e.persisted)show(english?"Checking sign-in…":"Provjeravamo prijavu…")});
+ window.addEventListener("pagehide",e=>{if(e.persisted)show(english?"Loading quiz…":"Učitavanje kviza…")});
 })();
 </script>
 <div id="editorApp">
@@ -449,8 +449,8 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=9" defer></script>
 <script src="pub-quiz-modes.js?v=connection-hint-1" defer></script>
-<script src="pub-quiz-shop.js?v=guest-access-1" defer></script>
-<script src="kviz-uzivo.js?v=mode-entry-1" defer></script>
+<script src="pub-quiz-shop.js?v=guest-access-2" defer></script>
+<script src="kviz-uzivo.js?v=guest-entry-20261216-2" defer></script>
 <script>document.getElementById("groupQuizLink").href="grupni-kviz.html?vol="+(new URLSearchParams(location.search).get("vol")==="2"?"2":"1");</script>
 </body>
 </html>
