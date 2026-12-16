@@ -2836,8 +2836,8 @@ async function init(){
   if(stageMode&&room){connectAudience(room);window.KTGAuthGate?.release();return;}
   if(remote){connectRemoteController(remote,params.get("auth")||"");window.KTGAuthGate?.release();return;}
   if(!stageMode){
-   if(params.get("shop")==="1"){await window.KTGPubShop.open();return;}
-   if(!await window.KTGPubShop.checkPlayer())return;
+   if(params.get("shop")==="1"){location.replace("pub-kvizovi.html");return;}
+   // Temporary guest access: no sign-in check for complete pub quizzes.
   }
   window.KTGAuthGate?.show("Učitavanje kviza…");
   db=await openDB();
