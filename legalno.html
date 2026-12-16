@@ -373,6 +373,14 @@
     }
   </style>
   <script src="./christmas.js" defer></script>
+<style>
+/* Standard KvizToGo back navigation, same as online-kviz. */
+.ktg-back-btn{box-sizing:border-box;min-height:42px;padding:.5rem .9rem;border-radius:999px;border:1px solid rgba(148,163,184,.22);background:rgba(255,255,255,.08);color:#fff;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.84rem;font-weight:850;line-height:1.2;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.25rem;text-decoration:none;white-space:nowrap;box-shadow:none;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;-webkit-tap-highlight-color:transparent}
+.ktg-back-btn:hover{transform:translateY(-1px);background:rgba(47,128,255,.16);box-shadow:0 10px 26px rgba(0,0,0,.28);color:#fff}
+.ktg-back-btn:focus-visible{outline:3px solid #2f80ff;outline-offset:3px}
+.ktg-back-btn[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.ktg-back-btn{transition:none}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -397,7 +405,7 @@
 </header>
 
 <div class="under-header-nav">
-  <a href="./" class="back-btn" data-i18n="btnHome">← Natrag na kartu</a>
+  <a href="./" class="ktg-back-btn" data-i18n="btnHome">← Natrag</a>
 </div>
 
 <main class="page-wrapper">
@@ -518,7 +526,7 @@
     hr: {
       logoMain: "KvizToGo",
       logoSub: "Karta kvizova na Balkanu",
-      btnHome: "← Natrag na kartu",
+      btnHome: "← Natrag",
       legalTitle: "Pravne informacije i uvjeti korištenja",
       legalSubtitle: "Ova stranica donosi sažeti pregled pravila korištenja platforme KvizToGo i načina na koji postupamo s podacima koje unose organizatori kvizova.",
       secUseTitle: "1. Uvjeti korištenja platforme",
@@ -555,7 +563,7 @@
     en: {
       logoMain: "KvizToGo",
       logoSub: "Quiz map across the Balkans",
-      btnHome: "← Back to the map",
+      btnHome: "← Back",
       legalTitle: "Legal Information and Terms of Use",
       legalSubtitle: "This page provides a concise overview of the rules for using KvizToGo and explains how we handle information submitted by quiz organisers.",
       secUseTitle: "1. Platform Terms of Use",
