@@ -224,6 +224,14 @@ body[data-ktg-gate] #ktg-auth-gate{position:fixed;inset:0;z-index:2147483647;dis
 #ktg-gate-actions a,#ktg-gate-actions button{font:inherit;font-size:13px;font-weight:750;color:#fff;border:1px solid #35638b;border-radius:10px;background:#163c58;padding:10px 14px;text-decoration:none;cursor:pointer}
 body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 </style>
+<style>
+/* Standard KvizToGo back navigation, same as online-kviz. */
+.ktg-back-btn{box-sizing:border-box;min-height:42px;padding:.5rem .9rem;border-radius:999px;border:1px solid rgba(148,163,184,.22);background:rgba(255,255,255,.08);color:#fff;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.84rem;font-weight:850;line-height:1.2;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.25rem;text-decoration:none;white-space:nowrap;box-shadow:none;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;-webkit-tap-highlight-color:transparent}
+.ktg-back-btn:hover{transform:translateY(-1px);background:rgba(47,128,255,.16);box-shadow:0 10px 26px rgba(0,0,0,.28);color:#fff}
+.ktg-back-btn:focus-visible{outline:3px solid #2f80ff;outline-offset:3px}
+.ktg-back-btn[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.ktg-back-btn{transition:none}}
+</style>
 </head>
 <body data-ktg-gate="pending">
 <div id="ktg-auth-gate" role="status" aria-live="polite">
@@ -231,7 +239,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
   <div class="ktg-gate-logo">Kviz<b>To</b><strong>Go</strong></div>
   <div class="ktg-gate-spinner" aria-hidden="true"></div>
   <p id="ktg-gate-status">Provjeravamo prijavu…</p>
-  <div id="ktg-gate-actions" hidden><button type="button" onclick="location.reload()">Pokušaj ponovno</button><a href="online-kviz.html">Natrag na kvizove</a></div>
+  <div id="ktg-gate-actions" hidden><button type="button" onclick="location.reload()">Pokušaj ponovno</button><a class="ktg-back-btn" href="online-kviz.html">← Natrag</a></div>
  </div>
 </div>
 <script>
@@ -253,7 +261,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
       <img src="kviz-uzivo-logo.webp" width="90" height="84" alt="KvizToGo, originalni logo s kartom i upitnikom">
     </a>
     <span class="top-caption">KVIZ UŽIVO <small>· voditeljski studio</small></span>
-    <button id="topHome" type="button" class="subtle">⌂ Početak</button>
+    <button id="topHome" type="button" class="ktg-back-btn">← Natrag</button>
   </header>
 
   <section id="homeScreen" class="home-screen">
