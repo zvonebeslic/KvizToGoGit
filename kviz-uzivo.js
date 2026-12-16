@@ -2858,7 +2858,8 @@ async function init(){
     $("saveStatus").textContent="Novi kompletni pub kvizovi bit će dostupni nakon objave.";
     window.KTGAuthGate?.release();return;
    }
-   const active=readLiveHost(vol);
+   const entryMode=params.get("mode");
+   const active=entryMode==="solo"?null:readLiveHost(vol);
    if(active)restoreLiveHost(active);
    await persist();
    bindEditor();ensureChannel();$("selectedVolumeTitle").textContent=project.title;
@@ -2867,6 +2868,8 @@ async function init(){
     try{startPairing(active.info);pushStage();}catch(e){toast("Automatsko povezivanje: "+e.message,true);}
    }else{
     showView("home");$("saveStatus").textContent="Odaberi način igranja.";
+    if(entryMode==="host")$("startBtn").click();
+    else if(entryMode==="solo")$("soloStart").click();
    }
   }
   window.KTGAuthGate?.release();
