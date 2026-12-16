@@ -268,6 +268,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
     <div class="home-actions">
       <button id="startBtn" type="button" class="home-action main-action"><span class="action-icon">▶</span><span><strong>Za voditelje</strong><small id="homeQuizTitle">Posljednji otvoreni kviz</small></span><span>→</span></button>
       <button id="soloStart" type="button" class="home-action"><span class="action-icon">▶</span><span><strong>Igraj sam</strong><small>Upisuj odgovore i osvoji bodove</small></span><span>→</span></button>
+      <a id="groupQuizLink" class="home-action" href="grupni-kviz.html?vol=1" style="text-decoration:none;color:inherit"><span class="action-icon">👥</span><span><strong>Igraj s prijateljima</strong><small>Zakaži privatni automatski kviz i podijeli pozivnicu</small></span><span>→</span></a>
       <button id="historyBtn" type="button" class="home-action"><span class="action-icon">🗓</span><span><strong>Povijest kvizova</strong><small>Datumi odigravanja i završni poredak</small></span><span>→</span></button>
     </div>
     <div class="join-audience">
@@ -442,5 +443,6 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 <script src="pub-quiz-modes.js?v=connection-hint-1" defer></script>
 <script src="pub-quiz-shop.js?v=free-20261216" defer></script>
 <script src="kviz-uzivo.js?v=host-auto-2" defer></script>
+<script>document.getElementById("groupQuizLink").href="grupni-kviz.html?vol="+(new URLSearchParams(location.search).get("vol")==="2"?"2":"1");</script>
 </body>
 </html>
