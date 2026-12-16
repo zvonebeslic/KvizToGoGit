@@ -267,24 +267,6 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
  window.addEventListener("pagehide",e=>{if(e.persisted)show(english?"Checking sign-in…":"Provjeravamo prijavu…")});
 })();
 </script>
-<section id="pubShop" hidden aria-labelledby="pubShopTitle">
-  <div class="pub-shop-panel">
-    <h2 id="pubShopTitle">Komplet pub kvizovi</h2>
-    <p>Odaberi kviz za sebe ili svoju ekipu.</p>
-    <details open><summary>Odaberi kviz <span aria-hidden="true">⌄</span></summary>
-      <div class="pub-shop-items">
-        <button type="button" class="pub-shop-item" data-pub-volume="1" disabled><span>Kviz Općeg Znanja Vol. 1<small>Komplet u 3 kruga</small></span><span class="pub-shop-price">4,59 €<small>(8,98 BAM)</small></span></button>
-        <button type="button" class="pub-shop-item" data-pub-volume="2" disabled><span>Kviz Općeg Znanja Vol. 2<small>Komplet u 3 kruga</small></span><span class="pub-shop-price">4,59 €<small>(8,98 BAM)</small></span></button>
-      </div>
-    </details>
-    <p id="pubShopStatus" class="pub-shop-status" role="status">Provjera dostupnosti…</p>
-    <div class="pub-shop-join">
-      <p>Već imaš kod voditelja? Spoji TV kao ekran za publiku.</p>
-      <form class="join-line" id="pubShopJoin"><input name="room" placeholder="Kod ekrana" aria-label="Kod ekrana" maxlength="12" required autocomplete="off"><button class="primary">Spoji ekran</button></form>
-    </div>
-    <a class="pub-shop-back" href="online-kviz.html">← Natrag na online kvizove</a>
-  </div>
-</section>
 <div id="editorApp">
   <header class="top">
     <a class="brand-mark" href="index.html" aria-label="KvizToGo">
@@ -478,7 +460,7 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="kviz-uzivo-sync.js?v=9" defer></script>
 <script src="pub-quiz-modes.js?v=connection-hint-1" defer></script>
-<script src="pub-quiz-shop.js?v=6" defer></script>
+<script src="pub-quiz-shop.js?v=free-20261216" defer></script>
 <script src="kviz-uzivo.js?v=host-auto-2" defer></script>
 </body>
 </html>
