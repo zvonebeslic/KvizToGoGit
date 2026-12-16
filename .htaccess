@@ -1,8 +1,19 @@
 RewriteEngine On
 
+# Stare poveznice za kompletne kvizove (zadrži query parametre i pozivnice)
+RewriteRule ^(pub-kvizovi|kviz-uzivo|grupni-kviz|prijenos-pub-kvizova)(?:\.html)?/?$ /kompletni-kvizovi/$1 [R=302,L]
+
 # Preusmjeri .html na URL bez .html
 RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
 RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+# Ukloni završnu kosu crtu na čistim URL-ovima unutar mape kvizova
+RewriteRule ^kompletni-kvizovi/(pub-kvizovi|kviz-uzivo|grupni-kviz|prijenos-pub-kvizova)/$ /kompletni-kvizovi/$1 [R=302,L]
+
+# Učitaj HTML iz mape kompletnih kvizova nakon postojećeg .html preusmjeravanja
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^kompletni-kvizovi/([^/]+)$ kompletni-kvizovi/$1.html [L]
 
 # Interno učitaj .html datoteku
 RewriteCond %{REQUEST_FILENAME} !-d
