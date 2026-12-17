@@ -51,9 +51,9 @@
    const id=await identity();if(!id){rooms=[];identityKey="";render();return;}
    if(identityKey!==id.id){rooms=[];identityKey=id.id;render();}
    const h=await api(id,"history"),now=Date.now()+clockOffset,previous=new Map(rooms.map(r=>[r.code,r]));
-   const next=(h.rooms||[]).filter(x=>validCode(x.code)&&x.ktg_group_rooms&&[1,2].includes(Number(x.ktg_group_rooms.volume))).map(x=>({code:x.code,volume:Number(x.ktg_group_rooms.volume),start:Date.parse(x.ktg_group_rooms.starts_at),kind:previous.get(x.code)?.kind,players:previous.get(x.code)?.players})).filter(r=>Number.isFinite(r.start)&&r.start>now-86400000&&r.kind!=="finished");
+   const next=(h.rooms||[]).filter(x=>validCode(x.code)&&x.ktg_group_rooms&&[1,2].includes(Number(x.ktg_group_rooms.volume))).map(x=>({code:x.code,volume:Number(x.ktg_group_rooms.volume),start:Date.parse(x.ktg_group_rooms.starts_at),kind:previous.get(x.code)?.kind,players:previous.get(x.code)?.players})).filter(r=>Number.isFinite(r.start)&&r.start>now-86400000);
    rooms=next;render();
-   const candidates=next.filter(r=>r.start<=now+86400000);
+   const candidates=next.filter(r=>r.kind!=="finished"&&r.start<=now+86400000);
    for(let i=0;i<candidates.length;i+=4){
     await Promise.all(candidates.slice(i,i+4).map(async r=>{try{const sent=Date.now(),s=await api(id,"state",{code:r.code});if(Number.isFinite(s.serverNow))clockOffset=s.serverNow-(sent+Date.now())/2;r.kind=s.kind;if(Array.isArray(s.players))r.players=s.players.length;}catch{}}));
    }
