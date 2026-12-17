@@ -25,13 +25,186 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 .pub-intro{border:0;background:none;box-shadow:none;border-radius:0}
 </style>
 <style>#invitationPanel{margin-top:20px;padding-top:16px;border-top:1px solid var(--border)}#invitationPanel h3{margin:0 0 6px;font-size:1rem}.invite-link-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.invite-link-row input{flex:1 1 240px;min-width:0;max-width:100%;font-size:.85rem}.invite-link-row button{flex:0 0 auto}.shortcut-help{margin-top:12px;padding:14px;border-radius:var(--radius-md);background:var(--card-soft);border:1px solid var(--border)}.shortcut-help p{margin:8px 0}.participant-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);overflow-wrap:anywhere}.participant-row:last-child{border:0}.participant-dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none}.participant-number{color:var(--text-muted);font-size:.85rem}.tv #participantsPanel{display:none!important}</style>
-</head><body>
+<link id="groupSoloStyle" rel="stylesheet" href="kviz-uzivo.css?v=47" disabled><style>#soloAnswer,#soloReview,.pub-review-controls{margin:1rem 0;padding:1rem;border:1px solid #2f80ff55;border-radius:18px;background:#162235}
+#soloAnswer label{display:grid;gap:.35rem;margin:.55rem 0}
+#soloAnswer input:not([type=checkbox]),#soloAnswer select{width:100%;padding:.75rem;color:#f5f7fb;background:#101b2d;border:1px solid #94a3b855;border-radius:10px;font:inherit}
+#soloAnswer .solo-risk{display:flex;align-items:center;gap:.5rem}
+#soloReview h2,#soloReview h3{margin:.7rem 0}
+.solo-result{padding:.55rem 0;border-bottom:1px solid #94a3b833}
+.solo-result-title{font-size:.8rem;color:#a8b3c7;display:flex;justify-content:space-between;gap:.6rem}
+.solo-result-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;margin-top:.35rem;overflow-wrap:anywhere}
+.solo-result-columns>div{background:#101b2d;border-radius:10px;padding:.6rem}
+.solo-result-columns small{display:block;color:#a8b3c7;margin-bottom:.3rem}
+.solo-points{color:#22c55e;font-weight:800;white-space:nowrap}
+.solo-points.zero{color:#fca5a5}
+.solo-result-columns .solo-given-correct{color:#22c55e;border:1px solid #22c55e66}
+.solo-result-columns .solo-given-wrong{color:#fca5a5}
+.solo-manual{margin:.6rem 0 .2rem}
+.solo-manual p{font-size:.78rem;color:#a8b3c7;margin:0 0 .35rem}
+.solo-manual-btn{display:block;width:100%;text-align:left;margin:.3rem 0;padding:.55rem .7rem;border:1px solid #94a3b855;border-radius:10px;background:#101b2d;color:#f5f7fb;cursor:pointer;font-size:.8rem}
+.solo-manual-btn.accepted{background:#22c55e26;color:#22c55e;border-color:#22c55e}
+.solo-total{font-size:1.25rem;font-weight:900;padding:1rem 0;color:#22c55e}
+#soloPreview .screen-inner{overflow-wrap:anywhere}
+/* Solo typography matches active online-kviz.html; host and TV remain unchanged. */
+#soloScreen{
+ font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ font-size:1rem;
+ --solo-question-size:.98rem;
+ --solo-question-leading:1.45;
+ --solo-choice-size:.93rem;
+}
+#soloPreview .screen-title.question-fixed,
+#soloPreview .has-single-image .question-copy .screen-title.question-fixed{
+ font-size:var(--solo-question-size);
+ line-height:var(--solo-question-leading);
+ font-weight:400;
+}
+#soloPreview .screen-choices .screen-choice,
+#soloPreview .screen-choices.image-choices .image-choice-caption,
+#soloPreview .screen-choices.image-choices .image-choice-letter{
+ font-size:var(--solo-choice-size);
+ line-height:1.35;
+ font-weight:400;
+}
+#soloPreview .screen-choices .screen-choice.correct,
+#soloPreview .screen-choices .screen-choice.correct .image-choice-caption,
+#soloPreview .screen-choices .screen-choice.correct .image-choice-letter{
+ font-weight:800;
+}
+#soloPreview .screen-answer{
+ font-size:var(--solo-question-size);
+ line-height:var(--solo-question-leading);
+ font-weight:800;
+}
+#soloPreview .rubric-instruction,
+#soloPreview .rubric-example-group{
+ font-size:var(--solo-question-size);
+ line-height:var(--solo-question-leading);
+}
+#soloPreview .truth-answer-note,
+#soloPreview .association-answer-note,
+#soloPreview .estimate-accepted-range{
+ font-size:.8rem;
+ line-height:1.4;
+}
+#soloAnswer input:not([type=checkbox]),#soloAnswer select{font-size:1rem}
+@media(max-width:768px){
+ #soloScreen{
+  --solo-question-size:calc(.95rem - 1px);
+  --solo-question-leading:1.38;
+  --solo-choice-size:calc(.93rem - 1px);
+ }
+}
+#soloPreview .screen-media:has(.solo-song-panel){display:flex;justify-content:center;width:100%;max-width:100%;flex:0 0 auto}
+.solo-song-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:min(100%,340px);padding:10px 14px;border:1px solid #2f80ff55;border-radius:14px;background:#132b41;color:#d7eaff;text-align:center}
+.solo-song-count{font-size:clamp(30px,8vw,64px);font-weight:900;color:#68ceff;line-height:1}
+.solo-song-count:empty{display:none}
+.solo-song-label{font-size:clamp(13px,3vw,19px);font-weight:750}
+.solo-song-panel button{min-height:42px}
+.solo-song-panel button[hidden]{display:none!important}
+/* Fixed solo layout. Only long slide content, extra answer fields and reviews scroll. */
+html.pub-solo-active{scroll-behavior:auto;overflow:hidden;overscroll-behavior:none}
+body.pub-solo-active{height:100vh;height:100svh;min-height:0;overflow:hidden;overflow-anchor:none}
+body.pub-solo-active #editorApp{display:flex;flex-direction:column;height:100%;min-height:0;overflow:hidden}
+body.pub-solo-active #editorApp>.top{flex:0 0 auto;min-height:54px;padding:4px 12px;gap:8px;flex-wrap:nowrap}
+body.pub-solo-active .top .brand-mark{height:44px;width:65px;flex:none}
+body.pub-solo-active .top .brand-mark img{width:65px;max-height:44px}
+body.pub-solo-active .top-caption{font-size:11px}
+body.pub-solo-active .top-caption small{display:none}
+body.pub-solo-active #topHome{padding:7px 10px;white-space:nowrap}
+#soloScreen{display:flex;flex:1 1 0;flex-direction:column;min-height:0;width:100%;max-width:1100px;padding:8px 12px max(8px,env(safe-area-inset-bottom));gap:8px;overflow:hidden;overflow-anchor:none}
+#soloScreen .studio-header{flex:0 0 auto;margin:0;gap:0}
+#soloScreen .studio-header .eyebrow{font-size:10px;margin:0}
+#soloScreen .studio-header h1{font-size:clamp(16px,3vw,24px);line-height:1.15;letter-spacing:0}
+#soloProgress{font-size:12px;line-height:1.3;margin:2px 0!important}
+#soloDisplay{flex:1 1 0;min-height:0;width:100%;max-width:none;margin:0;padding:5px;box-shadow:none;overflow:hidden;overscroll-behavior:contain}
+#soloDisplay .screen{height:100%;min-height:0;max-height:100%;aspect-ratio:auto}
+#soloDisplay .screen-inner.slide-content{min-height:0;height:100%;overscroll-behavior:contain;overflow-anchor:none}
+#soloDisplay .screen-inner:not(.slide--question){justify-content:safe center;overflow-y:auto}
+#soloDisplay .screen-body{overscroll-behavior:contain;overflow-anchor:none}
+/* Center text-only questions in the local host and solo panels, not the TV. */
+#previewPane .slide--question .screen-body.text-only-question,
+#soloPreview .slide--question .screen-body.text-only-question{
+ justify-content:center;
+ justify-content:safe center;
+ align-items:center;
+ text-align:center;
+ padding-block:12px;
+}
+#previewPane .text-only-question .screen-title,
+#soloPreview .text-only-question .screen-title{
+ width:100%;
+ text-align:center;
+}
+#previewPane .text-only-question>.screen-media:empty,
+#soloPreview .text-only-question>.screen-media:empty{display:none}
+
+#soloAnswerSlot{flex:0 0 108px;flex-basis:clamp(94px,19svh,140px);min-height:0;overflow-y:auto;overscroll-behavior:contain;overflow-anchor:none;scrollbar-width:thin}
+#soloAnswerSlot.is-empty{visibility:hidden;pointer-events:none}
+#soloAnswerSlot[hidden]{display:none!important}
+#soloAnswer{margin:0;padding:8px;border-radius:12px}
+#soloAnswer label{margin:4px 0;gap:3px}
+#soloAnswer input:not([type=checkbox]),#soloAnswer select{font-size:16px;padding:8px}
+#soloAnswer .solo-risk input{width:auto;flex:none}
+#soloMediaNotice{margin:4px 2px}
+#soloScreen #soloReview{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;margin:0;width:100%}
+#soloScreen .host-controls{flex:0 0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+#soloScreen .host-controls button{min-height:44px;padding:8px;font-size:15px}
+#soloScreen .host-controls:has(#soloReviewPrev:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#soloScreen .host-controls:has(#soloReviewPrev:not([hidden])) button{font-size:clamp(12px,3.4vw,15px);padding:6px 3px}
+#soloReviewPrev[hidden]{display:none!important}
+#previewPane,#soloDisplay,#soloPreview,#soloDisplay .screen-inner,#soloDisplay .screen-body,#previewPane .screen-inner,#previewPane .screen-body{touch-action:pan-y pinch-zoom}
+@media(max-height:480px){
+ body.pub-solo-active #editorApp>.top{min-height:40px}
+ body.pub-solo-active .top .brand-mark{height:32px}
+ #soloScreen{gap:4px;padding:4px 8px}
+ #soloAnswerSlot{flex-basis:76px}
+ #soloScreen .host-controls button{min-height:36px}
+ #soloScreen .studio-header .eyebrow{display:none}
+}
+
+#soloPlaybackAnswer{background:#162235;border:1px solid #2f80ff55;border-radius:12px;padding:8px 10px;overflow-wrap:anywhere}
+.solo-playback-label{font-size:.75rem;color:#a8b3c7}
+.solo-playback-line{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:26px}
+#soloTypedAnswer{white-space:pre-wrap;font-weight:750;flex:1;min-width:0}
+#soloPlaybackStatus{font-size:.85rem;font-weight:850;white-space:nowrap}
+.solo-playback-positive{color:#22c55e}.solo-playback-negative{color:#f87171}.solo-playback-partial{color:#fbbf24}
+#soloPlaybackAnswer .solo-manual{margin:4px 0}
+#soloPlaybackAnswer .solo-manual p{font-size:.72rem}
+#soloPlaybackAnswer .solo-manual-btn{margin:3px 0;padding:5px 7px}
+#soloReview.solo-round-end{display:flex;flex-direction:column;justify-content:safe center;align-items:center;text-align:center;gap:10px}
+.solo-round-end h2{font-size:clamp(22px,5vw,38px);line-height:1.15}
+.solo-round-score{font-size:clamp(32px,9vw,66px);color:#22c55e;font-weight:900;line-height:1.1}
+.solo-round-end button{width:min(100%,350px)}
+
+body.group-playing{height:100svh;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+body.group-playing>main{display:flex;flex-direction:column;flex:1 1 0;min-height:0;width:100%;max-width:1100px;padding:0;margin:auto;overflow:hidden}
+body.group-playing>main>.ktg-back-btn,body.group-playing>main>.pub-intro,body.group-playing #controls,body.group-playing #participantsPanel,body.group-playing #ktgUpcomingGroupQuizzes{display:none!important}
+body.group-playing #notice{margin:0;padding:4px 12px;font-size:12px}body.group-playing #notice:empty{display:none}
+body.group-playing #room{display:flex;flex-direction:column;flex:1;min-height:0}
+body.group-playing #game{display:flex;flex:1;min-height:0;padding:0;margin:0;border:0;box-shadow:none;background:none}
+body.group-playing #soloScreen{margin:auto;max-width:1100px;height:100%}
+body.group-playing #soloPreview>#content{height:100%;min-height:0}
+body.group-playing #soloPreview .screen-inner{height:100%}
+body.group-playing #soloAnswerSlot{flex-basis:clamp(94px,19svh,140px)}
+body.group-playing #soloScreen .studio-header{display:flex;align-items:center;justify-content:space-between}
+body.group-playing #timer{font-size:clamp(20px,5vw,32px);line-height:1;white-space:nowrap}
+body.group-playing .group-sync-media:not([hidden]){max-width:100%;max-height:100%;object-fit:contain}
+body.group-playing #soloAnswer button{min-height:36px;margin:4px 0}
+body.group-playing #soloPlaybackAnswer{margin:0}
+body.group-playing .host-controls .btn{text-align:center;text-decoration:none}
+body.group-playing #groupSaveStatus{align-self:center;text-align:center;font-size:.8rem}
+body.group-playing.tv .host-controls,body.group-playing.tv #soloAnswerSlot{display:none!important}
+#soloScreen[hidden],#soloAnswerSlot[hidden],#soloPlaybackAnswer[hidden],#soloAnswer[hidden]{display:none!important}
+body:not(.group-playing) #soloDisplay{min-height:180px}
+body:not(.group-playing) #soloScreen .host-controls{display:none}
+</style></head><body>
 <header class="site-header"><div class="header-side header-side--left"></div><a href="../" class="brand-logo" aria-label="KvizToGo početna"><span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span></a><div class="header-side header-side--right"><a class="login-btn" href="../profil.html" aria-label="Moj profil"><svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></div></header>
 <main>
 <div id="ktgUpcomingGroupQuizzes" hidden aria-label="Moji grupni kvizovi"></div>
 <a class="ktg-back-btn" href="pub-kvizovi.html">← Natrag</a><section class="pub-intro"><div class="kicker">KVIZTOGO · PRIVATNE SOBE</div><h1>Igraj s prijateljima</h1><p>Dogovorite vrijeme, podijelite kod i natječite se bez voditelja, iz jedne ili više kuća.</p></section>
 <div id="notice" role="status" aria-live="polite">Učitavanje…</div>
-<div id="setup" hidden><section><h2>Zakazivanje novog kviza</h2><form id="create"><label>Ime igrača ili ekipe<input name="name" maxlength="60" required placeholder="Ime ekipe"></label><label>Komplet<select name="volume"><option value="1">Kviz općeg znanja Vol. 1</option><option value="2">Kviz općeg znanja Vol. 2</option></select></label><label>Datum i vrijeme početka<input name="start" type="datetime-local" required></label><p class="muted">Vrijeme se prikazuje u lokalnoj vremenskoj zoni uređaja.</p><div class="grid"><label>Vrijeme po pitanju (s)<input name="seconds" type="number" min="5" max="600" value="30" required></label><label>Uvod i najave rubrika (s)<input name="intro" type="number" min="5" max="120" value="20" required></label><label>Audio i video pitanja (s)<input name="media" type="number" min="10" max="600" value="90" required></label><label>Pauza između krugova (min)<input name="pause" type="number" min="0" max="60" value="10" required></label><label>Vrijeme pregleda po odgovoru (s)<input name="reviewSeconds" type="number" min="3" max="60" value="8" required></label><label>Natjecanje<select name="mode"><option value="individual">Pojedinačno</option><option value="teams">Ekipno (jedan uređaj po ekipi)</option></select></label><label>Pregled odgovora<select name="review"><option value="single">Jedan po jedan</option><option value="all">Svi odjednom</option></select></label><label>Objava poretka<select name="ranking"><option value="all">Svi odjednom</option><option value="single">Postupno otkrivanje</option></select></label></div><p class="muted">Rezultati se objavljuju odmah nakon kruga. Odgovori se zaključavaju istekom vremena. Za tekstualne odgovore vrijedi postojeća automatska provjera; nema samostalnog dodavanja bodova.</p><button class="primary" type="submit">Zakazivanje i stvaranje sobe</button></form></section><section id="joinPanel"><h2>Pridruži se kvizu</h2><p id="joinHint" class="muted" hidden>Pozivnica je otvorena. Upiši ime svoje ekipe i pridruži se.</p><form id="join"><label>Kod privatne sobe<input name="code" required maxlength="12" autocapitalize="characters" autocomplete="off" placeholder="12 znakova"></label><label>Ime igrača ili ekipe<input name="name" required maxlength="60"></label><label>Uloga<select name="role"><option value="player">Natjecatelj</option><option value="viewer">TV / ekran za publiku</option></select></label><button class="primary">Pridruži se</button></form></section><section><h2>Moji grupni kvizovi</h2><div id="history" class="muted">Učitavanje…</div></section></div>
-<div id="room" hidden><section id="controls"><div class="kicker">PRIVATNA SOBA · VOL. <span id="volume"></span></div><div id="code" class="code"></div><p id="date"></p><div class="actions"><button id="copyCode">Kopiraj kod</button><button id="share">Podijeli pozivnicu</button><a class="btn" id="tvLink" target="_blank" rel="noopener">TV / ekran za publiku</a><button id="cast">Cast / AirPlay (upute)</button><a href="grupni-kviz.html" class="btn">Moji kvizovi</a></div><div id="invitationPanel"><h3>Pozovi druge ekipe</h3><p class="muted">Pošalji ovu poveznicu. Svaka ekipa upisuje svoje ime i pridružuje se istom kvizu bez prijave na račun.</p><div class="invite-link-row"><input id="inviteUrl" aria-label="Poveznica za poziv" type="url" readonly><button id="copyInvite" type="button" class="primary">Kopiraj poveznicu</button></div><p class="muted">Podijeli pozivnicu samo s osobama koje želiš u sobi.</p><button id="addShortcut" type="button" class="btn">＋ Dodaj na početni zaslon</button><div id="shortcutHelp" class="shortcut-help" hidden><strong>Spremi prečac ovog kviza</strong><p id="shortcutText"></p><p class="muted">Prečac otvara ovu privatnu sobu. Za povratak na svoj rezultat koristi isti preglednik i ne briši podatke stranice.</p><button id="closeShortcut" type="button">Zatvori upute</button></div></div></section><section id="game" aria-live="polite"><div class="kicker" id="phase"></div><div class="timer" id="timer"></div><div id="content"></div></section><section id="participantsPanel" hidden><h2 id="participantsHeading">Prijavljene ekipe</h2><p id="participantsCount" class="muted" aria-live="polite"></p><div id="participantsList"></div></section></div>
-</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script><script src="grupni-kviz.js?v=5" defer></script><script src="moji-grupni-kvizovi.js?v=1" defer></script>
+<div id="setup" hidden><section><h2>Zakazivanje novog kviza</h2><form id="create"><label>Ime igrača ili ekipe<input name="name" maxlength="60" required placeholder="Ime ekipe"></label><label>Komplet<select name="volume"><option value="1">Kviz općeg znanja Vol. 1</option><option value="2">Kviz općeg znanja Vol. 2</option></select></label><label>Datum i vrijeme početka<input name="start" type="datetime-local" required></label><p class="muted">Vrijeme se prikazuje u lokalnoj vremenskoj zoni uređaja.</p><div class="grid"><label>Vrijeme po pitanju (s)<input name="seconds" type="number" min="5" max="600" value="30" required></label><label>Uvod i najave rubrika (s)<input name="intro" type="number" min="5" max="120" value="20" required></label><p class="muted">Audio i video: 5 sekundi pripreme, zatim automatski stvarno trajanje isječka.</p><label>Pauza između krugova (min)<input name="pause" type="number" min="0" max="60" value="10" required></label><label>Vrijeme pregleda po odgovoru (s)<input name="reviewSeconds" type="number" min="3" max="60" value="8" required></label><label>Natjecanje<select name="mode"><option value="individual">Pojedinačno</option><option value="teams">Ekipno (jedan uređaj po ekipi)</option></select></label><label>Pregled odgovora<select name="review"><option value="single">Jedan po jedan</option><option value="all">Svi odjednom</option></select></label><label>Objava poretka<select name="ranking"><option value="all">Svi odjednom</option><option value="single">Postupno otkrivanje</option></select></label></div><p class="muted">Rezultati se objavljuju odmah nakon kruga. Odgovori se zaključavaju istekom vremena. Za tekstualne odgovore vrijedi postojeća automatska provjera; nema samostalnog dodavanja bodova.</p><button class="primary" type="submit">Zakazivanje i stvaranje sobe</button></form></section><section id="joinPanel"><h2>Pridruži se kvizu</h2><p id="joinHint" class="muted" hidden>Pozivnica je otvorena. Upiši ime svoje ekipe i pridruži se.</p><form id="join"><label>Kod privatne sobe<input name="code" required maxlength="12" autocapitalize="characters" autocomplete="off" placeholder="12 znakova"></label><label>Ime igrača ili ekipe<input name="name" required maxlength="60"></label><label>Uloga<select name="role"><option value="player">Natjecatelj</option><option value="viewer">TV / ekran za publiku</option></select></label><button class="primary">Pridruži se</button></form></section><section><h2>Moji grupni kvizovi</h2><div id="history" class="muted">Učitavanje…</div></section></div>
+<div id="room" hidden><section id="controls"><div class="kicker">PRIVATNA SOBA · VOL. <span id="volume"></span></div><div id="code" class="code"></div><p id="date"></p><div class="actions"><button id="copyCode">Kopiraj kod</button><button id="share">Podijeli pozivnicu</button><a class="btn" id="tvLink" target="_blank" rel="noopener">TV / ekran za publiku</a><button id="cast">Cast / AirPlay (upute)</button><a href="grupni-kviz.html" class="btn">Moji kvizovi</a></div><div id="invitationPanel"><h3>Pozovi druge ekipe</h3><p class="muted">Pošalji ovu poveznicu. Svaka ekipa upisuje svoje ime i pridružuje se istom kvizu bez prijave na račun.</p><div class="invite-link-row"><input id="inviteUrl" aria-label="Poveznica za poziv" type="url" readonly><button id="copyInvite" type="button" class="primary">Kopiraj poveznicu</button></div><p class="muted">Podijeli pozivnicu samo s osobama koje želiš u sobi.</p><button id="addShortcut" type="button" class="btn">＋ Dodaj na početni zaslon</button><div id="shortcutHelp" class="shortcut-help" hidden><strong>Spremi prečac ovog kviza</strong><p id="shortcutText"></p><p class="muted">Prečac otvara ovu privatnu sobu. Za povratak na svoj rezultat koristi isti preglednik i ne briši podatke stranice.</p><button id="closeShortcut" type="button">Zatvori upute</button></div></div></section><section id="game" aria-live="polite"><div id="soloScreen"><div class="studio-header"><div><span class="eyebrow" id="phase"></span><h1 id="groupQuizTitle">Kviz općeg znanja</h1></div><div class="timer" id="timer"></div></div><div class="host-display" id="soloDisplay"><div class="screen" id="soloPreview"><div id="content"></div></div></div><div id="soloAnswerSlot" hidden><div id="soloAnswer"></div><div id="soloPlaybackAnswer" hidden></div></div><nav class="host-controls"><a class="btn" href="pub-kvizovi.html">← Natrag</a><span id="groupSaveStatus" class="muted">Automatski tijek igre</span></nav></div></section><section id="participantsPanel" hidden><h2 id="participantsHeading">Prijavljene ekipe</h2><p id="participantsCount" class="muted" aria-live="polite"></p><div id="participantsList"></div></section></div>
+</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script><script src="grupni-prikaz.js?v=1" defer></script><script src="grupni-kviz.js?v=6" defer></script><script src="moji-grupni-kvizovi.js?v=1" defer></script>
 </body></html>
