@@ -25,24 +25,77 @@ return field(0,q.code==="procjena"?"Tvoja brojčana procjena":"Tvoj odgovor")+(q
 function table(rows,s){let list=rows||[];if(s.kind==="ranking"&&s.settings.ranking==="single"){const elapsed=20-(s.deadline-(Date.now()+offset))/1000;const count=Math.max(1,Math.min(list.length,Math.floor(elapsed/Math.max(.2,16/list.length))+1));list=list.slice(-count);}
 return '<div id="rankRows">'+list.map((x,i)=>{const rank=(rows||[]).indexOf(x)+1;return '<div class="row"><span>'+rank+'.</span><strong>'+esc(x.name)+'</strong><span>'+x.total.toLocaleString("hr-HR")+' bod. · '+x.correct+' toč.</span></div>';}).join("")+'</div>';}
 function reviewMarkup(list){return list.map(x=>'<div class="review"><strong>'+esc(x.question)+'</strong><p>Točno: '+esc(x.expected)+'</p>'+(localViewer||state.viewer?"":'<p>Tvoj odgovor: '+esc(x.given.filter(Boolean).join(" · ")||"Bez odgovora")+' · <b>'+x.points+' bod.</b></p>')+'</div>').join("");}
-function answerSnapshot(){const a=[];document.querySelectorAll("#content .ans").forEach(x=>a[Number(x.dataset.part)]=x.value);return {values:a,risk:!!$("risk")?.checked};}
+function answerSnapshot(){const a=[];document.querySelectorAll("#soloAnswer .ans").forEach(x=>a[Number(x.dataset.part)]=x.value);return {values:a,risk:!!$("risk")?.checked};}
 function sendAnswer(){if(!dirty||activeStep<0)return;clearTimeout(saveId);dirty=false;const step=activeStep,a=answerSnapshot();lastAnswer=a;const job=()=>call("answer",{code,step,...a}).then(()=>{if(activeStep===step)$("saved").textContent="✓ Odgovor spremljen";}).catch(e=>{if(activeStep===step){$("saved").textContent=e.message;dirty=true;}});saveQueue=saveQueue.then(job,job);}
-function render(s){const key=s.kind+":"+s.index;const changed=key!==phaseKey;if(!changed){if(s.kind==="ranking")$("rankRows").outerHTML=table(s.ranking,s);return;}
-clearTimeout(saveId);dirty=false;activeStep=-1;phaseKey=key;const title=s.round===null?"":(s.round+1)+". KRUG · ";$("phase").textContent=title;let markup="";
-if(s.kind==="lobby"){markup='<h2>Čekaonica</h2><p>Automatski početak u zakazano vrijeme. Prije početka pridruži se i uključi zvuk.</p><p class="muted">Popis prijavljenih ekipa nalazi se ispod.</p>';}
-else if(s.kind==="welcome")markup='<h1>Dobro došli na KvizToGo!</h1><p>Tri kruga. Odgovori se spremaju automatski i zaključavaju istekom vremena. Nema ručnog dodavanja bodova.</p>';
-else if(s.kind==="round")markup='<h1>'+(s.round+1)+'. KRUG</h1><p>Pripremite se!</p>';
-else if(s.kind==="section")markup='<h1>'+esc(s.section.name)+'</h1><p>'+esc(s.section.desc)+'</p>';
-else if(s.kind==="question"){question=s.question;if(!question){phaseKey="";return;}const q=question;$("phase").textContent=title+q.rubric+" · "+q.index+"/"+q.count+" · "+q.max+" bod.";markup='<div class="question">'+esc(q.question)+'</div>'+mediaMarkup(q.media)+(q.lyricLengths?.length?'<p>'+q.lyricLengths.map(n=>"▢".repeat(n)).join(" ")+'</p>':"")+(q.code==="abc"&&q.images?.some(Boolean)?'<div class="options">'+q.images.map((m,i)=>'<div><b>'+"ABC"[i]+'</b>'+mediaMarkup(m)+'</div>').join("")+'</div>':q.code==="abc"?'<div>'+q.options.map((o,i)=>'<p><b>'+"ABC"[i]+')</b> '+esc(o)+'</p>').join("")+'</div>':"");
-if(!s.viewer&&!localViewer){markup+='<div class="panel">'+answerInputs(q,s.answer)+'<button id="submitNow" type="button">Spremi odgovor</button><p id="saved" class="muted">'+(s.answer?"✓ Odgovor spremljen":"Odgovor se automatski sprema tijekom unosa.")+'</p></div>';activeStep=s.index;}
-else markup+='<p class="muted">Ekran za publiku · odgovori se unose na uređajima igrača.</p>';}
-else if(s.kind==="ranking"||s.kind==="finished"||s.kind==="break")markup='<h1>'+(s.kind==="finished"?"Konačni rezultati":s.kind==="break"?"Pauza":"Rezultati nakon kruga")+'</h1>'+table(s.ranking,s);
-else if(s.kind==="review"||s.kind==="review_all")markup='<h2>Točni odgovori</h2>'+reviewMarkup(s.review||[]);
-$("content").innerHTML=markup;if(activeStep>=0){$("content").querySelectorAll("input,select").forEach(el=>{const on=()=>{dirty=true;$("saved").textContent="Spremanje…";clearTimeout(saveId);saveId=setTimeout(sendAnswer,250);};el.addEventListener("input",on);el.addEventListener("change",on);});$("submitNow").onclick=()=>{dirty=true;sendAnswer();};}
-if(s.kind==="question"){const player=$("content").querySelector("audio,video");if(player){const go=()=>{const elapsed=Math.max(0,(Date.now()+offset-(s.phaseStart))/1000);if(Number.isFinite(player.duration)&&elapsed<player.duration)player.currentTime=elapsed;player.play().catch(()=>{});};player.addEventListener("loadedmetadata",go,{once:true});}}
+let mediaPhase="",mediaAttempted=false,mediaBlocked=false;
+function slideData(s,q,revealed=false){
+ const images=(q.images||[]).map(m=>m?.url||"");
+ const media=q.media||null;
+ return {kind:"ktg-slide",slideType:"question",quizTitle:"Kviz općeg znanja Vol. "+s.volume,roundName:(s.round+1)+". KRUG",sectionTitle:q.rubric,sectionCode:q.code,rubricQuestion:q.index,rubricQuestionCount:q.count,seriesNumber:q.code==="gameset"?Math.floor((q.index-1)/3)+1:0,seriesQuestion:q.code==="gameset"?(q.index-1)%3+1:0,question:q.question,questionScale:q.questionScale||1,mediaScale:100,optionMediaScales:q.optionMediaScales||[100,100,100],optionImages:images,choices:q.code==="abc"?(q.options||[]).map((x,i)=>"ABC"[i]+") "+x):q.code==="vjerovali"?["Točno","Netočno"]:[],lyricWordLengths:q.lyricLengths||[],mediaType:media?.type||"",mediaUrl:media?.url||q.mediaUrl||"",musicAudio:!!media?.type?.startsWith("audio/"),revealed,correct:revealed?q.correct:"",answer:revealed?q.answer:"",truthExplanation:q.truthExplanation,associationExplanation:q.associationExplanation,estimateRange:q.estimateRange};
 }
-function clock(){if(!state)return;const sec=Math.max(0,Math.ceil((state.deadline-(Date.now()+offset))/1000));$("timer").textContent=state.kind==="finished"?"":Math.floor(sec/3600)?Math.floor(sec/3600)+":"+String(Math.floor(sec/60)%60).padStart(2,"0")+":"+String(sec%60).padStart(2,"0"):Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0");if(state.kind==="ranking"&&state.settings.ranking==="single"&&$("rankRows"))$("rankRows").outerHTML=table(state.ranking,state);if(state.kind==="question"&&sec===0){document.querySelectorAll("#content input,#content select,#submitNow").forEach(el=>el.disabled=true);}}
-async function refresh(){if(inFlight)return;inFlight=true;try{const sent=Date.now(),s=await call("state",{code,known:state?.index??-999,knownKind:state?.kind||""});offset=s.serverNow-(sent+Date.now())/2;if(s.kind==="question"&&!s.question&&s.index===state?.index)s.question=question;if(s.kind===state?.kind&&s.index===state?.index){if(!s.ranking)s.ranking=state.ranking;if(!s.review)s.review=state.review;}state=s;render(s);renderParticipants(s);clock();notice();$("volume").textContent=s.volume;$("date").textContent="Početak: "+fmt(s.starts_at);if(s.kind==="finished")clearInterval(pollId);}catch(e){err(e);}finally{inFlight=false;}}
+function showSlide(data){window.KTGGroupSlide($("content"),{kind:"ktg-slide",...data});}
+function showRanking(s){const rows=s.ranking||[];let visible=rows;if(s.kind==="ranking"&&s.settings.ranking==="single"){const elapsed=20-(s.deadline-(Date.now()+offset))/1000;const n=Math.max(1,Math.min(rows.length,Math.floor(elapsed/Math.max(.2,16/rows.length))+1));visible=rows.slice(-n);}
+ showSlide({slideType:"score",quizTitle:"Kviz općeg znanja Vol. "+s.volume,scoreTitle:s.kind==="finished"?"Konačni rezultati":"Ljestvica nakon "+((s.round??0)+1)+". kruga",boardHiddenCount:rows.length-visible.length,board:visible.map((x,i)=>({name:x.name,rank:rows.length-visible.length+i+1,rounds:(x.rounds||[]).map((v,j)=>s.kind!=="finished"&&j>s.round?null:v),score:x.total}))});}
+function playMedia(s,force=false){
+ const player=$("content").querySelector(".group-sync-media");if(!player)return;
+ const elapsed=(Date.now()+offset-s.phaseStart)/1000,lead=Number(s.mediaLead)||0,left=Math.ceil(lead-elapsed),count=$("groupMediaCountdown"),label=$("groupMediaStatus"),btn=$("groupPlayMedia");
+ if(left>0){if(count)count.textContent=String(left);if(label)label.textContent="Isječak počinje za";return;}
+ if(count)count.textContent="";if(mediaAttempted&&!force)return;
+ if(player.readyState<1){if(label)label.textContent="Učitavanje isječka…";return;}
+ mediaAttempted=true;const seek=Math.max(0,elapsed-lead);
+ if(Number.isFinite(player.duration)&&seek>=player.duration){if(label)label.textContent="Isječak je završen";return;}
+ if(Math.abs(player.currentTime-seek)>.75)try{player.currentTime=seek;}catch{}
+ player.play().then(()=>{mediaBlocked=false;if(label)label.textContent="♪ Isječak se reproducira";if(btn)btn.hidden=true;}).catch(()=>{mediaBlocked=true;if(label)label.textContent="Dodirni za pokretanje zvuka";if(btn)btn.hidden=false;else{player.controls=true;}});
+}
+function render(s){
+ const key=s.kind+":"+s.index,changed=key!==phaseKey;
+ if(!changed){if(s.kind==="ranking")showRanking(s);return;}
+ if(dirty&&activeStep>=0)sendAnswer();
+ clearTimeout(saveId);dirty=false;activeStep=-1;phaseKey=key;mediaPhase=key;mediaAttempted=false;mediaBlocked=false;
+ const playing=s.kind!=="lobby";document.body.classList.toggle("group-playing",playing);$("groupSoloStyle").disabled=!playing;
+ $("phase").textContent=s.round===null?"":(s.round+1)+". KRUG";
+ $("groupQuizTitle").textContent="Kviz općeg znanja Vol. "+s.volume;
+ $("soloAnswerSlot").hidden=true;$("soloAnswer").hidden=true;$("soloPlaybackAnswer").hidden=true;$("soloAnswer").replaceChildren();$("soloPlaybackAnswer").replaceChildren();
+ $("groupSaveStatus").textContent="Automatski tijek igre";
+ if(s.kind==="lobby"){$("content").innerHTML='<h2>Čekaonica</h2><p>Automatski početak u zakazano vrijeme. Popis prijavljenih ekipa nalazi se ispod.</p>';return;}
+ if(s.kind==="welcome")showSlide({slideType:"welcome",title:"Dobrodošli!",subtitle:"Kviz općeg znanja Vol. "+s.volume,maxPoints:88,rules:["Kviz ima 3 kruga.","Upisuj odgovore ispod pitanja.","Na kraju svakog kruga slijedi pregled odgovora i bodova."],ending:"Sretno!"});
+ else if(s.kind==="round")showSlide({slideType:"round",roundName:s.roundMeta?.name||(s.round+1)+". KRUG",maxPoints:s.roundMeta?.maxPoints??[24,29,35][s.round],questionCount:s.roundMeta?.questionCount,sectionsCount:s.roundMeta?.sectionsCount??[6,6,7][s.round]});
+ else if(s.kind==="section")showSlide({slideType:"section",sectionTitle:s.section.name,sectionCode:s.section.code,sectionQuestionCount:s.section.count,description:s.section.desc,sectionPoints:s.sectionPoints});
+ else if(s.kind==="connectionHint")showSlide({slideType:"connectionHint",roundName:"1. KRUG",sectionTitle:"POVEZANO (NE)ZNANJE",connectionText:s.connectionText});
+ else if(s.kind==="question"){
+  question=s.question;if(!question){phaseKey="";return;}const q=question;showSlide(slideData(s,q));
+  if(!s.viewer&&!localViewer){
+   $("soloAnswerSlot").hidden=false;$("soloAnswer").hidden=false;
+   $("soloAnswer").innerHTML=answerInputs(q,s.answer)+'<button id="submitNow" type="button">Spremi odgovor</button><span id="saved" class="muted" style="margin-left:8px;font-size:.75rem">'+(s.answer?"✓ Odgovor spremljen":"Automatsko spremanje")+'</span>';activeStep=s.index;
+   $("soloAnswer").querySelectorAll("input,select").forEach(el=>{const on=()=>{dirty=true;$("saved").textContent="Spremanje…";clearTimeout(saveId);saveId=setTimeout(sendAnswer,250);};el.addEventListener("input",on);el.addEventListener("change",on);});$("submitNow").onclick=()=>{dirty=true;sendAnswer();};
+  }
+  const player=$("content").querySelector(".group-sync-media");if(player){
+   player.addEventListener("loadedmetadata",()=>{if(phaseKey===key)playMedia(s);});
+   player.addEventListener("ended",()=>{if($("groupMediaStatus"))$("groupMediaStatus").textContent="Isječak je završen";});
+   const btn=$("groupPlayMedia");if(btn)btn.onclick=()=>playMedia(s,true);
+   if(player.tagName==="VIDEO")player.controls=true;
+   playMedia(s);
+  }
+ }
+ else if(s.kind==="ranking"||s.kind==="finished")showRanking(s);
+ else if(s.kind==="break")showSlide({slideType:"roundEnd",roundIndex:s.round,breakUntil:s.deadline-offset});
+ else if(s.kind==="review"&&s.reviewSlide){
+  showSlide(slideData(s,s.reviewSlide,true));const row=s.review?.[0];if(row&&!s.viewer&&!localViewer){
+   $("soloAnswerSlot").hidden=false;$("soloPlaybackAnswer").hidden=false;
+   const cls=row.points>0?"solo-playback-positive":"solo-playback-negative";
+   $("soloPlaybackAnswer").innerHTML='<div class="solo-playback-label">Tvoj odgovor</div><div class="solo-playback-line"><span id="soloTypedAnswer" class="'+cls+'">'+esc(row.given.filter(Boolean).join(" · ")||"Bez odgovora")+'</span><span id="soloPlaybackStatus" class="'+cls+'">'+row.points+' / '+row.max+' b</span></div>';
+  }
+ }
+ else if(s.kind==="review"||s.kind==="review_all"){$("content").innerHTML='<div class="screen-inner slide-content" style="overflow:auto"><h2>Točni odgovori</h2>'+reviewMarkup(s.review||[])+'</div>';}
+}
+function clock(){
+ if(!state)return;const sec=Math.max(0,Math.ceil((state.deadline-(Date.now()+offset))/1000));
+ $("timer").textContent=state.kind==="finished"?"":Math.floor(sec/3600)?Math.floor(sec/3600)+":"+String(Math.floor(sec/60)%60).padStart(2,"0")+":"+String(sec%60).padStart(2,"0"):Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0");
+ if(state.kind==="ranking"&&state.settings.ranking==="single")showRanking(state);
+ if(state.kind==="question"){playMedia(state);if(sec===0)document.querySelectorAll("#soloAnswer input,#soloAnswer select,#submitNow").forEach(el=>el.disabled=true);}
+ if(state.kind==="break"){const el=$("content").querySelector(".host-break-count");if(el)el.textContent=$("timer").textContent;}
+}
+async function refresh(){if(inFlight)return;inFlight=true;try{const sent=Date.now(),s=await call("state",{code,known:state?.index??-999,knownKind:state?.kind||""});offset=s.serverNow-(sent+Date.now())/2;if(s.kind==="question"&&!s.question&&s.index===state?.index)s.question=question;if(s.kind===state?.kind&&s.index===state?.index){if(!s.ranking)s.ranking=state.ranking;if(!s.review)s.review=state.review;if(!s.reviewSlide)s.reviewSlide=state.reviewSlide;}state=s;render(s);renderParticipants(s);clock();notice();$("volume").textContent=s.volume;$("date").textContent="Početak: "+fmt(s.starts_at);if(s.kind==="finished")clearInterval(pollId);}catch(e){err(e);}finally{inFlight=false;}}
 async function history(){try{const h=await call("history");$("history").innerHTML=h.rooms.length?h.rooms.map(x=>'<div class="row"><a href="'+esc(url(x.code))+'">Vol. '+x.ktg_group_rooms.volume+' · '+esc(fmt(x.ktg_group_rooms.starts_at))+'</a><span>'+esc(x.code)+'</span></div>').join(""):"Nema zakazanih ili odigranih grupnih kvizova.";}catch(e){$("history").textContent=e.message;}}
 function busy(form,b){form.querySelectorAll("button").forEach(x=>x.disabled=b);}
 async function init(){if(!db)throw Error("Supabase nije učitan.");const {data}=await db.auth.getSession();user=data?.session?.user&&!data.session.user.is_anonymous?data.session.user:null;const name=user?.user_metadata?.full_name||user?.user_metadata?.name||"";$("create").elements.name.value=name;$("join").elements.name.value=name;$("create").elements.volume.value=params.get("vol")==="2"?"2":"1";const selectedVol=params.get("vol");if(["1","2"].includes(selectedVol)){const select=$("create").elements.volume;const label=select.closest("label");select.hidden=true;const title=document.createElement("strong");title.textContent="Kviz općeg znanja Vol. "+selectedVol;label.appendChild(title);}$("create").elements.start.value=localDate(new Date(Date.now()+15*60000));$("setup").hidden=false;notice();history();if(params.get("join")==="1")$("join").scrollIntoView();
