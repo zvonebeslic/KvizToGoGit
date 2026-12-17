@@ -2,6 +2,65 @@
 "use strict";
 let hostReviewRound=null;
 let soloAt=0,soloAnswers={},soloDone=new Set(),soloTotals={},soloStarted=false;
+let soloIdentity=null,soloDb=null,soloRevision=0,soloTimer=null,soloPending=null,soloChain=Promise.resolve(),soloWarned=false,soloStarting=false,soloSavedReview=null;
+async function soloGetIdentity(){
+ if(soloIdentity)return;
+ soloDb=window.supabase?.createClient("https://hssfjguysejbosvholqu.supabase.co","sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy");
+ if(soloDb){const {data,error}=await soloDb.auth.getSession();if(error)throw error;if(data?.session?.user){soloIdentity={id:data.session.user.id,guest:null,token:data.session.access_token};return;}}
+ const key="ktg-private-pub-guest-v1";let guest="";try{guest=localStorage.getItem(key)||"";}catch{}
+ if(!/^[a-f0-9]{64}$/.test(guest)){guest=Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,"0")).join("");try{localStorage.setItem(key,guest);}catch{}}
+ soloIdentity={id:"guest:"+guest,guest};
+}
+function soloVolume(){return Number(project.webEditionVolume)||(isVolTwoQuiz(project)?2:1);}
+function soloKey(){return "ktg-solo-progress-v1:"+soloIdentity.id+":"+soloVolume();}
+function soloLocal(){try{return JSON.parse(localStorage.getItem(soloKey())||"null");}catch{return null;}}
+async function soloRequest(action,record=null,keepalive=false){
+ const id=soloIdentity,headers={"Content-Type":"application/json","apikey":"sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy"};
+ if(!id.guest){
+  if(!keepalive){const {data}=await soloDb.auth.getSession();if(data?.session?.user?.id!==id.id)throw Error("Sesija je istekla.");id.token=data.session.access_token;}
+  headers.Authorization="Bearer "+id.token;
+ }
+ const body=JSON.stringify({action,volume:soloVolume(),...(id.guest?{guest:id.guest}:{}),...(record||{})});
+ const res=await fetch("https://hssfjguysejbosvholqu.supabase.co/functions/v1/ktg-solo-progress",{method:"POST",headers,body,keepalive:keepalive&&new TextEncoder().encode(body).length<60000});
+ const data=await res.json();if(!res.ok||data.error)throw Error(data.error||"Spremanje nije dostupno.");return data;
+}
+function soloFlush(keepalive=false){
+ clearTimeout(soloTimer);soloTimer=null;const record=soloPending;if(!record)return soloChain;soloPending=null;
+ const send=()=>soloRequest("save",record,keepalive).then(()=>{soloWarned=false;}).catch(()=>{if(!soloPending||soloPending.revision<record.revision)soloPending=record;if(!soloWarned){soloWarned=true;toast("Napredak je spremljen lokalno. Sinkronizacija trenutačno nije dostupna.",true);}});
+ if(keepalive){void send();return soloChain;}soloChain=soloChain.then(send,send);return soloChain;
+}
+function soloSave(status="active",immediate=false){
+ if(!soloIdentity||(!soloStarted&&status!=="finished"))return;
+ const review=soloPlayback?{round:soloPlayback.round,cursor:soloPlayback.cursor}:soloSavedReview;
+ const record={state:JSON.parse(JSON.stringify({at:soloAt,answers:soloAnswers,done:[...soloDone],totals:soloTotals,status,review:review||null})),revision:soloRevision=Math.max(Date.now(),soloRevision+1)};
+ try{localStorage.setItem(soloKey(),JSON.stringify(record));}catch{}
+ soloPending=record;clearTimeout(soloTimer);
+ if(immediate)soloFlush();else soloTimer=setTimeout(()=>soloFlush(),300);
+}
+function soloChoose(){
+ return new Promise(resolve=>{
+  const d=document.createElement("dialog");d.style.cssText="max-width:min(90vw,420px);width:100%;padding:22px;border:1px solid #315166;border-radius:16px;background:#162235;color:#f5f7fb";
+  d.innerHTML='<h2>Nastavi kviz?</h2><p>Pronađena je spremljena igra za ovaj komplet.</p><div style="display:grid;gap:10px"><button class="success" type="button" value="resume">Nastavi igru</button><button type="button" value="restart">Počni ispočetka</button><button type="button" value="cancel">Odustani</button></div>';
+  document.body.append(d);const finish=v=>{d.close();d.remove();resolve(v);};
+  d.addEventListener("cancel",e=>{e.preventDefault();finish("cancel");});d.addEventListener("click",e=>{const b=e.target.closest("button");if(b)finish(b.value);});d.showModal();
+ });
+}
+async function soloOpen(){
+ if(soloStarting)return;soloStarting=true;$("soloStart").disabled=true;
+ try{
+  await soloGetIdentity();await soloFlush();let saved=soloLocal();
+  try{const cloud=(await soloRequest("load")).progress;if(cloud&&(!saved||Number(cloud.revision)>Number(saved.revision)))saved=cloud;}catch{toast("Supabase trenutačno nije dostupan. Provjeravam lokalni napredak.",true);}
+  if(saved)soloRevision=Math.max(soloRevision,Number(saved.revision)||0);
+  let choice="restart";if(saved?.state?.status==="active"&&Number.isInteger(saved.state.at)&&SLIDES[saved.state.at])choice=await soloChoose();
+  if(choice==="cancel")return;
+  stopSoloPlayback();soloSavedReview=null;soloStarted=true;
+  if(choice==="resume"){const a=saved.state;soloAt=a.at;soloAnswers=a.answers||{};soloDone=new Set((a.done||[]).filter(r=>[0,1,2].includes(r)));soloTotals=a.totals||{};soloSavedReview=a.review||null;for(const r of Object.keys(soloTotals))if([0,1,2].includes(Number(r)))soloTotals[r]=soloRoundTotal(Number(r));}
+  else{soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};}
+  endPairing();if(channel){channel.close();channel=null;}showView("solo");
+  if(soloSavedReview&&SLIDES[soloAt]?.kind==="score"&&SLIDES[soloAt].r===soloSavedReview.round)startSoloPlayback(soloSavedReview.round,soloSavedReview.cursor,true);
+  soloSave("active",true);
+ }catch(e){toast("Igru nije moguće otvoriti: "+e.message,true);}finally{soloStarting=false;$("soloStart").disabled=false;}
+}
 let soloPlayback=null,soloPlaybackTimer=null;
 
 /* Solo song slides: one countdown, one playback, repeat until navigation. */
@@ -132,7 +191,9 @@ function soloAutoGrade(r,s,i,q,a={}){
  }else if(code==="procjena"){
   const n=soloNumber(v[0]),min=soloNumber(q.min),maxN=soloNumber(q.max);
   const exact=soloNumber(String(q.answer||"").replace(/\s+godina$/i,""));
-  points=Number.isFinite(n)&&((Number.isFinite(min)&&Number.isFinite(maxN))?(n>=min&&n<=maxN):n===exact)?max:0;
+  let lo=min,hi=maxN;
+  if(!Number.isFinite(lo)&&!Number.isFinite(hi)){const range=estimateAcceptedRange(q).match(/^\((.+) – (.+)\)$/);if(range){lo=soloNumber(range[1]);hi=soloNumber(range[2]);}}
+  points=Number.isFinite(n)&&((Number.isFinite(lo)&&Number.isFinite(hi))?(n>=lo&&n<=hi):n===exact)?max:0;
  }else if(code==="kocka"){
   if(String(v[0]||"").trim())points=soloMatches(v[0],q.answer)?(a.risk?2:1):(a.risk?-1:0);
  }else points=soloMatches(v[0],q.answer,code==="povezano")?max:0;
@@ -150,6 +211,7 @@ function soloManualChoices(r,s,i,q,a={}){
   }
   return choices;
  }
+ if(code==="procjena")return [];
  const max=code==="kocka"&&!a.risk?1:pointsFor(r,s,i);
  return String(v[0]||"").trim()&&soloAutoGrade(r,s,i,q,a)<max?[0]:[];
 }
@@ -256,7 +318,7 @@ function soloPlaybackFeedback(){
  $("soloPlaybackStatus").textContent=v.label+" · "+row.score+" / "+row.max+" b";
  $("soloPlaybackManual").innerHTML=soloManualMarkup(row);
  p.scores[row.key]=row.score;
- p.phase="hold";soloPlaybackControls();
+ p.phase="hold";soloPlaybackControls();soloSave();
 }
 function soloPlaybackPrevious(){
  const p=soloPlayback;if(!p||p.cursor<=0)return;
@@ -271,14 +333,15 @@ function soloPlaybackNext(){
  p.cursor++;
  if(p.cursor>=p.indices.length){
   const r=p.round;
-  soloTotals[r]=Object.values(p.scores).reduce((a,b)=>a+b,0);
-  soloDone.add(r);stopSoloPlayback();renderSolo();return;
+  soloTotals[r]=soloRoundTotal(r);
+  soloDone.add(r);soloSavedReview=null;stopSoloPlayback();renderSolo();soloSave("active",true);return;
  }
  soloPlaybackShow();
 }
 function soloPlaybackShow(){
  const p=soloPlayback;if(!p)return;
  const index=p.indices[p.cursor],sl=SLIDES[index];if(!sl)return;
+ soloSave();
  if(sl.kind==="connectionHint"){
   slideIndex=index;revealed=true;showBoard=false;
   $("soloProgress").textContent="1. krug · Objašnjenje poveznice";
@@ -321,11 +384,12 @@ function soloPlaybackShow(){
   soloPlaybackSchedule(soloPlaybackNext,row.choices.length?4300:2600);
  }else soloPlaybackSchedule(step,900);
 }
-function startSoloPlayback(r){
+function startSoloPlayback(r,cursor=0,paused=false){
  stopSoloSong();stopSoloPlayback();
- soloDone.add(r); // Lock all answers as soon as review begins.
- soloPlayback={round:r,indices:[...(r===0&&connectionHintText()?[CONNECTION_HINT_INDEX]:[]),...soloQuestionIndices(r)],cursor:0,paused:false,pending:null,delay:0,phase:"typing",scores:{}};
- soloPlaybackShow();
+ soloSavedReview=null;soloDone.add(r); // Lock all answers as soon as review begins.
+ const indices=[...(r===0&&connectionHintText()?[CONNECTION_HINT_INDEX]:[]),...soloQuestionIndices(r)];
+ soloPlayback={round:r,indices,cursor:Math.max(0,Math.min(indices.length-1,Number(cursor)||0)),paused,pending:null,delay:0,phase:"typing",scores:{}};
+ soloPlaybackShow();soloSave("active",true);
 }
 function renderSoloRoundEnd(r){
  const root=$("soloReview"),done=Object.prototype.hasOwnProperty.call(soloTotals,r);
@@ -333,10 +397,10 @@ function renderSoloRoundEnd(r){
  const total=done?soloRoundTotal(r):0;
  if(done)soloTotals[r]=total;
  root.innerHTML='<span class="eyebrow">'+(r+1)+'. KRUG</span><h2>Prikaži mi odgovore</h2>'+
-  (done?'<div class="solo-round-score">'+total+' / '+roundMax(r)+'</div><p>Osvojeni bodovi u '+(r+1)+'. krugu</p><p class="muted">Ukupno: '+Object.values(soloTotals).reduce((a,b)=>a+b,0)+' / '+ROUNDS.slice(0,r+1).reduce((sum,_,i)=>sum+roundMax(i),0)+'</p>':'<p>Pogledaj sva pitanja s točnim odgovorima i provjeri svoje odgovore.</p>')+
+  (done?'<div class="solo-round-score">'+total+' / '+roundMax(r)+'</div><p>Osvojeni bodovi u '+(r+1)+'. krugu</p><p class="muted">Ukupno: '+Object.entries(soloTotals).filter(([round])=>Number(round)<=r).reduce((sum,[,score])=>sum+score,0)+' / '+ROUNDS.slice(0,r+1).reduce((sum,_,i)=>sum+roundMax(i),0)+'</p>':'<p>Pogledaj sva pitanja s točnim odgovorima i provjeri svoje odgovore.</p>')+
   '<button id="soloPlayReview" type="button" class="success">'+(done?"Ponovno prikaži odgovore":"Prikaži odgovore")+'</button>'+
   (done?'<button id="soloContinueRound" type="button" class="primary">'+(r===2?"Završi kviz":"Započni "+(r===0?"drugi":"treći")+" krug")+'</button>':'');
- $("soloPrev").hidden=soloDone.has(r);$("soloNext").hidden=true;
+ $("soloPrev").hidden=false;$("soloPrev").disabled=soloAt<=0;$("soloNext").hidden=true;
 }
 
 function renderSolo(){
@@ -354,8 +418,7 @@ function renderSolo(){
  $("soloDisplay").hidden=isScore;$("soloReview").hidden=!isScore;$("soloAnswer").hidden=!isQuestion;$("soloMediaNotice").hidden=true;
  $("soloAnswerSlot").hidden=isScore;$("soloAnswerSlot").classList.toggle("is-empty",!isQuestion);
  $("soloAnswerSlot").scrollTop=0;
- const min=sl.r===undefined||sl.r===0?0:SLIDES.findIndex(x=>x.kind==="round"&&x.r===sl.r);
- $("soloPrev").disabled=soloAt<=min||(isScore&&soloDone.has(sl.r))||sl.kind==="thanks";
+ $("soloPrev").disabled=soloAt<=0;
  $("soloNext").disabled=false;
  $("soloNext").textContent=sl.kind==="thanks"?"Završi kviz":isScore?(soloDone.has(sl.r)?(sl.r===2?"Završi kviz":"Sljedeći krug →"):"Prikaži odgovore"):"Sljedeće →";
  if(isScore){
@@ -370,6 +433,7 @@ function renderSolo(){
  if(isQuestion){
   const q=itemAt(sl.r,sl.s,sl.i),code=ROUNDS[sl.r].sections[sl.s].code,a=soloAnswers[keyOf(sl.r,sl.s,sl.i)]||{};
   $("soloAnswer").innerHTML=soloInputMarkup(sl,q,a);
+   if(soloDone.has(sl.r)){$("soloAnswer").querySelectorAll("input,select").forEach(el=>el.disabled=true);$("soloAnswer").insertAdjacentHTML("beforeend",'<p class="muted tiny">Zaključen krug: odgovore možeš pregledati, ali ne i mijenjati.</p>');}
   if(data.musicAudio)startSoloSong(sl,q);
   const needsMedia=["pjevaj","stihovi","vizualni"].includes(code)||(/dodaj.*(slik|fotografij)|dodati.*(slik|fotografij)|učitaj.*(audio|isječak)/i.test(q.note||""));
   if(needsMedia&&!q.mediaId&&!q.mediaUrl&&!q.optionImages?.some(Boolean)&&!q.optionMediaIds?.some(Boolean)){
@@ -381,14 +445,14 @@ function soloMove(delta){
  if(soloPlayback){if(delta<0)soloTogglePlayback();else soloPlaybackNext();return;}
  const sl=SLIDES[soloAt];
  if(delta>0&&sl.kind==="score"&&!Object.prototype.hasOwnProperty.call(soloTotals,sl.r)){startSoloPlayback(sl.r);return;}
- if(delta>0&&sl.kind==="score"&&sl.r===2){soloStarted=false;showView("home");return;}
- if(delta>0&&sl.kind==="thanks"){soloStarted=false;showView("home");return;}
+ if(delta>0&&sl.kind==="score"&&sl.r===2){soloSavedReview=null;soloSave("finished",true);soloStarted=false;showView("home");return;}
+ if(delta>0&&sl.kind==="thanks"){soloSavedReview=null;soloSave("finished",true);soloStarted=false;showView("home");return;}
  if(delta<0&&$("soloPrev").disabled)return;
  const active=document.activeElement;
  if(active&&$("soloAnswer").contains(active))active.blur();
  soloAt=Math.min(SLIDES.length-1,Math.max(0,soloAt+delta));
  if(SLIDES[soloAt]?.kind==="connectionHint")soloAt+=delta<0?-1:1;
- renderSolo();
+ soloSavedReview=null;renderSolo();soloSave("active",true);
  if(SLIDES[soloAt].kind==="score")$("soloReview").scrollTop=0;
 }
 function soloStoreInput(e){
@@ -396,6 +460,7 @@ function soloStoreInput(e){
  const a=soloAnswers[keyOf(sl.r,sl.s,sl.i)]??={values:[],risk:false};
  if(e.target.id==="soloRisk")a.risk=e.target.checked;
  else if(e.target.dataset.soloValue!==undefined)a.values[Number(e.target.dataset.soloValue)]=e.target.value;
+ soloSave();
 }
 function printAnswerRow(label,code){
  const choices=code==="abc"?["A","B","C"]:code==="vjerovali"?["Točno","Netočno"]:null;
@@ -463,14 +528,13 @@ function bindPubSwipe(root,canMove,move){
 }
 
 function bindPubModes(){
- window.addEventListener("pagehide",stopSoloSong);
+ window.addEventListener("pagehide",()=>{if(currentView==="solo"&&soloStarted)soloSave();soloFlush(true);stopSoloSong();});
+ window.addEventListener("online",()=>soloFlush());
+ document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&currentView==="solo"&&soloStarted){soloSave();soloFlush(true);}});
+ $("topHome").addEventListener("click",()=>{if(currentView==="solo"&&soloStarted){if(soloPlayback)soloSavedReview={round:soloPlayback.round,cursor:soloPlayback.cursor};soloSave("active",true);}},true);
  bindPubSwipe($("previewPane").closest(".host-display"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
  bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode&&!soloPlayback,delta=>soloMove(delta));
- $("soloStart").addEventListener("click",()=>{
-  unlockSoloSong();
-  if(!soloStarted||confirm("Započeti novu samostalnu igru?")){stopSoloPlayback();soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};soloStarted=true;}
-  endPairing();if(channel){channel.close();channel=null;}showView("solo");
- });
+ $("soloStart").addEventListener("click",()=>{unlockSoloSong();void soloOpen();});
  $("soloReview").addEventListener("click",e=>{
   const sl=SLIDES[soloAt];if(sl.kind!=="score")return;
   if(e.target.closest("#soloPlayReview"))startSoloPlayback(sl.r);
@@ -484,7 +548,7 @@ function bindPubModes(){
   const a=soloAnswers[row.key];if(!a)return;
   a.manual=a.manual||{};a.manual[part]=!a.manual[part];
   p.paused=true;clearTimeout(soloPlaybackTimer);soloPlaybackTimer=null;
-  soloPlaybackFeedback();soloPlaybackSchedule(soloPlaybackNext,2600);
+  soloPlaybackFeedback();soloSave("active",true);soloPlaybackSchedule(soloPlaybackNext,2600);
  });
  $("soloNext").addEventListener("click",()=>soloMove(1));
  $("soloPrev").addEventListener("click",()=>soloMove(-1));
