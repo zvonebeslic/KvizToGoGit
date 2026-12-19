@@ -1466,7 +1466,32 @@ select option {
     "hr",
     "en"
   ],
-  "description": "Kviz pitanja, pitanja za kviz i besplatan online kviz znanja, uz interaktivnu kartu pub kvizova."
+  "description": "Kviz pitanja, pitanja za kviz i besplatan online kviz znanja, uz interaktivnu kartu pub kvizova.",
+  "@id": "https://kviztogo.com/#web",
+  "publisher": {
+    "@id": "https://kviztogo.com/#organizacija"
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://kviztogo.com/#organizacija",
+  "name": "KvizToGo",
+  "url": "https://kviztogo.com/",
+  "logo": "https://kviztogo.com/images/KvizToGo-online-kviz-pitanja.png",
+  "email": "info@kviztogo.com",
+  "sameAs": [
+    "https://www.instagram.com/kviztogo/"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "url": "https://kviztogo.com/podrska#kontakt",
+    "email": "info@kviztogo.com"
+  }
 }
   </script>
 
@@ -1914,7 +1939,9 @@ select option {
     <footer class="site-footer">
         <!-- 1) Gumbi na vrhu -->
         <div class="footer-links">
+            <a href="podrska.html#o-nama" data-i18n="footerAbout">O nama</a>
             <a href="podrska.html" data-i18n="footerSupport">Podrška</a>
+            <a href="podrska.html#kontakt" data-i18n="footerContact">Kontakt</a>
             <a href="legalno.html" data-i18n="footerLegal">Legalno</a>
         </div>
 
@@ -2497,6 +2524,8 @@ const i18n = {
     mapInstruction3: "Dodavanje kviza podrazumijeva navođenje svih točnih podataka.",
     mapInstruction4: "Koordinate s Google karte mogu se upisati s decimalnom točkom ili decimalnim zarezom.",
     footerMain: "KvizToGo – Kviz pitanja, online kviz i karta pub kvizova.",
+    footerAbout: "O nama",
+    footerContact: "Kontakt",
     footerSupport: "Podrška",
     footerLegal: "Legalno",
     statusLive: "LIVE",
@@ -2617,6 +2646,8 @@ const i18n = {
   mapInstruction3: "When adding a quiz, make sure all submitted information is accurate.",
   mapInstruction4: "Google Maps coordinates can be entered with either a decimal point or a decimal comma.",
   footerMain: "KvizToGo – Quiz questions, online quizzes and a pub quiz map.",
+  footerAbout: "About us",
+  footerContact: "Contact",
   footerSupport: "Support",
   footerLegal: "Legal",
   statusLive: "LIVE",

@@ -1,0 +1,17 @@
+# KvizToGo
+
+> KvizToGo povezuje besplatne online kvizove i interaktivnu kartu pub kvizova. Igrači mogu vježbati znanje, izazvati prijatelja ili pronaći kviz u blizini. Organizatori mogu prijaviti svoj događaj za prikaz na karti.
+
+## Igranje
+
+- [Online kvizovi, Dnevnih 30 i tematski kvizovi](https://kviztogo.com/online-kviz): Dnevnih 30 donosi istih 30 pitanja svim igračima toga dana. Blitz traje 60 sekundi. Dostupni su i igra bez vremenskog ograničenja te kvizovi iz pojedinih tema.
+- [Multiplayer](https://kviztogo.com/multiplayer): Dvoboj s prijateljem ili traženje protivnika.
+
+## Pub kvizovi
+
+- [Karta pub kvizova i prijava događaja](https://kviztogo.com/): Pretraživanje prema lokaciji i vrsti kviza. Organizatori ovdje mogu dodati termin i mjesto održavanja.
+
+## Pomoć i pravila
+
+- [Podrška i kontakt](https://kviztogo.com/podrska): Upute za organizatore, česta pitanja i prijava problema. Adresa za podršku je info@kviztogo.com.
+- [Uvjeti korištenja i privatnost](https://kviztogo.com/legalno): Pravila korištenja, odgovornosti organizatora i informacije o postupanju s podacima.
