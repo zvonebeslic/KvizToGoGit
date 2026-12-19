@@ -23,11 +23,12 @@ def fragment(name):
     return (HERE/(name+'.tpl')).read_text(encoding='utf8').strip()
 def asset(name):
     h = hashlib.sha256((ROOT/name).read_bytes()).hexdigest()[:10]
-    return '/'+name+'?v='+h
+    # Resolve files next to the page, including GitHub Pages project subdirectories.
+    return name+'?v='+h
 def label(hr, en):
     return f'<span data-label-en="{e(en)}">{e(hr)}</span>'
 def href(slug, hr, en, css='', attrs=''):
-    return f'<a href="/{slug}" class="{css}"{attrs}>{label(hr,en)}</a>'
+    return f'<a href="{slug}.html" class="{css}"{attrs}>{label(hr,en)}</a>'
 def save(path, text):
     file = ROOT/path
     encoded = (text.rstrip()+'\n').encode()
@@ -110,10 +111,10 @@ def card(slug):
     group,mode,key,hr,en,param=entries[slug]
     attrs=f'id="{slug}" data-entry="{param}"'
     if key:
-        return f'<a class="kt-topic" href="/{slug}" {attrs}>{icon(key)}{label(hr,en)}</a>'
+        return f'<a class="kt-topic" href="{slug}.html" {attrs}>{icon(key)}{label(hr,en)}</a>'
     _,_,_,desc,desc_en=special[slug]
     sym={'all':'cards','50':'stack','blitz60':'flash','abc_blitz':'flash'}.get(mode,'infinity')
-    return f'<a class="kt-option" href="/{slug}" {attrs}>{icon(sym)}<span><strong>{label(hr,en)}</strong><small>{label(desc,desc_en)}</small></span></a>'
+    return f'<a class="kt-option" href="{slug}.html" {attrs}>{icon(sym)}<span><strong>{label(hr,en)}</strong><small>{label(desc,desc_en)}</small></span></a>'
 def group_grid(group,heading=True):
     index,hr,en=groups[group]
     result=f'<section class="kt-group kt-{group}" id="izbor-{group}">'
@@ -184,8 +185,8 @@ def metadata(slug,scroll):
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="{canonical}">
 <meta name="theme-color" content="#0b1220">
-<link rel="icon" type="image/png" href="/images/KvizToGo-online-kviz-pitanja.png">
-<link rel="apple-touch-icon" href="/images/KvizToGo-online-kviz-pitanja.png">
+<link rel="icon" type="image/png" href="images/KvizToGo-online-kviz-pitanja.png">
+<link rel="apple-touch-icon" href="images/KvizToGo-online-kviz-pitanja.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KvizToGo">
 <meta property="og:locale" content="hr_HR">
@@ -198,7 +199,7 @@ def metadata(slug,scroll):
 <meta name="twitter:description" content="{e(lead)}">
 <meta name="twitter:image" content="{HOST}/images/KvizToGo-kvizovi-i-kviz-pitanja.png">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script>
-{styles}<script src="/christmas.js" defer></script>
+{styles}<script src="christmas.js" defer></script>
 </head>'''
 
 def heading(slug):
@@ -225,12 +226,12 @@ def page(slug):
     group,mode,key,hr,en,param=entries.get(slug,('','menu','','','',''))
     scroll=group=='scroll' or slug=='scroll-znanje'
     name,heading_html=heading(slug)
-    back='/' if main else '/online-kviz'+(('#'+slug) if not hub else '')
+    back='./' if main else 'online-kviz.html'+(('#'+slug) if not hub else '')
     source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
     body=[metadata(slug,scroll),f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
     if scroll:
-        body.extend([f'''<header class="head"><a class="logo" href="/">Kviz<b>To</b><i>Go</i></a></header>
+        body.extend([f'''<header class="head"><a class="logo" href="./">Kviz<b>To</b><i>Go</i></a></header>
 <a class="back" id="backLink" href="{back}">← Natrag na kvizove</a><button class="lang" id="langBtn" type="button" aria-label="Promijeni jezik">🇭🇷</button>
 <main class="wrap">''',heading_html])
         if hub:body+=['<div data-scroll-choices>',group_grid('scroll',False),'</div>',script('kviz-assets/stare-veze.js')]
@@ -272,7 +273,10 @@ def build(date):
     assert len({entry[-1] for entry in entries.values()}) == len(entries), 'Duplicate game link'
     changed=set()
     for slug in pages:
-        if save(slug+'.html',page(slug)):changed.add(slug)
+        output=page(slug)
+        if re.search(r"""(?:href|src)\s*=\s*["']/""",output,re.I):
+            raise ValueError(f'Root-relative link would leave the project directory in {slug}.html')
+        if save(slug+'.html',output):changed.add(slug)
     # Keep unrelated URLs and their timestamps. Quiz canonical URLs follow the existing Hostinger redirect.
     sm=ROOT/'sitemap.xml'
     doc=ET.parse(sm)

@@ -5,7 +5,7 @@
     </button>
   </div>
 
-  <a href="/" class="brand-logo" aria-label="KvizToGo početna" data-i18n-aria-label="brandHome">
+  <a href="./" class="brand-logo" aria-label="KvizToGo početna" data-i18n-aria-label="brandHome">
     <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
   </a>
 
