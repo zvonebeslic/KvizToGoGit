@@ -1,8 +1,10 @@
 """Regenerate public quiz pages with Python 3.9+ from the repository root.
 Run python3 scripts/kviz/generate.py --date YYYY-MM-DD when publishing changes.
+Edit header.html and footer.html here to update navigation across the site.
 Keep the order and names of topics in teme.json and the page copy in sadrzaj.txt.
 """
 from pathlib import Path
+import okvir
 import argparse, datetime, hashlib, json, re
 from html import escape as e
 from xml.etree import ElementTree as ET
@@ -100,6 +102,9 @@ symbols={
 'Sport':'M7 3h10v6c0 8-10 8-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v6m-5 0h10',
 'Brendovi':'M3 3h9l10 10-9 9L3 12zM9 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0',
 'Showbiz':'m12 2 3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z',
+'abc':'M2 17l3-10 3 10M3 14h4m4-7h2a2.5 2.5 0 0 1 0 5h-2 2a2.5 2.5 0 0 1 0 5h-2V7m11 1a3 3 0 0 0-4 2v4a3 3 0 0 0 4 2',
+'duel':'M9 13A4 4 0 1 0 9 5a4 4 0 1 0 0 8ZM2 21v-2c0-7 14-7 14 0v2M16 5a4 4 0 0 1 0 8m2 2c3 0 4 2 4 5',
+'calendar':'M4 5h16v16H4zM4 10h16M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2',
 'flash':'M14 2 4 14h7l-1 8 10-13h-7z',
 'infinity':'M12 12C7 2-2 8 3 15c3 4 6 1 9-3 5-10 14-4 9 3-3 4-6 1-9-3',
 'cards':'M3 3h18v7H3zm0 11h18v7H3z',
@@ -137,29 +142,42 @@ def next_quiz():
 <script type="application/json">{data}</script>
 </section>'''
 
-def related(slug):
-    if slug in indexes:
-        other=[(k,h,n) for k,h,n in groups.values() if k!=slug]
-    else:
-        group,mode,key,_,_,_=entries[slug]
-        other=[]
-        if key:
-            for family in ('kviz','abc','scroll'):
-                k=family+'-'+topics[key]['slug']
-                if k!=slug and k in entries:
-                    t=topics[key]
-                    if family=='abc': other.append((k,'ABC · '+t['name'],'ABC · '+t['en']))
-                    elif family=='scroll': other.append((k,'Scroll · '+t['scroll'],'Scroll · '+t['scroll_en']))
-                    else: other.append((k,t['name'],t['en']))
-        elif slug!='dnevnih-30':
-            pairs=[{'abc_blitz','blitz60'}, {'abc_relax','relax'}]
-            for k,vals in special.items():
-                if k!=slug and k!='dnevnih-30' and (entries[k][0]==group or {mode,vals[2]} in pairs):
-                    prefix='ABC · ' if k.startswith('abc-') else ''
-                    other.append((k,prefix+vals[0],prefix+vals[1]))
-        else:other=[('blitz-kviz','Blitz 60s','Blitz 60s'),('kviz-bez-vremena','Bez vremena','No timer')]
-    if slug!='online-kviz':other.append(('online-kviz','Svi kvizovi','All quizzes'))
-    return '<nav class="kt-related" aria-label="Ostali kvizovi">'+''.join(href(k,h,n,'kt-pill') for k,h,n in other)+'</nav>'
+def wheel():
+    # Direct game links and jumps to all three existing sections.
+    items = [
+        ('kviz-znanost','Znanost','Znanost kviz','Science quiz','blue'),
+        ('abc-glazba','Glazba','ABC · Glazba','ABC · Music','mint'),
+        ('multiplayer','duel','Multiplayer','Multiplayer','purple'),
+        ('kviz-nogomet','Nogomet','Nogomet kviz','Football quiz','mint'),
+        ('scroll-nasumicnih-50','stack','Nasumičnih 50','Random 50','purple'),
+        ('abc-anticki-rim','AntickiRim','ABC · Antički Rim','ABC · Ancient Rome','gold'),
+        ('#izbor-kviz','cards','Tematski kvizovi','Themed quizzes','blue'),
+        ('blitz-kviz','flash','Blitz 60s','Blitz 60s','gold'),
+        ('#izbor-abc','abc','ABC pitanja','ABC questions','mint'),
+        ('dnevnih-30','calendar','Dnevnih 30','Daily 30','blue'),
+        ('#izbor-scroll','stack','Scrollanjem do Znanja','Scroll to Knowledge','purple'),
+        ('kviz-bez-vremena','infinity','Bez vremena','No timer','blue'),
+        ('abc-film','Film','ABC · Film','ABC · Film','mint'),
+        ('kviz-gaming','Gaming','Svijet Gaminga','World of Gaming','purple'),
+        ('abc-blitz','flash','ABC · Blitz 60s','ABC · Blitz 60s','gold'),
+        ('scroll-zemljopis','Zemljopis','Scroll · Zemljopis','Scroll · Geography','purple'),
+        ('kviz-sport','Sport','Sport kviz','Sports quiz','blue'),
+    ]
+    def arrow(direction,hr,en):
+        return f'<button type="button" class="kt-turn kt-{direction}" aria-label="{hr}" data-aria-en="{en}" aria-controls="kt-track"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></svg></button>'
+    links=[]
+    for slug,symbol,hr,en,color in items:
+        if not slug.startswith('#') and slug not in entries and slug!='multiplayer':
+            raise ValueError(slug)
+        dest=slug if slug.startswith('#') else slug+'.html'
+        start=' data-start' if slug=='blitz-kviz' else ''
+        links.append(f'<div class="kt-slot"><a href="{dest}" class="kt-choice kt-{color}"{start}>{icon(symbol)}{label(hr,en)}</a></div>')
+    return '\n'.join([
+        '<nav class="kt-wheel" aria-label="Brzi odabir kviza" data-aria-en="Quick quiz picker">',
+        '<div class="kt-scale" aria-hidden="true"></div>',
+        arrow('prev','Prethodni izbor','Previous choice'),
+        '<div class="kt-track" id="kt-track">',*links,'</div>',
+        arrow('next-choice','Sljedeći izbor','Next choice'),'</nav>',script('kviz-assets/kolo.js')])
 
 def metadata(slug,scroll):
     title,lead=pages[slug]
@@ -167,6 +185,7 @@ def metadata(slug,scroll):
     name=title+' | KvizToGo'
     schema={'@context':'https://schema.org','@type':'CollectionPage' if slug in indexes else 'WebPage','name':title,'description':lead,'url':canonical,'inLanguage':'hr','isPartOf':{'@type':'WebSite','name':'KvizToGo','@id':HOST+'/#web','url':HOST+'/'}}
     css=['kviz-assets/scroll.css'] if scroll else ['kviz-assets/igra.css','daily30.css']
+    if slug=='online-kviz': css.append('kviz-assets/kolo.css')
     styles=''.join(f'<link rel="stylesheet" href="{asset(file)}">\n' for file in [*css,'kviz-assets/izbor.css'])
     return f'''<!doctype html>
 <html lang="hr">
@@ -192,7 +211,8 @@ def metadata(slug,scroll):
 <meta name="twitter:description" content="{e(lead)}">
 <meta name="twitter:image" content="{HOST}/images/KvizToGo-kvizovi-i-kviz-pitanja.png">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False)}</script>
-{styles}<script src="christmas.js" defer></script>
+{styles}{okvir.assets(asset)}
+<script src="christmas.js" defer></script>
 </head>'''
 
 def heading(slug):
@@ -223,25 +243,19 @@ def page(slug):
     source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
     body=[metadata(slug,scroll),f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
+    body.append(okvir.header(back,scroll=scroll))
     if scroll:
-        body.extend([f'''<header class="head"><a class="logo" href="./">Kviz<b>To</b><i>Go</i></a></header>
-<a class="back" id="backLink" href="{back}">← Natrag na kvizove</a><button class="lang" id="langBtn" type="button" aria-label="Promijeni jezik">🇭🇷</button>
-<main class="wrap">''',heading_html])
+        body+=['<main class="wrap">',heading_html]
         if hub:body+=['<div data-scroll-choices>',group_grid('scroll',False),'</div>',script('kviz-assets/stare-veze.js')]
-        else:
-            # Keep adjacent modes reachable even with an endless feed.
-            body+=['<details class="kt-tools"><summary>'+label('Drugi kvizovi','Other quizzes')+'</summary>',
-                   related(slug),href('scroll-znanje','Scrollanjem do Znanja','Scroll to Knowledge','kt-pill'),'</details>']
         body+=['<noscript>Za igranje uključi JavaScript.</noscript>','<section class="feed" id="feed"></section><div id="sentinel"></div>']
-        if hub:body.append(related(slug))
-        else:body.extend([next_quiz(),script('kviz-assets/sljedece.js')])
-        body+=['</main>',script('kviz-assets/scroll.js'),SUPABASE,script('scroll-tracking.js')]
+        if not hub:body.extend([next_quiz(),script('kviz-assets/sljedece.js')])
+        body+=['</main>',okvir.footer(),script('kviz-assets/scroll.js'),SUPABASE,script('scroll-tracking.js')]
     else:
-        body+=[fragment('header'),f'<div class="back-map-row"><a class="nav-btn nav-btn--secondary" href="{back}" data-i18n="backMap">← Natrag</a></div>','<main class="page-wrap">']
+        body+=['<main class="page-wrap">']
         if main:body.append('<div id="ktgUpcomingGroupQuizzes" hidden aria-label="Moji grupni kvizovi"></div>')
         body.append(heading_html)
         if main:
-            body+=['<nav class="kt-jump" aria-label="Odabir skupine">'+''.join(f'<a href="#izbor-{k}">{label(*groups[k][1:])}</a>' for k in ['kviz','abc','scroll'])+'</nav>',
+            body+=[wheel(),
                    '<div class="mode-pills" id="mode-pills">',fragment('featured'),fragment('daily-choice'),'</div>',
                    '<div class="kt-standards">'+card('blitz-kviz')+card('kviz-bez-vremena')+'</div>']
             body += [group_grid(k) for k in groups]
@@ -256,14 +270,14 @@ def page(slug):
             finish_button = '<button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>'
             game=game.replace('      <!--FINISH-->\n','' if mode in ('blitz60','abc_blitz','daily30') else '      '+finish_button+'\n')
             body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game,next_quiz(),script('kviz-assets/sljedece.js')]
-        if not main:body.append(related(slug))
         if main or mode=='daily30':body.append(fragment('leaderboard'))
         if main:body.append(fragment('how'))
-        body+=['</main>',fragment('footer'),SUPABASE,script('kviz-assets/profil.js'),script('daily30.js'),script('leaderboards.js'),script('moderation-messages.js'),script('push-notifications.js'),script('kviz-assets/igra.js')]
+        body+=['</main>',okvir.footer(),SUPABASE,script('kviz-assets/profil.js'),script('daily30.js'),script('leaderboards.js'),script('moderation-messages.js'),script('push-notifications.js'),script('kviz-assets/igra.js')]
         if main:body.append('<script src="kompletni-kvizovi/moji-grupni-kvizovi.js?v=1" defer></script>')
     return '\n'.join([*body,'</body>','</html>'])
 
 def build(date):
+    okvir.sync_pages(asset,save)
     assert len({p[0] for p in pages.values()}) == len(pages), 'Duplicate title'
     assert len({p[1] for p in pages.values()}) == len(pages), 'Duplicate introduction'
     assert len({entry[-1] for entry in entries.values()}) == len(entries), 'Duplicate game link'

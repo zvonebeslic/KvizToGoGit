@@ -1569,31 +1569,38 @@ select option {
     </script>
 
 <script src="./christmas.js" defer></script>
+
+<!-- ktg:assets -->
+<link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
+<script src="kviz-assets/okvir.js?v=b33297f9ed" defer></script>
+<!-- /ktg:assets -->
 </head>
 <body>
     <!-- ========================================================= -->
     <!-- HEADER - LIJEVO JEZIK, SREDINA LOGO, DESNO LOGIN -->
     <!-- ========================================================= -->
-    <header class="site-header">
-        <div class="header-side header-side--left">
-            <button class="flag-toggle" id="language-cycle-btn" type="button" data-current-lang="hr" aria-label="Promijeni jezik">
-                <span class="flag-icon" aria-hidden="true"></span>
-            </button>
-        </div>
-
-        <a href="/" class="brand-logo" aria-label="KvizToGo početna">
-            <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
-        </a>
-
-        <div class="header-side header-side--right">
-        <button class="login-btn" type="button" aria-label="Moj profil" id="profile-btn">
-                <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8Z" fill="none" stroke="currentColor" stroke-width="2"/>
-                    <path d="M4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
-            </button>
-        </div>
-    </header>
+    <!-- ktg:header.html -->
+<header class="site-header kt-header kt-home">
+  <div class="kt-return-slot">
+    
+  </div>
+  <a class="brand-logo" href="./" aria-label="KvizToGo početna">
+    <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
+  </a>
+  <div class="kt-actions">
+    <div class="header-side header-side--left">
+      <button class="flag-toggle" id="language-cycle-btn" type="button" data-current-lang="hr" aria-label="Promijeni jezik"><span class="flag-icon" aria-hidden="true"></span></button>
+    </div>
+    <div class="header-side header-side--right">
+      <button class="login-btn" type="button" aria-label="Moj profil" id="profile-btn">
+        <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8ZM4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- /ktg:header.html -->
 
     <!-- ========================================================= -->
     <!-- HERO SLIDER - 4 KLIKABILNE SEKCIJE -->
@@ -1936,33 +1943,25 @@ select option {
             <p data-i18n-html="seoIntroText">Na KvizToGo pronaći ćeš <strong>kviz pitanja</strong> iz zemljopisa, povijesti, znanosti, sporta, filma, glazbe i drugih tema. Pokreni <a href="online-kviz.html">besplatan online kviz</a>, vježbaj pitanja za kviz samostalno ili s ekipom, a zatim na karti pronađi pub kvizove koji se održavaju u tvojoj blizini.</p>
         </section>
 
-    <footer class="site-footer">
-        <!-- 1) Gumbi na vrhu -->
-        <div class="footer-links">
-            <a href="podrska.html#o-nama" data-i18n="footerAbout">O nama</a>
-            <a href="podrska.html" data-i18n="footerSupport">Podrška</a>
-            <a href="podrska.html#kontakt" data-i18n="footerContact">Kontakt</a>
-            <a href="legalno.html" data-i18n="footerLegal">Legalno</a>
-        </div>
-
-        <!-- 2) Ikone IG + email -->
-        <div class="footer-icons">
-            <!-- zamijeni link stvarnim IG profilom -->
-            <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" class="footer-icon" aria-label="Instagram">
-                <span>IG</span>
-            </a>
-            <!-- zamijeni email adresu svojom -->
-            <a href="mailto:info@kviztogo.com" class="footer-icon" aria-label="Email">
-                ✉
-            </a>
-        </div>
-
-        <!-- 3) Copyright -->
-        <p class="footer-copy">
-            © <span id="year"></span>
-            <span data-i18n="footerMain">KvizToGo – Kviz pitanja, online kviz i karta pub kvizova.</span>
-        </p>
-    </footer>
+    <!-- ktg:footer.html -->
+<footer class="site-footer kt-footer">
+  <nav class="kt-foot-links" aria-label="KvizToGo">
+    <a href="podrska.html#o-nama" data-kt-en="About us">O nama</a>
+    <a href="podrska.html" data-kt-en="Support">Podrška</a>
+    <a href="podrska.html#kontakt" data-kt-en="Contact">Kontakt</a>
+    <a href="legalno.html" data-kt-en="Legal">Legalno</a>
+  </nav>
+  <div class="kt-social">
+    <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+    </a>
+    <a href="mailto:info@kviztogo.com" aria-label="E-mail">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+  </div>
+  <p>© <span id="year"></span> KvizToGo – <span data-kt-en="Trivia questions, online quizzes and a pub quiz map.">Kviz pitanja, online kvizovi i karta pub kvizova.</span></p>
+</footer>
+<!-- /ktg:footer.html -->
 
     <!-- Leaflet JS -->
     <script

@@ -2591,7 +2591,7 @@ if (!supabaseClient) {
   }
 
   // Keep the menu unobstructed on phones. A saved or dragged button remains floating.
-  document.querySelector(".back-map-row")?.append(document.getElementById("player-fab-wrap"));
+  document.querySelector(".kt-heading")?.prepend(document.getElementById("player-fab-wrap"));
 
   function restorePlayerFabPosition() {
     const wrap = document.getElementById("player-fab-wrap");

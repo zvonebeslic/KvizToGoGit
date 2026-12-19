@@ -24,35 +24,65 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Online kvizovi znanja i kviz pitanja", "description": "Upiši odgovor, biraj između A, B i C ili skrolaj kroz pitanja. Za dvoboj pozovi prijatelja, a za usporedbu s ostalim igračima odigraj Dnevnih 30.", "url": "https://kviztogo.com/online-kviz", "inLanguage": "hr", "isPartOf": {"@type": "WebSite", "name": "KvizToGo", "@id": "https://kviztogo.com/#web", "url": "https://kviztogo.com/"}}</script>
 <link rel="stylesheet" href="kviz-assets/igra.css?v=bc2471fb08">
 <link rel="stylesheet" href="daily30.css?v=914b0e5fce">
-<link rel="stylesheet" href="kviz-assets/izbor.css?v=eed16cbb15">
+<link rel="stylesheet" href="kviz-assets/kolo.css?v=81e8b4a44f">
+<link rel="stylesheet" href="kviz-assets/izbor.css?v=0a2b22889f">
+<!-- ktg:assets -->
+<link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
+<script src="kviz-assets/okvir.js?v=b33297f9ed" defer></script>
+<!-- /ktg:assets -->
 <script src="christmas.js" defer></script>
 </head>
 <body data-quiz-mode="menu" data-quiz-topic="" data-question-total="14614" data-title-en="Online quizzes and trivia questions | KvizToGo" class="kt-hub kt-menu">
-<header class="site-header">
-  <div class="header-side header-side--left">
-    <button class="flag-toggle" id="language-cycle-btn" type="button" data-current-lang="hr" aria-label="Promijeni jezik">
-      <span class="flag-icon" aria-hidden="true"></span>
-    </button>
+<!-- ktg:header.html -->
+<header class="site-header kt-header">
+  <div class="kt-return-slot">
+    <a class="kt-return" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-kt-en="Back">Natrag</span></a>
   </div>
-
-  <a href="./" class="brand-logo" aria-label="KvizToGo početna" data-i18n-aria-label="brandHome">
+  <a class="brand-logo" href="./" aria-label="KvizToGo početna">
     <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
   </a>
-
-  <div class="header-side header-side--right">
-    <button class="login-btn" type="button" aria-label="Moj profil" id="profile-btn" data-i18n-aria-label="profile">
-      <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8Z" fill="none" stroke="currentColor" stroke-width="2"/>
-        <path d="M4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-      </svg>
-    </button>
+  <div class="kt-actions">
+    <div class="header-side header-side--left">
+      <button class="flag-toggle" id="language-cycle-btn" type="button" data-current-lang="hr" aria-label="Promijeni jezik"><span class="flag-icon" aria-hidden="true"></span></button>
+    </div>
+    <div class="header-side header-side--right">
+      <button class="login-btn" type="button" aria-label="Moj profil" id="profile-btn">
+        <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8ZM4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
   </div>
 </header>
-<div class="back-map-row"><a class="nav-btn nav-btn--secondary" href="./" data-i18n="backMap">← Natrag</a></div>
+<!-- /ktg:header.html -->
 <main class="page-wrap">
 <div id="ktgUpcomingGroupQuizzes" hidden aria-label="Moji grupni kvizovi"></div>
 <div class="kt-heading"><h1 id="pageHeading" data-label-en="Online quizzes and trivia questions">Online kvizovi znanja i kviz pitanja</h1><p id="pageCopy" data-label-en="Type your answers, pick A, B or C, or scroll through trivia. Challenge a friend or try the same Daily 30 as everyone else.">Upiši odgovor, biraj između A, B i C ili skrolaj kroz pitanja. Za dvoboj pozovi prijatelja, a za usporedbu s ostalim igračima odigraj Dnevnih 30.</p></div>
-<nav class="kt-jump" aria-label="Odabir skupine"><a href="#izbor-kviz"><span data-label-en="Themed quizzes">Tematski kvizovi</span></a><a href="#izbor-abc"><span data-label-en="ABC questions">ABC pitanja</span></a><a href="#izbor-scroll"><span data-label-en="Scroll to Knowledge">Scrollanjem do Znanja</span></a></nav>
+<nav class="kt-wheel" aria-label="Brzi odabir kviza" data-aria-en="Quick quiz picker">
+<div class="kt-scale" aria-hidden="true"></div>
+<button type="button" class="kt-turn kt-prev" aria-label="Prethodni izbor" data-aria-en="Previous choice" aria-controls="kt-track"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></svg></button>
+<div class="kt-track" id="kt-track">
+<div class="kt-slot"><a href="kviz-znanost.html" class="kt-choice kt-blue"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></svg><span data-label-en="Science quiz">Znanost kviz</span></a></div>
+<div class="kt-slot"><a href="abc-glazba.html" class="kt-choice kt-mint"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-3v12M9 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0m11-3a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg><span data-label-en="ABC · Music">ABC · Glazba</span></a></div>
+<div class="kt-slot"><a href="multiplayer.html" class="kt-choice kt-purple"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13A4 4 0 1 0 9 5a4 4 0 1 0 0 8ZM2 21v-2c0-7 14-7 14 0v2M16 5a4 4 0 0 1 0 8m2 2c3 0 4 2 4 5"/></svg><span data-label-en="Multiplayer">Multiplayer</span></a></div>
+<div class="kt-slot"><a href="kviz-nogomet.html" class="kt-choice kt-mint"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 7l5 4-2 5H9l-2-5zM12 7V2m5 9 5-1m-7 6 3 4m-9-4-3 4m1-9-5-1"/></svg><span data-label-en="Football quiz">Nogomet kviz</span></a></div>
+<div class="kt-slot"><a href="scroll-nasumicnih-50.html" class="kt-choice kt-purple"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h14v12H3zm4 16h14V9"/></svg><span data-label-en="Random 50">Nasumičnih 50</span></a></div>
+<div class="kt-slot"><a href="abc-anticki-rim.html" class="kt-choice kt-gold"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18L12 3 3 9zm2 3v6m5-6v6m4-6v6m5-6v6M3 21h18"/></svg><span data-label-en="ABC · Ancient Rome">ABC · Antički Rim</span></a></div>
+<div class="kt-slot"><a href="#izbor-kviz" class="kt-choice kt-blue"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v7H3zm0 11h18v7H3z"/></svg><span data-label-en="Themed quizzes">Tematski kvizovi</span></a></div>
+<div class="kt-slot"><a href="blitz-kviz.html" class="kt-choice kt-gold" data-start><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg><span data-label-en="Blitz 60s">Blitz 60s</span></a></div>
+<div class="kt-slot"><a href="#izbor-abc" class="kt-choice kt-mint"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17l3-10 3 10M3 14h4m4-7h2a2.5 2.5 0 0 1 0 5h-2 2a2.5 2.5 0 0 1 0 5h-2V7m11 1a3 3 0 0 0-4 2v4a3 3 0 0 0 4 2"/></svg><span data-label-en="ABC questions">ABC pitanja</span></a></div>
+<div class="kt-slot"><a href="dnevnih-30.html" class="kt-choice kt-blue"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v16H4zM4 10h16M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></svg><span data-label-en="Daily 30">Dnevnih 30</span></a></div>
+<div class="kt-slot"><a href="#izbor-scroll" class="kt-choice kt-purple"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h14v12H3zm4 16h14V9"/></svg><span data-label-en="Scroll to Knowledge">Scrollanjem do Znanja</span></a></div>
+<div class="kt-slot"><a href="kviz-bez-vremena.html" class="kt-choice kt-blue"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12C7 2-2 8 3 15c3 4 6 1 9-3 5-10 14-4 9 3-3 4-6 1-9-3"/></svg><span data-label-en="No timer">Bez vremena</span></a></div>
+<div class="kt-slot"><a href="abc-film.html" class="kt-choice kt-mint"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18v11H3zm0 0L2 6l18-4 1 4-18 4zm5-1L5 6m9 2-3-3m9 1-3-3"/></svg><span data-label-en="ABC · Film">ABC · Film</span></a></div>
+<div class="kt-slot"><a href="kviz-gaming.html" class="kt-choice kt-purple"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6h10c4 0 4 6 5 11q-1 5-6-1H8q-5 6-6 1C3 12 3 6 7 6zM6 11h4m-2-2v4m7-1h.2M18 10h.2"/></svg><span data-label-en="World of Gaming">Svijet Gaminga</span></a></div>
+<div class="kt-slot"><a href="abc-blitz.html" class="kt-choice kt-gold"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2 4 14h7l-1 8 10-13h-7z"/></svg><span data-label-en="ABC · Blitz 60s">ABC · Blitz 60s</span></a></div>
+<div class="kt-slot"><a href="scroll-zemljopis.html" class="kt-choice kt-purple"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c6 5 6 15 0 20-6-5-6-15 0-20"/></svg><span data-label-en="Scroll · Geography">Scroll · Zemljopis</span></a></div>
+<div class="kt-slot"><a href="kviz-sport.html" class="kt-choice kt-blue"><svg class="kt-icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v6c0 8-10 8-10 0zM7 5H3q0 7 5 7m9-7h4q0 7-5 7m-4 3v6m-5 0h10"/></svg><span data-label-en="Sports quiz">Sport kviz</span></a></div>
+</div>
+<button type="button" class="kt-turn kt-next-choice" aria-label="Sljedeći izbor" data-aria-en="Next choice" aria-controls="kt-track"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></svg></button>
+</nav>
+<script src="kviz-assets/kolo.js?v=8e96b80cc7"></script>
 <div class="mode-pills" id="mode-pills">
 <a class="mode-pill mode-pill--free-pub" href="kompletni-kvizovi/pub-kvizovi.html">
           <span class="free-pub-star" aria-hidden="true">✦</span>
@@ -196,26 +226,32 @@
       <button class="knowledge-feature-btn" type="button" disabled data-i18n="comingSoon">Uskoro</button>
     </article>  </section>
 </main>
-<footer class="site-footer">
-  <div class="footer-links">
-    <a href="podrska.html" data-i18n="support">Podrška</a>
-    <a href="legalno.html" data-i18n="legal">Legalno</a>
+<!-- ktg:footer.html -->
+<footer class="site-footer kt-footer">
+  <nav class="kt-foot-links" aria-label="KvizToGo">
+    <a href="podrska.html#o-nama" data-kt-en="About us">O nama</a>
+    <a href="podrska.html" data-kt-en="Support">Podrška</a>
+    <a href="podrska.html#kontakt" data-kt-en="Contact">Kontakt</a>
+    <a href="legalno.html" data-kt-en="Legal">Legalno</a>
+  </nav>
+  <div class="kt-social">
+    <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+    </a>
+    <a href="mailto:info@kviztogo.com" aria-label="E-mail">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
   </div>
-
-  <div class="footer-icons">
-    <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" class="footer-icon" aria-label="Instagram">IG</a>
-    <a href="mailto:info@kviztogo.com" class="footer-icon" aria-label="Email">✉</a>
-  </div>
-
-  <p class="footer-copy">© <span id="year"></span> KvizToGo – <span data-i18n="footerCopy">Kviz pitanja, online kvizovi i karta pub kvizova.</span></p>
+  <p>© <span id="year"></span> KvizToGo – <span data-kt-en="Trivia questions, online quizzes and a pub quiz map.">Kviz pitanja, online kvizovi i karta pub kvizova.</span></p>
 </footer>
+<!-- /ktg:footer.html -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="kviz-assets/profil.js?v=499cd34720"></script>
 <script src="daily30.js?v=49512882be"></script>
 <script src="leaderboards.js?v=32bf364f17"></script>
 <script src="moderation-messages.js?v=ba695cd0f2"></script>
 <script src="push-notifications.js?v=5bfa02f34c"></script>
-<script src="kviz-assets/igra.js?v=40ccffbbf2"></script>
+<script src="kviz-assets/igra.js?v=1f930aaca2"></script>
 <script src="kompletni-kvizovi/moji-grupni-kvizovi.js?v=1" defer></script>
 </body>
 </html>

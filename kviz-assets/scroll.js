@@ -7,12 +7,11 @@ const scrollTitle = document.title;
 function applyLang() {
   document.documentElement.lang = currentLang;
   document.title = currentLang === 'en' ? document.body.dataset.titleEn : scrollTitle;
-  $('#backLink').textContent = tx('back');
   document.querySelectorAll('[data-label-en]').forEach(el => {
     if (!el.hasAttribute('data-label-hr')) el.dataset.labelHr = el.textContent;
     el.textContent = currentLang === 'en' ? el.dataset.labelEn : el.dataset.labelHr;
   });
-  $('#langBtn').textContent = currentLang === 'hr' ? '🇭🇷' : '🇬🇧';
+  $('#langBtn').dataset.currentLang = currentLang;
   $('#langBtn').setAttribute('aria-label',currentLang === 'hr' ? 'Promijeni jezik na engleski' : 'Switch language to Croatian');
   document.querySelectorAll('.q').forEach(refreshCardLanguage);
 }

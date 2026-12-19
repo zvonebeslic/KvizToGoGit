@@ -42,12 +42,35 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 
 .pub-intro{border:0;background:none;box-shadow:none;border-radius:0}
 </style>
+
+<!-- ktg:assets -->
+<link rel="stylesheet" href="../kviz-assets/okvir.css?v=9373a9d86f">
+<script src="../kviz-assets/okvir.js?v=b33297f9ed" defer></script>
+<!-- /ktg:assets -->
 </head>
 <body>
-<header class="site-header"><div class="header-side header-side--left"></div><a href="../" class="brand-logo" aria-label="KvizToGo početna"><span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span></a><div class="header-side header-side--right"><a class="login-btn" href="../profil.html" aria-label="Moj profil"><svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></div></header>
+<!-- ktg:header.html -->
+<header class="site-header kt-header">
+  <div class="kt-return-slot">
+    <a class="kt-return" href="../online-kviz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-kt-en="Back">Natrag</span></a>
+  </div>
+  <a class="brand-logo" href="../" aria-label="KvizToGo početna">
+    <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
+  </a>
+  <div class="kt-actions">
+    <div class="header-side header-side--right">
+      <a class="login-btn" href="../profil.html" aria-label="Moj profil" id="profile-btn">
+        <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 12.2a4.4 4.4 0 1 0 0-8.8 4.4 4.4 0 0 0 0 8.8ZM4.2 21a7.8 7.8 0 0 1 15.6 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+<!-- /ktg:header.html -->
 <main>
 <div id="ktgUpcomingGroupQuizzes" hidden aria-label="Moji grupni kvizovi"></div>
-<a class="ktg-back-btn" href="../online-kviz.html">← Natrag</a>
+
 <section class="pub-intro"><div class="kicker">KVIZTOGO SPECIAL</div><h1>Kompletni pub kvizovi za igranje kod kuće i online</h1><p>Organiziraj pravi pub kviz kod kuće, u kafiću ili na druženju s prijateljima uz kompletne kvizove općeg znanja. Svaki komplet donosi 70 kviz pitanja u 3 kruga i 19 raznovrsnih rubrika, uz odgovore, slike, glazbu, video i bodovanje. Igraj online samostalno ili s prijateljima, preuzmi ulogu voditelja i prikazuj pitanja na jednom ili više TV ekrana, računala ili mobitela. Ekipe se mogu natjecati i iz različitih kuća putem internetske veze. Odaberi kviz i započni igru bez registracije.</p></section>
 <div class="features"><div class="feature"><strong>3 kruga</strong>Raznovrsne kviz rubrike</div><div class="feature"><strong>TV ili mobitel</strong>Voditelj na mobitelu ili računalu</div><div class="feature"><strong>Slike, zvuk i video</strong>Multimedijska pitanja</div><div class="feature"><strong>Listovi za print ili digitalni</strong>Odgovori i bodovanje ekipa</div></div>
 <section aria-labelledby="mode-heading"><h2 class="step-title" id="mode-heading"><span class="step-num">1</span>Odaberi način igranja</h2><div class="mode-list" role="group" aria-label="Način igranja"><button type="button" class="mode-choice" data-mode="host" aria-pressed="false"><span class="mode-icon" aria-hidden="true">🎙️</span><strong>Za voditelje</strong><small>Vodi pub kviz, prikazuj pitanja na jednom ili više TV ekrana, upravljaj tempom i boduj ekipe.</small></button><button type="button" class="mode-choice" data-mode="solo" aria-pressed="true"><span class="mode-icon" aria-hidden="true">👤</span><strong>Igraj sam</strong><small>Rješavaj pitanja vlastitim tempom, upisuj odgovore i provjeri svoje znanje i rezultat.</small></button><button type="button" class="mode-choice" data-mode="group" aria-pressed="false"><span class="mode-icon" aria-hidden="true">👥</span><strong>Igraj s prijateljima</strong><small>Zakaži privatni kviz, pozovi prijatelje iz jedne ili više kuća i natječite se uz automatsko vođenje i ljestvicu.</small></button></div></section>
@@ -56,7 +79,26 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 <p class="note">Prijava nije potrebna. Ekran za publiku možeš povezati kodom voditelja.</p>
 <section class="join"><h2>👥 Imaš pozivnicu za grupni kviz?</h2><p>Pridruži se postojećoj privatnoj sobi putem koda ili pregledaj svoje zakazane kvizove.</p><a class="play" style="text-decoration:none" href="grupni-kviz.html?join=1">Pridruži se kvizu <span aria-hidden="true">›</span></a></section>
 <section class="join"><h2>📺 Spoji ekran za publiku</h2><p>Otvori ovu stranicu na TV-u ili drugom uređaju, unesi kod koji je generirao voditelj i spoji ekran. Ponovi postupak na svakom dodatnom TV-u.</p><form id="join"><input id="room" required maxlength="12" autocomplete="off" autocapitalize="characters" aria-label="Kod ekrana" placeholder="Kod ekrana"><button type="submit">Spoji ekran</button></form></section>
-<footer>KvizToGo · <a href="../legalno.html">Pravila i privatnost</a></footer></main>
+</main>
+<!-- ktg:footer.html -->
+<footer class="site-footer kt-footer">
+  <nav class="kt-foot-links" aria-label="KvizToGo">
+    <a href="../podrska.html#o-nama" data-kt-en="About us">O nama</a>
+    <a href="../podrska.html" data-kt-en="Support">Podrška</a>
+    <a href="../podrska.html#kontakt" data-kt-en="Contact">Kontakt</a>
+    <a href="../legalno.html" data-kt-en="Legal">Legalno</a>
+  </nav>
+  <div class="kt-social">
+    <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+    </a>
+    <a href="mailto:info@kviztogo.com" aria-label="E-mail">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+  </div>
+  <p>© <span id="year"></span> KvizToGo – <span data-kt-en="Trivia questions, online quizzes and a pub quiz map.">Kviz pitanja, online kvizovi i karta pub kvizova.</span></p>
+</footer>
+<!-- /ktg:footer.html -->
 <script>(()=>{let selected="";const labels={host:"Za voditelje",solo:"Igraj sam",group:"Igraj s prijateljima"},actions={host:"Otvori voditeljski način",solo:"Započni kviz",group:"Zakaži kviz"};const buttons=[...document.querySelectorAll(".mode-choice")],volumes=[...document.querySelectorAll(".volume")];function choose(mode){if(!labels[mode])return;selected=mode;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode)));volumes.forEach(a=>{a.href=(mode==="group"?"grupni-kviz.html?vol=":"kviz-uzivo.html?vol=")+a.dataset.volume+(mode==="group"?"":"&mode="+mode);a.removeAttribute("aria-disabled");a.querySelector(".play-label").textContent=actions[mode];});document.getElementById("modeStatus").textContent="Odabrani način: "+labels[mode]+". Odaberi komplet.";try{sessionStorage.setItem("ktg-pub-selected-mode",mode);}catch{}}buttons.forEach(b=>b.addEventListener("click",()=>choose(b.dataset.mode)));volumes.forEach(a=>a.addEventListener("click",e=>{if(!selected){e.preventDefault();buttons[0].focus();}}));choose("solo");})();</script><script src="kviz-uzivo-sync.js?v=9"></script><script>document.getElementById("join").addEventListener("submit",function(e){e.preventDefault();const code=document.getElementById("room").value.trim().toUpperCase();if(!window.KTGSync?.validRoom(code)){document.getElementById("room").setCustomValidity("Unesi valjani kod ekrana.");document.getElementById("room").reportValidity();return;}location.href="kviz-uzivo.html?stage=1&room="+encodeURIComponent(code);});document.getElementById("room").addEventListener("input",function(){this.setCustomValidity("");});</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
 <script src="moji-grupni-kvizovi.js?v=1" defer></script>
 </body></html>

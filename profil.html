@@ -1982,6 +1982,11 @@ body[data-ktg-gate] #ktg-auth-gate{position:fixed;inset:0;z-index:2147483647;dis
 #ktg-gate-actions a,#ktg-gate-actions button{font:inherit;font-size:13px;font-weight:750;color:#fff;border:1px solid #35638b;border-radius:10px;background:#163c58;padding:10px 14px;text-decoration:none;cursor:pointer}
 body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
 </style>
+
+<!-- ktg:assets -->
+<link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
+<script src="kviz-assets/okvir.js?v=b33297f9ed" defer></script>
+<!-- /ktg:assets -->
 </head>
 
 <body data-ktg-gate="pending">
@@ -2006,28 +2011,28 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
  window.addEventListener("pagehide",e=>{if(e.persisted)show(english?"Checking sign-in…":"Provjeravamo prijavu…")});
 })();
 </script>
-  <header class="site-header">
+  <!-- ktg:header.html -->
+<header class="site-header kt-header">
+  <div class="kt-return-slot">
+    <button id="back-btn" type="button" class="kt-return"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-kt-en="Back">Natrag</span></button>
+  </div>
+  <a class="brand-logo" href="./" aria-label="KvizToGo početna">
+    <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
+  </a>
+  <div class="kt-actions">
     <div class="header-side header-side--left">
-      <button class="flag-toggle" id="language-cycle-btn" type="button"
-              data-current-lang="hr" aria-label="Promijeni jezik">
-        <span class="flag-icon" aria-hidden="true"></span>
-      </button>
+      <button class="flag-toggle" id="language-cycle-btn" type="button" data-current-lang="hr" aria-label="Promijeni jezik"><span class="flag-icon" aria-hidden="true"></span></button>
     </div>
+    <div class="header-side header-side--right">
+      <a class="login-btn" href="./" id="home-btn" data-home aria-label="Početna">
+        <svg class="login-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 12 9-8 9 8m-16-2v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+<!-- /ktg:header.html -->
 
-    <a href="index.html" class="brand-logo" aria-label="KvizToGo početna">
-      <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
-    </a>
-
-    <div class="header-side header-side--right"></div>
-  </header>
-
-<div class="back-map-row">
-    <button class="nav-btn" id="back-btn" type="button" data-i18n="backMap">
-        ← Natrag
-    </button>
-</div>
-
-  <main class="page-shell">
+<main class="page-shell">
     <section class="card">
       <div class="card-head">
         <h1 data-i18n="accountTitle">Moj račun</h1>
@@ -2266,9 +2271,25 @@ body[data-ktg-gate="error"] .ktg-gate-spinner{display:none}
     </section>
   </main>
 
-  <footer class="site-footer">
-    © <span id="year"></span> <span data-i18n="footerText">KvizToGo – Kviz pitanja, online kvizovi i karta pub kvizova.</span>
-  </footer>
+  <!-- ktg:footer.html -->
+<footer class="site-footer kt-footer">
+  <nav class="kt-foot-links" aria-label="KvizToGo">
+    <a href="podrska.html#o-nama" data-kt-en="About us">O nama</a>
+    <a href="podrska.html" data-kt-en="Support">Podrška</a>
+    <a href="podrska.html#kontakt" data-kt-en="Contact">Kontakt</a>
+    <a href="legalno.html" data-kt-en="Legal">Legalno</a>
+  </nav>
+  <div class="kt-social">
+    <a href="https://www.instagram.com/kviztogo?igsh=MWQzd2E4bXA1b3Bi" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+    </a>
+    <a href="mailto:info@kviztogo.com" aria-label="E-mail">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+  </div>
+  <p>© <span id="year"></span> KvizToGo – <span data-kt-en="Trivia questions, online quizzes and a pub quiz map.">Kviz pitanja, online kvizovi i karta pub kvizova.</span></p>
+</footer>
+<!-- /ktg:footer.html -->
 
   <div class="modal-backdrop" id="username-modal">
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="username-modal-title">
