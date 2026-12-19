@@ -24,7 +24,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Velika geografska otkrića – ABC kviz o moreplovcima", "description": "Poveži slavne kapetane s njihovim brodovima i odredištima. Iz tri odgovora odaberi onaj koji se uklapa u rutu putovanja.", "url": "https://kviztogo.com/abc-moreplovci", "inLanguage": "hr", "isPartOf": {"@type": "WebSite", "name": "KvizToGo", "@id": "https://kviztogo.com/#web", "url": "https://kviztogo.com/"}}</script>
 <link rel="stylesheet" href="kviz-assets/igra.css?v=bc2471fb08">
 <link rel="stylesheet" href="daily30.css?v=914b0e5fce">
-<link rel="stylesheet" href="kviz-assets/izbor.css?v=8c178169a5">
+<link rel="stylesheet" href="kviz-assets/izbor.css?v=eed16cbb15">
 <script src="christmas.js" defer></script>
 </head>
 <body data-quiz-mode="abc_themed" data-quiz-topic="Moreplovci" data-question-total="14614" data-title-en="ABC · Seafarers | KvizToGo" class="kt-play kt-abc">
@@ -102,6 +102,7 @@
           <button class="btn btn--ghost btn--small" id="btn-reset" data-i18n="resetBtn">Reset kviza</button>
         </div>
       </div>
+      <button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>
     </section>
 
     <aside class="sidebar-card">
@@ -131,7 +132,13 @@
       </div>
     </aside>
   </section>
-<section class="kt-examples" lang="hr"><h2 data-label-en="Warm-up questions">Pitanja za zagrijavanje</h2><details><summary>Koji se ocean nalazi između Europe i Sjeverne Amerike?<span class="kt-answers"><span>A) Indijski</span><span>B) Tihi</span><span>C) Atlantski</span></span><span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>C) Atlantski</p></details><details><summary>Koji je moreplovac 1498. stigao u Indiju oplovivši Afriku?<span class="kt-answers"><span>A) Vasco da Gama</span><span>B) James Cook</span><span>C) Abel Tasman</span></span><span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>A) Vasco da Gama</p></details><details><summary>Koji je brod dovršio prvo putovanje oko svijeta?<span class="kt-answers"><span>A) Endeavour</span><span>B) Victoria</span><span>C) Santa María</span></span><span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>B) Victoria</p></details></section>
+<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
+<h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
+<p data-label-en="Choose an answer to start that quiz. It counts as your first answer.">Odaberi odgovor i kreni u novi kviz. Ovo ti je prvo pitanje.</p>
+<div class="kt-next-list"></div>
+<script type="application/json">[["AntickiRim","anticki-rim","Antički Rim","Ancient Rome"],["AmerickiPredsjednici","americki-predsjednici","Američki predsjednici","U.S. Presidents"],["Zemljopis","zemljopis","Zemljopis","Geography"],["Nogomet","nogomet","Nogomet","Football"],["FloraFauna","flora-fauna","Flora i fauna","Flora & Fauna"],["Film","film","Film","Film"],["Znanost","znanost","Znanost","Science"],["Glazba","glazba","Glazba","Music"],["Knjizevnost","knjizevnost","Književnost","Literature"],["Povijest","povijest","Povijest","History"],["Gaming","gaming","Gaming","Gaming"],["Moreplovci","moreplovci","Moreplovci","Seafarers"],["Sport","sport","Sport","Sport"],["Brendovi","brendovi","Brendovi","Brands"],["Showbiz","showbiz","Showbiz","Showbiz"]]</script>
+</section>
+<script src="kviz-assets/sljedece.js?v=5d3f8eaaed"></script>
 <nav class="kt-related" aria-label="Ostali kvizovi"><a href="kviz-moreplovci.html" class="kt-pill"><span data-label-en="Seafarers">Moreplovci</span></a><a href="scroll-moreplovci.html" class="kt-pill"><span data-label-en="Scroll · Seafarers">Scroll · Moreplovci</span></a><a href="online-kviz.html" class="kt-pill"><span data-label-en="All quizzes">Svi kvizovi</span></a></nav>
 </main>
 <footer class="site-footer">
@@ -153,6 +160,6 @@
 <script src="leaderboards.js?v=32bf364f17"></script>
 <script src="moderation-messages.js?v=ba695cd0f2"></script>
 <script src="push-notifications.js?v=5bfa02f34c"></script>
-<script src="kviz-assets/igra.js?v=8971fabe8b"></script>
+<script src="kviz-assets/igra.js?v=40ccffbbf2"></script>
 </body>
 </html>

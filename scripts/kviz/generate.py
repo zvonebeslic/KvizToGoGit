@@ -1,7 +1,6 @@
 """Regenerate public quiz pages with Python 3.9+ from the repository root.
 Run python3 scripts/kviz/generate.py --date YYYY-MM-DD when publishing changes.
-Keep the order and names of topics in teme.json. In sadrzaj.txt the first answer
-is correct. The builder rotates it among A/B/C and escapes all page copy.
+Keep the order and names of topics in teme.json and the page copy in sadrzaj.txt.
 """
 from pathlib import Path
 import argparse, datetime, hashlib, json, re
@@ -16,9 +15,9 @@ pages = {}
 for line in (HERE/'sadrzaj.txt').read_text(encoding='utf8').splitlines():
     if not line or line.startswith('#'):
         continue
-    address, title, intro, *examples = line.split('|')
+    address, title, intro = line.split('|')
     assert address not in pages and title and intro, address
-    pages[address] = title, intro, examples
+    pages[address] = title, intro
 def fragment(name):
     return (HERE/(name+'.tpl')).read_text(encoding='utf8').strip()
 def asset(name):
@@ -127,23 +126,17 @@ def group_grid(group,heading=True):
     result+='<div class="kt-grid">'+'\n'.join(card(k) for k in games if k not in special)+'</div></section>'
     return result
 
-def examples(slug):
-    rows=pages[slug][2]
-    if not rows:return ''
-    out='<section class="kt-examples" lang="hr"><h2 data-label-en="Warm-up questions">Pitanja za zagrijavanje</h2>'
-    for i,item in enumerate(rows):
-        q,a,*wrong=item.split('~')
-        assert q.endswith('?') and a and len(wrong) in (0,2),item
-        options=''
-        if wrong:
-            answers=[a]+wrong
-            assert len(set(answers))==3
-            idx=(len(slug)+i)%3
-            answers=answers[-idx:]+answers[:-idx] if idx else answers
-            options='<span class="kt-answers">'+''.join(f'<span>{c}) {e(v)}</span>' for c,v in zip('ABC',answers))+'</span>'
-            a='ABC'[idx]+') '+a
-        out+=f'<details><summary>{e(q)}{options}<span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>{e(a)}</p></details>'
-    return out+'</section>'
+def next_quiz():
+    # Keep the topic, link and translated name in sync with the quiz menu.
+    catalog = [[k,t['slug'],t.get('scroll',k),t.get('scroll_en','History')] for k,t in topics.items()]
+    data = json.dumps(catalog,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    return f'''<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
+<h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
+<p data-label-en="Choose an answer to start that quiz. It counts as your first answer.">Odaberi odgovor i kreni u novi kviz. Ovo ti je prvo pitanje.</p>
+<div class="kt-next-list"></div>
+<script type="application/json">{data}</script>
+</section>'''
+
 def related(slug):
     if slug in indexes:
         other=[(k,h,n) for k,h,n in groups.values() if k!=slug]
@@ -169,7 +162,7 @@ def related(slug):
     return '<nav class="kt-related" aria-label="Ostali kvizovi">'+''.join(href(k,h,n,'kt-pill') for k,h,n in other)+'</nav>'
 
 def metadata(slug,scroll):
-    title,lead,_=pages[slug]
+    title,lead=pages[slug]
     canonical=HOST+'/'+slug
     name=title+' | KvizToGo'
     schema={'@context':'https://schema.org','@type':'CollectionPage' if slug in indexes else 'WebPage','name':title,'description':lead,'url':canonical,'inLanguage':'hr','isPartOf':{'@type':'WebSite','name':'KvizToGo','@id':HOST+'/#web','url':HOST+'/'}}
@@ -203,7 +196,7 @@ def metadata(slug,scroll):
 </head>'''
 
 def heading(slug):
-    title,lead,_=pages[slug]
+    title,lead=pages[slug]
     if slug=='online-kviz':
         en='Online quizzes and trivia questions'
         desc='Type your answers, pick A, B or C, or scroll through trivia. Challenge a friend or try the same Daily 30 as everyone else.'
@@ -236,11 +229,12 @@ def page(slug):
 <main class="wrap">''',heading_html])
         if hub:body+=['<div data-scroll-choices>',group_grid('scroll',False),'</div>',script('kviz-assets/stare-veze.js')]
         else:
-            # Keep examples and adjacent modes reachable even with an endless feed.
-            body+=['<details class="kt-tools"><summary>'+label('Zagrijavanje i drugi kvizovi','Warm-up and other quizzes')+'</summary>',
-                   examples(slug),related(slug),href('scroll-znanje','Scrollanjem do Znanja','Scroll to Knowledge','kt-pill'),'</details>']
+            # Keep adjacent modes reachable even with an endless feed.
+            body+=['<details class="kt-tools"><summary>'+label('Drugi kvizovi','Other quizzes')+'</summary>',
+                   related(slug),href('scroll-znanje','Scrollanjem do Znanja','Scroll to Knowledge','kt-pill'),'</details>']
         body+=['<noscript>Za igranje uključi JavaScript.</noscript>','<section class="feed" id="feed"></section><div id="sentinel"></div>']
-        if hub:body.extend([examples(slug),related(slug)])
+        if hub:body.append(related(slug))
+        else:body.extend([next_quiz(),script('kviz-assets/sljedece.js')])
         body+=['</main>',script('kviz-assets/scroll.js'),SUPABASE,script('scroll-tracking.js')]
     else:
         body+=[fragment('header'),f'<div class="back-map-row"><a class="nav-btn nav-btn--secondary" href="{back}" data-i18n="backMap">← Natrag</a></div>','<main class="page-wrap">']
@@ -259,8 +253,10 @@ def page(slug):
                 body+=['<div class="kt-countdown">Dnevnih 30 · ⏳ <strong id="daily30-countdown">--:--:--</strong></div>',fragment('daily')]
             game=fragment('game').replace('>Blitz kviz</h2>',f'>{e(hr)}</h2>').replace('Brza pitanja u 60 sekundi','ABC pitanja' if group=='abc' else 'KvizToGo')
             if mode not in ('blitz60','abc_blitz'): game=game.replace('>60.0</span>','>0:00</span>' if mode=='daily30' else '>∞</span>')
-            body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game]
-        if not main:body.extend([examples(slug),related(slug)])
+            finish_button = '<button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>'
+            game=game.replace('      <!--FINISH-->\n','' if mode in ('blitz60','abc_blitz','daily30') else '      '+finish_button+'\n')
+            body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game,next_quiz(),script('kviz-assets/sljedece.js')]
+        if not main:body.append(related(slug))
         if main or mode=='daily30':body.append(fragment('leaderboard'))
         if main:body.append(fragment('how'))
         body+=['</main>',fragment('footer'),SUPABASE,script('kviz-assets/profil.js'),script('daily30.js'),script('leaderboards.js'),script('moderation-messages.js'),script('push-notifications.js'),script('kviz-assets/igra.js')]

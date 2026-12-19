@@ -83,6 +83,8 @@ if (!supabaseClient) {
       submitAnswer: "Potvrdi odgovor",
       skipBtn: "Preskoči pitanje",
       resetBtn: "Reset kviza",
+      finishBtn: "Završi kviz",
+      roundDone: "Kviz je završen.",
       resultsTitle: "Rezultati & povijest", leaderboardTitle: "🏆 Ljestvica znanja", leaderboardTypeAria: "Vrsta ljestvice", leaderboardPeriodAria: "Razdoblje ljestvice", leaderboardFull: "Prikaži cijelu ljestvicu",
       correctPlural: "točnih",
       success: "uspješnosti",
@@ -190,6 +192,8 @@ if (!supabaseClient) {
       submitAnswer: "Submit answer",
       skipBtn: "Skip question",
       resetBtn: "Reset quiz",
+      finishBtn: "Finish quiz",
+      roundDone: "Quiz finished.",
       resultsTitle: "Results & history", leaderboardTitle: "🏆 Knowledge leaderboard", leaderboardTypeAria: "Leaderboard type", leaderboardPeriodAria: "Leaderboard period", leaderboardFull: "View full leaderboard",
       correctPlural: "correct",
       success: "success rate",
@@ -252,6 +256,8 @@ if (!supabaseClient) {
   }
 
   function setStartButtonState(inProgress) {
+    const finish = document.getElementById("btn-finish");
+    if (finish) finish.hidden = !inProgress;
     const btnStart = document.getElementById("btn-start");
     if (btnStart) {
       btnStart.textContent = tr(inProgress ? "quizInProgress" : "startBtn");
@@ -3253,6 +3259,7 @@ if (!supabaseClient) {
   let activeQuizPlayId = null;
   let activeQuizStartedAt = null;
   let activeQuizSessionId = null;
+  let pendingOpening = null;
 
   /* Aktivno vrijeme: ne broji pozadinski tab/ugaseni ekran ni vise od 5 min bez odgovora ili preskoka. */
   const QUIZ_TRACKING_IDLE_MS = 5 * 60 * 1000;
@@ -3337,6 +3344,7 @@ if (!supabaseClient) {
     }
     activeQuizStartedAt = Date.now();
     activeQuizSessionId = makeQuizSessionId();
+    const sessionId = activeQuizSessionId;
     activeQuizActiveMs = 0;
     activeQuizLastTickAt = activeQuizStartedAt;
     activeQuizLastInteractionAt = activeQuizStartedAt;
@@ -3350,7 +3358,7 @@ if (!supabaseClient) {
         .from("quiz_plays")
         .insert({
           user_id: userId,
-          session_id: activeQuizSessionId,
+          session_id: sessionId,
           quiz_mode: getTrackingQuizMode(),
           topic: getTrackingTopic(),
           correct_answers: 0,
@@ -3361,17 +3369,24 @@ if (!supabaseClient) {
         .single();
 
       if (error) throw error;
-      activeQuizPlayId = data?.id ?? null;
+      const playId = data?.id ?? null;
+      if (activeQuizSessionId === sessionId) activeQuizPlayId = playId;
+      return playId;
     } catch (error) {
-      activeQuizPlayId = null;
+      if (activeQuizSessionId === sessionId) activeQuizPlayId = null;
       console.warn("Statistika kviza nije spremljena:", error);
     }
   }
 
   async function saveQuizAnswer(question, userAnswer, result, skipped) {
     if (!supabaseClient || !question || !activeQuizSessionId) return;
+    const sessionId = activeQuizSessionId;
+    const playId = activeQuizPlayId;
+    const opening = pendingOpening;
 
     try {
+      const linkedPlay = opening ? await opening : playId;
+      if (opening && !linkedPlay) return;
       const { data: authData } = await supabaseClient.auth.getSession();
       const userId = authData?.session?.user?.id || null;
       const answers = Array.isArray(question.answers) ? question.answers : [];
@@ -3379,8 +3394,8 @@ if (!supabaseClient) {
       const { error } = await supabaseClient
         .from("quiz_answers")
         .insert({
-          quiz_play_id: activeQuizPlayId,
-          session_id: activeQuizSessionId,
+          quiz_play_id: linkedPlay ?? (sessionId === activeQuizSessionId ? activeQuizPlayId : null),
+          session_id: sessionId,
           user_id: userId,
           question_id: question.id != null ? String(question.id) : null,
           question_text: getTrackedQuestionText(question),
@@ -3458,6 +3473,8 @@ if (!supabaseClient) {
   }
 
   async function finishQuizTracking(completed) {
+    const opening = pendingOpening;
+    pendingOpening = null;
     if (!supabaseClient) {
       activeQuizPlayId = null;
       activeQuizStartedAt = null;
@@ -3465,7 +3482,7 @@ if (!supabaseClient) {
       resetActiveQuizTimeTracking();
       return;
     }
-    if (!activeQuizPlayId || !activeQuizStartedAt) {
+    if ((!activeQuizPlayId && !opening) || !activeQuizStartedAt) {
       activeQuizPlayId = null;
       activeQuizStartedAt = null;
       activeQuizSessionId = null;
@@ -3474,6 +3491,7 @@ if (!supabaseClient) {
     }
 
     const playId = activeQuizPlayId;
+    const correct = scoreCorrect, wrong = scoreWrong;
     const durationSeconds = getActiveQuizDurationSeconds();
 
     /* Odmah očisti lokalno stanje kako se zapis ne bi zatvorio dvaput. */
@@ -3482,17 +3500,20 @@ if (!supabaseClient) {
     activeQuizSessionId = null;
     resetActiveQuizTimeTracking();
 
+    const finishedAt = new Date().toISOString();
     try {
+      const linkedPlay = opening ? await opening : playId;
+      if (!linkedPlay) return;
       const { error } = await supabaseClient
         .from("quiz_plays")
         .update({
-          finished_at: new Date().toISOString(),
+          finished_at: finishedAt,
           duration_seconds: durationSeconds,
-          correct_answers: scoreCorrect,
-          wrong_answers: scoreWrong,
+          correct_answers: correct,
+          wrong_answers: wrong,
           completed: Boolean(completed)
         })
-        .eq("id", playId);
+        .eq("id", linkedPlay);
 
       if (error) throw error;
     } catch (error) {
@@ -3536,6 +3557,8 @@ if (!supabaseClient) {
       updateModeLabel();
       setQuizInteractionEnabled(true);
       updateTimerUI();
+      const opening = window.KvizNext?.take(currentAbcTopic, ALL_ABC_QUESTIONS);
+      if (opening) launchRound(opening);
     }
     window.KvizLeaderboards?.refreshAll?.();
   });
@@ -4289,10 +4312,7 @@ if (!supabaseClient) {
             return;
           }
         }
-        startNewRound(isTimedMode());
-        if (isMobileQuizLayout()) activateQuizPlayingLayout();
-        if (isAbcMode()) centerQuizCardForAbc();
-        else focusAnswerInputSoon();
+        launchRound();
       });
     }
 
@@ -4363,6 +4383,7 @@ if (!supabaseClient) {
       });
     }
 
+    document.getElementById("btn-finish")?.addEventListener("click", finishUntimedRound);
     if (btnReset) {
       btnReset.addEventListener("click", () => resetQuiz());
     }
@@ -4382,10 +4403,41 @@ if (!supabaseClient) {
 
   /* ------------------ ROUND MANAGEMENT ------------------ */
 
-  function startNewRound(startTimerAlso) {
+  function launchRound(opening = null) {
+    startNewRound(isTimedMode(), opening);
+    if (isMobileQuizLayout()) activateQuizPlayingLayout();
+    if (isAbcMode()) centerQuizCardForAbc();
+    else focusAnswerInputSoon();
+  }
+
+  function hideNextQuizzes() {
+    document.body.classList.remove("kt-round-over");
+    window.KvizNext?.hide();
+  }
+
+  function showNextQuizzes() {
+    document.body.classList.add("kt-round-over");
+    window.KvizNext?.show({pool: ALL_ABC_QUESTIONS, history: currentGameHistory});
+    if (isMobileQuizLayout()) requestAnimationFrame(() => {
+      if (quizFinished) document.querySelector(".sidebar-card")?.scrollIntoView({block:"start", behavior:"instant"});
+    });
+  }
+
+  function startNewRound(startTimerAlso, opening = null) {
+    hideNextQuizzes();
     hideAtomicJokerToolkit();
     finalizeLocalGame(false);
-    void startQuizTracking();
+    const tracking = startQuizTracking();
+    if (opening && supabaseClient) {
+      // The first answer is immediate. Link it to the new play even on a slow
+      // connection, without delaying feedback or the second question.
+      pendingOpening = tracking;
+      tracking.then(() => {
+        if (pendingOpening !== tracking) return;
+        pendingOpening = null;
+        void updateQuizTracking();
+      });
+    }
     setStartButtonState(true);
     const questionTextEl = document.getElementById("question-text");
     if (questionTextEl) delete questionTextEl.dataset.messageKey;
@@ -4411,7 +4463,19 @@ if (!supabaseClient) {
     typingPauseUsedForCurrentQuestion = false;
     setQuizInteractionEnabled(true);
 
+    if (opening) {
+      // The normal shuffled queue is drawn from the end. Move just this one
+      // question to the top and keep the normal picker and history for all draws.
+      ensureQueueReady();
+      questionQueue = questionQueue.filter(q => q.id !== opening.question.id && q.question !== opening.question.question);
+      questionQueue.push(opening.question);
+    }
     loadNextQuestion();
+    if (opening && currentQuestion === opening.question) {
+      const selected = document.querySelector('.abc-answer-button[data-answer-key="' + opening.choice + '"]');
+      setQuizInteractionEnabled(false);
+      handleAbcAnswer(selected, opening.choice);
+    }
 
     if (currentMode === "daily30") window.KvizDaily30?.startStopwatch?.();
     else if (startTimerAlso && isTimedMode()) {
@@ -4421,10 +4485,8 @@ if (!supabaseClient) {
     else stopTimer();
   }
 
-  function finishDaily30Round() {
-    if (currentMode !== "daily30" || quizFinished) return;
+  function endRound() {
     quizFinished = true;
-    const savedResult = window.KvizDaily30?.complete?.(scoreCorrect, scoreTotal);
     finalizeLocalGame(true);
     void finishQuizTracking(true);
     currentQuestion = null;
@@ -4434,7 +4496,24 @@ if (!supabaseClient) {
     setStartButtonState(false);
     closeMobileQuizFocus();
     document.body.classList.add("quiz-results-visible");
+    showNextQuizzes();
+  }
 
+  function finishUntimedRound() {
+    if (isFiniteQuestionMode() || !localGameActive || quizFinished) return;
+    endRound();
+    const text = document.getElementById("question-text");
+    text.dataset.messageKey = "roundDone";
+    text.textContent = tr("roundDone");
+    document.getElementById("question-image").style.display = "none";
+    document.getElementById("question-type-label").textContent = "";
+    document.getElementById("abc-answer-options")?.replaceChildren();
+  }
+
+  function finishDaily30Round() {
+    if (currentMode !== "daily30" || quizFinished) return;
+    const savedResult = window.KvizDaily30?.complete?.(scoreCorrect, scoreTotal);
+    endRound();
     const questionTextEl = document.getElementById("question-text");
     if (questionTextEl) {
       const duration = window.KvizDaily30?.formatDuration?.(savedResult?.durationSeconds || 0) || "—";
@@ -4804,16 +4883,7 @@ if (!supabaseClient) {
         remainingMs = 0;
         updateTimerUI();
         timerRunning = false;
-        quizFinished = true;
-        finalizeLocalGame(true);
-        currentQuestion = null;
-        hideAtomicJokerToolkit();
-        clearQuestionRarityUI();
-        setQuizInteractionEnabled(false);
-        setStartButtonState(false);
-        closeMobileQuizFocus();
-        document.body.classList.add("quiz-results-visible");
-        void finishQuizTracking(true);
+        endRound();
         return;
       }
 
@@ -5154,6 +5224,7 @@ if (!supabaseClient) {
     }
 
     setTimeout(() => {
+      if (!isFiniteQuestionMode() && (quizFinished || currentQuestion !== answeredQuestion)) return;
       if (currentMode === "daily30" && scoreTotal >= 30) {
         finishDaily30Round();
         return;
@@ -5464,6 +5535,7 @@ feedbackNote.innerHTML = currentLang === "en"
   /* ------------------ RESET ------------------ */
 
   function resetQuiz() {
+    hideNextQuizzes();
     finalizeLocalGame(false);
     void finishQuizTracking(false);
     closeMobileQuizFocus();

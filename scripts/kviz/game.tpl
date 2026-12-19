@@ -48,6 +48,7 @@
           <button class="btn btn--ghost btn--small" id="btn-reset" data-i18n="resetBtn">Reset kviza</button>
         </div>
       </div>
+      <!--FINISH-->
     </section>
 
     <aside class="sidebar-card">

@@ -24,7 +24,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Showbiz kviz o poznatim osobama i zvijezdama", "description": "Prepoznaj glazbenike i glumce po nadimcima, pravim imenima i trenucima iz karijere. Upiši ime domaće ili svjetske zvijezde na koju se pitanje odnosi.", "url": "https://kviztogo.com/kviz-showbiz", "inLanguage": "hr", "isPartOf": {"@type": "WebSite", "name": "KvizToGo", "@id": "https://kviztogo.com/#web", "url": "https://kviztogo.com/"}}</script>
 <link rel="stylesheet" href="kviz-assets/igra.css?v=bc2471fb08">
 <link rel="stylesheet" href="daily30.css?v=914b0e5fce">
-<link rel="stylesheet" href="kviz-assets/izbor.css?v=8c178169a5">
+<link rel="stylesheet" href="kviz-assets/izbor.css?v=eed16cbb15">
 <script src="christmas.js" defer></script>
 </head>
 <body data-quiz-mode="themed" data-quiz-topic="Showbiz" data-question-total="14614" data-title-en="Showbiz quiz | KvizToGo" class="kt-play kt-kviz">
@@ -102,6 +102,7 @@
           <button class="btn btn--ghost btn--small" id="btn-reset" data-i18n="resetBtn">Reset kviza</button>
         </div>
       </div>
+      <button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>
     </section>
 
     <aside class="sidebar-card">
@@ -131,7 +132,13 @@
       </div>
     </aside>
   </section>
-<section class="kt-examples" lang="hr"><h2 data-label-en="Warm-up questions">Pitanja za zagrijavanje</h2><details><summary>Pod kojim je imenom poznata pjevačica Tatjana Matejaš?<span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>Tajči</p></details><details><summary>Koju je državu Tereza Kesovija predstavljala na Eurosongu 1966.?<span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>Monako</p></details><details><summary>Tko je pobijedio na prvom Dječjem Eurosongu 2003. godine?<span class="kt-check" data-label-en="Show answer">Prikaži odgovor</span></summary><p>Dino Jelusić</p></details></section>
+<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
+<h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
+<p data-label-en="Choose an answer to start that quiz. It counts as your first answer.">Odaberi odgovor i kreni u novi kviz. Ovo ti je prvo pitanje.</p>
+<div class="kt-next-list"></div>
+<script type="application/json">[["AntickiRim","anticki-rim","Antički Rim","Ancient Rome"],["AmerickiPredsjednici","americki-predsjednici","Američki predsjednici","U.S. Presidents"],["Zemljopis","zemljopis","Zemljopis","Geography"],["Nogomet","nogomet","Nogomet","Football"],["FloraFauna","flora-fauna","Flora i fauna","Flora & Fauna"],["Film","film","Film","Film"],["Znanost","znanost","Znanost","Science"],["Glazba","glazba","Glazba","Music"],["Knjizevnost","knjizevnost","Književnost","Literature"],["Povijest","povijest","Povijest","History"],["Gaming","gaming","Gaming","Gaming"],["Moreplovci","moreplovci","Moreplovci","Seafarers"],["Sport","sport","Sport","Sport"],["Brendovi","brendovi","Brendovi","Brands"],["Showbiz","showbiz","Showbiz","Showbiz"]]</script>
+</section>
+<script src="kviz-assets/sljedece.js?v=5d3f8eaaed"></script>
 <nav class="kt-related" aria-label="Ostali kvizovi"><a href="abc-showbiz.html" class="kt-pill"><span data-label-en="ABC · Showbiz quiz">ABC · Showbiz kviz</span></a><a href="scroll-showbiz.html" class="kt-pill"><span data-label-en="Scroll · Showbiz">Scroll · Showbiz</span></a><a href="online-kviz.html" class="kt-pill"><span data-label-en="All quizzes">Svi kvizovi</span></a></nav>
 </main>
 <footer class="site-footer">
@@ -153,6 +160,6 @@
 <script src="leaderboards.js?v=32bf364f17"></script>
 <script src="moderation-messages.js?v=ba695cd0f2"></script>
 <script src="push-notifications.js?v=5bfa02f34c"></script>
-<script src="kviz-assets/igra.js?v=8971fabe8b"></script>
+<script src="kviz-assets/igra.js?v=40ccffbbf2"></script>
 </body>
 </html>
