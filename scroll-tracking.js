@@ -201,11 +201,6 @@
   new MutationObserver(observeCards).observe(document.getElementById('feed'), {childList:true}); observeCards();
 
   document.addEventListener('click', e => {
-    const mode = e.target.closest('[data-mode]');
-    const topic = e.target.closest('[data-file]');
-    if (mode) start(mode.dataset.mode === '50' ? 'Nasumičnih 50' : 'Beskrajni niz');
-    else if (topic) start(topic.dataset.trackingTopic || topic.dataset.file?.replace(/\.json$/i,'') || topic.textContent.trim());
-
     const card = e.target.closest('.q'); if (!card) return;
     if (e.target.closest('.more')) { learnMore += 1; flush(); }
     if (e.target.closest('.share')) { shares += 1; flush(); }
@@ -265,9 +260,11 @@
   window.addEventListener('pagehide',()=>{tick();flush();});
   setInterval(()=>{if(playId)flush();},10000);
 
-  const p=new URLSearchParams(location.search);
-  if(p.get('mode')==='50')start('Nasumičnih 50');
-  else if(p.get('mode')==='all')start('Beskrajni niz');
-  else if(p.get('topic'))start(p.get('topic').replace(/\.json$/i,''));
-  else if(p.get('q')||p.get('shared'))start('Podijeljeno pitanje', true);
+  // Only a playable page starts a session. Following a link never counts a second play.
+  const params = new URLSearchParams(location.search);
+  const page = document.body.dataset;
+  if (params.get('q') || params.get('shared')) start('Podijeljeno pitanje', true);
+  else if (page.scrollMode === '50') start('Nasumičnih 50');
+  else if (page.scrollMode === 'all') start('Beskrajni niz');
+  else if (page.scrollMode === 'topic') start(page.scrollSource.replace(/\.json$/i, ''));
 })();

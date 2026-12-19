@@ -4,11 +4,16 @@
 
 ## Igranje
 
-- [Online kvizovi, Dnevnih 30 i tematski kvizovi](https://kviztogo.com/online-kviz): Dnevnih 30 donosi istih 30 pitanja svim igračima toga dana. Blitz traje 60 sekundi. Dostupni su i igra bez vremenskog ograničenja te kvizovi iz pojedinih tema.
+- [Svi online kvizovi](https://kviztogo.com/online-kviz) uključuju [Blitz 60s](https://kviztogo.com/blitz-kviz) i [igru bez vremena](https://kviztogo.com/kviz-bez-vremena).
+- [Tematski kvizovi](https://kviztogo.com/tematski-kvizovi) s upisivanjem odgovora po područjima znanja.
+- [ABC pitanja](https://kviztogo.com/abc-kviz) s tri ponuđena odgovora, s vremenom ili bez njega.
+- [Scrollanjem do Znanja](https://kviztogo.com/scroll-znanje) za vježbu i dijeljenje pojedinačnih pitanja.
+- [Dnevnih 30](https://kviztogo.com/dnevnih-30) donosi istih 30 pitanja svim igračima toga dana.
 - [Multiplayer](https://kviztogo.com/multiplayer): Dvoboj s prijateljem ili traženje protivnika.
 
 ## Pub kvizovi
 
+- [Kompletni pub kvizovi](https://kviztogo.com/kompletni-kvizovi/pub-kvizovi) za samostalnu igru, prijatelje i voditelje.
 - [Karta pub kvizova i prijava događaja](https://kviztogo.com/): Pretraživanje prema lokaciji i vrsti kviza. Organizatori ovdje mogu dodati termin i mjesto održavanja.
 
 ## Pomoć i pravila

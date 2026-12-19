@@ -1,0 +1,119 @@
+{
+  "AntickiRim": {
+    "slug": "anticki-rim",
+    "name": "Antički Rim kviz",
+    "en": "Ancient Rome quiz",
+    "scroll": "Antički Rim",
+    "scroll_en": "Ancient Rome",
+    "order": 1
+  },
+  "AmerickiPredsjednici": {
+    "slug": "americki-predsjednici",
+    "name": "Američki predsjednici kviz",
+    "en": "U.S. Presidents quiz",
+    "scroll": "Američki predsjednici",
+    "scroll_en": "U.S. Presidents",
+    "order": 0
+  },
+  "Zemljopis": {
+    "slug": "zemljopis",
+    "name": "Zemljopis kviz",
+    "en": "Geography quiz",
+    "scroll": "Zemljopis",
+    "scroll_en": "Geography",
+    "order": 10
+  },
+  "Nogomet": {
+    "slug": "nogomet",
+    "name": "Nogomet kviz",
+    "en": "Football quiz",
+    "scroll": "Nogomet",
+    "scroll_en": "Football",
+    "order": 8
+  },
+  "FloraFauna": {
+    "slug": "flora-fauna",
+    "name": "FloraFauna kviz",
+    "en": "Flora & Fauna quiz",
+    "scroll": "Flora i fauna",
+    "scroll_en": "Flora & Fauna",
+    "order": 3
+  },
+  "Film": {
+    "slug": "film",
+    "name": "Film kviz",
+    "en": "Film quiz",
+    "scroll": "Film",
+    "scroll_en": "Film",
+    "order": 2
+  },
+  "Znanost": {
+    "slug": "znanost",
+    "name": "Znanost kviz",
+    "en": "Science quiz",
+    "scroll": "Znanost",
+    "scroll_en": "Science",
+    "order": 11
+  },
+  "Glazba": {
+    "slug": "glazba",
+    "name": "Glazba kviz",
+    "en": "Music quiz",
+    "scroll": "Glazba",
+    "scroll_en": "Music",
+    "order": 5
+  },
+  "Knjizevnost": {
+    "slug": "knjizevnost",
+    "name": "Književnost kviz",
+    "en": "Literature quiz",
+    "scroll": "Književnost",
+    "scroll_en": "Literature",
+    "order": 6
+  },
+  "Povijest": {
+    "slug": "povijest",
+    "name": "Povijest kviz",
+    "en": "History quiz"
+  },
+  "Gaming": {
+    "slug": "gaming",
+    "name": "Svijet Gaminga",
+    "en": "World of Gaming",
+    "scroll": "Gaming",
+    "scroll_en": "Gaming",
+    "order": 4
+  },
+  "Moreplovci": {
+    "slug": "moreplovci",
+    "name": "Moreplovci",
+    "en": "Seafarers",
+    "scroll": "Moreplovci",
+    "scroll_en": "Seafarers",
+    "order": 7
+  },
+  "Sport": {
+    "slug": "sport",
+    "name": "Sport kviz",
+    "en": "Sport quiz",
+    "scroll": "Sport",
+    "scroll_en": "Sport",
+    "order": 9
+  },
+  "Brendovi": {
+    "slug": "brendovi",
+    "name": "Brendovi kviz",
+    "en": "Brands quiz",
+    "scroll": "Brendovi",
+    "scroll_en": "Brands",
+    "order": 12
+  },
+  "Showbiz": {
+    "slug": "showbiz",
+    "name": "Showbiz kviz",
+    "en": "Showbiz quiz",
+    "scroll": "Showbiz",
+    "scroll_en": "Showbiz",
+    "order": 13
+  }
+}
