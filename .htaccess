@@ -1,10 +1,25 @@
 RewriteEngine On
 
+# Online kvizovi imaju jednu fizičku mapu i zadržavaju dosadašnje javne URL-ove.
+# Samo izravne zahtjeve prema mapi preusmjeri na kanonsku adresu.
+RewriteRule ^kvizovi(?:/index(?:\.html)?)?/?$ /online-kviz [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+kvizovi/ [NC]
+RewriteCond %{DOCUMENT_ROOT}/kvizovi/$1.html -f
+RewriteRule ^kvizovi/([a-z0-9-]+)(?:\.html)?/?$ /$1 [R=301,L]
+
+# Čisti URL učitava datoteku iz kvizovi/ bez promjene adrese i parametara.
+RewriteCond $1 !^index$
+RewriteCond %{DOCUMENT_ROOT}/kvizovi/$1.html -f
+RewriteRule ^([a-z0-9-]+)/$ /$1 [R=301,L]
+RewriteCond $1 !^index$
+RewriteCond %{DOCUMENT_ROOT}/kvizovi/$1.html -f
+RewriteRule ^([a-z0-9-]+)$ kvizovi/$1.html [L]
+
 # Stare poveznice za kompletne kvizove (zadrži query parametre i pozivnice)
 RewriteRule ^(pub-kvizovi|kviz-uzivo|grupni-kviz|prijenos-pub-kvizova)(?:\.html)?/?$ /kompletni-kvizovi/$1 [R=302,L]
 
-# Preusmjeri .html na URL bez .html
-RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+# Ukloni .html samo iz izravno zatražene putanje, ne iz parametra poput ?redirect=profil.html.
+RewriteCond %{THE_REQUEST} \s/+[^?\s]+\.html[\s?] [NC]
 RewriteRule ^(.+)\.html$ /$1 [R=301,L]
 
 # Ukloni završnu kosu crtu na čistim URL-ovima unutar mape kvizova

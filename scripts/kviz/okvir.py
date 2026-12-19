@@ -16,8 +16,8 @@ FOOTER = (HERE/'footer.html').read_text(encoding='utf8').strip()
 PAGES = {
     'index.html': None, 'podrska.html': './', 'legalno.html': './',
     'login.html': './', 'profil.html': './', 'reset-lozinke.html': 'login.html',
-    'multiplayer.html': 'online-kviz.html',
-    'kompletni-kvizovi/pub-kvizovi.html': '../online-kviz.html',
+    'kvizovi/multiplayer.html': 'kvizovi/online-kviz.html',
+    'kompletni-kvizovi/pub-kvizovi.html': '../kvizovi/online-kviz.html',
     'kompletni-kvizovi/grupni-kviz.html': 'pub-kvizovi.html',
     'kompletni-kvizovi/kviz-uzivo.html': 'pub-kvizovi.html',
     'kompletni-kvizovi/prijenos-pub-kvizova.html': 'pub-kvizovi.html',
@@ -68,7 +68,8 @@ def footer(prefix=''):
 
 def sync_pages(asset, save):
     for path, back in PAGES.items():
-        prefix = '../' if '/' in path else ''
+        # Online pages use a project-root <base>. Pub pages are directory-relative.
+        prefix = '../' if path.startswith('kompletni-kvizovi/') else ''
         source = (ROOT/path).read_text(encoding='utf8')
         for key, markup in [('assets',assets(asset,prefix)),('header.html',header(back,Path(path).name,prefix)),('footer.html',footer(prefix))]:
             pattern = rf'<!-- ktg:{re.escape(key)} -->.*?<!-- /ktg:{re.escape(key)} -->'

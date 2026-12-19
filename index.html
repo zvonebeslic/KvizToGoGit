@@ -1608,7 +1608,7 @@ select option {
     <section class="hero-section" aria-label="Glavne opcije">
         <div class="hero-shell">
             <div class="hero-track" id="hero-track">
-                <a class="hero-slide hero-slide--test" id="hero-test-link" href="online-kviz.html">
+                <a class="hero-slide hero-slide--test" id="hero-test-link" href="kvizovi/online-kviz.html">
                     <div class="hero-content">
                         <h1 class="hero-title" data-i18n="hero2Title">Kviz pitanja za testiranje znanja</h1>
                         <span class="hero-more" data-i18n="heroMore">Klikni za više</span>
@@ -1940,7 +1940,7 @@ select option {
 
   <section class="seo-intro" aria-labelledby="seo-intro-title">
             <h2 id="seo-intro-title" data-i18n="seoIntroTitle">Kviz pitanja za zabavu, učenje i pub kviz</h2>
-            <p data-i18n-html="seoIntroText">Na KvizToGo pronaći ćeš <strong>kviz pitanja</strong> iz zemljopisa, povijesti, znanosti, sporta, filma, glazbe i drugih tema. Pokreni <a href="online-kviz.html">besplatan online kviz</a>, vježbaj pitanja za kviz samostalno ili s ekipom, a zatim na karti pronađi pub kvizove koji se održavaju u tvojoj blizini.</p>
+            <p data-i18n-html="seoIntroText">Na KvizToGo pronaći ćeš <strong>kviz pitanja</strong> iz zemljopisa, povijesti, znanosti, sporta, filma, glazbe i drugih tema. Pokreni <a href="kvizovi/online-kviz.html">besplatan online kviz</a>, vježbaj pitanja za kviz samostalno ili s ekipom, a zatim na karti pronađi pub kvizove koji se održavaju u tvojoj blizini.</p>
         </section>
 
     <!-- ktg:footer.html -->
@@ -2551,7 +2551,7 @@ const i18n = {
     testCtaTitle: "Kviz pitanja i online kviz",
     testCtaSub: "Odgovaraj na raznovrsna kviz pitanja, provjeri svoje znanje i otkrij nove zanimljivosti kroz pitanja za kviz iz brojnih tema.",
     seoIntroTitle: "Kviz pitanja za zabavu, učenje i pub kviz",
-    seoIntroText: "Na KvizToGo pronaći ćeš <strong>kviz pitanja</strong> iz zemljopisa, povijesti, znanosti, sporta, filma, glazbe i drugih tema. Pokreni <a href=\"online-kviz.html\">besplatan online kviz</a>, vježbaj pitanja za kviz samostalno ili s ekipom, a zatim na karti pronađi pub kvizove koji se održavaju u tvojoj blizini.",
+    seoIntroText: "Na KvizToGo pronaći ćeš <strong>kviz pitanja</strong> iz zemljopisa, povijesti, znanosti, sporta, filma, glazbe i drugih tema. Pokreni <a href=\"kvizovi/online-kviz.html\">besplatan online kviz</a>, vježbaj pitanja za kviz samostalno ili s ekipom, a zatim na karti pronađi pub kvizove koji se održavaju u tvojoj blizini.",
     statsTotalQuestions: "Broj pitanja",
     statsFootball: "Nogomet",
     statsFilm: "Film",
@@ -2673,7 +2673,7 @@ const i18n = {
   testCtaTitle: "Quiz questions and online quiz",
   testCtaSub: "Answer varied quiz questions, test your knowledge and discover new facts through questions from many different topics.",
   seoIntroTitle: "Quiz questions for fun, learning and pub quizzes",
-  seoIntroText: "KvizToGo offers <strong>quiz questions</strong> about geography, history, science, sport, film, music and many other topics. Start a <a href=\"online-kviz.html\">free online quiz</a>, practise questions alone or with your team, then use the map to find pub quizzes near you.",
+  seoIntroText: "KvizToGo offers <strong>quiz questions</strong> about geography, history, science, sport, film, music and many other topics. Start a <a href=\"kvizovi/online-kviz.html\">free online quiz</a>, practise questions alone or with your team, then use the map to find pub quizzes near you.",
   statsTotalQuestions: "Number of questions",
   statsFootball: "Football",
   statsFilm: "Film",
@@ -4236,7 +4236,7 @@ function showAddQuizLoginNotice() {
 
 function showTestKnowledgeLoginNotice() {
   showLoginNotice({
-    returnPage: "online-kviz.html",
+    returnPage: "kvizovi/online-kviz.html",
     message: currentLang === "en"
       ? "To test your knowledge, you must first sign in to your account or create a new account."
       : "Da biste testirali svoje znanje, prvo se morate prijaviti na svoj račun ili napraviti novi račun."
@@ -4721,7 +4721,7 @@ function initFindQuizzesButton() {
 
 function openQuizAsGuest(event) {
   if (event) event.preventDefault();
-  window.location.href = window.KvizToGoFreshUrl ? window.KvizToGoFreshUrl("online-kviz.html") : "online-kviz.html";
+  window.location.href = window.KvizToGoFreshUrl ? window.KvizToGoFreshUrl("kvizovi/online-kviz.html") : "kvizovi/online-kviz.html";
 }
 
 function initTestKnowledgeButton() {

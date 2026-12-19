@@ -4,6 +4,10 @@
   if (!wheel) return;
   const track = wheel.querySelector(".kt-track");
   const tiles = [...track.querySelectorAll(".kt-choice")];
+  // Keep jumps within this exact page, including its query string and clean URL.
+  for (const tile of tiles) {
+    if (tile.hash.startsWith("#izbor-")) tile.href = location.pathname + location.search + tile.hash;
+  }
   const colors = tiles.map(tile => getComputedStyle(tile).getPropertyValue("--ink"));
   const prev = wheel.querySelector(".kt-prev");
   const next = wheel.querySelector(".kt-next-choice");

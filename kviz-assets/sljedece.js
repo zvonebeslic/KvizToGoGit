@@ -43,17 +43,17 @@
     leaving = true;
     for (const b of list.querySelectorAll("button")) b.disabled = true;
     button.setAttribute("aria-pressed", "true");
-    let target = "abc-" + slug + ".html";
+    const target = new URL("kvizovi/abc-" + slug + ".html", document.baseURI);
     try {
       const token = crypto.randomUUID?.() || Date.now() + "-" + Math.random().toString(36).slice(2);
       sessionStorage.setItem(pendingKey, JSON.stringify({
         token, topic, time: Date.now(), id: q.id, question: q.question, options: q.abcOptions, choice
       }));
-      target += "#igraj-" + token;
+      target.hash = "igraj-" + token;
     } catch {
       // Storage disabled: the topic page is still playable manually.
     }
-    location.assign(target);
+    location.assign(target.href);
   }
 
   window.addEventListener("pageshow", event => {

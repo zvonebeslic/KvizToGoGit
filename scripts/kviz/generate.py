@@ -1,6 +1,7 @@
 """Regenerate public quiz pages with Python 3.9+ from the repository root.
 Run python3 scripts/kviz/generate.py --date YYYY-MM-DD when publishing changes.
 Edit header.html and footer.html here to update navigation across the site.
+Quiz documents live in kvizovi/. Keep the clean production URLs in sync with .htaccess.
 Keep the order and names of topics in teme.json and the page copy in sadrzaj.txt.
 """
 from pathlib import Path
@@ -24,12 +25,15 @@ def fragment(name):
     return (HERE/(name+'.tpl')).read_text(encoding='utf8').strip()
 def asset(name):
     h = hashlib.sha256((ROOT/name).read_bytes()).hexdigest()[:10]
-    # Resolve files next to the page, including GitHub Pages project subdirectories.
+    # Resolve shared assets against the project root, also on GitHub Pages.
     return name+'?v='+h
 def label(hr, en):
     return f'<span data-label-en="{e(en)}">{e(hr)}</span>'
+def quiz_path(slug):
+    return f'kvizovi/{slug}.html'
+
 def href(slug, hr, en, css='', attrs=''):
-    return f'<a href="{slug}.html" class="{css}"{attrs}>{label(hr,en)}</a>'
+    return f'<a href="{quiz_path(slug)}" class="{css}"{attrs}>{label(hr,en)}</a>'
 def save(path, text):
     file = ROOT/path
     encoded = (text.rstrip()+'\n').encode()
@@ -115,10 +119,10 @@ def card(slug):
     group,mode,key,hr,en,param=entries[slug]
     attrs=f'id="{slug}" data-entry="{param}"'
     if key:
-        return f'<a class="kt-topic" href="{slug}.html" {attrs}>{icon(key)}{label(hr,en)}</a>'
+        return f'<a class="kt-topic" href="{quiz_path(slug)}" {attrs}>{icon(key)}{label(hr,en)}</a>'
     _,_,_,desc,desc_en=special[slug]
     sym={'all':'cards','50':'stack','blitz60':'flash','abc_blitz':'flash'}.get(mode,'infinity')
-    return f'<a class="kt-option" href="{slug}.html" {attrs}>{icon(sym)}<span><strong>{label(hr,en)}</strong><small>{label(desc,desc_en)}</small></span></a>'
+    return f'<a class="kt-option" href="{quiz_path(slug)}" {attrs}>{icon(sym)}<span><strong>{label(hr,en)}</strong><small>{label(desc,desc_en)}</small></span></a>'
 def group_grid(group,heading=True):
     index,hr,en=groups[group]
     result=f'<section class="kt-group kt-{group}" id="izbor-{group}">'
@@ -169,7 +173,7 @@ def wheel():
     for slug,symbol,hr,en,color in items:
         if not slug.startswith('#') and slug not in entries and slug!='multiplayer':
             raise ValueError(slug)
-        dest=slug if slug.startswith('#') else slug+'.html'
+        dest=quiz_path('online-kviz')+slug if slug.startswith('#') else quiz_path(slug)
         start=' data-start' if slug=='blitz-kviz' else ''
         links.append(f'<div class="kt-slot"><a href="{dest}" class="kt-choice kt-{color}"{start}>{icon(symbol)}{label(hr,en)}</a></div>')
     return '\n'.join([
@@ -191,6 +195,7 @@ def metadata(slug,scroll):
 <html lang="hr">
 <head>
 <meta charset="UTF-8">
+<base href="../">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,interactive-widget=resizes-content">
 <title>{e(name)}</title>
 <meta name="description" content="{e(lead)}">
@@ -239,7 +244,7 @@ def page(slug):
     group,mode,key,hr,en,param=entries.get(slug,('','menu','','','',''))
     scroll=group=='scroll' or slug=='scroll-znanje'
     name,heading_html=heading(slug)
-    back='./' if main else 'online-kviz.html'+(('#'+slug) if not hub else '')
+    back='./' if main else quiz_path('online-kviz')+(('#'+slug) if not hub else '')
     source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
     body=[metadata(slug,scroll),f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
@@ -277,6 +282,7 @@ def page(slug):
     return '\n'.join([*body,'</body>','</html>'])
 
 def build(date):
+    (ROOT/'kvizovi').mkdir(exist_ok=True)
     okvir.sync_pages(asset,save)
     assert len({p[0] for p in pages.values()}) == len(pages), 'Duplicate title'
     assert len({p[1] for p in pages.values()}) == len(pages), 'Duplicate introduction'
@@ -286,7 +292,10 @@ def build(date):
         output=page(slug)
         if re.search(r"""(?:href|src)\s*=\s*["']/""",output,re.I):
             raise ValueError(f'Root-relative link would leave the project directory in {slug}.html')
-        if save(slug+'.html',output):changed.add(slug)
+        if save(quiz_path(slug),output):changed.add(slug)
+    # GitHub Pages has no server rewrites. Resolve bookmarks to moved files only.
+    old_names = json.dumps(sorted([*pages,'multiplayer']),separators=(',',':'))
+    save('404.html',fragment('404').replace('<!--QUIZ_NAMES-->',old_names))
     # Keep unrelated URLs and their timestamps. Quiz canonical URLs follow the existing Hostinger redirect.
     sm=ROOT/'sitemap.xml'
     doc=ET.parse(sm)
