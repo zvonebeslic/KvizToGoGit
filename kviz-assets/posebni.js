@@ -33,6 +33,13 @@
     return /^[+-]?\d+(?:\.\d+)?$/.test(s) ? Number(s) : NaN;
   }
 
+  function answerLimits(item) {
+    // Only whole values inside the original tolerance are accepted for whole answers.
+    return Number.isInteger(item.answer)
+      ? [Math.ceil(item.min), Math.floor(item.max)]
+      : [item.min, item.max];
+  }
+
   function updateScore() {
     const values = [points, attempts, (attempts ? Math.round(100 * points / attempts) : 0) + ' % uspješnosti', points, attempts - points];
     totals.forEach((node, i) => { node.textContent = values[i]; });
@@ -73,7 +80,8 @@
       input.disabled = false;
       input.value = '';
       get('unit').textContent = item.unit ? '(' + item.unit + ')' : '';
-      input.inputMode = item.min >= 0 ? 'decimal' : 'text';
+      const [min] = answerLimits(item);
+      input.inputMode = min < 0 ? 'text' : Number.isInteger(item.answer) ? 'numeric' : 'decimal';
     } else {
       options.replaceChildren(...shuffle(item.options.map((label, original) => {
         const button = document.createElement('button');
@@ -125,12 +133,18 @@
       return;
     }
     const item = queue[index];
-    const ok = value >= item.min && value <= item.max;
+    if (Number.isInteger(item.answer) && !Number.isInteger(value)) {
+      feedback.textContent = 'Za ovo pitanje upiši cijeli broj.';
+      input.focus();
+      return;
+    }
+    const [min, max] = answerLimits(item);
+    const ok = value >= min && value <= max;
     const unit = item.unit ? ' ' + item.unit : '';
+    const range = min === max ? '' : ' Prihvatljiv raspon: ' + fmt.format(min) + ' do ' + fmt.format(max) + unit + '.';
     input.disabled = true;
     form.querySelector('button').disabled = true;
-    answered(ok, 'Točan odgovor: ' + fmt.format(item.answer) + unit +
-      '. Prihvatljiv raspon: ' + fmt.format(item.min) + ' do ' + fmt.format(item.max) + unit + '.',
+    answered(ok, 'Točan odgovor: ' + fmt.format(item.answer) + unit + '.' + range,
       fmt.format(value) + unit, fmt.format(item.answer) + unit);
   });
   next.addEventListener('click', () => {
