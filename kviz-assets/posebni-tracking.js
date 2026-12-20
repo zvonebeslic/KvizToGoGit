@@ -73,6 +73,7 @@
         return {userId, visitorId: visitorAtStart, key: storageKey(userId, visitorAtStart)};
       } catch (_) { return null; }
     });
+    const bufferedViews=new Set();
     let chain = Promise.resolve(), closed = false, contributed = false;
     let active=false, activeMs = 0, lastTick = Date.now(), lastAction = lastTick;
     let visible = document.visibilityState === 'visible';
@@ -111,18 +112,45 @@
       lastAction=lastTick=Date.now();
       startedAt||=new Date(lastTick).toISOString();
     }
+    const viewCap = mode === 'pub_quiz' ? 70 : 600;
+    function mergeViews(run, items) {
+      const prior = Array.isArray(run.viewedIds) ? run.viewedIds : [];
+      const next = [...new Set([...prior, ...items])].slice(0, viewCap);
+      if (next.length === prior.length) return false;
+      run.viewedIds = next;
+      return true;
+    }
+    function view(id, {start: begin = true} = {}) {
+      if (closed || id == null || document.visibilityState !== 'visible') return chain;
+      const value=text(id,180);
+      if (!value) return chain;
+      if (!active) {
+        if(bufferedViews.size < viewCap)bufferedViews.add(value);
+        return begin ? start() : chain;
+      }
+      return enqueue(current => {
+        if (!current || current.completed || !mergeViews(current,[value])) return null;
+        contributed=true;
+        return current;
+      });
+    }
     function start() {
       if(closed||active)return chain;
       activate();
+      const views=[...bufferedViews];
+      bufferedViews.clear();
       return enqueue((current,{userId,visitorId})=>{
-        if(current)return null;
+        if(current?.completed)return null;
+        const run=current||{sessionId,mode,topic,startedAt,userId,visitorId,answers:[],durationSeconds:0,finishedAt:null,completed:false};
+        const changed=mergeViews(run,views);
+        if(current&&!changed)return null;
         contributed=true;
-        return {sessionId,mode,topic,startedAt,userId,visitorId,answers:[],durationSeconds:0,finishedAt:null,completed:false};
+        return run;
       });
     }
     function answer(item) {
       if (closed || item?.id == null) return Promise.resolve(false);
-      activate();tick(); lastAction = lastTick;
+      void start();tick(); lastAction = lastTick;
       const durationSeconds = Math.round(activeMs / 1000);
       const skipped = Boolean(item.skipped);
       const event = {
@@ -144,6 +172,7 @@
           if(fields.every(field=>(previous[field]??null)===(event[field]??null)))return null;
         }else if((current?.answers.length||0)>=650)return null;
         const run=current||{sessionId,mode,topic,startedAt,userId,visitorId,answers:[]};
+        mergeViews(run,[event.id]);
         const updated={...event,revision:revisionOf(run)+1};
         if(duplicate>=0)run.answers[duplicate]=updated;
         else run.answers.push(updated);
@@ -181,7 +210,7 @@
       void start();
       tick(); lastAction = lastTick;
     }
-    return {sessionId,start,answer,finish,interact,checkpoint};
+    return {sessionId,start,view,answer,finish,interact,checkpoint};
   }
   const GUEST_SECRET='kviztogo_special_guest_secret_v1';
   const PROJECT='https://hssfjguysejbosvholqu.supabase.co';
@@ -204,6 +233,7 @@
       p_session:run.sessionId,p_mode:run.mode,p_topic:run.topic||null,p_started:run.startedAt,
       p_finished:run.finishedAt||null,p_duration:Math.max(0,Math.round(Number(run.durationSeconds)||0)),
       p_completed:run.completed===true,p_visitor:run.visitorId||null,p_guest_key:secret,
+      p_viewed:new Set(Array.isArray(run.viewedIds)?run.viewedIds:[]).size,
       p_answers:run.answers.filter(a=>revisionOf(a)>Number(run.syncedRevision??-1)).map(a=>({
         id:a.id,question:a.question,given:a.chosen,expected:a.expected,correct:a.correct,exact:a.exact,
         skipped:a.skipped,reason:a.reason,answered_at:a.answeredAt,language:a.language==='en'?'en':'hr',
@@ -278,5 +308,5 @@
   window.addEventListener('pageshow',kick);
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')scheduleFlush(100);});
   scheduleFlush();
-  window.KvizSpecialTracking={create,read,flush};
+  window.KvizSpecialTracking={create,read,flush,visitorId:guestId};
 })();

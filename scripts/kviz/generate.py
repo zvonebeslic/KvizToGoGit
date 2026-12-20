@@ -248,7 +248,7 @@ def page(slug):
     source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
     head=metadata(slug,scroll)
-    if main:head=head.replace('</head>',f'<link rel="stylesheet" href="{asset('kviz-assets/posebni.css')}">\n</head>')
+    if main:head=head.replace('</head>',f'<link rel="stylesheet" href="{asset('kviz-assets/posebni.css')}">\n<link rel="stylesheet" href="{asset('kompletni-kvizovi/moji-grupni-kvizovi.css')}">\n</head>')
     body=[head,f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
     body.append(okvir.header(back,scroll=scroll))
     if scroll:
@@ -280,7 +280,7 @@ def page(slug):
         if main or mode=='daily30':body.append(fragment('leaderboard'))
         if main:body.append(fragment('how'))
         body+=['</main>',okvir.footer(),SUPABASE,script('kviz-assets/profil.js'),script('daily30.js'),script('leaderboards.js'),script('moderation-messages.js'),script('push-notifications.js'),script('kviz-assets/igra.js')]
-        if main:body.append('<script src="kompletni-kvizovi/moji-grupni-kvizovi.js?v=1" defer></script>')
+        if main:body.append(f'<script src="{asset('kompletni-kvizovi/moji-grupni-kvizovi.js')}" defer></script>')
     return '\n'.join([*body,'</body>','</html>'])
 
 def build(date):
@@ -319,7 +319,7 @@ def build(date):
     for item in doc.getroot():
         loc=item.find('{*}loc').text
         key=loc.removeprefix(HOST+'/').removesuffix('.html')
-        if key in pages or key=='multiplayer': loc=HOST+'/'+key
+        if key in pages or key in ('multiplayer','podrska','legalno'): loc=HOST+'/'+key
         urls[loc]=item.findtext('{*}lastmod')
     for key in [*pages,'multiplayer','kompletni-kvizovi/pub-kvizovi','procjena','izbaci-uljeza']:
         loc=HOST+'/'+key

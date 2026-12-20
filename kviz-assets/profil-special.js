@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const modes = Object.freeze(['pub_quiz', 'procjena', 'izbaci_uljeza']);
-  const blank = () => ({gamesPlayed:0, finishedGames:0, totalCorrect:0, totalWrong:0, bestScore:0, bestTotal:0, bestPercent:0, longestStreak:null, durationSeconds:0, discoveredQuestionIds:[]});
+  const blank = () => ({gamesPlayed:0, finishedGames:0, viewedQuestions:0, totalCorrect:0, totalWrong:0, bestScore:0, bestTotal:0, bestPercent:0, longestStreak:null, durationSeconds:0, discoveredQuestionIds:[]});
   const empty = () => Object.fromEntries(modes.map(mode => [mode, blank()]));
   const count = n => Math.max(0, Math.trunc(Number(n) || 0));
 
@@ -11,10 +11,10 @@
       const mode = play.quiz_mode;
       if (!modes.includes(mode) || !play.id || sessions.has(String(play.id))) continue;
       const correct = count(play.correct_answers), wrong = count(play.wrong_answers), total = correct + wrong;
-      if (!total && play.completed !== true) continue;
       const result = totals[mode], percent = total ? Math.round(100 * correct / total) : 0;
       result.gamesPlayed++;
       if (play.completed === true) result.finishedGames++;
+      result.viewedQuestions += Math.max(total,count(play.viewed_questions));
       result.totalCorrect += correct;
       result.totalWrong += wrong;
       result.durationSeconds += count(play.duration_seconds);
@@ -77,7 +77,7 @@
     for (const run of localRuns) {
       if (!run?.sessionId || !modes.includes(run.mode) || !Array.isArray(run.answers)) continue;
       const rows = run.answers.filter(answer => answer?.skipped !== true && typeof answer?.correct === "boolean");
-      if (!rows.length && run.completed !== true) continue;
+      if (!rows.length && run.completed !== true && !Number.isFinite(Date.parse(run.startedAt))) continue;
       const correct = rows.filter(answer => answer.correct).length, key = run.mode + ":" + run.sessionId;
       const remote = sessions.get(key);
       const remoteTotal = count(remote?.correct_answers) + count(remote?.wrong_answers);
@@ -86,7 +86,8 @@
       const localId = "local:" + key;
       sessions.set(key, {
         id:localId, quiz_mode:run.mode, completed:run.completed === true || remote?.completed === true,
-        correct_answers:correct, wrong_answers:rows.length-correct, duration_seconds:Math.max(count(run.durationSeconds),count(remote?.duration_seconds))
+        correct_answers:correct, wrong_answers:rows.length-correct,
+        viewed_questions:Math.max(rows.length,new Set(Array.isArray(run.viewedIds)?run.viewedIds:[]).size,count(remote?.viewed_questions)), duration_seconds:Math.max(count(run.durationSeconds),count(remote?.duration_seconds))
       });
       rows.forEach((answer,index) => answers.push({
         id:localId+":"+index, quiz_play_id:localId, quiz_mode:run.mode, question_id:answer.id,
@@ -106,7 +107,7 @@
     let plays = [];
     try {
       plays = await fetchAll(() => client.from('quiz_plays')
-        .select('id,session_id,quiz_mode,completed,correct_answers,wrong_answers,duration_seconds')
+        .select('id,session_id,quiz_mode,completed,correct_answers,wrong_answers,duration_seconds,viewed_questions')
         .eq('user_id', userId).in('quiz_mode', modes).order('id'));
     } catch (error) {
       if (!localRuns.length) throw error;
@@ -178,7 +179,9 @@
         const counters = data ? [
           stat(playerProgressText("Ukupni rezultat","Total score"), `${data.totalCorrect}/${data.totalCorrect + data.totalWrong}`, accuracy(data.totalCorrect + data.totalWrong ? Math.round(100 * data.totalCorrect / (data.totalCorrect + data.totalWrong)) : 0)),
           stat(playerProgressText("Najbolja partija","Best game"), `${data.bestScore}/${data.bestTotal}`, accuracy(data.bestPercent)),
-          stat(id === "pub_quiz" ? playerProgressText("Završeno kvizova","Quizzes finished") : playerProgressText("Odigrano partija","Games played"),id === "pub_quiz" ? data.finishedGames : data.gamesPlayed),
+          stat(playerProgressText("Pokrenuto partija","Games started"),data.gamesPlayed),
+          ...(id === "pub_quiz" ? [stat(playerProgressText("Završeno kvizova","Quizzes finished"),data.finishedGames)] : []),
+          stat(playerProgressText("Prikazano pitanja","Questions shown"),data.viewedQuestions),
           stat(playerProgressText("Najduži niz točnih","Longest correct streak"),data.longestStreak ?? "—")
         ].join("") : `<p class="player-section-copy" role="status">${profileSpecialStatus === "loading" ? playerProgressText("Učitavam statistiku…","Loading statistics…") : playerProgressText("Statistika trenutačno nije dostupna.","Statistics are currently unavailable.")}</p>`;
         return `<section class="player-mode-section" aria-labelledby="special-${id}-title"><div class="player-section-heading"><div><div class="player-section-title" id="special-${id}-title">${playerProgressText(...title)}</div><div class="player-section-copy">${playerProgressText(...copy)}</div></div><span class="player-section-chip">${badge}</span></div><div class="player-mode-stats">${counters}</div></section>`;

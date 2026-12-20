@@ -172,7 +172,7 @@
     if (index < queue.length) {
       tracker?.interact();
       intentAt=performance.now();
-      show(true);
+      show(true);tracker?.view?.(queue[index]?.id);
     } else {
       void tracker?.finish(true);
       if (form) form.hidden = true;
@@ -184,8 +184,12 @@
     }
   });
   reset.addEventListener('click', () => restart(true));
+  input?.addEventListener('focus',()=>tracker?.interact());
   input?.addEventListener('input', () => {intentAt??=performance.now();tracker?.interact();});
-  document.addEventListener('visibilitychange',()=>{intentAt=null;});
+  document.addEventListener('visibilitychange',()=>{
+    intentAt=null;
+    if(!box.hidden)tracker?.view?.(queue[index]?.id,{start:false});
+  });
   window.addEventListener('pagehide', event => {
     if (!event.persisted) void tracker?.finish(false);
   });
@@ -198,6 +202,7 @@
     historyList.replaceChildren();
     empty.hidden = false;
     show(focus);
+    tracker?.view?.(queue[0]?.id,{start:focus});
     window.KvizNext?.show({history:[queue[0]]});
   }
   async function load() {

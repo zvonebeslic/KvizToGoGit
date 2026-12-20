@@ -30,11 +30,11 @@ function soloFlush(keepalive=false){
  const send=()=>soloRequest("save",record,keepalive).then(()=>{soloWarned=false;}).catch(()=>{if(!soloPending||soloPending.revision<record.revision)soloPending=record;if(!soloWarned){soloWarned=true;toast("Napredak je spremljen lokalno. Sinkronizacija trenutačno nije dostupna.",true);}});
  if(keepalive){void send();return soloChain;}soloChain=soloChain.then(send,send);return soloChain;
 }
-function soloAnalyticsTick(){
- if(!soloStarted||document.hidden){soloLastActive=null;return;}
+function soloAnalyticsTick(leaving=false){
+ if(!soloStarted||currentView!=="solo"||(!leaving&&document.hidden)){soloLastActive=null;return;}
  const now=performance.now(),gap=soloLastActive===null?0:now-soloLastActive;
  if(gap>0&&gap<300000)soloActiveMs+=gap;
- soloLastActive=now;
+ soloLastActive=leaving?null:now;
 }
 function soloRecordAnalytics(complete=false){
  const tracker=soloAnalyticsTracker||=window.KvizSpecialTracking?.create({
@@ -68,12 +68,11 @@ function soloRecordAnalytics(complete=false){
   else void tracker.checkpoint(Math.floor(soloActiveMs/1000));
  }catch(error){console.warn("Statistika samostalnog kviza nije spremljena.",error);}
 }
-document.addEventListener("visibilitychange",()=>{soloLastActive=null;if(!document.hidden)soloAnalyticsTick();});
 
-function soloSave(status="active",immediate=false){
+function soloSave(status="active",immediate=false,leaving=false){
  if(!soloIdentity||(!soloStarted&&status!=="finished"))return;
- soloAnalyticsTick();
- if(status==="finished"||immediate)soloRecordAnalytics(status==="finished");
+ soloAnalyticsTick(leaving);
+ if(status==="finished"||immediate||leaving)soloRecordAnalytics(status==="finished");
  const review=soloPlayback?{round:soloPlayback.round,cursor:soloPlayback.cursor}:soloSavedReview;
  const record={state:JSON.parse(JSON.stringify({at:soloAt,answers:soloAnswers,done:[...soloDone],totals:soloTotals,status,review:review||null,analytics:{id:soloAnalyticsId,startedAt:soloAnalyticsStartedAt,activeMs:Math.round(soloActiveMs)}})),revision:soloRevision=Math.max(Date.now(),soloRevision+1)};
  try{localStorage.setItem(soloKey(),JSON.stringify(record));}catch{}
@@ -485,6 +484,7 @@ function renderSolo(){
  renderSharedSlide($("soloPreview"),data,{localMedia:true,mediaKind:"solo"});
  if(isQuestion){
   const q=itemAt(sl.r,sl.s,sl.i),code=ROUNDS[sl.r].sections[sl.s].code,a=soloAnswers[keyOf(sl.r,sl.s,sl.i)]||{};
+  if(q&&!document.hidden)void soloAnalyticsTracker?.view?.("pub:"+soloVolume()+":"+sl.r+":"+sl.s+":"+sl.i);
   $("soloAnswer").innerHTML=soloInputMarkup(sl,q,a);
    if(soloDone.has(sl.r)){$("soloAnswer").querySelectorAll("input,select").forEach(el=>el.disabled=true);$("soloAnswer").insertAdjacentHTML("beforeend",'<p class="muted tiny">Zaključen krug: odgovore možeš pregledati, ali ne i mijenjati.</p>');}
   if(data.musicAudio)startSoloSong(sl,q);
@@ -581,10 +581,13 @@ function bindPubSwipe(root,canMove,move){
 }
 
 function bindPubModes(){
- window.addEventListener("pagehide",()=>{if(currentView==="solo"&&soloStarted)soloSave();soloFlush(true);stopSoloSong();});
+ const soloLeavingPage=()=>{if(currentView==="solo"&&soloStarted&&soloLastActive!==null)soloSave("active",false,true);soloFlush(true);};
+ const soloResumingPage=()=>{if(currentView==="solo"&&soloStarted&&!document.hidden&&soloLastActive===null)soloAnalyticsTick();};
+ window.addEventListener("pagehide",()=>{soloLeavingPage();stopSoloSong();});
+ window.addEventListener("pageshow",soloResumingPage);
  window.addEventListener("online",()=>soloFlush());
- document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&currentView==="solo"&&soloStarted){soloSave();soloFlush(true);}});
- $("topHome").addEventListener("click",()=>{if(currentView==="solo"&&soloStarted){if(soloPlayback)soloSavedReview={round:soloPlayback.round,cursor:soloPlayback.cursor};soloSave("active",true);}},true);
+ document.addEventListener("visibilitychange",()=>{if(document.hidden)soloLeavingPage();else soloResumingPage();});
+ $("topHome").addEventListener("click",()=>{if(currentView==="solo"&&soloStarted){if(soloPlayback)soloSavedReview={round:soloPlayback.round,cursor:soloPlayback.cursor};soloSave("active",true,true);}},true);
  bindPubSwipe($("previewPane").closest(".host-display"),()=>currentView==="host"&&!stageMode,delta=>changePosition(delta));
  bindPubSwipe($("soloDisplay"),()=>currentView==="solo"&&!stageMode&&!soloPlayback,delta=>soloMove(delta));
  $("soloStart").addEventListener("click",()=>{unlockSoloSong();void soloOpen();});

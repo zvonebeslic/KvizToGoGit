@@ -191,6 +191,12 @@ try{const x=await req.json();const token=req.headers.get("Authorization")||"";le
      try{base.analyticsStarted=ok(await db.rpc("ktg_upsert_pub_group_answer",{p_session:await groupAnalyticsSession(room.code,u.id),p_room:room.code,p_member:u.id,p_step:-1,p_updated_at:null,p_answer:null}))===true;}
      catch{console.warn("Pokretanje statistike grupnog kviza nije spremljeno.");}
    }
+   if(x.analytics===true&&base.kind==="question"&&(x.known!==index||x.viewStep===index)){
+     await backgroundGroupAnalytics(async()=>{
+       const visitor=!token&&typeof x.visitorId==="string"&&/^[a-zA-Z0-9_-]{8,100}$/.test(x.visitorId)?x.visitorId:null;
+       ok(await db.rpc("ktg_mark_pub_group_view",{p_session:await groupAnalyticsSession(room.code,u.id),p_room:room.code,p_member:u.id,p_step:index,p_visitor:visitor}));
+     });
+   }
    if(x.analytics===true&&base.kind==="finished"&&x.knownKind!=="finished")
      await backgroundGroupAnalytics(()=>reconcileFinishedMember(room,u.id));
  }

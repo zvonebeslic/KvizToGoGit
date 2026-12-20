@@ -54,8 +54,8 @@
  });
 
  const mount=document.getElementById("ktgUpcomingGroupQuizzes"),archive=document.getElementById("ktgPastGroupQuizzes");
- if(!mount||!archive||new URLSearchParams(location.search).has("code"))return;
- const pastList=archive.querySelector("[data-ktg-room-history]");
+ if(!mount||new URLSearchParams(location.search).has("code"))return;
+ const pastList=archive?.querySelector("[data-ktg-room-history]");
  const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text)node.textContent=text;return node;};
  function textStatus(room,now){
   switch(status(room,now)){
@@ -78,6 +78,7 @@
   const past=rooms.filter(r=>status(r,now)==="finished").sort((a,b)=>b.start-a.start);
   mount.hidden=!visible.length;
   mount.replaceChildren(...(visible.length?[el("div","ktg-room-heading","MOJI GRUPNI KVIZOVI"),...visible.map(r=>row(r,false,now))]:[]));
+  if(!pastList)return;
   archive.hidden=!past.length;
   if(past.length)pastList.replaceChildren(...past.map(r=>row(r,true,now)));
   else {archive.open=false;pastList.replaceChildren();}
