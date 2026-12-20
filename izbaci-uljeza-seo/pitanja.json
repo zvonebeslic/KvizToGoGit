@@ -766,7 +766,7 @@
       "München"
     ],
     "correct": "A",
-    "explanation": "Madrid se više puta kandidirao za organizaciju ljetnih Olimpijskih igara, ali ih nikada nije ugostio. Barcelona je 1992. godine postala prvi španjolski grad domaćin Olimpijskih igara. Helsinki je ugostio Igre 1952. godine, nakon što su one planirane za 1940. otkazane zbog rata. Montreal je bio domaćin 1976. godine, a organizacija je gradu ostavila velik financijski teret. München je ugostio ljetne Olimpijske igre 1972. godine. Barcelona je zahvaljujući pripremama za Igre znatno preobrazila svoju obalu i gradsku infrastrukturu. Madrid je ispao u prvom krugu glasovanja za domaćina Igara 2020., koje su dodijeljene Tokiju.",
+    "explanation": "Madrid se više puta kandidirao za organizaciju ljetnih Olimpijskih igara, ali ih nikada nije ugostio. Barcelona je 1992. godine postala prvi španjolski grad domaćin Olimpijskih igara. Helsinki je ugostio Igre 1952. godine, nakon što su one planirane za 1940. otkazane zbog rata. Montreal je bio domaćin 1976. godine, a organizacija je gradu ostavila velik financijski teret. München je ugostio ljetne Olimpijske igre 1972. godine. Barcelona je zahvaljujući pripremama za Igre znatno preobrazila svoju obalu i gradsku infrastrukturu. U prvom krugu glasovanja za domaćina Igara 2020. Madrid i Istanbul dobili su po 26 glasova. Madrid je ispao u dodatnom glasovanju s Istanbulom, a domaćinstvo je u završnom krugu pripalo Tokiju.",
     "slug": "024-cetiri-navedena-grada-bila-su-domacini-ljetnih-olimpijskih-igara.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/024-cetiri-navedena-grada-bila-su-domacini-ljetnih-olimpijskih-igara.html",
     "title": "Četiri navedena grada bila su domaćini ljetnih Olimpijskih igara – kviz | KvizToGo",
@@ -776,10 +776,6 @@
       "title": "Četiri navedena grada bila su domaćini ljetnih Olimpijskih igara – kviz | KvizToGo",
       "description": "Madrid se više puta kandidirao za organizaciju ljetnih Olimpijskih igara, ali ih nikada nije ugostio. Barcelona je 1992. godine postala prvi španjolski…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: Madrid, Barcelona, Helsinki, Montreal, München?",
-          "answer": "Madrid. Madrid se više puta kandidirao za organizaciju ljetnih Olimpijskih igara, ali ih nikada nije ugostio. Barcelona je 1992. godine postala prvi španjolski grad domaćin Olimpijskih igara. Helsinki je ugostio Igre 1952. godine, nakon što su one planirane za 1940. otkazane zbog rata. Montreal je bio domaćin 1976. godine, a organizacija je gradu ostavila velik financijski teret. München je ugostio ljetne Olimpijske igre 1972. godine. Barcelona je zahvaljujući pripremama za Igre znatno preobrazila svoju obalu i gradsku infrastrukturu. Madrid je ispao u prvom krugu glasovanja za domaćina Igara 2020., koje su dodijeljene Tokiju."
-        },
         {
           "question": "Što povezuje Barcelona, Helsinki, Montreal, München?",
           "answer": "Četiri navedena grada bila su domaćini ljetnih Olimpijskih igara."
@@ -1941,7 +1937,7 @@
   },
   {
     "id": 61,
-    "question": "Četiri navedena grada nekada su bila prijestolnice Rimskog Carstva ili njegovih istočnih i zapadnih dijelova. Izbaci uljeza!",
+    "question": "Četiri navedena grada nekada su bila glavna sjedišta rimskoga carskog dvora na Istoku ili Zapadu. Izbaci uljeza!",
     "options": [
       "Rim",
       "Kartaga",
@@ -1950,23 +1946,19 @@
       "Milano"
     ],
     "correct": "B",
-    "explanation": "Kartaga je bila središte moćne feničke države koja se s Rimom sukobila u trima Punskim ratovima. Rimljani su je razorili 146. godine prije Krista, a poslije je na istom području izgrađena rimska Kartaga. Rim je stoljećima bio političko središte rimske države. Konstantinopol je 330. godine svečano inauguriran kao nova carska prijestolnica. Milano je krajem 3. stoljeća postao jedno od glavnih carskih sjedišta na Zapadu. Ravenna je 402. godine postala prijestolnica Zapadnog Rimskog Carstva. Ostaci drevne Kartage danas se nalaze na području Tunisa i uvršteni su na UNESCO-ov popis svjetske baštine.",
+    "explanation": "Kartaga je bila središte moćne feničke države koja se s Rimom sukobila u trima Punskim ratovima. Rimljani su je razorili 146. godine prije Krista, a poslije je na istom području izgrađena rimska Kartaga. U kasnoj antici Kartaga je bila sjedište bizantskoga Afričkog egzarhata, ali ne i rimskoga carskog dvora. Rim je stoljećima bio političko središte rimske države. Konstantinopol je 330. godine svečano inauguriran kao nova carska prijestolnica. Milano je krajem 3. stoljeća postao jedno od glavnih carskih sjedišta na Zapadu. Ravenna je 402. godine postala prijestolnica Zapadnog Rimskog Carstva. Ostaci drevne Kartage danas se nalaze na području Tunisa i uvršteni su na UNESCO-ov popis svjetske baštine.",
     "slug": "061-cetiri-navedena-grada-nekada-su-bila-prijestolnice-rimskog-carstva-ili-njegovih-istocnih-i-zapa.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/061-cetiri-navedena-grada-nekada-su-bila-prijestolnice-rimskog-carstva-ili-njegovih-istocnih-i-zapa.html",
-    "title": "Četiri navedena grada nekada su bila prijestolnice Rimskog Carstva ili… | KvizToGo",
+    "title": "Nekadašnja sjedišta rimskoga carskog dvora | KvizToGo",
     "description": "Kartaga je bila središte moćne feničke države koja se s Rimom sukobila u trima Punskim ratovima. Rimljani su je razorili 146. godine prije Krista, a…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/061-cetiri-navedena-grada-nekada-su-bila-prijestolnice-rimskog-carstva-ili-njegovih-istocnih-i-zapa.html",
     "seo": {
-      "title": "Četiri navedena grada nekada su bila prijestolnice Rimskog Carstva ili… | KvizToGo",
+      "title": "Nekadašnja sjedišta rimskoga carskog dvora | KvizToGo",
       "description": "Kartaga je bila središte moćne feničke države koja se s Rimom sukobila u trima Punskim ratovima. Rimljani su je razorili 146. godine prije Krista, a…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Rim, Kartaga, Konstantinopol, Ravenna, Milano?",
-          "answer": "Kartaga. Kartaga je bila središte moćne feničke države koja se s Rimom sukobila u trima Punskim ratovima. Rimljani su je razorili 146. godine prije Krista, a poslije je na istom području izgrađena rimska Kartaga. Rim je stoljećima bio političko središte rimske države. Konstantinopol je 330. godine svečano inauguriran kao nova carska prijestolnica. Milano je krajem 3. stoljeća postao jedno od glavnih carskih sjedišta na Zapadu. Ravenna je 402. godine postala prijestolnica Zapadnog Rimskog Carstva. Ostaci drevne Kartage danas se nalaze na području Tunisa i uvršteni su na UNESCO-ov popis svjetske baštine."
-        },
-        {
           "question": "Što povezuje Rim, Konstantinopol, Ravenna, Milano?",
-          "answer": "Četiri navedena grada nekada su bila prijestolnice Rimskog Carstva ili njegovih istočnih i zapadnih dijelova."
+          "answer": "Četiri navedena grada nekada su bila glavna sjedišta rimskoga carskog dvora na Istoku ili Zapadu."
         }
       ]
     }
@@ -3221,7 +3213,7 @@
   },
   {
     "id": 101,
-    "question": "Četiri navedena grada ugostila su registriranu svjetsku izložbu (World Expo) prema klasifikaciji Međunarodnog ureda za izložbe. Izbaci uljeza!",
+    "question": "Četiri navedena grada ugostila su izložbu koju Međunarodni ured za izložbe svrstava među svjetske izložbe (World Expos). Izbaci uljeza!",
     "options": [
       "Sevilla",
       "Hannover",
@@ -3230,23 +3222,19 @@
       "Osaka"
     ],
     "correct": "D",
-    "explanation": "Dublin nikada nije ugostio registriranu svjetsku izložbu EXPO prema klasifikaciji Međunarodnog ureda za izložbe. Sevilla je 1992. godine organizirala izložbu povodom 500. obljetnice Kolumbova dolaska u Ameriku. Hannover je bio domaćin izložbe 2000. godine. Milano je 2015. godine ugostio EXPO posvećen prehrani i održivom razvoju. Osaka je organizirala svjetske izložbe 1970. i 2025. godine. Prva velika svjetska izložba održana je 1851. godine u londonskoj Kristalnoj palači. Eiffelov toranj u Parizu jedan je od najpoznatijih spomenika nastalih povodom svjetskih izložbi.",
+    "explanation": "Dublin je 1853. ugostio Veliku industrijsku izložbu, ali Međunarodni ured za izložbe ne uvrštava je u svoj popis svjetskih izložbi (World Expos). Sevilla je 1992. godine organizirala izložbu povodom 500. obljetnice Kolumbova dolaska u Ameriku. Hannover je bio domaćin izložbe 2000. godine. Milano je 2015. godine ugostio EXPO posvećen prehrani i održivom razvoju. Osaka je organizirala svjetske izložbe 1970. i 2025. godine. Prva velika svjetska izložba održana je 1851. godine u londonskoj Kristalnoj palači. Eiffelov toranj u Parizu jedan je od najpoznatijih spomenika nastalih povodom svjetskih izložbi.",
     "slug": "101-cetiri-navedena-grada-ugostila-su-registriranu-svjetsku-izlozbu-world-expo-prema-klasifikaciji.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/101-cetiri-navedena-grada-ugostila-su-registriranu-svjetsku-izlozbu-world-expo-prema-klasifikaciji.html",
-    "title": "Četiri navedena grada ugostila su registriranu svjetsku izložbu (World… | KvizToGo",
-    "description": "Dublin nikada nije ugostio registriranu svjetsku izložbu EXPO prema klasifikaciji Međunarodnog ureda za izložbe. Sevilla je 1992. godine organizirala…",
+    "title": "Gradovi domaćini svjetskih izložbi | KvizToGo",
+    "description": "Dublin je 1853. ugostio Veliku industrijsku izložbu, ali Međunarodni ured za izložbe ne uvrštava je u svoj popis svjetskih izložbi (World Expos). Sevilla…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/101-cetiri-navedena-grada-ugostila-su-registriranu-svjetsku-izlozbu-world-expo-prema-klasifikaciji.html",
     "seo": {
-      "title": "Četiri navedena grada ugostila su registriranu svjetsku izložbu (World… | KvizToGo",
-      "description": "Dublin nikada nije ugostio registriranu svjetsku izložbu EXPO prema klasifikaciji Međunarodnog ureda za izložbe. Sevilla je 1992. godine organizirala…",
+      "title": "Gradovi domaćini svjetskih izložbi | KvizToGo",
+      "description": "Dublin je 1853. ugostio Veliku industrijsku izložbu, ali Međunarodni ured za izložbe ne uvrštava je u svoj popis svjetskih izložbi (World Expos). Sevilla…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Sevilla, Hannover, Milano, Dublin, Osaka?",
-          "answer": "Dublin. Dublin nikada nije ugostio registriranu svjetsku izložbu EXPO prema klasifikaciji Međunarodnog ureda za izložbe. Sevilla je 1992. godine organizirala izložbu povodom 500. obljetnice Kolumbova dolaska u Ameriku. Hannover je bio domaćin izložbe 2000. godine. Milano je 2015. godine ugostio EXPO posvećen prehrani i održivom razvoju. Osaka je organizirala svjetske izložbe 1970. i 2025. godine. Prva velika svjetska izložba održana je 1851. godine u londonskoj Kristalnoj palači. Eiffelov toranj u Parizu jedan je od najpoznatijih spomenika nastalih povodom svjetskih izložbi."
-        },
-        {
           "question": "Što povezuje Sevilla, Hannover, Milano, Osaka?",
-          "answer": "Četiri navedena grada ugostila su registriranu svjetsku izložbu (World Expo) prema klasifikaciji Međunarodnog ureda za izložbe."
+          "answer": "Četiri navedena grada ugostila su izložbu koju Međunarodni ured za izložbe svrstava među svjetske izložbe (World Expos)."
         }
       ]
     }
@@ -3669,7 +3657,7 @@
   },
   {
     "id": 115,
-    "question": "Četiri navedene građevine pripadaju skupini sedam svjetskih čuda antičkoga svijeta. Izbaci uljeza!",
+    "question": "Četiri navedena spomenika ubrajaju se među sedam svjetskih čuda antičkoga svijeta. Izbaci uljeza!",
     "options": [
       "Partenon",
       "Kolos s Rodosa",
@@ -3681,20 +3669,16 @@
     "explanation": "Partenon je antički hram na atenskoj Akropoli posvećen božici Ateni, ali nije uvršten među sedam antičkih svjetskih čuda. Izgrađen je u 5. stoljeću prije Krista. Kolos s Rodosa bio je monumentalni kip boga Helija. Mauzolej u Halikarnasu bio je grobnica vladara Mauzola, prema kojem je nastao naziv mauzolej. Artemidin hram u Efezu bio je poznat po svojoj veličini i raskošnoj arhitekturi. Aleksandrijski svjetionik nalazio se na otoku Farosu, čije je ime u nekim jezicima postalo naziv za svjetionik. Velika piramida u Gizi jedino je antičko svjetsko čudo koje je u znatnoj mjeri sačuvano do danas.",
     "slug": "115-cetiri-navedene-gradjevine-pripadaju-skupini-sedam-svjetskih-cuda-antickoga-svijeta.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/115-cetiri-navedene-gradjevine-pripadaju-skupini-sedam-svjetskih-cuda-antickoga-svijeta.html",
-    "title": "Četiri navedene građevine pripadaju skupini sedam svjetskih čuda antičkoga… | KvizToGo",
+    "title": "Sedam svjetskih čuda antičkog svijeta | KvizToGo",
     "description": "Partenon je antički hram na atenskoj Akropoli posvećen božici Ateni, ali nije uvršten među sedam antičkih svjetskih čuda. Izgrađen je u 5. stoljeću prije…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/115-cetiri-navedene-gradjevine-pripadaju-skupini-sedam-svjetskih-cuda-antickoga-svijeta.html",
     "seo": {
-      "title": "Četiri navedene građevine pripadaju skupini sedam svjetskih čuda antičkoga… | KvizToGo",
+      "title": "Sedam svjetskih čuda antičkog svijeta | KvizToGo",
       "description": "Partenon je antički hram na atenskoj Akropoli posvećen božici Ateni, ali nije uvršten među sedam antičkih svjetskih čuda. Izgrađen je u 5. stoljeću prije…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Partenon, Kolos s Rodosa, Mauzolej u Halikarnasu, Artemidin hram u Efezu, Aleksandrijski svjetionik?",
-          "answer": "Partenon. Partenon je antički hram na atenskoj Akropoli posvećen božici Ateni, ali nije uvršten među sedam antičkih svjetskih čuda. Izgrađen je u 5. stoljeću prije Krista. Kolos s Rodosa bio je monumentalni kip boga Helija. Mauzolej u Halikarnasu bio je grobnica vladara Mauzola, prema kojem je nastao naziv mauzolej. Artemidin hram u Efezu bio je poznat po svojoj veličini i raskošnoj arhitekturi. Aleksandrijski svjetionik nalazio se na otoku Farosu, čije je ime u nekim jezicima postalo naziv za svjetionik. Velika piramida u Gizi jedino je antičko svjetsko čudo koje je u znatnoj mjeri sačuvano do danas."
-        },
-        {
           "question": "Što povezuje Kolos s Rodosa, Mauzolej u Halikarnasu, Artemidin hram u Efezu, Aleksandrijski svjetionik?",
-          "answer": "Četiri navedene građevine pripadaju skupini sedam svjetskih čuda antičkoga svijeta."
+          "answer": "Četiri navedena spomenika ubrajaju se među sedam svjetskih čuda antičkoga svijeta."
         }
       ]
     }
@@ -4222,7 +4206,7 @@
       "Otto Hahn"
     ],
     "correct": "C",
-    "explanation": "Dmitrij Mendeljejev poznat je kao tvorac jedne od najvažnijih ranih verzija periodnog sustava elemenata, ali nikada nije osvojio Nobelovu nagradu. U svojem je sustavu ostavio prazna mjesta za tada još neotkrivene elemente. Marie Curie dobila je Nobelovu nagradu za kemiju 1911. godine. Linus Pauling osvojio ju je 1954. godine za istraživanja prirode kemijskih veza. Ernest Rutherford dobio je nagradu 1908. godine za istraživanja radioaktivnih tvari. Otto Hahn dobio je Nobelovu nagradu za kemiju za otkriće nuklearne fisije teških atomskih jezgri. Mendeljejevu u čast nazvan je kemijski element mendeljevij, atomskog broja 101.",
+    "explanation": "Dmitrij Mendeljejev poznat je kao tvorac jedne od najvažnijih ranih verzija periodnog sustava elemenata, ali nikada nije osvojio Nobelovu nagradu. U svojem je sustavu ostavio prazna mjesta za tada još neotkrivene elemente. Marie Curie dobila je Nobelovu nagradu za kemiju 1911. godine. Linus Pauling osvojio ju je 1954. godine za istraživanja prirode kemijskih veza. Ernest Rutherford dobio je nagradu 1908. godine za istraživanja radioaktivnih tvari. Otto Hahn dobio je Nobelovu nagradu za kemiju za otkriće nuklearne fisije teških atomskih jezgri. Mendeljejevu u čast nazvan je kemijski element mendelevij, atomskog broja 101.",
     "slug": "132-cetiri-navedena-znanstvenika-dobila-su-nobelovu-nagradu-za-kemiju.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/132-cetiri-navedena-znanstvenika-dobila-su-nobelovu-nagradu-za-kemiju.html",
     "title": "Četiri navedena znanstvenika dobila su Nobelovu nagradu za kemiju – kviz | KvizToGo",
@@ -4232,10 +4216,6 @@
       "title": "Četiri navedena znanstvenika dobila su Nobelovu nagradu za kemiju – kviz | KvizToGo",
       "description": "Dmitrij Mendeljejev poznat je kao tvorac jedne od najvažnijih ranih verzija periodnog sustava elemenata, ali nikada nije osvojio Nobelovu nagradu. U…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: Marie Curie, Linus Pauling, Dmitrij Mendeljejev, Ernest Rutherford, Otto Hahn?",
-          "answer": "Dmitrij Mendeljejev. Dmitrij Mendeljejev poznat je kao tvorac jedne od najvažnijih ranih verzija periodnog sustava elemenata, ali nikada nije osvojio Nobelovu nagradu. U svojem je sustavu ostavio prazna mjesta za tada još neotkrivene elemente. Marie Curie dobila je Nobelovu nagradu za kemiju 1911. godine. Linus Pauling osvojio ju je 1954. godine za istraživanja prirode kemijskih veza. Ernest Rutherford dobio je nagradu 1908. godine za istraživanja radioaktivnih tvari. Otto Hahn dobio je Nobelovu nagradu za kemiju za otkriće nuklearne fisije teških atomskih jezgri. Mendeljejevu u čast nazvan je kemijski element mendeljevij, atomskog broja 101."
-        },
         {
           "question": "Što povezuje Marie Curie, Linus Pauling, Ernest Rutherford, Otto Hahn?",
           "answer": "Četiri navedena znanstvenika dobila su Nobelovu nagradu za kemiju."
@@ -4757,7 +4737,7 @@
   },
   {
     "id": 149,
-    "question": "Četiri navedena filma prikazuju Brada Pitta u ulozi lika koji se bavi kriminalom kao zanimanjem. Izbaci uljeza!",
+    "question": "U četirima navedenim filmovima Brad Pitt glumi kriminalca. Izbaci uljeza!",
     "options": [
       "Oceanovih jedanaest",
       "Sedam",
@@ -4766,23 +4746,19 @@
       "Meksikanac"
     ],
     "correct": "B",
-    "explanation": "Brad Pitt u filmu Sedam iz 1995. godine glumi Davida Millsa, policijskog detektiva koji istražuje niz ubojstava. U Oceanovih jedanaest glumi Rustyja Ryana, profesionalnog prevaranta i sudionika velike pljačke. U filmu o ubojstvu Jesseja Jamesa utjelovljuje poznatog američkog odmetnika i pljačkaša. U filmu Killing Them Softly glumi profesionalnog plaćenog ubojicu Jackieja Cogana. U Meksikancu utjelovljuje Jerryja Welbacha, sitnog kriminalca koji obavlja poslove za mafiju. Film Sedam režirao je David Fincher, koji je s Pittom poslije surađivao i na Klubu boraca. Pittovog policijskog partnera u filmu Sedam glumi Morgan Freeman.",
+    "explanation": "Brad Pitt u filmu Sedam iz 1995. godine glumi Davida Millsa, policijskog detektiva koji istražuje niz ubojstava. U Oceanovih jedanaest glumi Rustyja Ryana, profesionalnog prevaranta i sudionika velike pljačke. U filmu o ubojstvu Jesseja Jamesa utjelovljuje poznatog američkog odmetnika i pljačkaša. U filmu Killing Them Softly glumi profesionalnog plaćenog ubojicu Jackieja Cogana. U Meksikancu utjelovljuje Jerryja Welbacha, sitnog kriminalca koji obavlja poslove za mafiju. Film Sedam režirao je David Fincher, koji je s Pittom poslije surađivao i na Klubu boraca. Pittova policijskog partnera u filmu Sedam glumi Morgan Freeman.",
     "slug": "149-cetiri-navedena-filma-prikazuju-brada-pitta-u-ulozi-lika-koji-se-bavi-kriminalom-kao-zanimanjem.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/149-cetiri-navedena-filma-prikazuju-brada-pitta-u-ulozi-lika-koji-se-bavi-kriminalom-kao-zanimanjem.html",
-    "title": "Četiri navedena filma prikazuju Brada Pitta u ulozi lika koji se bavi… | KvizToGo",
+    "title": "Filmske uloge Brada Pitta | KvizToGo",
     "description": "Brad Pitt u filmu Sedam iz 1995. godine glumi Davida Millsa, policijskog detektiva koji istražuje niz ubojstava. U Oceanovih jedanaest glumi Rustyja…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/149-cetiri-navedena-filma-prikazuju-brada-pitta-u-ulozi-lika-koji-se-bavi-kriminalom-kao-zanimanjem.html",
     "seo": {
-      "title": "Četiri navedena filma prikazuju Brada Pitta u ulozi lika koji se bavi… | KvizToGo",
+      "title": "Filmske uloge Brada Pitta | KvizToGo",
       "description": "Brad Pitt u filmu Sedam iz 1995. godine glumi Davida Millsa, policijskog detektiva koji istražuje niz ubojstava. U Oceanovih jedanaest glumi Rustyja…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Oceanovih jedanaest, Sedam, Ubojstvo Jesseja Jamesa od kukavice Roberta Forda, Killing Them Softly, Meksikanac?",
-          "answer": "Sedam. Brad Pitt u filmu Sedam iz 1995. godine glumi Davida Millsa, policijskog detektiva koji istražuje niz ubojstava. U Oceanovih jedanaest glumi Rustyja Ryana, profesionalnog prevaranta i sudionika velike pljačke. U filmu o ubojstvu Jesseja Jamesa utjelovljuje poznatog američkog odmetnika i pljačkaša. U filmu Killing Them Softly glumi profesionalnog plaćenog ubojicu Jackieja Cogana. U Meksikancu utjelovljuje Jerryja Welbacha, sitnog kriminalca koji obavlja poslove za mafiju. Film Sedam režirao je David Fincher, koji je s Pittom poslije surađivao i na Klubu boraca. Pittovog policijskog partnera u filmu Sedam glumi Morgan Freeman."
-        },
-        {
           "question": "Što povezuje Oceanovih jedanaest, Ubojstvo Jesseja Jamesa od kukavice Roberta Forda, Killing Them Softly, Meksikanac?",
-          "answer": "Četiri navedena filma prikazuju Brada Pitta u ulozi lika koji se bavi kriminalom kao zanimanjem."
+          "answer": "U četirima navedenim filmovima Brad Pitt glumi kriminalca."
         }
       ]
     }
@@ -5461,7 +5437,7 @@
   },
   {
     "id": 171,
-    "question": "Četiri navedena automobilska modela proizvodi ili je proizvodio Volkswagen. Izbaci uljeza!",
+    "question": "Četiri navedena automobilska modela nosila su oznaku marke Volkswagen. Izbaci uljeza!",
     "options": [
       "Scirocco",
       "Corrado",
@@ -5470,23 +5446,19 @@
       "Phaeton"
     ],
     "correct": "C",
-    "explanation": "Calibra je sportski kupe njemačke automobilske marke Opel, proizvođen između 1989. i 1997. godine. Volkswagen Scirocco dobio je ime prema toplom vjetru koji puše iz sjeverne Afrike. Corrado je bio Volkswagenov sportski kupe proizvođen od kraja 1980-ih do sredine 1990-ih. Karmann Ghia nastao je suradnjom Volkswagena, njemačkog proizvođača karoserija Karmann i talijanske dizajnerske kuće Ghia. Phaeton je bio Volkswagenova luksuzna limuzina. Opel Calibra posebno se isticala vrlo niskim koeficijentom aerodinamičkog otpora. Volkswagen je nekoliko svojih modela nazvao prema vjetrovima, među kojima su Scirocco i Passat.",
+    "explanation": "Calibra je sportski kupe njemačke automobilske marke Opel, proizvođen između 1989. i 1997. godine. Volkswagen Scirocco dobio je ime prema toplom vjetru koji puše iz sjeverne Afrike. Corrado je bio Volkswagenov sportski kupe proizvođen od kraja 1980-ih do sredine 1990-ih. Volkswagen Karmann Ghia oblikovala je talijanska kuća Ghia, a za Volkswagen ga je proizvodio njemački Karmann. Phaeton je bio Volkswagenova luksuzna limuzina. Opel Calibra posebno se isticala vrlo niskim koeficijentom aerodinamičkog otpora. Volkswagen je nekoliko svojih modela nazvao prema vjetrovima, među kojima su Scirocco i Passat.",
     "slug": "171-cetiri-navedena-automobilska-modela-proizvodi-ili-je-proizvodio-volkswagen.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/171-cetiri-navedena-automobilska-modela-proizvodi-ili-je-proizvodio-volkswagen.html",
-    "title": "Četiri navedena automobilska modela proizvodi ili je proizvodio Volkswagen… | KvizToGo",
+    "title": "Automobili marke Volkswagen | KvizToGo",
     "description": "Calibra je sportski kupe njemačke automobilske marke Opel, proizvođen između 1989. i 1997. godine. Volkswagen Scirocco dobio je ime prema toplom vjetru…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/171-cetiri-navedena-automobilska-modela-proizvodi-ili-je-proizvodio-volkswagen.html",
     "seo": {
-      "title": "Četiri navedena automobilska modela proizvodi ili je proizvodio Volkswagen… | KvizToGo",
+      "title": "Automobili marke Volkswagen | KvizToGo",
       "description": "Calibra je sportski kupe njemačke automobilske marke Opel, proizvođen između 1989. i 1997. godine. Volkswagen Scirocco dobio je ime prema toplom vjetru…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Scirocco, Corrado, Calibra, Karmann Ghia, Phaeton?",
-          "answer": "Calibra. Calibra je sportski kupe njemačke automobilske marke Opel, proizvođen između 1989. i 1997. godine. Volkswagen Scirocco dobio je ime prema toplom vjetru koji puše iz sjeverne Afrike. Corrado je bio Volkswagenov sportski kupe proizvođen od kraja 1980-ih do sredine 1990-ih. Karmann Ghia nastao je suradnjom Volkswagena, njemačkog proizvođača karoserija Karmann i talijanske dizajnerske kuće Ghia. Phaeton je bio Volkswagenova luksuzna limuzina. Opel Calibra posebno se isticala vrlo niskim koeficijentom aerodinamičkog otpora. Volkswagen je nekoliko svojih modela nazvao prema vjetrovima, među kojima su Scirocco i Passat."
-        },
-        {
           "question": "Što povezuje Scirocco, Corrado, Karmann Ghia, Phaeton?",
-          "answer": "Četiri navedena automobilska modela proizvodi ili je proizvodio Volkswagen."
+          "answer": "Četiri navedena automobilska modela nosila su oznaku marke Volkswagen."
         }
       ]
     }
@@ -6645,7 +6617,7 @@
   },
   {
     "id": 208,
-    "question": "Četiri navedena grada bila su glavni gradovi Brazila ili Sjedinjenih Američkih Država. Izbaci uljeza!",
+    "question": "Četiri navedena grada bila su glavni gradovi SAD-a ili sjedišta središnje vlasti u Brazilu, uključujući kolonijalno razdoblje. Izbaci uljeza!",
     "options": [
       "Miami",
       "Rio de Janeiro",
@@ -6654,23 +6626,19 @@
       "Salvador"
     ],
     "correct": "A",
-    "explanation": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro bio je glavni grad Brazila od 1763. do 1960. godine, uključujući kolonijalno razdoblje. Brasília je 1960. godine postala nova brazilska prijestolnica. Philadelphia je služila kao privremeni glavni grad Sjedinjenih Država od 1790. do 1800. godine. Salvador je bio prvo glavno administrativno središte kolonijalnog Brazila. Brasília je planski izgrađena kako bi se potaknuo razvoj unutrašnjosti zemlje. Njezin arhitektonski izgled posebno se povezuje s arhitektom Oscarom Niemeyerom i urbanistom Lúciom Costom.",
+    "explanation": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro preuzeo je ulogu središta kolonijalne uprave 1763., a nakon brazilske neovisnosti ostao je glavni grad do 1960. godine. Brasília je 1960. godine postala nova brazilska prijestolnica. Philadelphia je služila kao privremeni glavni grad Sjedinjenih Država od 1790. do 1800. godine. Salvador je bio prvo glavno administrativno središte kolonijalnog Brazila. Brasília je planski izgrađena kako bi se potaknuo razvoj unutrašnjosti zemlje. Njezin arhitektonski izgled posebno se povezuje s arhitektom Oscarom Niemeyerom i urbanistom Lúciom Costom.",
     "slug": "208-cetiri-navedena-grada-bila-su-glavni-gradovi-brazila-ili-sjedinjenih-americkih-drzava.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/208-cetiri-navedena-grada-bila-su-glavni-gradovi-brazila-ili-sjedinjenih-americkih-drzava.html",
-    "title": "Četiri navedena grada bila su glavni gradovi Brazila ili Sjedinjenih… | KvizToGo",
-    "description": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro bio je glavni grad Brazila od 1763. do 1960. godine, uključujući…",
+    "title": "Bivši glavni gradovi Brazila i SAD-a | KvizToGo",
+    "description": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro preuzeo je ulogu središta kolonijalne uprave 1763., a nakon brazilske…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/208-cetiri-navedena-grada-bila-su-glavni-gradovi-brazila-ili-sjedinjenih-americkih-drzava.html",
     "seo": {
-      "title": "Četiri navedena grada bila su glavni gradovi Brazila ili Sjedinjenih… | KvizToGo",
-      "description": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro bio je glavni grad Brazila od 1763. do 1960. godine, uključujući…",
+      "title": "Bivši glavni gradovi Brazila i SAD-a | KvizToGo",
+      "description": "Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro preuzeo je ulogu središta kolonijalne uprave 1763., a nakon brazilske…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Miami, Rio de Janeiro, Brasília, Philadelphia, Salvador?",
-          "answer": "Miami. Miami nikada nije bio glavni grad Sjedinjenih Američkih Država. Rio de Janeiro bio je glavni grad Brazila od 1763. do 1960. godine, uključujući kolonijalno razdoblje. Brasília je 1960. godine postala nova brazilska prijestolnica. Philadelphia je služila kao privremeni glavni grad Sjedinjenih Država od 1790. do 1800. godine. Salvador je bio prvo glavno administrativno središte kolonijalnog Brazila. Brasília je planski izgrađena kako bi se potaknuo razvoj unutrašnjosti zemlje. Njezin arhitektonski izgled posebno se povezuje s arhitektom Oscarom Niemeyerom i urbanistom Lúciom Costom."
-        },
-        {
           "question": "Što povezuje Rio de Janeiro, Brasília, Philadelphia, Salvador?",
-          "answer": "Četiri navedena grada bila su glavni gradovi Brazila ili Sjedinjenih Američkih Država."
+          "answer": "Četiri navedena grada bila su glavni gradovi SAD-a ili sjedišta središnje vlasti u Brazilu, uključujući kolonijalno razdoblje."
         }
       ]
     }
@@ -7829,32 +7797,28 @@
   },
   {
     "id": 245,
-    "question": "Četiri navedena grada u prošlosti su bila domaćini svjetski poznatih automobilskih utrka Formule 1 na uličnim stazama. Izbaci uljeza!",
+    "question": "Na četirima navedenim lokacijama održavala se utrka Svjetskog prvenstva Formule 1 na uličnoj stazi. Izbaci uljeza!",
     "options": [
-      "Monte Carlo",
+      "Monako",
       "Singapur",
       "Baku",
       "Atena",
-      "Las Vegas"
+      "Las Vegas (Strip)"
     ],
     "correct": "D",
-    "explanation": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Monte Carlo poznat je po uskoj uličnoj stazi Velike nagrade Monaka. Singapur je 2008. godine ugostio prvu noćnu utrku u povijesti Formule 1. Baku je domaćin utrka na stazi koja prolazi pokraj povijesne gradske jezgre. Las Vegas od 2023. godine ugošćuje utrke na uličnoj stazi koja obuhvaća poznati Las Vegas Strip. Ulične staze često karakteriziraju blizina zaštitnih ograda i ograničen prostor za pogreške. Velika nagrada Monaka prvi je put održana još 1929. godine, prije osnivanja Svjetskog prvenstva Formule 1.",
+    "explanation": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Velika nagrada Monaka vozi se uskom uličnom stazom koja prolazi kroz Monte Carlo. Singapur je 2008. godine ugostio prvu noćnu utrku u povijesti Formule 1. Baku je domaćin utrka na stazi koja prolazi pokraj povijesne gradske jezgre. Las Vegas od 2023. godine ugošćuje utrke na uličnoj stazi koja obuhvaća poznati Las Vegas Strip. Ulične staze često karakteriziraju blizina zaštitnih ograda i ograničen prostor za pogreške. Velika nagrada Monaka prvi je put održana još 1929. godine, prije osnivanja Svjetskog prvenstva Formule 1.",
     "slug": "245-cetiri-navedena-grada-u-proslosti-su-bila-domacini-svjetski-poznatih-automobilskih-utrka-formul.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/245-cetiri-navedena-grada-u-proslosti-su-bila-domacini-svjetski-poznatih-automobilskih-utrka-formul.html",
-    "title": "Četiri navedena grada u prošlosti su bila domaćini svjetski poznatih… | KvizToGo",
-    "description": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Monte Carlo poznat je po uskoj uličnoj stazi Velike nagrade Monaka. Singapur je 2008.…",
+    "title": "Ulične staze Formule 1 | KvizToGo",
+    "description": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Velika nagrada Monaka vozi se uskom uličnom stazom koja prolazi kroz Monte Carlo.…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/245-cetiri-navedena-grada-u-proslosti-su-bila-domacini-svjetski-poznatih-automobilskih-utrka-formul.html",
     "seo": {
-      "title": "Četiri navedena grada u prošlosti su bila domaćini svjetski poznatih… | KvizToGo",
-      "description": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Monte Carlo poznat je po uskoj uličnoj stazi Velike nagrade Monaka. Singapur je 2008.…",
+      "title": "Ulične staze Formule 1 | KvizToGo",
+      "description": "Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Velika nagrada Monaka vozi se uskom uličnom stazom koja prolazi kroz Monte Carlo.…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Monte Carlo, Singapur, Baku, Atena, Las Vegas?",
-          "answer": "Atena. Atena nikada nije bila domaćin utrke Svjetskog prvenstva Formule 1. Monte Carlo poznat je po uskoj uličnoj stazi Velike nagrade Monaka. Singapur je 2008. godine ugostio prvu noćnu utrku u povijesti Formule 1. Baku je domaćin utrka na stazi koja prolazi pokraj povijesne gradske jezgre. Las Vegas od 2023. godine ugošćuje utrke na uličnoj stazi koja obuhvaća poznati Las Vegas Strip. Ulične staze često karakteriziraju blizina zaštitnih ograda i ograničen prostor za pogreške. Velika nagrada Monaka prvi je put održana još 1929. godine, prije osnivanja Svjetskog prvenstva Formule 1."
-        },
-        {
-          "question": "Što povezuje Monte Carlo, Singapur, Baku, Las Vegas?",
-          "answer": "Četiri navedena grada u prošlosti su bila domaćini svjetski poznatih automobilskih utrka Formule 1 na uličnim stazama."
+          "question": "Što povezuje Monako, Singapur, Baku, Las Vegas (Strip)?",
+          "answer": "Na četirima navedenim lokacijama održavala se utrka Svjetskog prvenstva Formule 1 na uličnoj stazi."
         }
       ]
     }
@@ -8021,7 +7985,7 @@
   },
   {
     "id": 251,
-    "question": "Četiri navedena prirodna fenomena nastaju zbog loma, refleksije ili raspršenja svjetlosti u atmosferi. Izbaci uljeza!",
+    "question": "Četiri navedene prirodne pojave nastaju zbog loma ili refleksije svjetlosti u atmosferi. Izbaci uljeza!",
     "options": [
       "Duga",
       "Sunčev halo",
@@ -8033,20 +7997,16 @@
     "explanation": "Polarna svjetlost nastaje kada nabijene čestice pobude atome i molekule u Zemljinoj atmosferi, koji potom emitiraju svjetlost. Duga nastaje lomom, refleksijom i razlaganjem svjetlosti u kapljicama vode. Sunčev halo nastaje djelovanjem svjetlosti na kristale leda u atmosferi. Parhelij je optička pojava pri kojoj se uz Sunce pojavljuju svijetle točke. Fatamorgana nastaje zbog loma svjetlosti kroz slojeve zraka različitih temperatura. Polarna svjetlost na sjevernoj polutki naziva se aurora borealis. Njezina karakteristična zelena boja najčešće nastaje emisijom svjetlosti pobuđenih atoma kisika.",
     "slug": "251-cetiri-navedena-prirodna-fenomena-nastaju-zbog-loma-refleksije-ili-rasprsenja-svjetlosti-u-atmo.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/251-cetiri-navedena-prirodna-fenomena-nastaju-zbog-loma-refleksije-ili-rasprsenja-svjetlosti-u-atmo.html",
-    "title": "Četiri navedena prirodna fenomena nastaju zbog loma, refleksije ili… | KvizToGo",
+    "title": "Optičke pojave u atmosferi | KvizToGo",
     "description": "Polarna svjetlost nastaje kada nabijene čestice pobude atome i molekule u Zemljinoj atmosferi, koji potom emitiraju svjetlost. Duga nastaje lomom,…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/251-cetiri-navedena-prirodna-fenomena-nastaju-zbog-loma-refleksije-ili-rasprsenja-svjetlosti-u-atmo.html",
     "seo": {
-      "title": "Četiri navedena prirodna fenomena nastaju zbog loma, refleksije ili… | KvizToGo",
+      "title": "Optičke pojave u atmosferi | KvizToGo",
       "description": "Polarna svjetlost nastaje kada nabijene čestice pobude atome i molekule u Zemljinoj atmosferi, koji potom emitiraju svjetlost. Duga nastaje lomom,…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Duga, Sunčev halo, Parhelij, Fatamorgana, Polarna svjetlost?",
-          "answer": "Polarna svjetlost. Polarna svjetlost nastaje kada nabijene čestice pobude atome i molekule u Zemljinoj atmosferi, koji potom emitiraju svjetlost. Duga nastaje lomom, refleksijom i razlaganjem svjetlosti u kapljicama vode. Sunčev halo nastaje djelovanjem svjetlosti na kristale leda u atmosferi. Parhelij je optička pojava pri kojoj se uz Sunce pojavljuju svijetle točke. Fatamorgana nastaje zbog loma svjetlosti kroz slojeve zraka različitih temperatura. Polarna svjetlost na sjevernoj polutki naziva se aurora borealis. Njezina karakteristična zelena boja najčešće nastaje emisijom svjetlosti pobuđenih atoma kisika."
-        },
-        {
           "question": "Što povezuje Duga, Sunčev halo, Parhelij, Fatamorgana?",
-          "answer": "Četiri navedena prirodna fenomena nastaju zbog loma, refleksije ili raspršenja svjetlosti u atmosferi."
+          "answer": "Četiri navedene prirodne pojave nastaju zbog loma ili refleksije svjetlosti u atmosferi."
         }
       ]
     }
@@ -8245,7 +8205,7 @@
   },
   {
     "id": 258,
-    "question": "Četiri navedena svjetski poznata izuma ili tehnologije koriste lasersku zraku za očitavanje podataka. Izbaci uljeza!",
+    "question": "Četiri navedena formata koriste lasersku zraku za optičko očitavanje zapisa. Izbaci uljeza!",
     "options": [
       "CD",
       "DVD",
@@ -8257,20 +8217,16 @@
     "explanation": "Disketa pohranjuje podatke magnetskim zapisom na savitljivoj površini. CD koristi lasersku zraku za optičko očitavanje zapisanih podataka. DVD koristi laser kraće valne duljine od onoga koji se koristi kod standardnog CD-a. Blu-ray koristi plavoljubičasti laser koji omogućuje veću gustoću zapisa. LaserDisc bio je optički format posebno namijenjen reprodukciji videosadržaja. Naziv Blu-ray povezan je s bojom laserske zrake koju uređaj koristi. Disketa je desetljećima bila toliko raširena da njezin oblik i danas služi kao simbol spremanja datoteka u računalnim programima.",
     "slug": "258-cetiri-navedena-svjetski-poznata-izuma-ili-tehnologije-koriste-lasersku-zraku-za-ocitavanje-pod.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/258-cetiri-navedena-svjetski-poznata-izuma-ili-tehnologije-koriste-lasersku-zraku-za-ocitavanje-pod.html",
-    "title": "Četiri navedena svjetski poznata izuma ili tehnologije koriste lasersku… | KvizToGo",
+    "title": "Formati koji se očitavaju laserom | KvizToGo",
     "description": "Disketa pohranjuje podatke magnetskim zapisom na savitljivoj površini. CD koristi lasersku zraku za optičko očitavanje zapisanih podataka. DVD koristi…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/258-cetiri-navedena-svjetski-poznata-izuma-ili-tehnologije-koriste-lasersku-zraku-za-ocitavanje-pod.html",
     "seo": {
-      "title": "Četiri navedena svjetski poznata izuma ili tehnologije koriste lasersku… | KvizToGo",
+      "title": "Formati koji se očitavaju laserom | KvizToGo",
       "description": "Disketa pohranjuje podatke magnetskim zapisom na savitljivoj površini. CD koristi lasersku zraku za optičko očitavanje zapisanih podataka. DVD koristi…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: CD, DVD, Blu-ray, Disketa, LaserDisc?",
-          "answer": "Disketa. Disketa pohranjuje podatke magnetskim zapisom na savitljivoj površini. CD koristi lasersku zraku za optičko očitavanje zapisanih podataka. DVD koristi laser kraće valne duljine od onoga koji se koristi kod standardnog CD-a. Blu-ray koristi plavoljubičasti laser koji omogućuje veću gustoću zapisa. LaserDisc bio je optički format posebno namijenjen reprodukciji videosadržaja. Naziv Blu-ray povezan je s bojom laserske zrake koju uređaj koristi. Disketa je desetljećima bila toliko raširena da njezin oblik i danas služi kao simbol spremanja datoteka u računalnim programima."
-        },
-        {
           "question": "Što povezuje CD, DVD, Blu-ray, LaserDisc?",
-          "answer": "Četiri navedena svjetski poznata izuma ili tehnologije koriste lasersku zraku za očitavanje podataka."
+          "answer": "Četiri navedena formata koriste lasersku zraku za optičko očitavanje zapisa."
         }
       ]
     }
@@ -8405,7 +8361,7 @@
   },
   {
     "id": 263,
-    "question": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama slovima naziva države na njezinu službenom jeziku. Izbaci uljeza!",
+    "question": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama slovima kratkog naziva države na barem jednom njezinu službenom jeziku. Izbaci uljeza!",
     "options": [
       "Njemačka (.de)",
       "Hrvatska (.hr)",
@@ -8417,20 +8373,16 @@
     "explanation": "Mađarska internetska domena .hu povezana je s međunarodnim nazivom Hungary, dok se država na mađarskom naziva Magyarország. Njemačka domena .de odgovara početnim slovima naziva Deutschland. Hrvatska koristi .hr prema nazivu Hrvatska. Španjolska domena .es odgovara početnim slovima naziva España. Italija koristi .it, što odgovara početnim slovima naziva Italia. Nacionalne internetske domene uglavnom se temelje na dvoslovnim međunarodnim oznakama država. Te oznake ne moraju nužno odgovarati nazivima država na njihovim službenim jezicima.",
     "slug": "263-cetiri-navedene-nacionalne-internetske-domene-odgovaraju-prvim-dvama-slovima-naziva-drzave-na-n.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/263-cetiri-navedene-nacionalne-internetske-domene-odgovaraju-prvim-dvama-slovima-naziva-drzave-na-n.html",
-    "title": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama… | KvizToGo",
+    "title": "Nacionalne internetske domene | KvizToGo",
     "description": "Mađarska internetska domena .hu povezana je s međunarodnim nazivom Hungary, dok se država na mađarskom naziva Magyarország. Njemačka domena .de odgovara…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/263-cetiri-navedene-nacionalne-internetske-domene-odgovaraju-prvim-dvama-slovima-naziva-drzave-na-n.html",
     "seo": {
-      "title": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama… | KvizToGo",
+      "title": "Nacionalne internetske domene | KvizToGo",
       "description": "Mađarska internetska domena .hu povezana je s međunarodnim nazivom Hungary, dok se država na mađarskom naziva Magyarország. Njemačka domena .de odgovara…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Njemačka (.de), Hrvatska (.hr), Španjolska (.es), Italija (.it), Mađarska (.hu)?",
-          "answer": "Mađarska (.hu). Mađarska internetska domena .hu povezana je s međunarodnim nazivom Hungary, dok se država na mađarskom naziva Magyarország. Njemačka domena .de odgovara početnim slovima naziva Deutschland. Hrvatska koristi .hr prema nazivu Hrvatska. Španjolska domena .es odgovara početnim slovima naziva España. Italija koristi .it, što odgovara početnim slovima naziva Italia. Nacionalne internetske domene uglavnom se temelje na dvoslovnim međunarodnim oznakama država. Te oznake ne moraju nužno odgovarati nazivima država na njihovim službenim jezicima."
-        },
-        {
           "question": "Što povezuje Njemačka (.de), Hrvatska (.hr), Španjolska (.es), Italija (.it)?",
-          "answer": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama slovima naziva države na njezinu službenom jeziku."
+          "answer": "Četiri navedene nacionalne internetske domene odgovaraju prvim dvama slovima kratkog naziva države na barem jednom njezinu službenom jeziku."
         }
       ]
     }
@@ -8638,7 +8590,7 @@
       "Monako"
     ],
     "correct": "C",
-    "explanation": "Italija je prije uvođenja eura koristila talijansku liru. Francuska je koristila francuski franak, čija povijest seže u srednji vijek. Belgija je koristila belgijski franak od 19. stoljeća. Luksemburški franak bio je monetarno povezan s belgijskim frankom. Monako je koristio monegaški franak, čija je vrijednost bila jednaka francuskom franku. Svih pet država uvelo je novčanice i kovanice eura 2002. godine. Monako koristi euro na temelju monetarnog sporazuma, iako nije članica Europske unije.",
+    "explanation": "Italija je prije uvođenja eura koristila talijansku liru. Francuska je koristila francuski franak, čija povijest seže u srednji vijek. Belgija je koristila belgijski franak od 19. stoljeća. Luksemburški franak bio je monetarno povezan s belgijskim frankom. Monako je kovao vlastite franke jednake vrijednosti kao francuski franak, a u optjecaju su bile i francuske novčanice i kovanice. Svih pet država uvelo je novčanice i kovanice eura 2002. godine. Monako koristi euro na temelju monetarnog sporazuma, iako nije članica Europske unije.",
     "slug": "270-cetiri-navedene-drzave-neposredno-prije-uvodjenja-eura-koristile-su-nacionalnu-valutu-ciji-je-n.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/270-cetiri-navedene-drzave-neposredno-prije-uvodjenja-eura-koristile-su-nacionalnu-valutu-ciji-je-n.html",
     "title": "Četiri navedene države neposredno prije uvođenja eura koristile su… | KvizToGo",
@@ -8648,10 +8600,6 @@
       "title": "Četiri navedene države neposredno prije uvođenja eura koristile su… | KvizToGo",
       "description": "Italija je prije uvođenja eura koristila talijansku liru. Francuska je koristila francuski franak, čija povijest seže u srednji vijek. Belgija je…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: Francuska, Belgija, Italija, Luksemburg, Monako?",
-          "answer": "Italija. Italija je prije uvođenja eura koristila talijansku liru. Francuska je koristila francuski franak, čija povijest seže u srednji vijek. Belgija je koristila belgijski franak od 19. stoljeća. Luksemburški franak bio je monetarno povezan s belgijskim frankom. Monako je koristio monegaški franak, čija je vrijednost bila jednaka francuskom franku. Svih pet država uvelo je novčanice i kovanice eura 2002. godine. Monako koristi euro na temelju monetarnog sporazuma, iako nije članica Europske unije."
-        },
         {
           "question": "Što povezuje Francuska, Belgija, Luksemburg, Monako?",
           "answer": "Četiri navedene države neposredno prije uvođenja eura koristile su nacionalnu valutu čiji je naziv sadržavao riječ franak."
@@ -9013,7 +8961,7 @@
   },
   {
     "id": 282,
-    "question": "Četiri navedene prirodne pojave izravno nastaju kao posljedica vulkanskom ili geotermalnom aktivnošću. Izbaci uljeza!",
+    "question": "Četiri navedene pojave karakteristične su za vulkansku ili geotermalnu aktivnost, a jedna najčešće nastaje zbog podmorskih potresa. Izbaci uljeza!",
     "options": [
       "Gejzir",
       "Fumarola",
@@ -9025,20 +8973,16 @@
     "explanation": "Tsunami je niz morskih valova koji najčešće nastaju zbog podmorskih potresa, iako ih mogu izazvati i vulkanske erupcije. Gejzir je izvor koji povremeno izbacuje zagrijanu vodu i paru. Fumarola je otvor kroz koji iz Zemljine unutrašnjosti izlaze para i vulkanski plinovi. Piroklastični tok nastaje tijekom određenih vulkanskih erupcija i sastoji se od vrućih plinova i vulkanskog materijala. Solfatara je posebna vrsta fumarole karakteristična po sumpornim plinovima. Naziv gejzir potječe od islandskog izvora Geysir. Tsunami se od ostalih navedenih pojava razlikuje po tome što nije nužno povezan s vulkanskom ili geotermalnom aktivnošću.",
     "slug": "282-cetiri-navedene-prirodne-pojave-izravno-nastaju-kao-posljedica-vulkanskom-ili-geotermalnom-akti.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/282-cetiri-navedene-prirodne-pojave-izravno-nastaju-kao-posljedica-vulkanskom-ili-geotermalnom-akti.html",
-    "title": "Četiri navedene prirodne pojave izravno nastaju kao posljedica vulkanskom… | KvizToGo",
+    "title": "Pojave povezane s vulkanskom i geotermalnom aktivnošću | KvizToGo",
     "description": "Tsunami je niz morskih valova koji najčešće nastaju zbog podmorskih potresa, iako ih mogu izazvati i vulkanske erupcije. Gejzir je izvor koji povremeno…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/282-cetiri-navedene-prirodne-pojave-izravno-nastaju-kao-posljedica-vulkanskom-ili-geotermalnom-akti.html",
     "seo": {
-      "title": "Četiri navedene prirodne pojave izravno nastaju kao posljedica vulkanskom… | KvizToGo",
+      "title": "Pojave povezane s vulkanskom i geotermalnom aktivnošću | KvizToGo",
       "description": "Tsunami je niz morskih valova koji najčešće nastaju zbog podmorskih potresa, iako ih mogu izazvati i vulkanske erupcije. Gejzir je izvor koji povremeno…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Gejzir, Fumarola, Piroklastični tok, Solfatara, Tsunami?",
-          "answer": "Tsunami. Tsunami je niz morskih valova koji najčešće nastaju zbog podmorskih potresa, iako ih mogu izazvati i vulkanske erupcije. Gejzir je izvor koji povremeno izbacuje zagrijanu vodu i paru. Fumarola je otvor kroz koji iz Zemljine unutrašnjosti izlaze para i vulkanski plinovi. Piroklastični tok nastaje tijekom određenih vulkanskih erupcija i sastoji se od vrućih plinova i vulkanskog materijala. Solfatara je posebna vrsta fumarole karakteristična po sumpornim plinovima. Naziv gejzir potječe od islandskog izvora Geysir. Tsunami se od ostalih navedenih pojava razlikuje po tome što nije nužno povezan s vulkanskom ili geotermalnom aktivnošću."
-        },
-        {
           "question": "Što povezuje Gejzir, Fumarola, Piroklastični tok, Solfatara?",
-          "answer": "Četiri navedene prirodne pojave izravno nastaju kao posljedica vulkanskom ili geotermalnom aktivnošću."
+          "answer": "Četiri navedene pojave karakteristične su za vulkansku ili geotermalnu aktivnost, a jedna najčešće nastaje zbog podmorskih potresa."
         }
       ]
     }
@@ -9630,20 +9574,16 @@
       "Beograd"
     ],
     "correct": "C",
-    "explanation": "Dubrovnik danas nema tramvajski promet, ali ga je imao tramvajski promet od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je električni tramvaj dobilo 1895. godine. Osijek ima tradiciju tramvajskog prometa još od 1884. godine. Beograd također koristi tramvaje u javnom prijevozu. Prvi tramvaji u mnogim europskim gradovima imali su konjsku vuču. Dubrovački tramvaj danas je dio povijesne baštine grada.",
+    "explanation": "Dubrovnik danas nema tramvajski promet, ali ga je imao od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je električni tramvaj dobilo 1895. godine. Osijek ima tradiciju tramvajskog prometa još od 1884. godine. Beograd također koristi tramvaje u javnom prijevozu. Prvi tramvaji u mnogim europskim gradovima imali su konjsku vuču. Dubrovački tramvaj danas je dio povijesne baštine grada.",
     "slug": "301-cetiri-navedena-grada-danas-imaju-redoviti-tramvajski-javni-prijevoz.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/301-cetiri-navedena-grada-danas-imaju-redoviti-tramvajski-javni-prijevoz.html",
     "title": "Četiri navedena grada danas imaju redoviti tramvajski javni prijevoz – kviz | KvizToGo",
-    "description": "Dubrovnik danas nema tramvajski promet, ali ga je imao tramvajski promet od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je…",
+    "description": "Dubrovnik danas nema tramvajski promet, ali ga je imao od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je električni tramvaj…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/301-cetiri-navedena-grada-danas-imaju-redoviti-tramvajski-javni-prijevoz.html",
     "seo": {
       "title": "Četiri navedena grada danas imaju redoviti tramvajski javni prijevoz – kviz | KvizToGo",
-      "description": "Dubrovnik danas nema tramvajski promet, ali ga je imao tramvajski promet od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je…",
+      "description": "Dubrovnik danas nema tramvajski promet, ali ga je imao od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je električni tramvaj…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: Zagreb, Sarajevo, Dubrovnik, Osijek, Beograd?",
-          "answer": "Dubrovnik. Dubrovnik danas nema tramvajski promet, ali ga je imao tramvajski promet od 1910. do 1970. godine. Zagreb ima razgranatu tramvajsku mrežu. Sarajevo je električni tramvaj dobilo 1895. godine. Osijek ima tradiciju tramvajskog prometa još od 1884. godine. Beograd također koristi tramvaje u javnom prijevozu. Prvi tramvaji u mnogim europskim gradovima imali su konjsku vuču. Dubrovački tramvaj danas je dio povijesne baštine grada."
-        },
         {
           "question": "Što povezuje Zagreb, Sarajevo, Osijek, Beograd?",
           "answer": "Četiri navedena grada danas imaju redoviti tramvajski javni prijevoz."
@@ -11669,7 +11609,7 @@
   },
   {
     "id": 365,
-    "question": "Četiri navedena naziva označavaju vrste vjerskih građevina. Izbaci uljeza!",
+    "question": "Četiri navedena naziva označavaju vjerske građevine ili spomenike. Izbaci uljeza!",
     "options": [
       "Karavan-saraj",
       "Sinagoga",
@@ -11681,20 +11621,16 @@
     "explanation": "Karavan-saraj služio je kao odmorište putnicima i trgovačkim karavanama. Sinagoga je mjesto židovskog vjerskog okupljanja. Džamija je islamska vjerska građevina. Kršćanska bazilika može biti crkva posebnog arhitektonskog oblika ili crkvenog statusa. Stupa je budistička sakralna građevina. Karavan-saraji bili su važni uz povijesne trgovačke putove. Stupe često sadržavaju relikvije ili imaju simboličku funkciju.",
     "slug": "365-cetiri-navedena-naziva-oznacavaju-vrste-vjerskih-gradjevina.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/365-cetiri-navedena-naziva-oznacavaju-vrste-vjerskih-gradjevina.html",
-    "title": "Četiri navedena naziva označavaju vrste vjerskih građevina – kviz | KvizToGo",
+    "title": "Vjerske građevine i spomenici | KvizToGo",
     "description": "Karavan-saraj služio je kao odmorište putnicima i trgovačkim karavanama. Sinagoga je mjesto židovskog vjerskog okupljanja. Džamija je islamska vjerska…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/365-cetiri-navedena-naziva-oznacavaju-vrste-vjerskih-gradjevina.html",
     "seo": {
-      "title": "Četiri navedena naziva označavaju vrste vjerskih građevina – kviz | KvizToGo",
+      "title": "Vjerske građevine i spomenici | KvizToGo",
       "description": "Karavan-saraj služio je kao odmorište putnicima i trgovačkim karavanama. Sinagoga je mjesto židovskog vjerskog okupljanja. Džamija je islamska vjerska…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Karavan-saraj, Sinagoga, Džamija, Kršćanska bazilika, Stupa?",
-          "answer": "Karavan-saraj. Karavan-saraj služio je kao odmorište putnicima i trgovačkim karavanama. Sinagoga je mjesto židovskog vjerskog okupljanja. Džamija je islamska vjerska građevina. Kršćanska bazilika može biti crkva posebnog arhitektonskog oblika ili crkvenog statusa. Stupa je budistička sakralna građevina. Karavan-saraji bili su važni uz povijesne trgovačke putove. Stupe često sadržavaju relikvije ili imaju simboličku funkciju."
-        },
-        {
           "question": "Što povezuje Sinagoga, Džamija, Kršćanska bazilika, Stupa?",
-          "answer": "Četiri navedena naziva označavaju vrste vjerskih građevina."
+          "answer": "Četiri navedena naziva označavaju vjerske građevine ili spomenike."
         }
       ]
     }
@@ -12766,20 +12702,16 @@
       "Duša"
     ],
     "correct": "A",
-    "explanation": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je ukrasni završetak vrata violine. Kobilica prenosi titranje žica na tijelo glazbala. Hvatnik je površina na koju svirač pritišće žice. Duša je mali drveni element unutar tijela violine. Položaj i oblik tih dijelova utječu na zvuk glazbala. Standardna violina ima četiri žice.",
+    "explanation": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je spiralno oblikovan završetak glave violine. Kobilica prenosi titranje žica na tijelo glazbala. Hvatnik je površina na koju svirač pritišće žice. Duša je mali drveni element unutar tijela violine. Položaj i oblik tih dijelova utječu na zvuk glazbala. Standardna violina ima četiri žice.",
     "slug": "399-cetiri-navedena-pojma-oznacavaju-dijelove-klasicne-violine.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/399-cetiri-navedena-pojma-oznacavaju-dijelove-klasicne-violine.html",
     "title": "Četiri navedena pojma označavaju dijelove klasične violine – kviz | KvizToGo",
-    "description": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je ukrasni završetak vrata violine. Kobilica prenosi titranje žica na tijelo glazbala.…",
+    "description": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je spiralno oblikovan završetak glave violine. Kobilica prenosi titranje žica na…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/399-cetiri-navedena-pojma-oznacavaju-dijelove-klasicne-violine.html",
     "seo": {
       "title": "Četiri navedena pojma označavaju dijelove klasične violine – kviz | KvizToGo",
-      "description": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je ukrasni završetak vrata violine. Kobilica prenosi titranje žica na tijelo glazbala.…",
+      "description": "Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je spiralno oblikovan završetak glave violine. Kobilica prenosi titranje žica na…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: Pedala, Puž, Kobilica, Hvatnik, Duša?",
-          "answer": "Pedala. Pedale su karakteristične za glazbala poput klavira i orgulja. Puž je ukrasni završetak vrata violine. Kobilica prenosi titranje žica na tijelo glazbala. Hvatnik je površina na koju svirač pritišće žice. Duša je mali drveni element unutar tijela violine. Položaj i oblik tih dijelova utječu na zvuk glazbala. Standardna violina ima četiri žice."
-        },
         {
           "question": "Što povezuje Puž, Kobilica, Hvatnik, Duša?",
           "answer": "Četiri navedena pojma označavaju dijelove klasične violine."
@@ -13237,39 +13169,35 @@
   },
   {
     "id": 414,
-    "question": "Četiri navedena lika pojavljuju se u seriji Prijatelji. Izbaci uljeza!",
+    "question": "Četiri navedena lika pripadaju obitelji Addams u Netflixovoj seriji Wednesday. Izbaci uljeza!",
     "options": [
-      "Gunther",
-      "Janice",
-      "Mike Hannigan",
-      "Barney Stinson",
-      "Richard Burke"
+      "Morticia Addams",
+      "Gomez Addams",
+      "Pugsley Addams",
+      "Enid Sinclair",
+      "Wednesday Addams"
     ],
     "correct": "D",
-    "explanation": "Barney Stinson jedan je od glavnih likova serije Kako sam upoznao vašu majku. Gunther radi u kafiću Central Perk. Janice je poznata po karakterističnom smijehu. Mike Hannigan postaje Phoebein suprug. Richard Burke jedan je od Monicinih ljubavnih partnera. Prijatelji su se prikazivali tijekom deset sezona. Mikea Hannigana utjelovio je Paul Rudd.",
+    "explanation": "Enid Sinclair dijeli sobu s Wednesday u akademiji Nevermore, ali nije članica obitelji Addams. Morticia i Gomez roditelji su Wednesday i Pugsleyja.",
     "slug": "414-cetiri-navedena-lika-pojavljuju-se-u-seriji-prijatelji.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/414-cetiri-navedena-lika-pojavljuju-se-u-seriji-prijatelji.html",
-    "title": "Četiri navedena lika pojavljuju se u seriji Prijatelji – kviz | KvizToGo",
-    "description": "Barney Stinson jedan je od glavnih likova serije Kako sam upoznao vašu majku. Gunther radi u kafiću Central Perk. Janice je poznata po karakterističnom…",
+    "title": "Likovi iz Netflixove serije Wednesday | KvizToGo",
+    "description": "Enid Sinclair dijeli sobu s Wednesday u akademiji Nevermore, ali nije članica obitelji Addams. Morticia i Gomez roditelji su Wednesday i Pugsleyja.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/414-cetiri-navedena-lika-pojavljuju-se-u-seriji-prijatelji.html",
     "seo": {
-      "title": "Četiri navedena lika pojavljuju se u seriji Prijatelji – kviz | KvizToGo",
-      "description": "Barney Stinson jedan je od glavnih likova serije Kako sam upoznao vašu majku. Gunther radi u kafiću Central Perk. Janice je poznata po karakterističnom…",
+      "title": "Likovi iz Netflixove serije Wednesday | KvizToGo",
+      "description": "Enid Sinclair dijeli sobu s Wednesday u akademiji Nevermore, ali nije članica obitelji Addams. Morticia i Gomez roditelji su Wednesday i Pugsleyja.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Gunther, Janice, Mike Hannigan, Barney Stinson, Richard Burke?",
-          "answer": "Barney Stinson. Barney Stinson jedan je od glavnih likova serije Kako sam upoznao vašu majku. Gunther radi u kafiću Central Perk. Janice je poznata po karakterističnom smijehu. Mike Hannigan postaje Phoebein suprug. Richard Burke jedan je od Monicinih ljubavnih partnera. Prijatelji su se prikazivali tijekom deset sezona. Mikea Hannigana utjelovio je Paul Rudd."
-        },
-        {
-          "question": "Što povezuje Gunther, Janice, Mike Hannigan, Richard Burke?",
-          "answer": "Četiri navedena lika pojavljuju se u seriji Prijatelji."
+          "question": "Što povezuje Morticia Addams, Gomez Addams, Pugsley Addams, Wednesday Addams?",
+          "answer": "Četiri navedena lika pripadaju obitelji Addams u Netflixovoj seriji Wednesday."
         }
       ]
     }
   },
   {
     "id": 415,
-    "question": "Četiri navedena minerala pripadaju skupini silikata. Izbaci uljeza!",
+    "question": "Četiri navedena naziva označavaju silikatne minerale ili njihove skupine. Izbaci uljeza!",
     "options": [
       "Biotit",
       "Olivin",
@@ -13278,23 +13206,19 @@
       "Ortoklas"
     ],
     "correct": "C",
-    "explanation": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je tamni mineral iz skupine tinjaca. Olivin je često zelenkaste boje. Muskovit pripada skupini tinjaca. Ortoklas pripada feldspatima. Silikatni minerali čine najveći dio Zemljine kore. Halit se često pojavljuje u karakterističnim kubičnim kristalima.",
+    "explanation": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je naziv za skupinu tamnih tinjaca. Olivin je često zelenkaste boje. Muskovit pripada skupini tinjaca. Ortoklas pripada feldspatima. Silikatni minerali čine najveći dio Zemljine kore. Halit se često pojavljuje u karakterističnim kubičnim kristalima.",
     "slug": "415-cetiri-navedena-minerala-pripadaju-skupini-silikata.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/415-cetiri-navedena-minerala-pripadaju-skupini-silikata.html",
-    "title": "Četiri navedena minerala pripadaju skupini silikata – kviz | KvizToGo",
-    "description": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je tamni mineral iz skupine tinjaca. Olivin je često zelenkaste boje. Muskovit pripada…",
+    "title": "Silikatni minerali | KvizToGo",
+    "description": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je naziv za skupinu tamnih tinjaca. Olivin je često zelenkaste boje. Muskovit pripada…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/415-cetiri-navedena-minerala-pripadaju-skupini-silikata.html",
     "seo": {
-      "title": "Četiri navedena minerala pripadaju skupini silikata – kviz | KvizToGo",
-      "description": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je tamni mineral iz skupine tinjaca. Olivin je često zelenkaste boje. Muskovit pripada…",
+      "title": "Silikatni minerali | KvizToGo",
+      "description": "Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je naziv za skupinu tamnih tinjaca. Olivin je često zelenkaste boje. Muskovit pripada…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Biotit, Olivin, Halit, Muskovit, Ortoklas?",
-          "answer": "Halit. Halit je mineral natrijeva klorida poznat kao kamena sol. Biotit je tamni mineral iz skupine tinjaca. Olivin je često zelenkaste boje. Muskovit pripada skupini tinjaca. Ortoklas pripada feldspatima. Silikatni minerali čine najveći dio Zemljine kore. Halit se često pojavljuje u karakterističnim kubičnim kristalima."
-        },
-        {
           "question": "Što povezuje Biotit, Olivin, Muskovit, Ortoklas?",
-          "answer": "Četiri navedena minerala pripadaju skupini silikata."
+          "answer": "Četiri navedena naziva označavaju silikatne minerale ili njihove skupine."
         }
       ]
     }
@@ -13630,20 +13554,16 @@
       "Trajan"
     ],
     "correct": "E",
-    "explanation": "Trajan je pripadao dinastiji Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37. i 41. godine. Neron je bio posljednji car julijevsko-klaudijevske dinastije. Klaudije je također pripadao toj dinastiji, a vladao je između Kaligule i Nerona. Rimsko Carstvo dosegnulo je najveći teritorijalni opseg tijekom Trajanove vladavine.",
+    "explanation": "Trajan je pripadao dinastiji Nerve i Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37. i 41. godine. Neron je bio posljednji car julijevsko-klaudijevske dinastije. Klaudije je također pripadao toj dinastiji, a vladao je između Kaligule i Nerona. Rimsko Carstvo dosegnulo je najveći teritorijalni opseg tijekom Trajanove vladavine.",
     "slug": "426-cetiri-navedene-povijesne-osobe-bile-su-rimski-carevi-iz-julijevsko-klaudijevske-dinastije.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/426-cetiri-navedene-povijesne-osobe-bile-su-rimski-carevi-iz-julijevsko-klaudijevske-dinastije.html",
     "title": "Četiri navedene povijesne osobe bile su rimski carevi iz julijevsko-… | KvizToGo",
-    "description": "Trajan je pripadao dinastiji Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37. i 41.…",
+    "description": "Trajan je pripadao dinastiji Nerve i Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37.…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/426-cetiri-navedene-povijesne-osobe-bile-su-rimski-carevi-iz-julijevsko-klaudijevske-dinastije.html",
     "seo": {
       "title": "Četiri navedene povijesne osobe bile su rimski carevi iz julijevsko-… | KvizToGo",
-      "description": "Trajan je pripadao dinastiji Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37. i 41.…",
+      "description": "Trajan je pripadao dinastiji Nerve i Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37.…",
       "relatedQuestions": [
-        {
-          "question": "Koji je uljez među ponuđenim odgovorima: August, Tiberije, Kaligula, Neron, Trajan?",
-          "answer": "Trajan. Trajan je pripadao dinastiji Antonina. August se smatra prvim rimskim carem. Tiberije ga je naslijedio 14. godine. Kaligula je vladao između 37. i 41. godine. Neron je bio posljednji car julijevsko-klaudijevske dinastije. Klaudije je također pripadao toj dinastiji, a vladao je između Kaligule i Nerona. Rimsko Carstvo dosegnulo je najveći teritorijalni opseg tijekom Trajanove vladavine."
-        },
         {
           "question": "Što povezuje August, Tiberije, Kaligula, Neron?",
           "answer": "Četiri navedene povijesne osobe bile su rimski carevi iz julijevsko-klaudijevske dinastije."
@@ -15834,26 +15754,22 @@
       "King Kong (2005.)",
       "Nebeska stvorenja",
       "Kronike iz Narnije: Lav, vještica i ormar",
-      "Divne kosti",
+      "Ljupke kosti (The Lovely Bones)",
       "Hobbit: Neočekivano putovanje"
     ],
     "correct": "C",
-    "explanation": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja pomogla su mu steći međunarodno priznanje. Divne kosti temelje se na romanu Alice Sebold. Neočekivano putovanje prvi je dio njegove trilogije Hobbit. Jackson je posebno poznat po ekranizacijama Tolkienovih djela. I Jackson i Adamson filmski su redatelji s Novog Zelanda.",
+    "explanation": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja pomogla su mu steći međunarodno priznanje. Ljupke kosti temelje se na romanu Alice Sebold. Neočekivano putovanje prvi je dio njegove trilogije Hobbit. Jackson je posebno poznat po ekranizacijama Tolkienovih djela. I Jackson i Adamson filmski su redatelji s Novog Zelanda.",
     "slug": "495-cetiri-navedena-filma-rezirao-je-peter-jackson.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/495-cetiri-navedena-filma-rezirao-je-peter-jackson.html",
     "title": "Četiri navedena filma režirao je Peter Jackson – kviz | KvizToGo",
-    "description": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja pomogla…",
+    "description": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja…",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/495-cetiri-navedena-filma-rezirao-je-peter-jackson.html",
     "seo": {
       "title": "Četiri navedena filma režirao je Peter Jackson – kviz | KvizToGo",
-      "description": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja pomogla…",
+      "description": "Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja…",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: King Kong (2005.), Nebeska stvorenja, Kronike iz Narnije: Lav, vještica i ormar, Divne kosti, Hobbit: Neočekivano putovanje?",
-          "answer": "Kronike iz Narnije: Lav, vještica i ormar. Prvi film suvremenog serijala Kronike iz Narnije režirao je Andrew Adamson. Peter Jackson režirao je King Konga iz 2005. godine. Nebeska stvorenja pomogla su mu steći međunarodno priznanje. Divne kosti temelje se na romanu Alice Sebold. Neočekivano putovanje prvi je dio njegove trilogije Hobbit. Jackson je posebno poznat po ekranizacijama Tolkienovih djela. I Jackson i Adamson filmski su redatelji s Novog Zelanda."
-        },
-        {
-          "question": "Što povezuje King Kong (2005.), Nebeska stvorenja, Divne kosti, Hobbit: Neočekivano putovanje?",
+          "question": "Što povezuje King Kong (2005.), Nebeska stvorenja, Ljupke kosti (The Lovely Bones), Hobbit: Neočekivano putovanje?",
           "answer": "Četiri navedena filma režirao je Peter Jackson."
         }
       ]
@@ -16349,32 +16265,28 @@
   },
   {
     "id": 511,
-    "question": "Četiri navedena prirodna satelita kruže oko Jupitera. Izbaci uljeza!",
+    "question": "Četiri navedene misije programa Apollo uključivale su uspješno slijetanje posade na Mjesec. Izbaci uljeza!",
     "options": [
-      "Io",
-      "Europa",
-      "Ganimed",
-      "Titan",
-      "Kalisto"
+      "Apollo 11",
+      "Apollo 12",
+      "Apollo 14",
+      "Apollo 13",
+      "Apollo 15"
     ],
     "correct": "D",
-    "explanation": "Titan je najveći Saturnov satelit. Ostali su Galilejevi sateliti Jupitera, promatrani još 1610. godine.",
+    "explanation": "Apollo 13 obišao je Mjesec bez slijetanja nakon eksplozije spremnika kisika. Posade ostalih četiriju misija sletjele su na Mjesec.",
     "slug": "511-cetiri-navedena-prirodna-satelita-kruze-oko-jupitera.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/511-cetiri-navedena-prirodna-satelita-kruze-oko-jupitera.html",
-    "title": "Četiri navedena prirodna satelita kruže oko Jupitera – kviz | KvizToGo",
-    "description": "Titan je najveći Saturnov satelit. Ostali su Galilejevi sateliti Jupitera, promatrani još 1610. godine.",
+    "title": "Slijetanja posada programa Apollo na Mjesec | KvizToGo",
+    "description": "Apollo 13 obišao je Mjesec bez slijetanja nakon eksplozije spremnika kisika. Posade ostalih četiriju misija sletjele su na Mjesec.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/511-cetiri-navedena-prirodna-satelita-kruze-oko-jupitera.html",
     "seo": {
-      "title": "Četiri navedena prirodna satelita kruže oko Jupitera – kviz | KvizToGo",
-      "description": "Titan je najveći Saturnov satelit. Ostali su Galilejevi sateliti Jupitera, promatrani još 1610. godine.",
+      "title": "Slijetanja posada programa Apollo na Mjesec | KvizToGo",
+      "description": "Apollo 13 obišao je Mjesec bez slijetanja nakon eksplozije spremnika kisika. Posade ostalih četiriju misija sletjele su na Mjesec.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Io, Europa, Ganimed, Titan, Kalisto?",
-          "answer": "Titan. Titan je najveći Saturnov satelit. Ostali su Galilejevi sateliti Jupitera, promatrani još 1610. godine."
-        },
-        {
-          "question": "Što povezuje Io, Europa, Ganimed, Kalisto?",
-          "answer": "Četiri navedena prirodna satelita kruže oko Jupitera."
+          "question": "Što povezuje Apollo 11, Apollo 12, Apollo 14, Apollo 15?",
+          "answer": "Četiri navedene misije programa Apollo uključivale su uspješno slijetanje posade na Mjesec."
         }
       ]
     }
@@ -16413,32 +16325,28 @@
   },
   {
     "id": 513,
-    "question": "Četiri navedena lika izvorno su stvorena za seriju Prijatelji. Izbaci uljeza!",
+    "question": "Četiri navedena dugometražna animirana filma nastala su u produkciji ili koprodukciji britanskog studija Aardman. Izbaci uljeza!",
     "options": [
-      "Gunther",
-      "Janice",
-      "Mike Hannigan",
-      "Richard Burke",
-      "Barney Stinson"
+      "Chicken Run",
+      "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "Shaun the Sheep Movie",
+      "Early Man",
+      "Fantastic Mr. Fox"
     ],
     "correct": "E",
-    "explanation": "Barney Stinson lik je serije Kako sam upoznao vašu majku. Ostali su likovi Prijatelja.",
+    "explanation": "Fantastic Mr. Fox režirao je Wes Anderson, a Aardman nije bio njegov producent. Ostali filmovi pripadaju Aardmanovu dugometražnom opusu.",
     "slug": "513-cetiri-navedena-lika-izvorno-su-stvorena-za-seriju-prijatelji.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/513-cetiri-navedena-lika-izvorno-su-stvorena-za-seriju-prijatelji.html",
-    "title": "Četiri navedena lika izvorno su stvorena za seriju Prijatelji – kviz | KvizToGo",
-    "description": "Barney Stinson lik je serije Kako sam upoznao vašu majku. Ostali su likovi Prijatelja.",
+    "title": "Animirani filmovi studija Aardman | KvizToGo",
+    "description": "Fantastic Mr. Fox režirao je Wes Anderson, a Aardman nije bio njegov producent. Ostali filmovi pripadaju Aardmanovu dugometražnom opusu.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/513-cetiri-navedena-lika-izvorno-su-stvorena-za-seriju-prijatelji.html",
     "seo": {
-      "title": "Četiri navedena lika izvorno su stvorena za seriju Prijatelji – kviz | KvizToGo",
-      "description": "Barney Stinson lik je serije Kako sam upoznao vašu majku. Ostali su likovi Prijatelja.",
+      "title": "Animirani filmovi studija Aardman | KvizToGo",
+      "description": "Fantastic Mr. Fox režirao je Wes Anderson, a Aardman nije bio njegov producent. Ostali filmovi pripadaju Aardmanovu dugometražnom opusu.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Gunther, Janice, Mike Hannigan, Richard Burke, Barney Stinson?",
-          "answer": "Barney Stinson. Barney Stinson lik je serije Kako sam upoznao vašu majku. Ostali su likovi Prijatelja."
-        },
-        {
-          "question": "Što povezuje Gunther, Janice, Mike Hannigan, Richard Burke?",
-          "answer": "Četiri navedena lika izvorno su stvorena za seriju Prijatelji."
+          "question": "Što povezuje Chicken Run, Wallace & Gromit: The Curse of the Were-Rabbit, Shaun the Sheep Movie, Early Man?",
+          "answer": "Četiri navedena dugometražna animirana filma nastala su u produkciji ili koprodukciji britanskog studija Aardman."
         }
       ]
     }
@@ -17245,32 +17153,28 @@
   },
   {
     "id": 539,
-    "question": "Četiri navedene životinje pripadaju porodici medvjeda. Izbaci uljeza!",
+    "question": "Četiri navedena gmaza ubrajaju se među guštere. Izbaci uljeza!",
     "options": [
-      "Malajski medvjed",
-      "Velika panda",
-      "Usnati medvjed",
-      "Crvena panda",
-      "Naočalasti medvjed"
+      "Zelena iguana",
+      "Obični kameleon",
+      "Tokajski macaklin",
+      "Boa konstriktor",
+      "Komodski varan"
     ],
     "correct": "D",
-    "explanation": "Crvena panda pripada porodici Ailuridae, a velika panda i ostali pripadaju medvjedima.",
+    "explanation": "Boa konstriktor je zmija. Iguana, kameleon, macaklin i varan ubrajaju se među guštere.",
     "slug": "539-cetiri-navedena-zivotinje-pripadaju-porodici-medvjeda.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/539-cetiri-navedena-zivotinje-pripadaju-porodici-medvjeda.html",
-    "title": "Četiri navedene životinje pripadaju porodici medvjeda – kviz | KvizToGo",
-    "description": "Crvena panda pripada porodici Ailuridae, a velika panda i ostali pripadaju medvjedima.",
+    "title": "Gušteri i zmije | KvizToGo",
+    "description": "Boa konstriktor je zmija. Iguana, kameleon, macaklin i varan ubrajaju se među guštere.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/539-cetiri-navedena-zivotinje-pripadaju-porodici-medvjeda.html",
     "seo": {
-      "title": "Četiri navedene životinje pripadaju porodici medvjeda – kviz | KvizToGo",
-      "description": "Crvena panda pripada porodici Ailuridae, a velika panda i ostali pripadaju medvjedima.",
+      "title": "Gušteri i zmije | KvizToGo",
+      "description": "Boa konstriktor je zmija. Iguana, kameleon, macaklin i varan ubrajaju se među guštere.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Malajski medvjed, Velika panda, Usnati medvjed, Crvena panda, Naočalasti medvjed?",
-          "answer": "Crvena panda. Crvena panda pripada porodici Ailuridae, a velika panda i ostali pripadaju medvjedima."
-        },
-        {
-          "question": "Što povezuje Malajski medvjed, Velika panda, Usnati medvjed, Naočalasti medvjed?",
-          "answer": "Četiri navedene životinje pripadaju porodici medvjeda."
+          "question": "Što povezuje Zelena iguana, Obični kameleon, Tokajski macaklin, Komodski varan?",
+          "answer": "Četiri navedena gmaza ubrajaju se među guštere."
         }
       ]
     }
@@ -17373,7 +17277,7 @@
   },
   {
     "id": 543,
-    "question": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda 2007. godine. Izbaci uljeza!",
+    "question": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda u glasanju organizacije New7Wonders 2007. godine. Izbaci uljeza!",
     "options": [
       "Petra",
       "Kolosej",
@@ -17385,20 +17289,16 @@
     "explanation": "Angkor Wat u Kambodži nije izabran. Uz ostale navedene znamenitosti izabrani su Kineski zid, Machu Picchu i Krist Otkupitelj.",
     "slug": "543-cetiri-navedena-znamenitosti-izabrane-su-medju-sedam-novih-svjetskih-cuda-2007-godine.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/543-cetiri-navedena-znamenitosti-izabrane-su-medju-sedam-novih-svjetskih-cuda-2007-godine.html",
-    "title": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda… | KvizToGo",
+    "title": "Svjetska čuda iz izbora New7Wonders | KvizToGo",
     "description": "Angkor Wat u Kambodži nije izabran. Uz ostale navedene znamenitosti izabrani su Kineski zid, Machu Picchu i Krist Otkupitelj.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/543-cetiri-navedena-znamenitosti-izabrane-su-medju-sedam-novih-svjetskih-cuda-2007-godine.html",
     "seo": {
-      "title": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda… | KvizToGo",
+      "title": "Svjetska čuda iz izbora New7Wonders | KvizToGo",
       "description": "Angkor Wat u Kambodži nije izabran. Uz ostale navedene znamenitosti izabrani su Kineski zid, Machu Picchu i Krist Otkupitelj.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Petra, Kolosej, Angkor Wat, Taj Mahal, Chichén Itzá?",
-          "answer": "Angkor Wat. Angkor Wat u Kambodži nije izabran. Uz ostale navedene znamenitosti izabrani su Kineski zid, Machu Picchu i Krist Otkupitelj."
-        },
-        {
           "question": "Što povezuje Petra, Kolosej, Taj Mahal, Chichén Itzá?",
-          "answer": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda 2007. godine."
+          "answer": "Četiri navedene znamenitosti izabrane su među sedam novih svjetskih čuda u glasanju organizacije New7Wonders 2007. godine."
         }
       ]
     }
@@ -17821,32 +17721,28 @@
   },
   {
     "id": 557,
-    "question": "Četiri navedena pojma označavaju dijelove ljudskog oka. Izbaci uljeza!",
+    "question": "Četiri navedene kosti pripadaju kostima ručnoga zgloba. Izbaci uljeza!",
     "options": [
-      "Pužnica",
-      "Rožnica",
-      "Šarenica",
-      "Bjeloočnica",
-      "Mrežnica"
+      "Gležanjska kost",
+      "Čunasta kost šake",
+      "Polumjesečasta kost",
+      "Trokutasta kost",
+      "Graškasta kost"
     ],
     "correct": "A",
-    "explanation": "Pužnica je dio unutarnjeg uha koji sudjeluje u pretvaranju zvučnih vibracija u živčane signale. Ostali su dijelovi oka.",
+    "explanation": "Gležanjska kost (talus) nalazi se u stopalu. Ostale četiri čine bliži red osam kostiju ručnoga zgloba.",
     "slug": "557-cetiri-navedena-pojma-oznacavaju-dijelove-ljudskog-oka.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/557-cetiri-navedena-pojma-oznacavaju-dijelove-ljudskog-oka.html",
-    "title": "Četiri navedena pojma označavaju dijelove ljudskog oka – kviz | KvizToGo",
-    "description": "Pužnica je dio unutarnjeg uha koji sudjeluje u pretvaranju zvučnih vibracija u živčane signale. Ostali su dijelovi oka.",
+    "title": "Kosti ručnoga zgloba | KvizToGo",
+    "description": "Gležanjska kost (talus) nalazi se u stopalu. Ostale četiri čine bliži red osam kostiju ručnoga zgloba.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/557-cetiri-navedena-pojma-oznacavaju-dijelove-ljudskog-oka.html",
     "seo": {
-      "title": "Četiri navedena pojma označavaju dijelove ljudskog oka – kviz | KvizToGo",
-      "description": "Pužnica je dio unutarnjeg uha koji sudjeluje u pretvaranju zvučnih vibracija u živčane signale. Ostali su dijelovi oka.",
+      "title": "Kosti ručnoga zgloba | KvizToGo",
+      "description": "Gležanjska kost (talus) nalazi se u stopalu. Ostale četiri čine bliži red osam kostiju ručnoga zgloba.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Pužnica, Rožnica, Šarenica, Bjeloočnica, Mrežnica?",
-          "answer": "Pužnica. Pužnica je dio unutarnjeg uha koji sudjeluje u pretvaranju zvučnih vibracija u živčane signale. Ostali su dijelovi oka."
-        },
-        {
-          "question": "Što povezuje Rožnica, Šarenica, Bjeloočnica, Mrežnica?",
-          "answer": "Četiri navedena pojma označavaju dijelove ljudskog oka."
+          "question": "Što povezuje Čunasta kost šake, Polumjesečasta kost, Trokutasta kost, Graškasta kost?",
+          "answer": "Četiri navedene kosti pripadaju kostima ručnoga zgloba."
         }
       ]
     }
@@ -18205,32 +18101,28 @@
   },
   {
     "id": 569,
-    "question": "Četiri navedena pojma označavaju vulkanske stijene. Izbaci uljeza!",
+    "question": "Četiri navedene stijene pripadaju dubinskim magmatskim stijenama. Izbaci uljeza!",
     "options": [
-      "Bazalt",
-      "Andezit",
-      "Riolit",
-      "Opsidijan",
-      "Mramor"
+      "Granit",
+      "Diorit",
+      "Gabro",
+      "Peridotit",
+      "Riolit"
     ],
     "correct": "E",
-    "explanation": "Mramor je metamorfna stijena. Ostali su vulkanske stijene, uključujući opsidijan, prirodno vulkansko staklo.",
+    "explanation": "Riolit je izljevna magmatska stijena. Granit, diorit, gabro i peridotit primjeri su dubinskih magmatskih stijena.",
     "slug": "569-cetiri-navedena-pojma-oznacavaju-vulkanske-stijene.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/569-cetiri-navedena-pojma-oznacavaju-vulkanske-stijene.html",
-    "title": "Četiri navedena pojma označavaju vulkanske stijene – kviz | KvizToGo",
-    "description": "Mramor je metamorfna stijena. Ostali su vulkanske stijene, uključujući opsidijan, prirodno vulkansko staklo.",
+    "title": "Dubinske magmatske stijene | KvizToGo",
+    "description": "Riolit je izljevna magmatska stijena. Granit, diorit, gabro i peridotit primjeri su dubinskih magmatskih stijena.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/569-cetiri-navedena-pojma-oznacavaju-vulkanske-stijene.html",
     "seo": {
-      "title": "Četiri navedena pojma označavaju vulkanske stijene – kviz | KvizToGo",
-      "description": "Mramor je metamorfna stijena. Ostali su vulkanske stijene, uključujući opsidijan, prirodno vulkansko staklo.",
+      "title": "Dubinske magmatske stijene | KvizToGo",
+      "description": "Riolit je izljevna magmatska stijena. Granit, diorit, gabro i peridotit primjeri su dubinskih magmatskih stijena.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Bazalt, Andezit, Riolit, Opsidijan, Mramor?",
-          "answer": "Mramor. Mramor je metamorfna stijena. Ostali su vulkanske stijene, uključujući opsidijan, prirodno vulkansko staklo."
-        },
-        {
-          "question": "Što povezuje Bazalt, Andezit, Riolit, Opsidijan?",
-          "answer": "Četiri navedena pojma označavaju vulkanske stijene."
+          "question": "Što povezuje Granit, Diorit, Gabro, Peridotit?",
+          "answer": "Četiri navedene stijene pripadaju dubinskim magmatskim stijenama."
         }
       ]
     }
@@ -18397,32 +18289,28 @@
   },
   {
     "id": 575,
-    "question": "Četiri navedena glazbala pripadaju drvenim puhačkim glazbalima. Izbaci uljeza!",
+    "question": "Četiri navedena orkestralna glazbala u pravilu se sviraju gudalom. Izbaci uljeza!",
     "options": [
-      "Trombon",
-      "Oboa",
-      "Klarinet",
-      "Fagot",
-      "Saksofon"
+      "Harfa",
+      "Violina",
+      "Viola",
+      "Violončelo",
+      "Kontrabas"
     ],
     "correct": "A",
-    "explanation": "Trombon je limeno puhačko glazbalo. Saksofon je drveno puhačko glazbalo zbog načina stvaranja zvuka jezičcem, neovisno o materijalu.",
+    "explanation": "Žice harfe svirač trza prstima. Ostala su standardna gudačka glazbala u orkestru, premda se njihove žice mogu i trzati tehnikom pizzicato.",
     "slug": "575-cetiri-navedena-glazbala-pripadaju-drvenim-puhackim-glazbalima.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/575-cetiri-navedena-glazbala-pripadaju-drvenim-puhackim-glazbalima.html",
-    "title": "Četiri navedena glazbala pripadaju drvenim puhačkim glazbalima – kviz | KvizToGo",
-    "description": "Trombon je limeno puhačko glazbalo. Saksofon je drveno puhačko glazbalo zbog načina stvaranja zvuka jezičcem, neovisno o materijalu.",
+    "title": "Gudačka glazbala u orkestru | KvizToGo",
+    "description": "Žice harfe svirač trza prstima. Ostala su standardna gudačka glazbala u orkestru, premda se njihove žice mogu i trzati tehnikom pizzicato.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/575-cetiri-navedena-glazbala-pripadaju-drvenim-puhackim-glazbalima.html",
     "seo": {
-      "title": "Četiri navedena glazbala pripadaju drvenim puhačkim glazbalima – kviz | KvizToGo",
-      "description": "Trombon je limeno puhačko glazbalo. Saksofon je drveno puhačko glazbalo zbog načina stvaranja zvuka jezičcem, neovisno o materijalu.",
+      "title": "Gudačka glazbala u orkestru | KvizToGo",
+      "description": "Žice harfe svirač trza prstima. Ostala su standardna gudačka glazbala u orkestru, premda se njihove žice mogu i trzati tehnikom pizzicato.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Trombon, Oboa, Klarinet, Fagot, Saksofon?",
-          "answer": "Trombon. Trombon je limeno puhačko glazbalo. Saksofon je drveno puhačko glazbalo zbog načina stvaranja zvuka jezičcem, neovisno o materijalu."
-        },
-        {
-          "question": "Što povezuje Oboa, Klarinet, Fagot, Saksofon?",
-          "answer": "Četiri navedena glazbala pripadaju drvenim puhačkim glazbalima."
+          "question": "Što povezuje Violina, Viola, Violončelo, Kontrabas?",
+          "answer": "Četiri navedena orkestralna glazbala u pravilu se sviraju gudalom."
         }
       ]
     }
@@ -19165,32 +19053,28 @@
   },
   {
     "id": 599,
-    "question": "Četiri navedene države imaju izlaz na Perzijski zaljev. Izbaci uljeza!",
+    "question": "Četiri navedene države imaju kopnenu granicu s Austrijom. Izbaci uljeza!",
     "options": [
-      "Kuvajt",
-      "Bahrein",
-      "Jemen",
-      "Iran",
-      "Katar"
+      "Italija",
+      "Mađarska",
+      "Belgija",
+      "Slovenija",
+      "Češka"
     ],
     "correct": "C",
-    "explanation": "Jemen ima obalu na Crvenom moru, Adenskom zaljevu i Arapskom moru, ali ne na Perzijskom zaljevu. Ostale države imaju izlaz na njega.",
+    "explanation": "Austrija ne graniči s Belgijom. Italija, Mađarska, Slovenija i Češka nalaze se među osam austrijskih susjednih država.",
     "slug": "599-cetiri-navedena-drzave-imaju-izlaz-na-perzijski-zaljev.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/599-cetiri-navedena-drzave-imaju-izlaz-na-perzijski-zaljev.html",
-    "title": "Četiri navedene države imaju izlaz na Perzijski zaljev – kviz | KvizToGo",
-    "description": "Jemen ima obalu na Crvenom moru, Adenskom zaljevu i Arapskom moru, ali ne na Perzijskom zaljevu. Ostale države imaju izlaz na njega.",
+    "title": "Države koje graniče s Austrijom | KvizToGo",
+    "description": "Austrija ne graniči s Belgijom. Italija, Mađarska, Slovenija i Češka nalaze se među osam austrijskih susjednih država.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/599-cetiri-navedena-drzave-imaju-izlaz-na-perzijski-zaljev.html",
     "seo": {
-      "title": "Četiri navedene države imaju izlaz na Perzijski zaljev – kviz | KvizToGo",
-      "description": "Jemen ima obalu na Crvenom moru, Adenskom zaljevu i Arapskom moru, ali ne na Perzijskom zaljevu. Ostale države imaju izlaz na njega.",
+      "title": "Države koje graniče s Austrijom | KvizToGo",
+      "description": "Austrija ne graniči s Belgijom. Italija, Mađarska, Slovenija i Češka nalaze se među osam austrijskih susjednih država.",
       "relatedQuestions": [
         {
-          "question": "Koji je uljez među ponuđenim odgovorima: Kuvajt, Bahrein, Jemen, Iran, Katar?",
-          "answer": "Jemen. Jemen ima obalu na Crvenom moru, Adenskom zaljevu i Arapskom moru, ali ne na Perzijskom zaljevu. Ostale države imaju izlaz na njega."
-        },
-        {
-          "question": "Što povezuje Kuvajt, Bahrein, Iran, Katar?",
-          "answer": "Četiri navedene države imaju izlaz na Perzijski zaljev."
+          "question": "Što povezuje Italija, Mađarska, Slovenija, Češka?",
+          "answer": "Četiri navedene države imaju kopnenu granicu s Austrijom."
         }
       ]
     }

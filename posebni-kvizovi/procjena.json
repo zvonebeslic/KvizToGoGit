@@ -92,7 +92,7 @@
   {
     "id": 10,
     "type": "procjena",
-    "question": "Koliko četvornih kilometara približno zauzima površina Hrvatske bez teritorijalnog mora?",
+    "question": "Koliko četvornih kilometara približno iznosi kopnena površina Hrvatske, uključujući otoke?",
     "answer": 56594,
     "unit": "km²",
     "tolerance": 5,
@@ -182,7 +182,7 @@
   {
     "id": 19,
     "type": "procjena",
-    "question": "Koliko kilometara iznosi približan polumjer Zemlje?",
+    "question": "Koliko kilometara približno iznosi srednji polumjer Zemlje?",
     "answer": 6371,
     "unit": "km",
     "tolerance": 5,
@@ -312,7 +312,7 @@
   {
     "id": 32,
     "type": "procjena",
-    "question": "Koliko je metara visok glavni toranj Zagrebačke televizije na Sljemenu?",
+    "question": "Koliko je metara visok stup televizijskog tornja na Sljemenu prema podacima OIV-a?",
     "answer": 169,
     "unit": "m",
     "tolerance": 5,
@@ -342,7 +342,7 @@
   {
     "id": 35,
     "type": "procjena",
-    "question": "Koliko je metara širok raspon luka Starog mosta u Mostaru?",
+    "question": "Koliko metara približno iznosi raspon luka Starog mosta u Mostaru?",
     "answer": 28.7,
     "unit": "m",
     "tolerance": 5,
@@ -402,7 +402,7 @@
   {
     "id": 41,
     "type": "procjena",
-    "question": "Koliko je centimetara širok nogometni gol?",
+    "question": "Koliko centimetara iznosi razmak između unutarnjih rubova vratnica nogometnog gola?",
     "answer": 732,
     "unit": "cm",
     "tolerance": 5,
@@ -412,7 +412,7 @@
   {
     "id": 42,
     "type": "procjena",
-    "question": "Na kojoj se visini, izraženoj u centimetrima, nalazi košarkaški obruč prema pravilima FIBA-e?",
+    "question": "Koliko centimetara prema pravilima FIBA-e iznosi visina gornjeg ruba košarkaškog obruča iznad poda?",
     "answer": 305,
     "unit": "cm",
     "tolerance": 5,
@@ -822,7 +822,7 @@
   {
     "id": 83,
     "type": "procjena",
-    "question": "Koliko nogu ima odrasli jastog?",
+    "question": "Koliko nogu ima odrasli jastog ako ubrojimo i prvi par, na kojem se nalaze velika kliješta?",
     "answer": 10,
     "unit": "",
     "tolerance": 5,
@@ -1012,7 +1012,7 @@
   {
     "id": 102,
     "type": "procjena",
-    "question": "Koliko kilometara u sekundi iznosi brzina svjetlosti u vakuumu?",
+    "question": "Koliko kilometara u sekundi iznosi brzina svjetlosti u vakuumu, zaokruženo na cijeli kilometar u sekundi?",
     "answer": 299792,
     "unit": "km/s",
     "tolerance": 5,
@@ -1172,7 +1172,7 @@
   {
     "id": 118,
     "type": "procjena",
-    "question": "Koliko minuta je trajao prvi svemirski let Jurija Gagarina?",
+    "question": "Koliko je minuta trajao let Vostoka 1 s Jurijem Gagarinom od lansiranja do slijetanja letjelice prema zapisniku predanom FAI-ju?",
     "answer": 108,
     "unit": "min",
     "tolerance": 5,
@@ -1182,7 +1182,7 @@
   {
     "id": 119,
     "type": "procjena",
-    "question": "Koliko je metara dugačak Veliki hadronski sudarač, podzemni kružni akcelerator čestica u CERN-u?",
+    "question": "Koliko metara iznosi opseg prstena Velikog hadronskog sudarača u CERN-u, zaokruženo na cijeli metar?",
     "answer": 26659,
     "unit": "m",
     "tolerance": 5,
@@ -1232,7 +1232,7 @@
   {
     "id": 124,
     "type": "procjena",
-    "question": "Koliko epizoda britanske humoristične serije Mućke postoji kada se redovitim epizodama pribroje standardno popisane specijalne epizode?",
+    "question": "Koliko epizoda britanske humoristične serije Mućke navodi BBC Studios za razdoblje od 1981. do 2003.?",
     "answer": 64,
     "unit": "",
     "tolerance": 5,
@@ -1272,22 +1272,22 @@
   {
     "id": 128,
     "type": "procjena",
-    "question": "Koliko Oscara je osvojio film Ben-Hur iz 1959. godine?",
-    "answer": 11,
-    "unit": "",
+    "question": "Koliko minuta prema katalogu AFI-ja traje film Ben-Hur iz 1959. s Charltonom Hestonom u glavnoj ulozi?",
+    "answer": 212,
+    "unit": "min",
     "tolerance": 5,
-    "min": 10.45,
-    "max": 11.55
+    "min": 201.4,
+    "max": 222.6
   },
   {
     "id": 129,
     "type": "procjena",
-    "question": "Koliko Oscara je osvojio film Gospodar prstenova: Povratak kralja?",
-    "answer": 11,
-    "unit": "",
+    "question": "Koliko je Oscara osvojila Prstenova družina, prvi film iz trilogije Gospodar prstenova Petera Jacksona?",
+    "answer": 4,
+    "unit": "Oscara",
     "tolerance": 5,
-    "min": 10.45,
-    "max": 11.55
+    "min": 3.8,
+    "max": 4.2
   },
   {
     "id": 130,
@@ -1312,7 +1312,7 @@
   {
     "id": 132,
     "type": "procjena",
-    "question": "Koliko minuta traje izvorna kinoverzija prvog filma Sam u kući iz 1990. godine?",
+    "question": "Koliko minuta traje izvorna kinoverzija prvog filma Sam u kući iz 1990. godine, zaokruženo na cijelu minutu?",
     "answer": 103,
     "unit": "min",
     "tolerance": 5,
@@ -1362,7 +1362,7 @@
   {
     "id": 137,
     "type": "procjena",
-    "question": "Koliko sekundi traje studijska verzija pjesme Bohemian Rhapsody grupe Queen, u trajanju od pet minuta i 55 sekundi?",
+    "question": "Koliko sekundi prema službenoj stranici grupe Queen traje njihov singl Bohemian Rhapsody iz 1975. godine?",
     "answer": 355,
     "unit": "s",
     "tolerance": 5,
@@ -1392,12 +1392,12 @@
   {
     "id": 140,
     "type": "procjena",
-    "question": "Koliko epizoda ima izvorna američka serija Lost?",
-    "answer": 121,
-    "unit": "",
+    "question": "U koliko je sezona izvorno emitirana američka serija Izgubljeni (Lost)?",
+    "answer": 6,
+    "unit": "sezona",
     "tolerance": 5,
-    "min": 114.95,
-    "max": 127.05
+    "min": 5.7,
+    "max": 6.3
   },
   {
     "id": 141,
@@ -1462,7 +1462,7 @@
   {
     "id": 147,
     "type": "procjena",
-    "question": "Koliko je centimetara širok izvorni pergament američke Deklaracije o neovisnosti iz 1776. godine?",
+    "question": "Koliko je centimetara širok pergament američke Deklaracije o neovisnosti iz 1776. prema Nacionalnom arhivu SAD-a, zaokruženo na cijeli centimetar?",
     "answer": 62,
     "unit": "cm",
     "tolerance": 5,
@@ -1552,7 +1552,7 @@
   {
     "id": 156,
     "type": "procjena",
-    "question": "Koliko godina je imala Ivana Orleanska kada je pogubljena?",
+    "question": "Koliko je približno godina imala Ivana Orleanska kada je pogubljena?",
     "answer": 19,
     "unit": "",
     "tolerance": 5,
@@ -1582,7 +1582,7 @@
   {
     "id": 159,
     "type": "procjena",
-    "question": "Koliko je dana trajala Kubanska raketna kriza prema uobičajenom povijesnom računanju od 16. do 28. listopada 1962. godine?",
+    "question": "Koliko je dana trajala Kubanska raketna kriza 1962. prema kronologiji knjižnice Johna F. Kennedyja?",
     "answer": 13,
     "unit": "dana",
     "tolerance": 5,
@@ -1592,7 +1592,7 @@
   {
     "id": 160,
     "type": "procjena",
-    "question": "Koliko godina je imala Kleopatra VII. kada je preminula?",
+    "question": "Koliko je približno godina imala Kleopatra VII. kada je preminula?",
     "answer": 39,
     "unit": "",
     "tolerance": 5,
@@ -1632,7 +1632,7 @@
   {
     "id": 164,
     "type": "procjena",
-    "question": "Koliko znamenki ima standardni ISBN-13?",
+    "question": "Koliko znamenki ima međunarodni standardni knjižni broj (ISBN) za novododijeljene oznake od 2007. godine?",
     "answer": 13,
     "unit": "",
     "tolerance": 5,
@@ -1642,12 +1642,12 @@
   {
     "id": 165,
     "type": "procjena",
-    "question": "Koliko znamenki ima standardni EAN-13 barkod?",
-    "answer": 13,
+    "question": "Koliko znamenki, zajedno s kontrolnom, ima kraća inačica EAN barkoda za sitna pakiranja?",
+    "answer": 8,
     "unit": "",
     "tolerance": 5,
-    "min": 12.35,
-    "max": 13.65
+    "min": 7.6,
+    "max": 8.4
   },
   {
     "id": 166,
@@ -1832,12 +1832,12 @@
   {
     "id": 184,
     "type": "procjena",
-    "question": "Koliko milimetara iznosi kraća stranica papira formata A3?",
-    "answer": 297,
+    "question": "Koliko je milimetara duga dulja stranica standardnog lista papira formata A3?",
+    "answer": 420,
     "unit": "mm",
     "tolerance": 5,
-    "min": 282.15,
-    "max": 311.85
+    "min": 399,
+    "max": 441
   },
   {
     "id": 185,
@@ -1922,7 +1922,7 @@
   {
     "id": 193,
     "type": "procjena",
-    "question": "Koliko najmanje poteza može biti potrebno za rješavanje bilo kojeg položaja standardne Rubikove kocke 3 × 3 × 3, ako se okretanje jedne strane za 90 ili 180 stupnjeva računa kao jedan potez?",
+    "question": "Koliko je poteza u najgorem slučaju potrebno za rješavanje Rubikove kocke 3 × 3 × 3 najkraćim mogućim nizom poteza ako se okretanje jedne strane za 90 ili 180 stupnjeva računa kao jedan potez?",
     "answer": 20,
     "unit": "",
     "tolerance": 5,
@@ -1932,7 +1932,7 @@
   {
     "id": 194,
     "type": "procjena",
-    "question": "Koliko je metara visok najviši ikada izmjereni čovjek Robert Wadlow?",
+    "question": "Koliko je metara bio visok Robert Wadlow, najviši ikad pouzdano izmjereni čovjek?",
     "answer": 2.72,
     "unit": "m",
     "tolerance": 5,
@@ -1952,12 +1952,12 @@
   {
     "id": 196,
     "type": "procjena",
-    "question": "Koliko četvornih metara približno zauzima unutrašnjost bazilike svetog Petra u Vatikanu?",
-    "answer": 15160,
-    "unit": "m²",
+    "question": "Koliko metara prema službenim podacima bazilike svetog Petra iznosi visina njezine kupole, od baze do vrha križa?",
+    "answer": 136.57,
+    "unit": "m",
     "tolerance": 5,
-    "min": 14402,
-    "max": 15918
+    "min": 129.7415,
+    "max": 143.3985
   },
   {
     "id": 197,
@@ -1992,7 +1992,7 @@
   {
     "id": 200,
     "type": "procjena",
-    "question": "Koliko milimetara iznosi stvarna vanjska duljina standardne LEGO kockice 2 × 4?",
+    "question": "Koliko milimetara približno iznosi vanjska duljina standardne LEGO kockice 2 × 4?",
     "answer": 31.8,
     "unit": "mm",
     "tolerance": 5,
@@ -2072,7 +2072,7 @@
   {
     "id": 208,
     "type": "procjena",
-    "question": "Koliko je metara visoka Aconcagua, najviši vrh Južne Amerike?",
+    "question": "Koliko je metara visoka Aconcagua, najviši vrh Južne Amerike, prema argentinskom mjerenju, zaokruženo na cijeli metar?",
     "answer": 6961,
     "unit": "m",
     "tolerance": 5,
@@ -2082,7 +2082,7 @@
   {
     "id": 209,
     "type": "procjena",
-    "question": "Koliko je metara visok Denali prema službenom američkom mjerenju objavljenom 2015. godine?",
+    "question": "Koliko je metara visok Denali prema službenom američkom mjerenju objavljenom 2015. godine, zaokruženo na cijeli metar?",
     "answer": 6190,
     "unit": "m",
     "tolerance": 5,
@@ -2172,7 +2172,7 @@
   {
     "id": 218,
     "type": "procjena",
-    "question": "Koliko je metara duboko Ohridsko jezero na najdubljem mjestu?",
+    "question": "Koliko je metara približno duboko Ohridsko jezero na najdubljem mjestu?",
     "answer": 288,
     "unit": "m",
     "tolerance": 5,
@@ -2192,7 +2192,7 @@
   {
     "id": 220,
     "type": "procjena",
-    "question": "Koliko je kilometara približno dugačak tok Save do ušća u Dunav u Beogradu?",
+    "question": "Koliko je kilometara prema Međunarodnoj komisiji za sliv rijeke Save duga Sava do ušća u Dunav, računajući i Savu Dolinku?",
     "answer": 990,
     "unit": "km",
     "tolerance": 5,
@@ -2222,7 +2222,7 @@
   {
     "id": 223,
     "type": "procjena",
-    "question": "Koliko je centimetara visok Michelangelov mramorni kip Davida, bez zasebnog postolja na kojem je izložen?",
+    "question": "Koliko je centimetara visok Michelangelov mramorni kip Davida zajedno s isklesanom bazom, ali bez zasebnog izložbenog postolja?",
     "answer": 517,
     "unit": "cm",
     "tolerance": 5,
@@ -2723,11 +2723,11 @@
     "id": 273,
     "type": "procjena",
     "question": "Koliko je metara iznosila visina obalne sekvoje Hyperion prema mjerenju iz 2019. godine?",
-    "answer": 115.85,
+    "answer": 116.07,
     "unit": "m",
     "tolerance": 5,
-    "min": 110.0575,
-    "max": 121.6425
+    "min": 110.2665,
+    "max": 121.8735
   },
   {
     "id": 274,
@@ -2762,12 +2762,12 @@
   {
     "id": 277,
     "type": "procjena",
-    "question": "Koliko kilometara na sat približno može dosegnuti gepard tijekom vrlo kratkog sprinta?",
-    "answer": 100,
+    "question": "Koliku su najveću brzinu, izraženu u kilometrima na sat, približno zabilježili istraživači među divljim gepardima u studiji objavljenoj 2013. u časopisu Nature?",
+    "answer": 93,
     "unit": "km/h",
     "tolerance": 5,
-    "min": 95,
-    "max": 105
+    "min": 88.35,
+    "max": 97.65
   },
   {
     "id": 278,
@@ -3012,12 +3012,12 @@
   {
     "id": 302,
     "type": "procjena",
-    "question": "Koliko epizoda ima američka verzija humoristične serije The Office, emitirana od 2005. do 2013. godine, prema standardnom brojanju epizoda?",
-    "answer": 201,
+    "question": "Koliko epizoda američke serije The Office (2005.–2013.) platforma Peacock navodi za svih devet sezona?",
+    "answer": 203,
     "unit": "",
     "tolerance": 5,
-    "min": 190.95,
-    "max": 211.05
+    "min": 192.85,
+    "max": 213.15
   },
   {
     "id": 303,
@@ -3112,12 +3112,12 @@
   {
     "id": 312,
     "type": "procjena",
-    "question": "Koliko redovitih epizoda ima originalna igrana britanska humoristična serija Mr. Bean s Rowanom Atkinsonom?",
-    "answer": 15,
+    "question": "Koliko epizoda izvorne igrane serije Mr. Bean s Rowanom Atkinsonom ITVX navodi u katalogu?",
+    "answer": 14,
     "unit": "",
     "tolerance": 5,
-    "min": 14.25,
-    "max": 15.75
+    "min": 13.3,
+    "max": 14.7
   },
   {
     "id": 313,
@@ -3152,7 +3152,7 @@
   {
     "id": 316,
     "type": "procjena",
-    "question": "Koliko minuta traje izvorna kinoverzija znanstvenofantastičnog filma Interstellar iz 2014. godine?",
+    "question": "Koliko minuta prema katalogu Američkog filmskog instituta traje Interstellar, znanstvenofantastični film Christophera Nolana iz 2014. godine?",
     "answer": 169,
     "unit": "min",
     "tolerance": 5,
@@ -3212,12 +3212,12 @@
   {
     "id": 322,
     "type": "procjena",
-    "question": "Koliko je dovršenih simfonija skladao Ludwig van Beethoven?",
-    "answer": 9,
-    "unit": "",
+    "question": "Koliko klavirskih sonata čini poznati ciklus Ludwiga van Beethovena koji uključuje i Mjesečevu sonatu?",
+    "answer": 32,
+    "unit": "sonate",
     "tolerance": 5,
-    "min": 8.55,
-    "max": 9.45
+    "min": 30.4,
+    "max": 33.6
   },
   {
     "id": 323,
@@ -3392,7 +3392,7 @@
   {
     "id": 340,
     "type": "procjena",
-    "question": "Koliko je počasnih Oscara, uključujući sedam minijaturnih statua, Walt Disney dobio za film Snjeguljica i sedam patuljaka?",
+    "question": "Koliko je statueta ukupno, velikih i minijaturnih, činilo počasnog Oscara koji je Walt Disney dobio za Snjeguljicu i sedam patuljaka?",
     "answer": 8,
     "unit": "statua",
     "tolerance": 5,
@@ -3442,7 +3442,7 @@
   {
     "id": 345,
     "type": "procjena",
-    "question": "Koliko kilometara približno iznosi srednji promjer patuljastog planeta Plutona?",
+    "question": "Koliko kilometara približno iznosi ekvatorski promjer patuljastog planeta Plutona?",
     "answer": 2377,
     "unit": "km",
     "tolerance": 5,
@@ -3514,7 +3514,7 @@
     "type": "procjena",
     "question": "Koliko svjetlosnih godina približno iznosi udaljenost Proxime Centauri, najbliže zvijezde Suncu?",
     "answer": 4.24,
-    "unit": "",
+    "unit": "svjetlosnih godina",
     "tolerance": 5,
     "min": 4.028,
     "max": 4.452
@@ -3524,7 +3524,7 @@
     "type": "procjena",
     "question": "Koliko svjetlosnih godina približno je galaksija Andromeda udaljena od Zemlje?",
     "answer": 2500000,
-    "unit": "",
+    "unit": "svjetlosnih godina",
     "tolerance": 5,
     "min": 2375000,
     "max": 2625000
@@ -3622,12 +3622,12 @@
   {
     "id": 363,
     "type": "procjena",
-    "question": "Koliko je putničkih i posadnih paluba Titanic imao iznad razine strojarnica, računajući palubu čamaca?",
-    "answer": 10,
+    "question": "Koliko je paluba Titanic imao od palube čamaca do palube G, uključujući obje?",
+    "answer": 8,
     "unit": "",
     "tolerance": 5,
-    "min": 9.5,
-    "max": 10.5
+    "min": 7.6,
+    "max": 8.4
   },
   {
     "id": 364,
@@ -3712,7 +3712,7 @@
   {
     "id": 372,
     "type": "procjena",
-    "question": "Koliko je metara visoka raketa Falcon 9 Block 5 u konfiguraciji sa standardnim teretnim oplatom?",
+    "question": "Koliko je metara visoka raketa Falcon 9 Block 5 sa standardnom oplatom tereta?",
     "answer": 70,
     "unit": "m",
     "tolerance": 5,
@@ -3932,7 +3932,7 @@
   {
     "id": 394,
     "type": "procjena",
-    "question": "Koliko je ukupno polja imao izvorni elektronički zaslon igre Game Boy, računajući svaki piksel?",
+    "question": "Koliko je piksela imao zaslon izvorne ručne konzole Nintendo Game Boy?",
     "answer": 23040,
     "unit": "",
     "tolerance": 5,
@@ -3942,7 +3942,7 @@
   {
     "id": 395,
     "type": "procjena",
-    "question": "Koliko je različitih karata sadržavalo izvorno izdanje igre Magic: The Gathering Alpha iz 1993. godine?",
+    "question": "Koliko je karata sadržavalo prvo izdanje igre Magic: The Gathering, poznato kao Limited Edition Alpha, ako se različite ilustracije iste osnovne zemlje broje zasebno?",
     "answer": 295,
     "unit": "",
     "tolerance": 5,
@@ -4022,12 +4022,12 @@
   {
     "id": 403,
     "type": "procjena",
-    "question": "Koliko je američkih dolara po komadu NASA platila svemirske olovke Fisher prilikom prve narudžbe od 400 komada 1967. godine?",
-    "answer": 6,
-    "unit": "USD",
+    "question": "Koliko je članova imala posada Apolla 7, prve svemirske misije na kojoj je upotrijebljena olovka Fisher?",
+    "answer": 3,
+    "unit": "člana",
     "tolerance": 5,
-    "min": 5.7,
-    "max": 6.3
+    "min": 2.85,
+    "max": 3.15
   },
   {
     "id": 404,
@@ -4152,12 +4152,12 @@
   {
     "id": 416,
     "type": "procjena",
-    "question": "Koliko je minuta približno trajao Anglo-zanzibarski rat iz 1896. godine, poznat kao najkraći rat u povijesti?",
-    "answer": 38,
+    "question": "Koliko je minuta prema Guinnessovoj knjizi rekorda trajao Anglo-zanzibarski rat iz 1896. godine?",
+    "answer": 45,
     "unit": "min",
     "tolerance": 5,
-    "min": 36.1,
-    "max": 39.9
+    "min": 42.75,
+    "max": 47.25
   },
   {
     "id": 417,
@@ -4242,7 +4242,7 @@
   {
     "id": 425,
     "type": "procjena",
-    "question": "Koliko je američkih dolara iznosio produkcijski budžet prvog filma Sam u kući?",
+    "question": "Koliko je američkih dolara iznosio procijenjeni produkcijski budžet prvog filma Sam u kući?",
     "answer": 18000000,
     "unit": "USD",
     "tolerance": 5,
@@ -4272,12 +4272,12 @@
   {
     "id": 428,
     "type": "procjena",
-    "question": "Koliko kilograma približno teži londonsko zvono Big Ben?",
-    "answer": 13760,
+    "question": "Koliko kilograma približno teži londonsko zvono Big Ben prema podacima britanskog parlamenta?",
+    "answer": 13700,
     "unit": "kg",
     "tolerance": 5,
-    "min": 13072,
-    "max": 14448
+    "min": 13015,
+    "max": 14385
   },
   {
     "id": 429,
@@ -4353,11 +4353,11 @@
     "id": 436,
     "type": "procjena",
     "question": "Koliko je godina imao Tom Hanks kada je premijerno prikazan film Forrest Gump 1994. godine?",
-    "answer": 38,
+    "answer": 37,
     "unit": "godina",
     "tolerance": 5,
-    "min": 36.1,
-    "max": 39.9
+    "min": 35.15,
+    "max": 38.85
   },
   {
     "id": 437,
@@ -4672,7 +4672,7 @@
   {
     "id": 468,
     "type": "procjena",
-    "question": "Koliko je metara visok vodeni stup poznate fontane Jet d'Eau u Ženevi?",
+    "question": "Do koliko se metara približno uzdiže vodeni stup ženevske fontane Jet d’Eau?",
     "answer": 140,
     "unit": "m",
     "tolerance": 5,
@@ -4762,7 +4762,7 @@
   {
     "id": 477,
     "type": "procjena",
-    "question": "Koliko je litara vina sadržavala golema boca koju je austrijska vinarija Keringer predstavila 2017. godine?",
+    "question": "Koliko je litara vina austrijska vinarija Keringer ulila u golemu staklenu bocu javno izloženu u Lustenauu u ožujku 2017. godine?",
     "answer": 1590,
     "unit": "l",
     "tolerance": 5,
@@ -4772,7 +4772,7 @@
   {
     "id": 478,
     "type": "procjena",
-    "question": "Koliko je metara visok vodopad Kravica kod Ljubuškog?",
+    "question": "Koliko je metara prema službenim podacima lokaliteta visok slap Kravica na rijeci Trebižat kod Ljubuškog?",
     "answer": 28,
     "unit": "m",
     "tolerance": 5,
@@ -4782,12 +4782,12 @@
   {
     "id": 479,
     "type": "procjena",
-    "question": "Koliko je grama približno težio komercijalni mobilni telefon Motorola DynaTAC 8000X?",
-    "answer": 790,
-    "unit": "g",
+    "question": "Koliko je inča iznosila dijagonala zaslona prvog iPhonea koji je Apple predstavio 2007. godine?",
+    "answer": 3.5,
+    "unit": "inča",
     "tolerance": 5,
-    "min": 750.5,
-    "max": 829.5
+    "min": 3.325,
+    "max": 3.675
   },
   {
     "id": 480,
@@ -4802,7 +4802,7 @@
   {
     "id": 481,
     "type": "procjena",
-    "question": "Koliko je centimetara dugačak bio najveći zabilježeni krokodil u zatočeništvu Lolong prema Guinnessovu mjerenju iz 2011. godine?",
+    "question": "Koliko je centimetara prema Guinnessovoj evidenciji bio dugačak Lolong, najdulji zabilježeni krokodil u zatočeništvu?",
     "answer": 617,
     "unit": "cm",
     "tolerance": 5,
@@ -4942,12 +4942,12 @@
   {
     "id": 495,
     "type": "procjena",
-    "question": "Koliko je pojedinačnih otoka obuhvaćao finski arhipelag prema često navođenom nacionalnom popisu otoka površine najmanje 100 četvornih metara?",
-    "answer": 179584,
+    "question": "Koliko ukupno otoka površine od najmanje 100 m² ima Finska prema približnim podacima finskoga statističkog godišnjaka za 2023., uključujući otoke u moru i kopnenim vodama?",
+    "answer": 179000,
     "unit": "",
     "tolerance": 5,
-    "min": 170604.8,
-    "max": 188563.2
+    "min": 170050,
+    "max": 187950
   },
   {
     "id": 496,
@@ -4982,12 +4982,12 @@
   {
     "id": 499,
     "type": "procjena",
-    "question": "Koliko je metara visok kip Krista Otkupitelja u Rio de Janeiru, zajedno s postoljem?",
-    "answer": 38,
+    "question": "Koliko je metara dug lučki most Sydney Harbour Bridge, računajući i njegove prilazne dijelove?",
+    "answer": 1149,
     "unit": "m",
     "tolerance": 5,
-    "min": 36.1,
-    "max": 39.9
+    "min": 1091.55,
+    "max": 1206.45
   },
   {
     "id": 500,
@@ -5032,7 +5032,7 @@
   {
     "id": 504,
     "type": "procjena",
-    "question": "Koliko je američkih dolara iznosio produkcijski budžet filma Titanic iz 1997. godine?",
+    "question": "Koliko je američkih dolara iznosio procijenjeni produkcijski budžet filma Titanic iz 1997. godine?",
     "answer": 200000000,
     "unit": "USD",
     "tolerance": 5,
@@ -5102,7 +5102,7 @@
   {
     "id": 511,
     "type": "procjena",
-    "question": "Koliko je kilometara prešao zrakoplov Voyager tijekom prvog neprekidnog leta oko svijeta bez dopunjavanja goriva 1986. godine?",
+    "question": "Koliko je kilometara prema službenom rezultatu FAI-ja, zaokruženo na cijeli kilometar, prešao zrakoplov Voyager tijekom neprekidnog leta oko svijeta bez dopunjavanja goriva 1986. godine?",
     "answer": 40212,
     "unit": "km",
     "tolerance": 5,
@@ -5152,7 +5152,7 @@
   {
     "id": 516,
     "type": "procjena",
-    "question": "Koliko je američkih dolara iznosio produkcijski budžet prvog filma Ratovi zvijezda iz 1977. godine?",
+    "question": "Koliko je američkih dolara iznosio procijenjeni produkcijski budžet prvog filma Ratovi zvijezda iz 1977. godine?",
     "answer": 11000000,
     "unit": "USD",
     "tolerance": 5,
@@ -5182,12 +5182,12 @@
   {
     "id": 519,
     "type": "procjena",
-    "question": "Koliko je karata težio francuski kraljevski plavi dijamant prije nego što je preoblikovan u dijamant poznat kao Hope?",
-    "answer": 67.125,
+    "question": "Koliko karata prema Smithsonianu teži plavi dijamant Hope u današnjem obliku?",
+    "answer": 45.52,
     "unit": "karata",
     "tolerance": 5,
-    "min": 63.76875,
-    "max": 70.48125
+    "min": 43.244,
+    "max": 47.796
   },
   {
     "id": 520,
@@ -5292,12 +5292,12 @@
   {
     "id": 530,
     "type": "procjena",
-    "question": "Koliko je sekundi trajao slobodni pad Felixa Baumgartnera tijekom skoka iz stratosfere 2012. godine?",
-    "answer": 259,
+    "question": "Koliko je sekundi prema podacima Svjetske zrakoplovne federacije (FAI) trajao slobodni pad Felixa Baumgartnera 2012. godine?",
+    "answer": 260,
     "unit": "s",
     "tolerance": 5,
-    "min": 246.05,
-    "max": 271.95
+    "min": 247,
+    "max": 273
   },
   {
     "id": 531,
@@ -5322,12 +5322,12 @@
   {
     "id": 533,
     "type": "procjena",
-    "question": "Koliko četvornih metara približno iznosi ukupna podna površina Pentagona u SAD-u?",
-    "answer": 620000,
+    "question": "Koliko četvornih metara približno iznosi ukupna podna površina Pentagona prema podacima američke kopnene vojske?",
+    "answer": 604000,
     "unit": "m²",
     "tolerance": 5,
-    "min": 589000,
-    "max": 651000
+    "min": 573800,
+    "max": 634200
   },
   {
     "id": 534,
@@ -5372,12 +5372,12 @@
   {
     "id": 538,
     "type": "procjena",
-    "question": "Koliko stuba vodi od razine tla do krune njujorškog Kipa slobode?",
-    "answer": 354,
+    "question": "Koliko stuba prema američkoj službi nacionalnih parkova vodi od razine tla do krune Kipa slobode u New Yorku?",
+    "answer": 377,
     "unit": "",
     "tolerance": 5,
-    "min": 336.3,
-    "max": 371.7
+    "min": 358.15,
+    "max": 395.85
   },
   {
     "id": 539,
@@ -5432,12 +5432,12 @@
   {
     "id": 544,
     "type": "procjena",
-    "question": "Koliko je kilograma čistog zlata približno dobiveno iz zlatnog grumena Welcome Stranger, pronađenog u Australiji 1869. godine?",
-    "answer": 71,
+    "question": "Koliko je kilograma, prema muzeju Museums Victoria, približno težio zlatni grumen Welcome Stranger, pronađen u Australiji 1869. godine?",
+    "answer": 66,
     "unit": "kg",
     "tolerance": 5,
-    "min": 67.45,
-    "max": 74.55
+    "min": 62.7,
+    "max": 69.3
   },
   {
     "id": 545,
@@ -5682,12 +5682,12 @@
   {
     "id": 569,
     "type": "procjena",
-    "question": "Koliko je slova sadržavao izvorni naziv internetske tražilice BackRub, koja je prethodila Googleu?",
-    "answer": 7,
-    "unit": "",
+    "question": "Koliko je gigabajta prostora za poštu Google nudio po računu kad je 2004. pokrenuo Gmail?",
+    "answer": 1,
+    "unit": "GB",
     "tolerance": 5,
-    "min": 6.65,
-    "max": 7.35
+    "min": 0.95,
+    "max": 1.05
   },
   {
     "id": 570,
@@ -5782,12 +5782,12 @@
   {
     "id": 579,
     "type": "procjena",
-    "question": "Koliko je centimetara visok mramorni kip Nike sa Samotrake izložen u Louvreu, bez postolja u obliku brodskog pramca?",
-    "answer": 275,
+    "question": "Koliko je centimetara prema katalogu Louvrea visoka sama skulptura Nike sa Samotrake, uključujući krila, ali bez brodskog pramca i postolja?",
+    "answer": 328,
     "unit": "cm",
     "tolerance": 5,
-    "min": 261.25,
-    "max": 288.75
+    "min": 311.6,
+    "max": 344.4
   },
   {
     "id": 580,
@@ -5802,7 +5802,7 @@
   {
     "id": 581,
     "type": "procjena",
-    "question": "Koliko metara iznosi ukupna konstrukcijska visina najvišeg pilona vijadukta Millau u Francuskoj?",
+    "question": "Kolika je u metrima najveća ukupna visina vijadukta Millau u Francuskoj, mjereno od tla do vrha pilona?",
     "answer": 343,
     "unit": "m",
     "tolerance": 5,
@@ -5812,7 +5812,7 @@
   {
     "id": 582,
     "type": "procjena",
-    "question": "Koliko je kilograma težio najveći poznati primjerak bisera Giga Pearl?",
+    "question": "Koliko kilograma prema Guinnessovoj evidenciji teži prirodni biser poznat kao Giga Pearl?",
     "answer": 27.65,
     "unit": "kg",
     "tolerance": 5,
@@ -5942,12 +5942,12 @@
   {
     "id": 595,
     "type": "procjena",
-    "question": "Koliko je kilograma približno težio najveći fragment meteorita iz Čeljabinska izvađen iz jezera Čebarkul 2013. godine?",
-    "answer": 650,
+    "question": "Koliko je kilograma približno težio najveći pojedinačni ulomak čeljabinskog meteorita izvađen iz jezera Čebarkul 2013. prema izvještaju u časopisu The Meteoritical Bulletin?",
+    "answer": 540,
     "unit": "kg",
     "tolerance": 5,
-    "min": 617.5,
-    "max": 682.5
+    "min": 513,
+    "max": 567
   },
   {
     "id": 596,
@@ -5962,7 +5962,7 @@
   {
     "id": 597,
     "type": "procjena",
-    "question": "Koliko metara nadmorske visine približno doseže umjetni brežuljak Teufelsberg u Berlinu, nastao od ruševina iz Drugog svjetskog rata?",
+    "question": "Koliko metara nadmorske visine približno doseže berlinski umjetni brežuljak Teufelsberg prema ponovljenom mjerenju iz 2013. godine?",
     "answer": 120,
     "unit": "m",
     "tolerance": 5,
