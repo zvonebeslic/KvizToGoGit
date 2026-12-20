@@ -1,150 +1,158 @@
 {
   "version": 2,
   "date": "2027-01-31",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-3b5f6dcc",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji se veliki južnoafrički grad nalazi u blizini Rta dobre nade i često se s njime pogrešno poistovjećuje kao najjužnija točka Afrike?",
-      "answers": [
-        "Cape Town",
-        "Kejp Tovn",
-        "Kejp Tavn"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-5d157e69",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji glumac glumi Thora u Marvelovim filmovima?",
-      "answers": [
-        "Chris Hemsworth",
-        "Kris Hemsvort",
-        "Hemsworth",
-        "Hemsvort"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-0a57d6c9",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Povijest",
-      "question": "Koji je vrhovni bog neba u sumerskoj mitologiji, kojeg su Sumerani smatrali ocem bogova?",
-      "answers": [
-        "Anu",
-        "An",
-        "Anum"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-04e7dfac",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "AntickiRim",
-      "question": "U televizijskoj seriji iz 2006.g.,u produkciji HTV-a, se prikazuje koliko 'ludih rimskih careva'?",
-      "answers": [
-        "4",
-        "Četiri"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-8644d4c3",
+      "id": "daily-055c2108",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji po redu starta vozač Formule 1 ako je osvojio pole position?",
+      "question": "Kako se u golfu naziva rezultat kada igrač završi rupu s jednim udarcem više od zadanog para?",
       "answers": [
-        "Prvi",
-        "First",
-        "Frst",
-        "1st",
-        "1",
-        "Jedan",
-        "One",
-        "Von",
-        "Ein",
-        "Ajn",
-        "Erste",
-        "Erst",
-        "I",
-        "1 st",
-        "Najbolji",
-        "Najbrži"
-      ],
-      "image": null,
-      "rarity": "legendary"
-    },
-    {
-      "id": "daily-581ed18b",
-      "type": "blitz",
-      "difficulty": 4,
-      "topic": "Glazba",
-      "question": "Pod kojim umjetničkim imenom je poznatiji reper Calvin Cordozar Broadus, Jr?",
-      "answers": [
-        "Snoop Dogg",
-        "Snup Dog"
+        "Bogey",
+        "Bougi",
+        "Bogi",
+        "Bugi",
+        "Bogej",
+        "Bugij"
       ],
       "image": null
     },
     {
-      "id": "daily-76e6dd18",
+      "id": "daily-2ea7a416",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Gaming",
+      "question": "Kako se zove jedna od najpoznatijih protagonistica videoigre StarCraft koja nakon zaraze postaje Queen of Blades (Kraljica oštrica)?",
+      "answers": [
+        "Sarah Kerrigan",
+        "Sara Kerrigan",
+        "Sara Kerigan",
+        "Kerrigan",
+        "Kerigan"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-abef44b7",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Povijest",
+      "question": "Zbog kojeg su ženskog imena grci zaratili sa Trojom?",
+      "answers": [
+        "Helena",
+        "Helene",
+        "Helenom"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-5ec9384f",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AntickiRim",
+      "question": "Kako se zvala klasa građana s najvećim političkim i društvenim pravima u starom Rimu, plemićkog podrijetla?",
+      "answers": [
+        "Patriciji",
+        "Patricij"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-2787e35b",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Koji je broj na dresu Michael Jordan najviše proslavio tijekom karijere u Chicago Bullsima?",
+      "answers": [
+        "23",
+        "Dvadeset i tri",
+        "Dvadeset tri",
+        "Dvajest tri",
+        "Dvaestri",
+        "Twenty three",
+        "Tventi tri",
+        "Tventi tre",
+        "XXIII"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-df8b3911",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Glazba",
+      "question": "Kako se zvao uređaj koji je 1857. godine izumio Francuz Édouard-Léon Scott de Martinville, a koji je mogao bilježiti zvučne valove u obliku crta, ali nije omogućavao reprodukciju snimljenog zvuka?",
+      "answers": [
+        "Fonautograf",
+        "Phonautograph"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-02601e39",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Koju je vrstu žestokog alkoholnog pića proslavio brend Bacardí?",
+      "question": "Jelen s križem na Jägermeisterovu znaku povezan je s legendom o kojem svecu, zaštitniku lovaca?",
       "answers": [
-        "Rum"
+        "Svetom Hubertu",
+        "Sveti Hubert",
+        "Hubert",
+        "Hubertu",
+        "Sv. Hubert",
+        "St. Hubert",
+        "Hubertus"
       ],
       "image": null
     },
     {
-      "id": "daily-1d830e56",
+      "id": "daily-dd53f2dd",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koji je američki rocker na Super Bowlu 2009.g. toliko energično kliznuo po pozornici da je završio u televizijskoj kameri, pretvorivši trenutak u sportsko-glazbeni meme?",
+      "question": "Prije nego što je postala televizijska Phoebe iz 'Prijatelja', biologiju je diplomirala i s ocem istraživala glavobolje glumica kojeg imena i prezimena?",
       "answers": [
-        "Bruce Springsteen",
-        "Brus Springstin",
-        "Springsteen",
-        "Springstin"
+        "Lisa Kudrow",
+        "Lisa Kudrov",
+        "Kudrow",
+        "Kudrov"
       ],
       "image": null
     },
     {
-      "id": "daily-c3414296",
+      "id": "daily-4278ce67",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je nogometaš 1971.g. svojim fantastičnim igrama za Ajax osvojio svoj prvi Ballon d'Or?",
+      "question": "Nastavi klupsku karijeru Ronalda Nazaria: Cruzeiro, PSV, Barcelona, Inter Milan, Real Madrid pa onda tko?",
       "answers": [
-        "Johan Cruyff",
-        "Cruyff",
-        "Krojf",
-        "Krujf"
+        "AC Milan",
+        "Milan",
+        "Milen"
       ],
       "image": null
     },
     {
-      "id": "daily-b5b116f4",
+      "id": "daily-8b50b466",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U bajci Ivane Brlić Mažuranić, kojim imenom su se predstavila sitna stvorenja koja su izašla iz vatre na ognjištu?",
+      "question": "U Dahlovoj knjizi The BFG, koga Sophie ugleda kroz prozor svoje sobe kako nosi veliku torbu i trubu?",
       "answers": [
-        "Domaći",
-        "Domaćini"
+        "Diva",
+        "Gianta",
+        "Džajant",
+        "Džajent",
+        "Džajen",
+        "Div",
+        "Džajanta",
+        "Giganta",
+        "Gigant"
       ],
       "image": null
     },
@@ -163,138 +171,126 @@
       "image": null
     },
     {
-      "id": "daily-d88aea6d",
+      "id": "daily-8c6346cb",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je autor glazbe za poznati hrvatski mjuzikl Jalta, Jalta iz 1971.?",
+      "question": "Koja je legendarna američka pjevačica 1998. godine objavila svjetski hit 'Believe', koji je revolucionizirao pop-glazbu upotrebom Auto-Tunea kao prepoznatljivog vokalnog efekta, kasnije nazvanog po njoj?",
       "answers": [
-        "Alfi Kabiljo",
-        "Kabiljo"
+        "Cher",
+        "Čer",
+        "Cherilyn Sarkisian LaPierre"
       ],
       "image": null
     },
     {
-      "id": "daily-353fcb11",
-      "type": "blitz",
-      "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Kako se na kineskom jeziku kaže čaj?",
-      "answers": [
-        "Cha",
-        "Ča"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-3bb5e7fb",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Povijest",
-      "question": "Koja je Prijamova kći mogla vidjeti budućnost, ali je bila prokleta tako da joj nitko ne povjeruje kada je upozoravala Trojance na propast?",
-      "answers": [
-        "Kasandra",
-        "Cassandra"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-9b92401f",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Sport",
-      "question": "Finale prvog olimpijskog košarkaškog turnira igralo se 1936.g. na otvorenom, po kiši i na blatnjavom terenu, u kojem gradu?",
-      "answers": [
-        "Berlin",
-        "Berlinu"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-73d38bbd",
+      "id": "daily-1491ff7d",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koji je francuski pisac napisao knjigu pripovjedaka 'Zemlja ljudi'?",
+      "question": "Kako se zove djevojčica iz romana 'Vlak u snijegu' koja s Ljubanom i Perom u školu ide iz zaseoka Jabukovac?",
       "answers": [
-        "Antoine de Saint Exupery",
-        "Antoan de Sen Egziperi",
-        "Saint Exupery",
-        "Sen Egzuperi",
-        "Exupery",
-        "Egziperi",
-        "Eksuperi",
-        "Ehuperi",
-        "Ekuperi",
-        "Esuperi"
+        "Draga"
       ],
       "image": null
     },
     {
-      "id": "daily-2f495118",
+      "id": "daily-691d0391",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je rimski pjesnik zaslužan za poznatu latinsku poruku 'Carpe diem', odnosno 'Iskoristi dan'?",
+      "topic": "Povijest",
+      "question": "Koji se veliki kralj smatra utemeljiteljem ahemenidskog perzijskog caratva?",
       "answers": [
-        "Horacije",
-        "Horatie",
-        "Horatius",
-        "Horacius"
+        "Kir Veliki",
+        "Kir",
+        "Cir Veliki",
+        "Cir",
+        "Cyrus the Great",
+        "Cyrus d Grejt",
+        "Cyrus",
+        "Kirus",
+        "Kirus Veliki",
+        "Kirus d Grejt"
       ],
       "image": null
     },
     {
-      "id": "daily-87d3e405",
+      "id": "daily-44f00415",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Sandro Sukno, Andro Bušlje i Maro Joković poznata su imena kojeg sporta?",
+      "answers": [
+        "Vaterpolo",
+        "Vaterpola",
+        "Waterpolo"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-59788431",
+      "type": "blitz",
+      "difficulty": 5,
+      "topic": "Književnost",
+      "question": "Iz bajke braće Grimm doznajemo da je vuk, od ukupno 7 kozlića pojeo njih koliko?",
+      "answers": [
+        "6",
+        "Šest",
+        "Six",
+        "Siks",
+        "VI"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-ebc5440a",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Kako se zove tvar koja u vodi, ili drugom otapalu provodi električnu struju jer se raspada na nabijene čestice koje se zovu ioni?",
+      "answers": [
+        "Elektrolit",
+        "Elektroliti"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-5365d783",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Zemljopis",
-      "question": "Koja je valuta službeno sredstvo plaćanja u Moldaviji?",
+      "question": "Okrug Yaren je prihvaćen od strane UN-a kao glavni grad koje malene Države?",
       "answers": [
-        "Lej",
-        "Leu",
-        "Mdl"
+        "Nauru",
+        "Naurua",
+        "Naurus"
       ],
       "image": null
     },
     {
-      "id": "daily-b6a30205",
+      "id": "daily-b2a8d9d3",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koji grad u BiH su stari rimljani poznavali kao Domavia?",
+      "question": "Car Teodozije je nakon svoje smrti, istočno rimsko carstvo dao na upravljanje sinu Arkadiju, a zapadno kojem drugom sinu?",
       "answers": [
-        "Srebrenica",
-        "Srebrenicu"
+        "Honoriju",
+        "Honorije",
+        "Honoriusu",
+        "Honorius"
       ],
       "image": null
     },
     {
-      "id": "daily-fce0de46",
+      "id": "daily-ea6c544f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koji je po redu PlayStation Sony predstavio 2020.g.?",
+      "question": "Koja je revolucionarna igrica iz 1993.g. dobila ime po rečenici koju je Tom Cruise izgovorio u filmu Boja novca?",
       "answers": [
-        "PlayStation 5",
-        "PS5",
-        "Ps 5",
-        "5",
-        "Pet",
-        "Peticu",
-        "Peti",
-        "Petorka",
-        "Petak",
-        "Five",
-        "Fajv",
-        "5th",
-        "Fifth",
-        "Fift",
-        "Plejstejšn 5",
-        "Playstation pet",
-        "Plejstejšn pet",
-        "Playstation five",
-        "Plejstejšn fajv"
+        "Doom",
+        "Dom",
+        "Dum"
       ],
       "image": null
     },
@@ -315,131 +311,118 @@
       "image": null
     },
     {
-      "id": "daily-a88c207f",
+      "id": "daily-8ad83233",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Ako je Lincoln bio prvi američki predsjednik koji je ubijen u atentatu, tko je bio drugi?",
+      "question": "Kada bi se 26. predsjednik SAD-a, prezimena Roosevelt, potpisao samo inicijalima, dobili bi koja slova?",
       "answers": [
-        "James Abram Garfield",
-        "Garfield",
-        "Garfild"
+        "TR"
       ],
       "image": null
     },
     {
-      "id": "daily-fe004574",
+      "id": "daily-0f66443c",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koliko je 999 × 0?",
+      "question": "Što je u horoskopu osoba koja se rodila 23.rujna (septembra) ?",
       "answers": [
-        "0",
-        "Nula",
-        "Zero",
-        "Ziro",
-        "Null",
-        "Ništa",
-        "Nul"
+        "Vaga",
+        "Libra"
       ],
       "image": null
     },
     {
-      "id": "daily-24aa4211",
+      "id": "daily-25a91d0f",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "Film",
-      "question": "U filmu 'Amélie', u kojem dijelu Pariza živi i radi glavna junakinja Amelie Poulain?",
+      "topic": "Književnost",
+      "question": "U kojoj se fiktivnoj zemlji nalaze dvorci ‘Castle of Miraz’ i ‘Cair Paravel’?",
       "answers": [
-        "Montmartre",
-        "Montmart",
-        "Monmartr",
-        "Monmarte",
-        "Montmartr"
+        "Narniji",
+        "Narnija",
+        "Narnii",
+        "Narnias"
       ],
       "image": null
     },
     {
-      "id": "daily-10ababa3",
+      "id": "daily-38c65187",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kojom riječju nazivamo osobu koja posjeduje općenito znanje u mnogim područjima znanosti?",
+      "question": "Koji je nizozemski astronom 1655.g. otkrio najveći Saturnov mjesec, Titan?",
       "answers": [
-        "Polihistor",
-        "Polimat",
-        "Mnogoznalac"
+        "Christiaan Huygens",
+        "Kristijan Hojgens",
+        "Huygens",
+        "Hojgens"
       ],
       "image": null
     },
     {
-      "id": "daily-b504f93a",
+      "id": "daily-43cab25b",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koju otočnu skupinu su 1916.g. amerikanci kupili od danaca za 25 milijuna dolara?",
+      "question": "Tko je bio prvi afroamerički predsjednik SAD-a",
       "answers": [
-        "Djevičanski Otoci",
-        "Virgin Islands",
-        "Virdžin Ajlends",
-        "Djevičanske Otoke",
-        "Djevičanski",
-        "Virgin",
-        "Virdžin"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-b9d97b82",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zvao rimski bog rata?",
-      "answers": [
-        "Mars"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-c6678da8",
-      "type": "blitz",
-      "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Koje je djelo švedskog botaničara Carla von Linnea svrstalo biljke, životinje i minerale u sustav klasa, rodova, redova i vrsta?",
-      "answers": [
-        "Systema Naturae",
-        "Sistema Nature",
-        "Sustav Prirode"
+        "Barack Obama",
+        "Barak Obama",
+        "Obama"
       ],
       "image": null,
-      "rarity": "golden"
+      "rarity": "silver"
     },
     {
-      "id": "daily-0654c583",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koja riječ nedostaje u poslovici koja nas tješi kada nešto napravimo sa zakašnjenjem: 'Bolje ikad nego...'?",
-      "answers": [
-        "Nikad"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-1f87a4fd",
+      "id": "daily-92d0ec69",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kojem je povijesnom engleskom moreplovcu protagonist videoigre Uncharted Nathan Drake, tvrdio da je potomak?",
+      "question": "Kako se zove posljednji boss originalne videoigre Dark Souls, nekadašnji gospodar svjetlosti?",
       "answers": [
-        "Francis Drake",
-        "Francis Drejk",
-        "Drake",
-        "Drejk",
-        "Drakeu",
-        "Drejku",
-        "Francisu Drakeu",
-        "Frencisu Drejku"
+        "Gwyn",
+        "Gvin",
+        "Gven"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-f94e7128",
+      "type": "blitz",
+      "difficulty": 5,
+      "topic": "Književnost",
+      "question": "Koji je dječji roman autorice Tajnog Vrta smješten velikim dijelom u londonski internat?",
+      "answers": [
+        "Mala Princeza",
+        "A Little Princess",
+        "Litl Princes",
+        "Lidl Princes"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-7cc5ebd5",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Koji alotrop kisika čini molekula sa 3 atoma tog kemijskog elementa?",
+      "answers": [
+        "Ozon",
+        "Ozons"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-c391e657",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Gaming",
+      "question": "Ime kojeg mjesta stoji u poznatom nadimku Geralta, glavnog junaka serijala videoigara The Witcher, iako on zapravo nije u njemu rođen?",
+      "answers": [
+        "Rivia",
+        "Rivija"
       ],
       "image": null
     }

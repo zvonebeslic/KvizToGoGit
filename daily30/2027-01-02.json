@@ -1,19 +1,21 @@
 {
   "version": 2,
   "date": "2027-01-02",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-d5637179",
+      "id": "daily-fd185826",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Moreplovci",
-      "question": "Kako se naziva visoki uspravni stup na brodu koji nosi jedra?",
+      "question": "Koji se polinezijski moreplovac i svećenik s otoka Raiatea pridružio prvoj pacifičkoj ekspediciji Jamesa Cooka te joj pomagao kao prevoditelj i poznavatelj pacifičkih otoka?",
       "answers": [
-        "Jarbol"
+        "Tupaia",
+        "Tupaja",
+        "Tupaja"
       ],
       "image": null
     },
@@ -32,71 +34,77 @@
       "image": null
     },
     {
-      "id": "daily-32cbae90",
+      "id": "daily-2baa35a8",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se naziva blagdan u islamu kojim se završava mjesec posta ramazana?",
+      "topic": "Zemljopis",
+      "question": "U kojem se oceanu nalaze sva 4 pola sjeverne zemljine polutke?",
       "answers": [
-        "Ramazanski bajram",
-        "Eid al-Fitr",
-        "Ramazan"
+        "Arktičkom Oceanu",
+        "Arktičkom",
+        "Arktik",
+        "Arcitic",
+        "Arctics",
+        "Arktiks"
       ],
       "image": null
     },
     {
-      "id": "daily-90b12bd2",
+      "id": "daily-a7cb13b5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik tijekom Hladnog rata popularizirao poslovicu 'Vjeruj, ali provjeri', koristeći je u razgovorima o nuklearnom razoružanju sa Sovjetskim Savezom?",
+      "topic": "Brendovi",
+      "question": "Koja se internetska tražilica prvotno zvala BackRub?",
       "answers": [
-        "Ronald Reagan",
-        "Ronald Regan",
-        "Reagan",
-        "Regan",
-        "Rigen"
+        "Google",
+        "Gugl",
+        "Gogle",
+        "Gogl",
+        "Gugle",
+        "Gulugulu"
       ],
       "image": null
     },
     {
-      "id": "daily-457c38e6",
+      "id": "daily-4cdaca3b",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Koju životinju je rimski car Kaligula proglasio rimskim građaninom a namjeravao ju je imenovati i konzulom?",
+      "topic": "AntickiRim",
+      "question": "Tko je uz regenta Pupijena vladao Rimom svega 3 mjeseca u godini 238.?",
       "answers": [
-        "Konja",
-        "Konj",
-        "Konji",
-        "Konjevi"
+        "Balbin",
+        "Balbinus"
       ],
       "image": null
     },
     {
-      "id": "daily-1a8d4097",
+      "id": "daily-cef08e65",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja japanska kompanija razvija nogometni serijal eFootball, ranije poznat kao Pro Evolution Soccer?",
+      "question": "Kako se zove izvanzemaljska rasa iz videoigre StarCraft poznata po rojevima bioloških jedinica i sposobnosti brzog razmnožavanja?",
       "answers": [
-        "Konami"
+        "Zerg",
+        "Zergovi",
+        "Zergs",
+        "Zergi"
       ],
       "image": null
     },
     {
-      "id": "daily-740e8190",
+      "id": "daily-1c98a555",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je nizozemski plemić od habsburškog službenika postao vodeći protivnik Filipa II. i toliko važna figura nizozemske borbe za neovisnost da ga se danas naziva Ocem domovine?",
+      "question": "Kako se zvao grčki vojskovođa koji je 323. pr. Kr. umro u Babilonu, gdje je planirao učiniti taj grad prijestolnicom svojega carstva?",
       "answers": [
-        "Vilim I. Oranski",
-        "Vilim I. Oranjski",
-        "Vilim prvi Oranjski",
-        "Willem de Zwijger",
-        "Vilim šutljivi",
-        "Willem I. Oransky"
+        "Aleksandar Veliki",
+        "Alexander the Great",
+        "Aleksander d Grejt",
+        "Aleksandar",
+        "Aleksander",
+        "Alexander",
+        "Alexandar"
       ],
       "image": null
     },
@@ -113,116 +121,117 @@
       "rarity": "silver"
     },
     {
-      "id": "daily-028cc016",
+      "id": "daily-b76f81e7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Američki predsjednik priseže zakletvom na mandat od koliko godina?",
+      "question": "Dana 11.6. 1776.g. izabran je odbor od koliko članova za izradu američke Deklaracije nezavisnosti?",
       "answers": [
-        "4",
-        "Četiri",
-        "IV",
-        "Four",
-        "For"
+        "5",
+        "Petero",
+        "Petorice",
+        "Five",
+        "V",
+        "Pet"
       ],
       "image": null
     },
     {
-      "id": "daily-88663baf",
+      "id": "daily-f4134841",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koja je marka sportske odjeće, obuće i opreme, dizajnirala svaku službenu loptu svjetskih prvenstava od 1970.g. do danas?",
+      "question": "Koji je nogometaš Intera i Italije, sin Valentina Mazzolija, osvojio Europsko prvenstvo 1968.g. i bio dio 'Grande Intera'?",
       "answers": [
-        "Adidas"
+        "Sandro Mazzoli",
+        "Sandro Macoli",
+        "Mazzoli",
+        "Mazzola",
+        "Macoli",
+        "Macola"
       ],
       "image": null
     },
     {
-      "id": "daily-22eeca15",
+      "id": "daily-c2ca7714",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koji je konstruktor grčkog podrijetla osmislio originalni Mini, jedan od najutjecajnijih malih automobila 20. stoljeća?",
+      "question": "Koliki je zbroj prvih pet prirodnih brojeva?",
       "answers": [
-        "Alec Issigonis",
-        "Alek Issigonis",
-        "Alec Isigonis",
-        "Alek Isigonis",
-        "Issigonis",
-        "Isigonis"
+        "15",
+        "Petnaest",
+        "Fifteen",
+        "Fiftin",
+        "XV"
       ],
       "image": null
     },
     {
-      "id": "daily-77538f29",
+      "id": "daily-5c5c1084",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "S kojim germanskim narodom, tj. 'ljudima na granici' , ratuje rimski car Marko Aurelije, doživljava teške poraze te naposlijetu sklapa mir?",
+      "question": "Rimski bog Jupiter imao je 3 kćeri: Vestu, Junonu i koju još?",
       "answers": [
-        "Markomani",
-        "Markomanima",
-        "Marcomanni",
-        "Markamannen"
+        "Cereru",
+        "Cerera",
+        "Ceres"
       ],
       "image": null
     },
     {
-      "id": "daily-5f956539",
+      "id": "daily-268d796e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Dioksid kojeg kemijskog elementa čini gotovo 60% mase kontinenata te oko 48% oceanske kore?",
+      "question": "Koja se međunarodna mjerna jedinica definira kao rad obavljen djelovanjem sile od jednog njutna na putu duljine od jednog metra?",
       "answers": [
-        "Silicija",
-        "Silicij",
-        "Siliciuma",
-        "Silicium",
-        "Silicon",
-        "Silikon"
+        "Džul",
+        "Joule",
+        "Jul",
+        "Žul",
+        "Đul",
+        "Dzul"
       ],
       "image": null
     },
     {
-      "id": "daily-0ebff2b5",
+      "id": "daily-45602edf",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "U kojem filmu glume Brad Pitt i Edward Norton kao osnivači jednog tajnog kluba?",
+      "topic": "AntickiRim",
+      "question": "Za koji se otok borilo tijekom Prvog Punskog rata?",
       "answers": [
-        "Klub boraca",
-        "Fight Club",
-        "Fajt klub"
+        "Siciliju",
+        "Sicilija"
       ],
       "image": null
     },
     {
-      "id": "daily-103be051",
+      "id": "daily-59028774",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Kako se zove pjevačica hita 'Thank U, Next'?",
+      "question": "S kim je Rihanna snimila hit „Umbrella” iz 2007., u kojem taj traženi reper izvodi uvodne stihove?",
       "answers": [
-        "Ariana Grande",
-        "Grande",
-        "Ariana Grande Butera"
+        "Jay Z",
+        "Džej Zi",
+        "Džej Z",
+        "Shawn Corey Carter",
+        "Šavn Korej Karter"
       ],
       "image": null
     },
     {
-      "id": "daily-faec4803",
+      "id": "daily-1dac49c1",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Tko je 4. ožujka (marta) 1861.g. predao bijelu kuću Abrahamu Lincolnu?",
+      "question": "Koji se američki predsjednik krije u anagramu 'Woow! Lion Words'?",
       "answers": [
-        "James Buchanan",
-        "Buchanan",
-        "Džejms Bukenen",
-        "Džejms Bjukenen",
-        "Bukenen",
-        "Bjukenen"
+        "Woodrow Wilson",
+        "Vudrov Vilson"
       ],
       "image": null
     },
@@ -239,13 +248,20 @@
       "image": null
     },
     {
-      "id": "daily-e6903368",
+      "id": "daily-8769d13f",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U Gulliverovim putovanjima, kako se zove leteći otok nastanjen znanstvenicima i glazbenicima?",
+      "question": "Kojeg se engleskog pisca, autora jednog od najpoznatijih fiktivnih brodolomaca na svijetu, smatra ocem engleskog modernog romana?",
       "answers": [
-        "Laputa"
+        "Daniela Defoea",
+        "Daniel Defoe",
+        "Danijela Defoa",
+        "Danijel Defo",
+        "Defoe",
+        "Defoe",
+        "Defoa",
+        "Defo"
       ],
       "image": null
     },
@@ -262,45 +278,57 @@
       "image": null
     },
     {
-      "id": "daily-2904eef7",
+      "id": "daily-53f77c5f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Nakon deset godina neuspješne opsade Ahejci su se pretvarali da odlaze, a pred Trojom su ostavili golemi drveni predmet koji su Trojanci unijeli u grad. Unutra su bili skriveni ahejski vojnici a predmet je bio izgrađen u obliku koje životinje?",
+      "question": "Kod kojeg se talijanskog samostana 1944.g. mjesecima vodila teška borba jer su savezničke snage pokušavale probiti njemačku obrambenu liniju prema Rimu?",
       "answers": [
-        "Konja",
-        "Konj",
-        "Horse",
-        "Hors",
-        "Pferd",
-        "Pfead"
+        "Monte Cassina",
+        "Monte Cassino",
+        "Monte Kasina",
+        "Monte Kasino"
       ],
       "image": null
     },
     {
-      "id": "daily-4448e519",
+      "id": "daily-b719087c",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Koja azijska biljka ima miris pokvarenog mesa a može se pohvaliti najvećim cvijetom na svijetu koji može dosegnuti i do jednog metra u promjeru?",
+      "topic": "Književnost",
+      "question": "U kojem je licu napisana knjiga 'Lovac u žitu' (The Catcher in the Rye), američkog pisca J. D. Salingera?",
       "answers": [
-        "Rafflesia",
-        "Rafflesia arnoldii",
-        "Cvijet lešina"
+        "Prvom",
+        "Prvi",
+        "Prvo",
+        "Prva",
+        "Prv",
+        "1.",
+        "1.st",
+        "1st",
+        "1 st",
+        "First",
+        "Frst",
+        "Jedan",
+        "One",
+        "Von",
+        "1",
+        "I.",
+        "I"
       ],
       "image": null
     },
     {
-      "id": "daily-41814334",
+      "id": "daily-db67e5be",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Moreplovci",
-      "question": "Kako se naziva oružje nalik luku koje iz mehanizma ispaljuje kratke strijele?",
+      "question": "Kako se naziva osoba koja na brodu određuje položaj i planira smjer putovanja?",
       "answers": [
-        "Samostrel",
-        "Arbalet",
-        "Crossbow",
-        "Krosbov"
+        "Navigator",
+        "Smjerokazatelj",
+        "Smjerokaz",
+        "Navigant"
       ],
       "image": null
     },
@@ -321,40 +349,37 @@
       "image": null
     },
     {
-      "id": "daily-54288953",
+      "id": "daily-19658af3",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koja je katolička svetica i čudotvorka umrla u 30-oj godini života kao redovnica u Egiptu, a rodila se u senatorskoj obitelji u Carigradu te bila rodbinski povezana sa carem Teodezijem?",
+      "question": "Tko je bio posljednji iz plejade rimskih careva koji su vladali u 'godini 4 cara', točnije u 69-oj poslije Krista?",
       "answers": [
-        "Eufrazija",
-        "Euphrasia",
-        "Eufrozina"
+        "Vespazijan",
+        "Vespasianus"
       ],
       "image": null
     },
     {
-      "id": "daily-24cf2a89",
+      "id": "daily-8cd8a837",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "Tko je režirao 'Inception' i 'Interstellar'?",
+      "topic": "Povijest",
+      "question": "Koje je godine završio Prvi svjetski rat?",
       "answers": [
-        "Christopher Nolan",
-        "Kristofer Nolan",
-        "Nolan"
+        "1918"
       ],
       "image": null
     },
     {
-      "id": "daily-b1e3bc52",
+      "id": "daily-3ad7323d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove protivnik iz videoigre Elden Ring koji čuva pristup dvorcu Stormveil a poznat je po rečenici 'Foul Tarnished'?",
+      "question": "Koja četveroslovna kratica označava 'PlayerUnknown's Battlegrounds' u nazivu popularne battle royale videoigre?",
       "answers": [
-        "Margit",
-        "Margit the Fell Omen"
+        "PUBG",
+        "pabdži"
       ],
       "image": null
     },
@@ -371,44 +396,29 @@
       "image": null
     },
     {
-      "id": "daily-f4e1ed90",
+      "id": "daily-4989a6e8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Dovršite poslovicu koja poručuje da jasni financijski odnosi čuvaju dobre odnose: 'Čist račun, duga...'?",
+      "topic": "Brendovi",
+      "question": "Grand Marnier i Cointreau dva su poznata likera aromatizirana kojim citrusom?",
       "answers": [
-        "Ljubav",
-        "Love",
-        "Lov"
+        "Narančom",
+        "Naranča",
+        "Orange",
+        "Orendž"
       ],
       "image": null
     },
     {
-      "id": "daily-439b0d39",
+      "id": "daily-ce96faea",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Prve tri atomske bombe ikad napravljene nosile su ime Trinity (Trojstvo). Dvije su bačene na Japan a jedna je detonirana na području koje današnje države?",
+      "question": "Kojom kraticom označavamo mjernu jedinicu za tlak?",
       "answers": [
-        "SAD-a",
-        "SAD",
-        "US",
-        "USA",
-        "USA-a",
-        "US-a",
-        "United States",
-        "Junajted Stejts",
-        "Sjedinjene Države",
-        "Sjedinjenih Država",
-        "Americe",
-        "Americas",
-        "Amerikas",
-        "Amerike",
-        "Američke",
-        "Amerika",
-        "Sjedinjene Američke Države",
-        "United States of America",
-        "Junajted Stejts of Amerika"
+        "Pa",
+        "Pea",
+        "Pe a"
       ],
       "image": null
     },

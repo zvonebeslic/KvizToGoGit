@@ -1,23 +1,20 @@
 {
   "version": 2,
   "date": "2027-01-27",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-de91f561",
+      "id": "daily-d69aff77",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Microsoft-ov logo se pored imena, sastoji i od 4 kvadrata različitih boja, a najtamnija u tim kvadratima je koja boja?",
+      "question": "U kojem restoranu brze hrane možemo naručiti Italian B.M.T., Meatball Marinara, Chicken Teriyaki i Veggie Delite?",
       "answers": [
-        "Plava",
-        "Blue",
-        "Blu",
-        "Modra",
-        "Plavo"
+        "Subway",
+        "Subvej"
       ],
       "image": null
     },
@@ -34,42 +31,29 @@
       "image": null
     },
     {
-      "id": "daily-300556a9",
+      "id": "daily-bc91115e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Turneja četiri skakaonice se tradicionalno održava u novogodišnje vrijeme, a koliko se tih skakaonica nalazi u Njemačkoj?",
+      "question": "Koji je košarkaš visok 231 cm tijekom svoje rookie NBA sezone ostvario neobičan statistički podvig, skupivši više blokada nego pogođenih šuteva iz igre?",
       "answers": [
-        "2",
-        "Dvije",
-        "Dvi",
-        "Two",
-        "Tu",
-        "Tvu",
-        "Ii",
-        "Zweii",
-        "Cvaj",
-        "Duo"
+        "Manute Bol",
+        "Bol"
       ],
       "image": null
     },
     {
-      "id": "daily-bcd1a079",
+      "id": "daily-d212e752",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "U kojem se morskom prolazu između Engleske i Francuske 1588.g. odigrala odlučujuća bitka kod Gravelinesa između Engleza i Španjolske armade?",
+      "topic": "Gaming",
+      "question": "Koje je godine objavljena arkadna igra Blockade, jedan od najranijih poznatih prethodnika igre Snake?",
       "answers": [
-        "La Manche",
-        "Engleski kanal",
-        "English Channel",
-        "Lamanš",
-        "La manš",
-        "Lamanche",
-        "La manša",
-        "Lamanša",
-        "Lamanchea",
-        "La manchea"
+        "1976",
+        "Tisuću devetsto sedamdeset šeste",
+        "Hiljadu devet stotina sedamdeset šeste",
+        "MCMLXXVI",
+        "76"
       ],
       "image": null
     },
@@ -88,27 +72,33 @@
       "image": null
     },
     {
-      "id": "daily-b19893dc",
+      "id": "daily-d8b6fb88",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koliko je 999 × 1?",
+      "question": "Kako se zove broj iznad razlomačke crte?",
       "answers": [
-        "999",
-        "Devetsto devedeset devet",
-        "CMXCIX",
-        "Devet devet devet"
+        "Brojnik",
+        "Numerator"
       ],
       "image": null
     },
     {
-      "id": "daily-123ddc63",
+      "id": "daily-bc951698",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koje slovo se nalazi na početku svake riječi u imenu navijača Dinama iz Zagreba?",
+      "question": "Jaro i Oulu su nogometni klubovi iz koje države?",
       "answers": [
-        "B"
+        "Finske",
+        "Finska",
+        "Finci",
+        "Finland",
+        "Finlend",
+        "Finlands",
+        "Finlends",
+        "Finns",
+        "Fins"
       ],
       "image": null
     },
@@ -128,18 +118,16 @@
       "image": null
     },
     {
-      "id": "daily-3e937b17",
+      "id": "daily-d82b44c5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koji je frontmen Rolling Stonesa 2016.g. s plesačicom Melanie Hamrick dobio osmo dijete, iako je tada već imao 73 godine?",
+      "question": "Koja je Škotkinja 2009.g. na audiciji za 'Britain's Got Talent' izvela 'I Dreamed a Dream' i u nekoliko minuta preokrenula očekivanja publike i žirija?",
       "answers": [
-        "Mick Jagger",
-        "Mik Džeger",
-        "Jagger",
-        "Džeger",
-        "Mick",
-        "Mik"
+        "Susan Boyle",
+        "Suzen Bojl",
+        "Boyle",
+        "Bojl"
       ],
       "image": null
     },
@@ -157,25 +145,39 @@
       "image": null
     },
     {
-      "id": "daily-2c47fb71",
+      "id": "daily-b5d66720",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "'Koliko ljudi, toliko...' Čega, prema poslovici, ima jednako mnogo kao ljudi?",
+      "topic": "Glazba",
+      "question": "Četiri violinska koncerta koja glazbom dočaravaju promjene prirode od proljeća do zime među najpoznatijim su djelima kojeg baroknog skladatelja?",
       "answers": [
-        "Ćudi"
+        "Antonio Vivaldi",
+        "Antonia Vivaldia",
+        "Vivaldi",
+        "Vivaldia",
+        "Vivaldija"
       ],
       "image": null
     },
     {
-      "id": "daily-6632125a",
+      "id": "daily-23aca9e8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kojim se zajedničkim nazivom zovu subatomske čestice koje grade svu poznatu materiju?",
+      "question": "Spojem kisika i kojeg još plina nastaje čista voda?",
       "answers": [
-        "Fermioni",
-        "Fermion"
+        "Vodika",
+        "Vodik",
+        "Vodikom",
+        "Hidrogenom",
+        "Hidrogen",
+        "Hydrogenom",
+        "Hydrogen",
+        "Hydrogens",
+        "Hidrogens",
+        "Hidrodžen",
+        "Hidrodženom",
+        "Hidrodžens"
       ],
       "image": null
     },
@@ -192,126 +194,114 @@
       "image": null
     },
     {
-      "id": "daily-97364c4c",
+      "id": "daily-4c49d709",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kako se naziva grana biologije koja proučava životinje?",
+      "topic": "Showbiz",
+      "question": "Koji je američki glumac nadimak The Rock ponio iz profesionalnog hrvanja u Hollywood, a poduzetničku karijeru proširio i tequilom Teremana?",
       "answers": [
-        "Zoologija"
+        "Dwayne Johnson",
+        "Dvejn Džonson",
+        "Johnson",
+        "Džonson"
       ],
       "image": null
     },
     {
-      "id": "daily-fb013c3d",
+      "id": "daily-be8b36e7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je perzijski kralj tijekom pohoda na Grčku dao izgraditi dva pontonska mosta od povezanih brodova preko Helesponta, a prema antičkim grčkim izvorima nakon što je oluja uništila prve mostove naredio da se more simbolično išiba i okuje lancima?",
+      "question": "Dok je Napoleon istoga dana porazio Pruse kod Jene, koji je njegov 'željezni maršal' s mnogo manjom vojskom ostvario još impresivniju pobjedu kod Auerstedta?",
       "answers": [
-        "Xerkso",
-        "Kserkso",
-        "Xerxo",
-        "Kserxo",
-        "Xerkso prvi",
-        "Kserkso prvi",
-        "Xerxo prvi",
-        "Kserxo prvi",
-        "Xerkso Veliki",
-        "Kserkso Veliki",
-        "Xerxo Veliki",
-        "Kserxo Veliki",
-        "Xerkso I.",
-        "Kserkso I.",
-        "Xerxo I.",
-        "Kserxo I.",
-        "Xerkso 1.",
-        "Kserkso 1.",
-        "Xerxo 1.",
-        "Xerxes",
-        "Kserkses",
-        "Kserxo 1.",
-        "Xerkso 1. Veliki",
-        "Kserkso 1. Veliki",
-        "Xerxo 1. Veliki",
-        "Kserxo 1. Veliki",
-        "Xerkso Prvi Veliki",
-        "Kserkso Prvi Veliki",
-        "Xerxo Prvi Veliki",
-        "Kserxo Prvi Veliki",
-        "Xerkso First",
-        "Kserkso First",
-        "Xerxo First",
-        "Xerkso 1st",
-        "Kserkso 1st",
-        "Kserxo First"
+        "Louis Nicolas Davout",
+        "Lui Nikolas Davo",
+        "Luj Nikolas Davo",
+        "Davout",
+        "Davo",
+        "Davou",
+        "Davu",
+        "Louis Davout",
+        "Luj Davo",
+        "Luj Davu",
+        "Nikolas Davout",
+        "Nikolas Davo"
       ],
       "image": null
     },
     {
-      "id": "daily-0e846c65",
+      "id": "daily-f917c4d5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji se talijanski grad nalazi u imenu Leonarda da Vincija?",
+      "question": "Koji je kemijski element prvi uočio astronom Pierre Janssen, a ime mu dao znanstvenik Joseph Norman Lockyer?",
       "answers": [
-        "Vinci",
-        "Vinći"
+        "Helij",
+        "Helijum",
+        "Helium"
       ],
       "image": null
     },
     {
-      "id": "daily-6788b576",
+      "id": "daily-097e24cd",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "U kojoj se poslanici Korinćanima nalazi poznati citat o ljubavi 'Ljubav je strpljiva, ljubav je dobrostiva'?",
+      "topic": "Showbiz",
+      "question": "Nakon RTL Direkta, satiričnu emisiju 'Stanje nacije', u kojoj vijesti komentira bez uobičajene ozbiljnosti televizijskih dnevnika, pokrenuo je koji hrvatski voditelj?",
       "answers": [
-        "Prvoj",
-        "1.",
-        "U prvoj",
-        "U 1.",
-        "U prvoj poslanici",
-        "1st",
-        "First",
-        "Frst"
+        "Zoran Šprajc",
+        "Šprajc"
       ],
       "image": null
     },
     {
-      "id": "daily-79b2e66f",
+      "id": "daily-b2cb2ea0",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je bend snimio pjesmu 'Smells Like Teen Spirit'?",
+      "question": "Prije nego što je postao jedan od najpoznatijih rock-pjevača svih vremena, Freddie Mercury nosio je koje rođeno ime?",
       "answers": [
-        "Nirvana"
+        "Farrokh Bulsara",
+        "Farok Bolsara",
+        "Bolsara",
+        "Bulsara",
+        "Farrokh",
+        "Faruk",
+        "Farok"
       ],
       "image": null
     },
     {
-      "id": "daily-42c7eb7c",
+      "id": "daily-a3b87ab6",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Tko je napisao fantastičnu knjigu za djecu o dječaku Jamesu i divovskoj breskvi?",
+      "question": "Mudrijaš, Ljutko, Srećko, Pospanko, Kihavko, Stidljivko i Glupko pripadaju kojoj skupini fiktivnih bića?",
       "answers": [
-        "Roald Dahl",
-        "Dahl",
-        "Dal",
-        "Rouald Dal"
+        "Patuljcima",
+        "Patuljci",
+        "Patuljaka",
+        "Dwarfs",
+        "Dvorfs",
+        "Dvarfs"
       ],
-      "image": null,
-      "rarity": "silver"
+      "image": null
     },
     {
-      "id": "daily-3c8ffaa5",
+      "id": "daily-14660768",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se naziva proces prilagodbe organizma na veće nadmorske visine i manjak kisika?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koji je američki predsjednik bio na vlasti samo mjesec dana, od 4. ožujka (marta) do 4. travnja (aprila) godine 1841.?",
       "answers": [
-        "Aklimatizacija"
+        "William Henry Harrison",
+        "Vilijam Henri Harison",
+        "William Harrison",
+        "Vilijam Harison",
+        "Henry Harrison",
+        "Henri Harison",
+        "Harrison",
+        "Harison"
       ],
       "image": null
     },
@@ -334,27 +324,29 @@
       "image": null
     },
     {
-      "id": "daily-7bfdab64",
+      "id": "daily-23e4f204",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "U filmu 'Društvo mrtvih pjesnika' (Dead Poets Society), koju latinsku frazu profesor Keating stalno ponavlja učenicima da najbolje iskoriste dan?",
+      "topic": "Povijest",
+      "question": "10. siječnja 49.g. pr.n e. Julije Cezar prelazi rijeku Rubikon izgovarajući koju poznatu rečenicu?",
       "answers": [
-        "Carpe Diem",
-        "Karp diem"
+        "Kocka je bačena",
+        "Alea iacta est"
       ],
       "image": null
     },
     {
-      "id": "daily-e61eb02a",
+      "id": "daily-d143dcab",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja je kompanija 1982.g. objavila originalnu arkadnu videoigru Q*bert?",
+      "question": "Kako se zvao Konamijev nogometni serijal poznat u Japanu pod nazivom Winning Eleven, a na mnogim međunarodnim tržištima kao Pro Evolution Soccer?",
       "answers": [
-        "Gottlieb",
-        "Gotlib",
-        "Gotlibe"
+        "Pro Evolution Soccer",
+        "PES",
+        "Pro Evolušn soker",
+        "Pro Evolušn",
+        "Pro Evolution"
       ],
       "image": null
     },
@@ -371,70 +363,74 @@
       "image": null
     },
     {
-      "id": "daily-fd77e542",
+      "id": "daily-416d59b4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Iz koje je države kompanija Nokia, čiji su mobilni telefoni pomogli pretvoriti Snake u jednu od najpoznatijih mobilnih igara svog vremena?",
+      "question": "Kako se u videoigri Pokémon GO nazivaju lokacije na karti na kojima igrači mogu skupljati predmete poput Poké lopti?",
       "answers": [
-        "Finske",
-        "Finland",
-        "Finlend",
-        "Finska",
-        "Finns",
-        "Fins",
-        "Fin"
+        "PokéStop",
+        "Poke Stop",
+        "Poke Stap",
+        "Pokestap"
       ],
       "image": null
     },
     {
-      "id": "daily-d5ed8ad9",
+      "id": "daily-0013dea3",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Što, prema poslovici, gradi kuću, dok je nesloga razgrađuje?",
+      "topic": "Znanost",
+      "question": "Koji je planet pokazivao odstupanja koja Newtonova gravitacija nije mogla potpuno objasniti, ali ih je kasnije objasnila teorija relativnosti Alberta Einsteina?",
       "answers": [
-        "Sloga"
+        "Merkur",
+        "Merkura",
+        "Mercury",
+        "Merkuri",
+        "Mercurys",
+        "Merkuris"
       ],
       "image": null
     },
     {
-      "id": "daily-ed7eec4d",
+      "id": "daily-d464d475",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koja je Ahilejeva tjelesna točka postala simbol nečije jedine slabosti?",
+      "question": "U kojem je gradu 2. svibnja (maja) 1808.g izbio ustanak protiv Napoleonove francuske okupacije, događaj koji je Francisco Goya ovjekovječio na svojim slikama?",
       "answers": [
-        "Peta",
-        "Ahilova Peta",
-        "Tetiva",
-        "Ahilova tetiva"
+        "Madridu",
+        "Madrid",
+        "Madrids"
       ],
       "image": null
     },
     {
-      "id": "daily-aa3e8615",
+      "id": "daily-ae628187",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Tko je utjelovio Nadu, u filmu 'Bitka na Neretvi'?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Tko je Olimpijske Igre u Los Angelesu 1984.g. proglasio otvorenima?",
       "answers": [
-        "Milena Dravić",
-        "Dravić"
+        "Ronald Reagan",
+        "Ronald Regan",
+        "Reagan",
+        "Regan",
+        "Rigen",
+        "Rigan",
+        "Regen"
       ],
       "image": null
     },
     {
-      "id": "daily-80b7316c",
+      "id": "daily-6c71ecdb",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koja je pjevačica izvela pjesmu 'My Heart Will Go On'?",
+      "question": "Švicarska tvrtka PANArt razvila je metalno glazbalo nalik dvjema spojenim zdjelama, koje se najčešće svira rukama. Pod kojim je kratkim imenom poznato?",
       "answers": [
-        "Celine Dion",
-        "Selin Dion",
-        "Dion",
-        "Céline Marie Claudette Dion"
+        "Hang",
+        "Heng"
       ],
       "image": null
     },

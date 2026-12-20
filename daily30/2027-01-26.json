@@ -1,78 +1,87 @@
 {
   "version": 2,
   "date": "2027-01-26",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-9d749871",
+      "id": "daily-14a27d12",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "O kojem je ribaru priču zapisala Ivana Brlić Mažuranić u svojim Pričama iz davnine, a koji je tragao za bogatstvom i boljim životom?",
+      "question": "Koji je pisac osmislio Vermicious Knidse tj. Gamadljivu Kljidad, izvanzemaljska bića sposobna mijenjati oblik koja se pojavljuju u romanu Charlie i veličanstveno stakleno dizalo?",
       "answers": [
-        "Palunku",
-        "Palunko"
+        "Roald Dahl",
+        "Dahl",
+        "Dal",
+        "Rouald Dal"
       ],
       "image": null
     },
     {
-      "id": "daily-8135a041",
+      "id": "daily-e85797ce",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koja Ruska rijeka, duga 4 472km, izvire u Bajkalskim planinama a svoje ušće ima u Laptevskom Moru?",
+      "question": "Ogooue je 1200km duga afrička rijeka koja najvećim dijelom protječe kroz koju državu na čijem se teritoriju i ulijeva u Atlantski Ocean?",
       "answers": [
-        "Lena"
+        "Gabon",
+        "Gabonaise",
+        "Gabonis",
+        "Gaboniz"
       ],
       "image": null
     },
     {
-      "id": "daily-33506ef8",
+      "id": "daily-87534195",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji je film poznat po rečenici: 'Life is like a box of chocolates'?",
+      "topic": "AmerickiPredsjednici",
+      "question": "The Edison Company je 1891.g. u Bijelu Kuću uveo kakvu energiju?",
       "answers": [
-        "Forrest Gump",
-        "Forest Gamp"
+        "Električnu",
+        "Elektrik",
+        "Electric",
+        "Električna",
+        "Elektro",
+        "Electro"
       ],
       "image": null
     },
     {
-      "id": "daily-0f7ddb42",
+      "id": "daily-80c976c8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je francuski kralj navodno smatrao da je Pariz 'vrijedan jedne mise' kada je prelaskom na katoličanstvo učvrstio svoj položaj na prijestolju?",
+      "topic": "Gaming",
+      "question": "Koja je japanska kompanija 1983.g. objavila atletsku arkadnu videoigru Track & Field?",
       "answers": [
-        "Henrik IV.",
-        "Henrik 4.",
-        "Henrik četvrti",
-        "Henrik fourth",
-        "Henrik fort",
-        "Henrik 4th",
-        "Henri IV.",
-        "Henri 4.",
-        "Henri četvrti",
-        "Henri fourth",
-        "Henri fort",
-        "Henri 4th"
+        "Konami"
       ],
       "image": null
     },
     {
-      "id": "daily-1b957059",
+      "id": "daily-5a409059",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Povijest",
-      "question": "Kako se zvao prvi čovjek koji je kročio na Mjesec?",
+      "question": "Koja je država 1917.g. nakon obnove njemačkog neograničenog podmorničkog rata i otkrića Zimmermannova telegrama, napustila neutralnost u 1. svjetskom ratu i objavila rat Njemačkoj?",
       "answers": [
-        "Neil Armstrong",
-        "Armstrong",
-        "Nil Armstrong"
+        "SAD",
+        "Amerika",
+        "America",
+        "Sjedinjene Američke Države",
+        "Američke Države",
+        "USA",
+        "United States",
+        "United States of America",
+        "US",
+        "Sjedinjene Države",
+        "States of America",
+        "Junajted Stejts of Amerika",
+        "Stejts of Amerika",
+        "Junajted Stejts"
       ],
       "image": null
     },
@@ -100,77 +109,77 @@
       "image": null
     },
     {
-      "id": "daily-334460a7",
+      "id": "daily-161a4066",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja je kompanija razvila i objavila videoigru Prince of Persia: The Sands of Time 2003.g.?",
+      "question": "Koja kompanija organizira The International, godišnji svjetski turnir u videoigri Dota 2?",
       "answers": [
-        "Ubisoft",
-        "Ubisoft Montreal"
+        "Valve",
+        "Valv"
       ],
       "image": null
     },
     {
-      "id": "daily-950afc27",
+      "id": "daily-aacb9b41",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "U kojem je američkom gradu James Naismith 1891.g. osmislio košarku?",
+      "question": "Kako se naziva završna utakmica NFL sezone u kojoj se odlučuje prvak američkog nogometa?",
       "answers": [
-        "Springfield",
-        "Springfildu"
+        "Super Bowl",
+        "Superbowl",
+        "Super boul",
+        "Superbovl",
+        "Super bovl",
+        "Superboul"
       ],
       "image": null
     },
     {
-      "id": "daily-7e0fba41",
+      "id": "daily-f444c879",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je nogometni vratar većinu svoje karijere proveo u Real Madridu te tako postao vratar s najviše nastupa od svih Realovih vratara, u povijesti tog kluba?",
+      "question": "Gil Vicente i Rio Ave su nogometni klubovi u kojoj državi?",
       "answers": [
-        "Iker Casillas",
-        "Iker Kasiljas",
-        "Casillas",
-        "Kasiljas"
+        "Portugalu",
+        "Portugal",
+        "Portugals",
+        "Port",
+        "Por"
       ],
       "image": null
     },
     {
-      "id": "daily-763a28ed",
+      "id": "daily-53858abc",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Tko je bio prvi predsjednik SAD-a koji je uživo fotografiran dok je radio u uredu?",
+      "question": "John Adams je bio drugi predsjednik SAD-a, a njegov sin, John Quincy Adams je bio koji po redu predsjednik iste države?",
       "answers": [
-        "James Knox Polk",
-        "Knox",
-        "Polk",
-        "Džejms Noks Polk",
-        "Knoks",
-        "Noks",
-        "Džejms Knoks Polk",
-        "James Polk",
-        "Džejms Polk"
+        "Šesti",
+        "6.",
+        "VI.",
+        "6",
+        "VI",
+        "six",
+        "6th",
+        "Sikst"
       ],
       "image": null
     },
     {
-      "id": "daily-aba098d3",
+      "id": "daily-d364a5d3",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koje je pacifičko otočje Álvaro de Mendaña 1568.g. nazvao po biblijskom kralju za čije se zemlje vjerovalo da obiluju zlatom?",
+      "topic": "Gaming",
+      "question": "Kako se zove protagonist videoigre Mafia II, veteran Drugog svjetskog rata koji ulazi u svijet organiziranog kriminala?",
       "answers": [
-        "Solomonovi Otoci",
-        "Salomonski Otoci",
-        "Solomonsko otočje",
-        "Salomonovi",
-        "Salomons",
-        "Salomon",
-        "Salomonski",
-        "Salomonsko"
+        "Vito Scaletta",
+        "Vito Skaleta",
+        "Scaletta",
+        "Skaleta"
       ],
       "image": null
     },
@@ -186,14 +195,14 @@
       "image": null
     },
     {
-      "id": "daily-625190f8",
+      "id": "daily-236e11a1",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je instrument svirao Louis Armstrong?",
+      "question": "U kojoj Puccinijevoj operi princ Calaf pjeva slavnu ariju 'Nessun dorma'?",
       "answers": [
-        "Trubu",
-        "Truba"
+        "Turandot",
+        "Turandotu"
       ],
       "image": null
     },
@@ -210,27 +219,31 @@
       "image": null
     },
     {
-      "id": "daily-21c88a7e",
+      "id": "daily-2bb1cab6",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Na kojoj je biljci Gregor Mendel provodio pokuse?",
+      "topic": "Znanost",
+      "question": "Koja grana biologije proučava funkcije živih organizama, organa, tkiva, stanica i molekula?",
       "answers": [
-        "Grašku",
-        "Grašak"
+        "Fiziologija"
       ],
       "image": null
     },
     {
-      "id": "daily-463cb96c",
+      "id": "daily-d193fe5c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koja ćorava životinja nastupa u poslovici u kojoj i ona nađe zrno?",
+      "topic": "Povijest",
+      "question": "Koji povijesni naziv koristimo za područje između rijeke Jordan i Sredozemnoga mora, poslije poznatije pod nazivom Palestina?",
       "answers": [
-        "Koka",
-        "Kokoš",
-        "Kokica"
+        "Kanaan",
+        "Kenaan",
+        "Kana an",
+        "Kena an",
+        "Ken an",
+        "Kan an",
+        "Kenan",
+        "Kanan"
       ],
       "image": null
     },
@@ -261,25 +274,28 @@
       "image": null
     },
     {
-      "id": "daily-d9b21180",
+      "id": "daily-ff5e198a",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Tko je jedinstvo rimskog carstva nastojao je učvrstiti i uvođenjem kulta nepobjedivoga boga Sunca (Sol invictus), a sebe dao nazivati gospodinom i bogom (dominus et deus)?",
+      "question": "Koji su rimski kućni duhovi bili zaštitnici doma i obitelji?",
       "answers": [
-        "Aurelijan",
-        "Aurelianus"
+        "Lari",
+        "Lares"
       ],
       "image": null
     },
     {
-      "id": "daily-bd58b1e7",
+      "id": "daily-aef282c1",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koja biljka se nalazi na kovanici od 50 lipa?",
+      "topic": "Gaming",
+      "question": "Kako se u Fortniteu naziva zaštita koja igraču daje dodatnu izdržljivost povrh osnovnog zdravlja?",
       "answers": [
-        "Velebitska Degenija"
+        "Shield",
+        "Šild",
+        "Štit",
+        "Štitnik"
       ],
       "image": null
     },
@@ -296,121 +312,128 @@
       "image": null
     },
     {
-      "id": "daily-8e52dbd6",
+      "id": "daily-c3af48a5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Četiri isprepletena prstena danas su prepoznatljiv simbol Audija, no izvorno su predstavljala četiri njemačka proizvođača automobila: Audi, DKW, Horch i Wanderer. Kako se zvala kompanija nastala njihovim udruživanjem 1932. godine?",
+      "question": "Za koji su sport prvotno bile namijenjene Converseove All Star tenisice?",
       "answers": [
-        "Auto Union",
-        "Auto Unijon",
-        "Auto Unija"
+        "Košarku",
+        "Košarka",
+        "Basketball",
+        "Basketbol"
       ],
       "image": null
     },
     {
-      "id": "daily-b855aa85",
+      "id": "daily-5faec0e5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se naziva osoba koja zapovijeda brodom?",
+      "topic": "Sport",
+      "question": "Koji je hrvatski tenisač sa Ivaniševićem osvojio brončanu medalju u muškim parovima na Olimpijskim igrama u Barceloni 1992.g.?",
       "answers": [
-        "Kapetan",
-        "Captain",
-        "Kepten",
-        "Kapiten"
+        "Goran Prpić",
+        "Prpić"
       ],
       "image": null
     },
     {
-      "id": "daily-68ec5bd1",
+      "id": "daily-3a5e0562",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Koji je vrhovni bog nordijske mitologije koji vlada Asgardom?",
+      "topic": "Znanost",
+      "question": "Kako se zove hipotetska čestica koja se u kvantnoj kromodinamici smatra nositeljem jake nuklearne sile?",
       "answers": [
-        "Odin"
+        "Gluon"
       ],
       "image": null
     },
     {
-      "id": "daily-e79fda32",
+      "id": "daily-2d41b8c9",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se zove religija koju je utemeljio Siddhartha Gautama, usmjerena na put prosvjetljenja i nirvane?",
+      "topic": "Zemljopis",
+      "question": "'Bože pravde' je himna koje Europske države?",
       "answers": [
-        "Budizam"
+        "Srbije",
+        "Srbija",
+        "Serbia",
+        "Serbie",
+        "Serbije",
+        "Serbija",
+        "Srba",
+        "Srb",
+        "RS"
       ],
       "image": null
     },
     {
-      "id": "daily-ceb98206",
+      "id": "daily-484db430",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koja glumica, pjevačica i pop ikona svoje umjetničko prezime dijeli sa petim predsjednikom SAD-a?",
+      "question": "Kakvim se, tada inovativnim prijevoznim sredstvom, 1817.g. provozao James Monroe, peti američki predsjednik?",
       "answers": [
-        "Marilyn Monroe",
-        "Merlin Monro",
-        "Norma Jeane Mortenson",
-        "Norma Džin Mortenson",
-        "Norma Jeane",
-        "Norma Džin",
-        "Mortenson",
-        "Monroe",
-        "Monro"
+        "Parobrodom",
+        "Parobrod",
+        "Steamboat",
+        "Stimbot",
+        "Stimboat",
+        "Stimbout"
       ],
       "image": null
     },
     {
-      "id": "daily-36395ec6",
+      "id": "daily-b8947edf",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je pjevač grupe Radiohead?",
+      "question": "Pjesma 'Africa', objavljena 1982.g. na albumu 'Toto IV', postala je jedan od najprepoznatljivijih hitova kojeg američkog rock-sastava?",
       "answers": [
-        "Thom Yorke",
-        "Tom Jorke",
-        "Yorke",
-        "Jorke",
-        "Thomas Edward Yorke"
+        "Toto"
       ],
-      "image": null,
-      "rarity": "silver"
+      "image": null
     },
     {
-      "id": "daily-1a44b33f",
+      "id": "daily-0d9a53a9",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kako se zove fizikalna veličina definirana kao rad po jedinici vremena?",
+      "question": "Koju međunarodnu mjernu jedinicu koristimo za snagu?",
       "answers": [
-        "Snaga",
-        "Power"
+        "Vat",
+        "Wat",
+        "Watt"
       ],
       "image": null
     },
     {
-      "id": "daily-248dd962",
+      "id": "daily-e43a7d73",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Kako se zove robot koji u filmu 'Interstellar' pomaže posadi svojom iskrenošću i humorom i sarkazmom?",
+      "topic": "Povijest",
+      "question": "Koje ime nosi kineska dinastija koja je izgradila veći dio Kineskog zida i prva uvela carsku titulu 'Huangdi'?",
       "answers": [
-        "TARS"
+        "Dinastija Qin",
+        "Qin",
+        "Quin",
+        "Kvin"
       ],
       "image": null
     },
     {
-      "id": "daily-992de45a",
+      "id": "daily-fc2fba55",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zvala iznimno skupa igraća konzola japanske kompanije SNK, poznata po tome što je igračima kod kuće nudila iskustvo vrlo blisko tadašnjim arkadnim igrama?",
+      "question": "Kako se najčešće naziva kontroler koji igrač drži objema rukama i njime upravlja videoigrom na konzoli?",
       "answers": [
-        "Neo Geo",
-        "NatGeo"
+        "Gamepad",
+        "Gejmpad",
+        "Game ped",
+        "Gejm ped",
+        "Gejm pad",
+        "Gejmped"
       ],
       "image": null
     }

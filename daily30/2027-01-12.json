@@ -1,33 +1,42 @@
 {
   "version": 2,
   "date": "2027-01-12",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-b66fff2f",
+      "id": "daily-d0d1ec00",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Truveri su sjevernjačka verzija kojih južnjačkih pjesnika-glazbenika iz srednjovjekovne francuske?",
+      "question": "Pjesma '...Baby One More Time' iz 1998.g. označila je početak svjetske karijere koje američke pop-pjevačice?",
       "answers": [
-        "Trubadura",
-        "Trubaduri"
+        "Britney Spears",
+        "Britni Spirs",
+        "Spears",
+        "Spirs",
+        "Britney",
+        "Britni"
       ],
       "image": null
     },
     {
-      "id": "daily-d8678b8a",
+      "id": "daily-894ad7bc",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "Film",
-      "question": "Koji je film 1929. prvi osvojio Oscara za najbolji film?",
+      "topic": "Književnost",
+      "question": "'Vjerujem u vile! Vjerujem, vjerujem!' je poznata izreka iz koje Barrieve bajke?",
       "answers": [
-        "Krila",
-        "Wings",
-        "Vings"
+        "Petra Pana",
+        "Petar Pan",
+        "Pana",
+        "Pan",
+        "Pans",
+        "Pen",
+        "Pens",
+        "Piter Pen"
       ],
       "image": null
     },
@@ -45,21 +54,18 @@
       "image": null
     },
     {
-      "id": "daily-cba9420e",
+      "id": "daily-9fd8369a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "U čemu se nalazi nogometaš kojem se dodaje lopta dok je na protivničkoj polovici iza najzadnjeg braniča?",
+      "question": "Koja je posebna sportska obuća dizajnirana za igranje nogometa, ragbija i sličnih sportova na travi?",
       "answers": [
-        "Zaleđu",
-        "Ofsajdu",
-        "Offside",
-        "Off side",
-        "Of sajdu",
-        "Offsideu",
-        "Off sideu",
-        "Zaleđe",
-        "Ofsajd"
+        "Kopačke",
+        "Kopačka",
+        "Crampoons",
+        "Crampons",
+        "Krampons",
+        "Kramponi"
       ],
       "image": null
     },
@@ -81,41 +87,46 @@
       "image": null
     },
     {
-      "id": "daily-13e92384",
+      "id": "daily-625c08b1",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "FloraFauna",
-      "question": "Za koju mačku se kaže da je 'kralj životinja'?",
+      "topic": "svastara",
+      "question": "Koja je britanska modna kuća, osnovana 1856.g., posebno poznata po balonerima i prepoznatljivom kariranom uzorku?",
       "answers": [
-        "Lava",
-        "Lav",
-        "Lion",
-        "Lajon"
+        "Burberry",
+        "Berberi",
+        "Burberi"
       ],
       "image": null
     },
     {
-      "id": "daily-d0ba893a",
+      "id": "daily-4c9835f4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koja je najveća makedonska rijeka?",
+      "question": "Koji je glavni grad Bangladeša?",
       "answers": [
-        "Vardar"
+        "Dhaka",
+        "Dacca",
+        "Daka"
       ],
       "image": null
     },
     {
-      "id": "daily-63b007eb",
+      "id": "daily-463a3ba0",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U seriji od koliko romana je C. S. Lewis napisao Kronike iz Narnije?",
+      "question": "Mitologiju kojeg je starog europskog naroda Ivana Brlić Mažuranić koristila u pisanju svojih 'Priča iz davnina'?",
       "answers": [
-        "7",
-        "Seven",
-        "Sedam",
-        "VII"
+        "Slavena",
+        "Slavenskog",
+        "Slavic",
+        "Slavic",
+        "Slavics",
+        "Slaviks",
+        "Slaveni",
+        "Slavenska"
       ],
       "image": null
     },
@@ -170,51 +181,61 @@
       "image": null
     },
     {
-      "id": "daily-71bed615",
+      "id": "daily-e84e8bab",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove pojam iz ekonomije koji opisuje opći rast cijena u gospodarstvu?",
+      "topic": "Znanost",
+      "question": "U kojem se gradu rodio Albert Einstein?",
       "answers": [
-        "Inflacija"
+        "Ulmu",
+        "Ulm"
       ],
       "image": null
     },
     {
-      "id": "daily-c2209ceb",
+      "id": "daily-410f8111",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Prema legendi, u kojem je kineskom budističkom samostanu redovnik Bodhidharma prije otprilike 1500 godina uveo tjelesne vježbe iz kojih se kasnije razvila slavna tradicija borilačkih vještina?",
+      "question": "Koja gljivica u vinogradu može biti katastrofa, ali u pravim uvjetima stvara 'plemenitu plijesan' zaslužnu za neka od najslavnijih slatkih vina svijeta?",
       "answers": [
-        "Shaolin",
-        "Šaolin"
+        "Botrytis cinerea",
+        "Botrytis",
+        "Botritis cinerea",
+        "Botritis",
+        "Plemenita plijesan",
+        "Noble rot",
+        "Nobl rot"
       ],
       "image": null
     },
     {
-      "id": "daily-c84e2387",
+      "id": "daily-04b4cd50",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Tko je bio na čelu galske vojske kada su 390.g. provalili i opljačkali Rim?",
+      "question": "Koji rimski car je bio sin Agripine i Gneja Domicija Ahenobarba a vladao je od 54. do 68.g.?",
       "answers": [
-        "Bren",
-        "Brennus"
+        "Neron",
+        "Nero"
       ],
       "image": null
     },
     {
-      "id": "daily-78b6711d",
+      "id": "daily-cb701b0d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Uzvik koji danas koristimo kada pronađemo rješenje problema, prema legendi je izgovorio antički znanstvenik Arhimed nakon otkrića povezanog s uzgonom, a on glasi kako?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koliko je predsjedničkih mandata obnašao John Adams?",
       "answers": [
-        "Eureka",
-        "Jurika",
-        "Hurika",
-        "Heureka"
+        "Jedan",
+        "1",
+        "1.",
+        "I",
+        "I.",
+        "One",
+        "Van",
+        "Oan"
       ],
       "image": null
     },
@@ -246,122 +267,128 @@
       "image": null
     },
     {
-      "id": "daily-46d4f3de",
+      "id": "daily-9622b720",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Nogometni stadion kojeg se kluba nalazi najbliže vodi Bospora",
+      "question": "Koji je nogometni trener sa Barcelonom revolucionirao poznatu 'tiki-taka' strategiju?",
       "answers": [
-        "Besiktasa",
-        "Besiktas",
-        "Bešiktaša",
-        "Bešiktaš"
+        "Pep Guardiola",
+        "Guardiola",
+        "Pep Gvardiola",
+        "Guardiola",
+        "Gvardiola"
       ],
       "image": null
     },
     {
-      "id": "daily-a3512ea8",
+      "id": "daily-c8da530c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koji je, tada budući američki predsjednik, bio ranjen u bitci kod South Mountaina 1862.g.?",
+      "question": "Koji je, tada budući američki predsjednik, 1806.g. u dvoboju pištoljima ubio Charlesa Dickinsona, američkog suca i trgovca robovima?",
       "answers": [
-        "Rutherford Birchard Hayes",
-        "Hayes",
-        "Heiz",
-        "Hajes",
-        "Hejz",
-        "Hajz"
+        "Andrew Jackson",
+        "Andžru Džekson",
+        "Endžru Džekson",
+        "Jackson",
+        "Džekson"
       ],
       "image": null
     },
     {
-      "id": "daily-143fe228",
+      "id": "daily-5c0189c6",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je glazbenik imenima svojih albuma dao znakove zbrajanja, množenja, dijeljenja i jednakosti?",
+      "question": "Koja je američka pjevačica, poznata kao 'kraljica rock'n'rolla', 1984. godine doživjela veliki povratak na glazbenu scenu hitom 'What's Love Got to Do with It', koji je postao njezin prvi i jedini solo broj jedan na američkoj ljestvici Billboard Hot 100?",
       "answers": [
-        "Ed Sheeran",
-        "Ed Šeran",
-        "Sheeran",
-        "Šeran",
-        "Edward Christopher Sheeran"
+        "Tina Turner",
+        "Tina Tarner",
+        "Turner",
+        "Tarner"
       ],
       "image": null
     },
     {
-      "id": "daily-0d227b7f",
+      "id": "daily-78b5cfe9",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja se životinja spominje u poznatoj frazi PUBG-ja koja se prikazuje igraču ili ekipi nakon pobjede u meču?",
+      "question": "Koju su popularnu mobilnu videoigru danski studiji SYBO Games i Kiloo zajedno razvili i objavili 2012.g.?",
       "answers": [
-        "Kokoš",
-        "Koka",
-        "Chicken",
-        "Čiken",
-        "Kokošurina"
+        "Subway Surfers",
+        "Subvej surfers",
+        "Sabvjer surfers",
+        "Subway Surf",
+        "Subvej Surf",
+        "Sabvej Surf"
       ],
       "image": null
     },
     {
-      "id": "daily-0b3aea67",
+      "id": "daily-35b3d276",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "S kojim je kršćanskim blagdanom povezan naziv, kojim se u svijetu videoigara označava skrivena poruka, predmet, šala ili druga tajna koju su autori sakrili u igru?",
+      "question": "Koliko duhova progoni Pac Mana?",
       "answers": [
-        "Uskrs",
-        "Uskrom",
-        "Vazam",
-        "Vazamom",
-        "Vaskrs",
-        "Vaskrsom",
-        "Easter",
-        "Ister",
-        "Easters",
-        "Isters"
+        "4",
+        "Četiri",
+        "Four",
+        "For",
+        "IV"
       ],
       "image": null
     },
     {
-      "id": "daily-c637466c",
+      "id": "daily-7f8929fd",
       "type": "blitz",
-      "difficulty": 5,
+      "difficulty": 3,
       "topic": "Povijest",
-      "question": "Antun Mihanović je za boravka u Americi pokušao 'prokrčiti put u američku trgovinu jednom od najplemenitijih i najvažnijih proizvoda'. O kojem je napitku riječ?",
+      "question": "Tko je 2. Prosinca (Decembra) 1804.g. pred papom Piom VII. uzeo sam sebi krunu u ruke te se sam okrunio u katedrali Notre Dame i tako pokazao da carska titula i sve zasluge za nju proizlaze iz njega samoga?",
       "answers": [
-        "Vinu",
-        "Vino"
+        "Napoleon",
+        "Napoleon Bonaparte",
+        "Bonaparte",
+        "Napoleon I. Bonaparte",
+        "Napoleon 1. Bonaparte",
+        "Napoleon prvi Bonaparte",
+        "Napoleon I.",
+        "Napoleon 1.",
+        "Napoleon prvi"
       ],
       "image": null
     },
     {
-      "id": "daily-a6f5ac67",
+      "id": "daily-a25737aa",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se naziva stanje organizma uslijed gubitka tekućine i elektrolita zbog znojenja i nedostatka vode?",
+      "topic": "AntickiRim",
+      "question": "Stupivši na prijestolje zajedno sa Maksimijanom, Dioklecijan isprva dijeli carstvo prema odgovornosti na dva dijela, zapadno i Istočno, a kojim je upravljao on?",
       "answers": [
-        "Dehidracija",
-        "Dehidriranost",
-        "Dehydration",
-        "Dehidrejšn"
+        "Istočnim",
+        "Istok",
+        "East",
+        "Ist"
       ],
       "image": null
     },
     {
-      "id": "daily-8c74d596",
+      "id": "daily-9abf9021",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je engleski moreplovac, prirodoslovac i nekadašnji bukanir postao prva poznata osoba koja je tri puta oplovila svijet?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Theodore Roosevelt je 1907.g. dobio koju nagradu?",
       "answers": [
-        "William Dampier",
-        "Vilijam Dampir",
-        "Dampier",
-        "Dampir"
+        "Nobelovu",
+        "Za mir",
+        "Nobela",
+        "Nobel",
+        "Nobels",
+        "Mir",
+        "Peace",
+        "Pis"
       ],
       "image": null
     },
@@ -385,50 +412,57 @@
       "image": null
     },
     {
-      "id": "daily-1a42f624",
+      "id": "daily-a9931f07",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Koji je glumac utjelovio Jokera u filmu 'Vitez tame'?",
+      "topic": "AntickiRim",
+      "question": "Koji današnji kanal su rimljani morali preploviti u pohodu na Britaniju?",
       "answers": [
-        "Heath Ledger",
-        "Hit Ledžer",
-        "Ledger",
-        "Ledžer"
+        "La Manche",
+        "La Manš"
       ],
       "image": null
     },
     {
-      "id": "daily-66d56e18",
+      "id": "daily-6cbd7c49",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Kada bi se 3. predsjednik SAD-a, prezimena Jefferson, potpisao samo inicijalima, dobili bi koja slova?",
+      "question": "Bulevarom Billa Clintona možete prošetati u kojem kosovskom gradu?",
       "answers": [
-        "TJ"
+        "Prištini",
+        "Priština"
       ],
       "image": null
     },
     {
-      "id": "daily-0f59ded7",
+      "id": "daily-0eae1d42",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "FloraFauna",
-      "question": "Koji sladak, ali i zdrav proizvod dobivamo od pčela?",
+      "topic": "Književnost",
+      "question": "Kako se naziva japanski sustav pisanja koji koristi znakove kineskog podrijetla, od kojih svaki može predstavljati određeno značenje ili pojam?",
       "answers": [
-        "Med"
+        "Kanji"
       ],
       "image": null
     },
     {
-      "id": "daily-334457fb",
+      "id": "daily-27ed5601",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Prijam je imao mnogo sinova, ali jedan je bio najveći zaštitnik Troje, sposoban zaustaviti čak i najbolje grčke ratnike. Koji je trojanski junak na svojim ramenima nosio sudbinu cijeloga grada?",
+      "question": "U kojem je stoljeću počeo Stogodišnji rat?",
       "answers": [
-        "Hektor",
-        "Hector"
+        "14.",
+        "Četrnaestom",
+        "Fourteenth",
+        "Fortint",
+        "14th",
+        "14om",
+        "XIV.",
+        "Četrnaest",
+        "Fourteen",
+        "Fortin"
       ],
       "image": null
     }

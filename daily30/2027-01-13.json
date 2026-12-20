@@ -1,112 +1,99 @@
 {
   "version": 2,
   "date": "2027-01-13",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-e586323c",
+      "id": "daily-fe8f89a4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je pjevač grčko-ciparskog podrijetla bio u bendu Wham!?",
+      "question": "Koja je britanska pjevačica 1978.g. sa samo 19 godina, postala prva žena koja je na britanskoj ljestvici singlova došla na prvo mjesto pjesmom 'Wuthering Heights', koju je sama napisala?",
       "answers": [
-        "George Michael",
-        "Džordž Majkl",
-        "Michael",
-        "Majkl",
-        "Georgios Kyriacos Panayiotou"
+        "Kate Bush",
+        "Kejt Buš",
+        "Bush",
+        "Buš",
+        "Catherine Bush",
+        "Ketrin Buš",
+        "Katerin Buš"
       ],
       "image": null
     },
     {
-      "id": "daily-8eee5e82",
-      "type": "blitz",
-      "difficulty": 5,
-      "topic": "Ostalo",
-      "question": "Kako se zove sveti grad budizma u kojem je Buda navodno doživio prosvjetljenje?",
-      "answers": [
-        "Bodh Gaya",
-        "Bodhgaya",
-        "Bodigaja",
-        "Bodi Gaja"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-226993b4",
+      "id": "daily-7dd1ae4f",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Po kojem je fiktivnom književnom liku najviše ostao upamćen pisac James Matthew Barrie?",
+      "question": "U romanu '20 000 milja pod morem' koji američki ratni brod kreće u lov na navodno morsko čudovište, ne znajući da je riječ o tehnološki naprednoj podmornici Nautilus?",
       "answers": [
-        "Petru Panu",
-        "Petar Pan",
-        "Peter Pan",
-        "Piteru Panu",
-        "Piter Pan",
-        "Piters Pan",
-        "Piter Pans",
-        "Panu",
-        "Pan",
-        "Pans",
-        "Pens",
-        "Pen"
+        "Abraham Lincoln",
+        "Abraham Linkoln",
+        "Lincoln",
+        "Linkoln"
       ],
       "image": null
     },
     {
-      "id": "daily-21a30035",
+      "id": "daily-60bd160f",
+      "type": "blitz",
+      "difficulty": 5,
+      "topic": "Književnost",
+      "question": "Kako se zove djevojčica koja se pridružuje šegrtu Hlapiću na njegovim pustolovinama?",
+      "answers": [
+        "Gita"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-a937bb07",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Četiri plemenite kineske biljke su: Bambus, Orhideja, Šljiva i koja još biljka koja cvjeta u jesen?",
+      "topic": "AntickiRim",
+      "question": "Koji rimski car je bio 4. iz razdoblja 'Pet dobrih careva'?",
       "answers": [
-        "Krizantema"
+        "Antonin Pio"
       ],
       "image": null
     },
     {
-      "id": "daily-236d2086",
+      "id": "daily-22a77632",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja je francuska automobilska marka 1955.g. predstavila futuristički model DS, koji se proslavio hidropneumatskim ovjesom i čije se ime na francuskom izgovara poput riječi 'božica'?",
+      "question": "Koja je britanska marka terenskih vozila nastala nakon Drugog svjetskog rata, kada je Maurice Wilks ideju za novi automobil razrađivao koristeći Jeep kao inspiraciju?",
       "answers": [
-        "Citroen",
-        "Citrojen"
+        "Land Rover",
+        "Landrover",
+        "Lend Rover"
       ],
       "image": null
     },
     {
-      "id": "daily-8fda4376",
+      "id": "daily-59cf8bbb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Iz koje je temeljne prirodne znanosti britansko - Novozelandski znanstvenik Ernest Rutherford dobio Nobelovu nagradu?",
+      "question": "Kako su se prezivali znanstvenici, otac i sin, koji su Nobelovu nagradu iz fizike dobili u razmaku od 53 godine?",
       "answers": [
-        "Kemije",
-        "Kemija",
-        "Chemistry",
-        "Kemistry"
+        "Bohr",
+        "Bor"
       ],
       "image": null
     },
     {
-      "id": "daily-6044955d",
+      "id": "daily-b7a324e9",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki borac za građanska prava 1963.g. ispred Lincolnova memorijala održao govor koji je u povijest ušao po riječima 'I have a dream'?",
+      "topic": "Glazba",
+      "question": "U revolucionarnom videospotu za 'Take On Me' stvarni se svijet isprepliće s crtežima. Koji je norveški sastav proslavio taj hit?",
       "answers": [
-        "Martin Luther King Jr.",
-        "Martin Luther King",
-        "Martin Luter King",
-        "Luther King",
-        "Luter King",
-        "King"
+        "a-ha",
+        "Aha",
+        "A ha"
       ],
       "image": null
     },
@@ -138,28 +125,34 @@
       "image": null
     },
     {
-      "id": "daily-de93bd2f",
+      "id": "daily-f24f6df5",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Likove iz koje društvene igre Alisa susreće u svojoj drugoj pustolovini, iza ogledala?",
+      "question": "Koji je književni lik Roberta Louisa Stevensona, poznat po svojoj mračnoj alter-ego osobnosti?",
       "answers": [
-        "Šaha",
-        "Šah",
-        "Chess",
-        "Čes",
-        "Ces"
+        "Dr. Henry Jeykll",
+        "Dr. Jekyll",
+        "Henry Jekyll",
+        "Henri Džekil",
+        "Jekyll",
+        "Džekil",
+        "Dr. Henri Džekil",
+        "Dr. Džekil"
       ],
       "image": null
     },
     {
-      "id": "daily-2ff389c8",
+      "id": "daily-6bce179e",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Kako se naziva aparatić koji mjeri broj otkucaja srca, često korišten u sportu?",
+      "topic": "AntickiRim",
+      "question": "Za vrijeme kojeg cara rimsko carstvo poprima najveće teritorijalno proširenje?",
       "answers": [
-        "Pulsmetar"
+        "Trajana",
+        "Trajan",
+        "Traianusa",
+        "Traianus"
       ],
       "image": null
     },
@@ -183,68 +176,68 @@
       "image": null
     },
     {
-      "id": "daily-2f7bef5d",
+      "id": "daily-4fbc0f20",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je nogometni trener osvojio čak 5 naslova Lige Prvaka, najviše od svih trenera u povijesti a to mu je pošlo za rukom 3 puta sa Real Madridom te 2 puta sa Milanom?",
+      "question": "Kako se prezivaju braća koja su 1961. godine u Modeni osnovala tvrtku koja izdaje knjige, časopise, stripove, naljepnice i nogometne sličice?",
       "answers": [
-        "Carlo Ancelotti",
-        "Karlo Anćeloti",
-        "Ancelotti",
-        "Anćeloti"
+        "Panini"
       ],
       "image": null
     },
     {
-      "id": "daily-15e948e5",
+      "id": "daily-ddbdd938",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se naziva fobija koja kod osobe izaziva intenzivan strah od kupanja, tuširanja ili pranja?",
+      "question": "Titanic je svoju posljednju plovidbu 1912. godine započeo iz Southamptona, a RMS Lusitania svoju posljednju, 3 godine kasnije, iz koje luke?",
       "answers": [
-        "Ablutofobija",
-        "Ablutophobia",
-        "Ablutofoubija"
+        "New York",
+        "Nju Jork",
+        "Njujork",
+        "Newyork",
+        "NY",
+        "NYC"
       ],
       "image": null
     },
     {
-      "id": "daily-40b719ef",
+      "id": "daily-fc919207",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Kako se zove zlikovac koji u Bondovu filmu 'Za smrt nema vremena' (No Time to Die) koristi nanorobote kao biološko oružje?",
+      "topic": "Povijest",
+      "question": "Koji je rimski car podijelio Carstvo na istočni i zapadni dio 395. godine?",
       "answers": [
-        "Lyutsifer Safin",
-        "Safin",
-        "Lucifer Safin"
+        "Teodozije I",
+        "Teodozije Veliki",
+        "Teodezije"
       ],
       "image": null
     },
     {
-      "id": "daily-17268790",
+      "id": "daily-f5a86466",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je hrvatski gimnastičar osvojio olimpijsko srebro na konju s hvataljkama u Pekingu 2008.g.?",
+      "question": "Po kojoj je norveškoj regiji nazvana tehnika doskoka u skijaškim skokovima pri kojoj skakač jednu skiju postavlja ispred druge?",
       "answers": [
-        "Filip Ude",
-        "Ude"
+        "Telemark"
       ],
       "image": null
     },
     {
-      "id": "daily-640c487d",
+      "id": "daily-d2071ec0",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se zvao prvi potkralj Nove Španjolske koji je 1540.g. poslao Francisca Vázqueza de Coronada na područje današnjeg jugozapada SAD-a u potragu za legendarnim Sedam gradova Cíbole?",
+      "topic": "Showbiz",
+      "question": "Koji je škotski pjevač na Glastonburyju 2023.g. teško završavao pjesmu 'Someone You Loved', zbog urođene bolesti, pa je publika preuzela pjevanje i pomogla mu privesti nastup kraju?",
       "answers": [
-        "Antonio de Mendoza",
-        "Antonio Mendoza",
-        "Mendoza",
-        "Mendosa"
+        "Lewis Capaldi",
+        "Luis Kapaldi",
+        "Capaldi",
+        "Kapaldi",
+        "Kepaldi"
       ],
       "image": null
     },
@@ -274,41 +267,47 @@
       "image": null
     },
     {
-      "id": "daily-67079658",
+      "id": "daily-7eb21894",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Kako nazivamo biološki fenomen gdje jedna biljka negativno utječe na drugu, oslobađanjem kemijskih spojeva ili biokemikalija?",
+      "topic": "Književnost",
+      "question": "Iako ga je redatelj pri ekranizaciji 'Male Princeze' smjestio u New York, u kojem se gradu, u knjizi, nalazi internat koji Sara Crewe tj Mala Princeza, pohađa?",
       "answers": [
-        "Alelopatija"
+        "London",
+        "Londonu",
+        "Londons"
       ],
       "image": null
     },
     {
-      "id": "daily-b3b2149d",
+      "id": "daily-bdbf1f4a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Tijekom snimanja u Južnoj Africi doživio je otmicu iz koje je naposljetku pušten britanski glumac koji će poslije postati poznat kao Sherlock Holmes i Doctor Strange, a zove se kako?",
+      "question": "Koja je komičarka i televizijska voditeljica tijekom Oscara 2014.g. okupila zvijezde za selfie koji je ubrzo postao jedan od najdijeljenijih prizora s ceremonije?",
       "answers": [
-        "Benedict Cumberbatch",
-        "Benedikt Kumberbač",
-        "Cumberbatch",
-        "Kumberbatč",
-        "Kumberbač"
+        "Ellen DeGeneres",
+        "Elen Dedženeres",
+        "DeGeneres",
+        "Dedženeres"
       ],
       "image": null
     },
     {
-      "id": "daily-81b30e22",
+      "id": "daily-eb126a13",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko pjeva pjesmu 'Wonderwall' iz 1995.?",
+      "question": "Koji je britanski kantautor 2017.g. objavio hit 'Shape of You', jednu od najuspješnijih pjesama tog desetljeća?",
       "answers": [
-        "Oasis",
-        "Oejsis",
-        "Oazis"
+        "Ed Sheeran",
+        "Ed Širan",
+        "Ed Šeran",
+        "Sheeran",
+        "Širen",
+        "Širan",
+        "Šeran",
+        "Edward Christopher Sheeran"
       ],
       "image": null
     },
@@ -344,28 +343,28 @@
       "image": null
     },
     {
-      "id": "daily-465d1dec",
+      "id": "daily-283ffcdd",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koje ime dijele jedan legendarni brazilski nogometaš iz prve polovice 20-og stoljeća te jedan legendarni kralj Sparte?",
+      "question": "Koji je francuz, igrajući za Marseille, osvojio Zlatnu Loptu 1991.g.?",
       "answers": [
-        "Leonidas",
-        "Leonida"
+        "Jean Pierre Papin",
+        "Žan Pier Papin",
+        "Papin",
+        "Papen"
       ],
       "image": null
     },
     {
-      "id": "daily-ff3a4bc5",
+      "id": "daily-4d2132c9",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koji rimski car je svojeg konja želio proglasiti konzulom?",
+      "question": "Bitka kod Lugdunuma (današnji Lyon), je ujedno i najveći sukob rimskih vojski u povijesti, a dvije zaraćene strane predvodili su uzurpator Klodije Albin i koji car?",
       "answers": [
-        "Kaligula",
-        "Caligula",
-        "Gaius Caesar Augustus Germanicus",
-        "Gaj Julije Cezar Germanik"
+        "Septimije Sever",
+        "Septimius Severus"
       ],
       "image": null
     },
@@ -381,54 +380,37 @@
       "image": null
     },
     {
-      "id": "daily-16bac3f3",
+      "id": "daily-33b8d62f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koje ime dijele najsmrtonosniji planinski vrh na svijetu i druga misija NASA-inog svemirskog teleskopa Kepler?",
+      "question": "Koja međunarodna mjerna jedinica pokazuje jakost električne struje?",
       "answers": [
-        "K2",
-        "Ka2",
-        "K 2",
-        "Ka dva",
-        "Ka 2",
-        "KII",
-        "K II",
-        "Ka II",
-        "Ka2",
-        "Kadva",
-        "KaII"
+        "Ampere",
+        "Amper"
       ],
       "image": null
     },
     {
-      "id": "daily-fceb6383",
+      "id": "daily-2fa4a762",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "U kojem je gradu 1915.g. sklopljen tajni sporazum kojim su sile Antante Italiji obećale teritorijalne dobitke ako uđe u rat protiv Austro-Ugarske?",
+      "question": "Kako se zvao glavni grad drevnog Elama, koji je kasnije postao i jedna od prijestolnica Perzijskog Carstva, a čije ime u hrvatskom jeziku često izgovaramo i u tuzi i u radosti?",
       "answers": [
-        "Londonu",
-        "London"
+        "Suza"
       ],
       "image": null
     },
     {
-      "id": "daily-4bbfff7a",
+      "id": "daily-422ce249",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik tijekom Velike depresije u inauguracijskom govoru 1933.g. poručio da je 'jedino čega se moramo bojati sam strah'?",
+      "topic": "Gaming",
+      "question": "Kako se zove grad smješten visoko u oblacima u videoigri BioShock Infinite?",
       "answers": [
-        "Franklin D. Roosevelt",
-        "FDR",
-        "Frenklin D. Ruzvelt",
-        "Franklin Delano Roosevelt",
-        "Frenklin Delano Ruzvelt",
-        "Delano Roosevelt",
-        "Delano Ruzvelt",
-        "Roosevelt",
-        "Ruzvelt"
+        "Columbia",
+        "Kolumbija"
       ],
       "image": null
     }

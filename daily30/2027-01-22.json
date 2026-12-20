@@ -1,72 +1,66 @@
 {
   "version": 2,
   "date": "2027-01-22",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-48882abb",
+      "id": "daily-c4dc3156",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kakve zrake bi pomoću Morseova koda napisali kao: crta, dvije točke, crta?",
+      "question": "Bar ste jednom koristili termos bocu, no jeste li se ikada zapitali tko ju je izumio? Taj izum se pripisuje jednom škotskom kemičaru a i drugo ime te posude se ponekad naziva po njegovu prezimenu. On je tko?",
       "answers": [
-        "X Zrake",
-        "Iks Zrake",
-        "X",
-        "X  Rays",
-        "X Ray",
-        "Xrays",
-        "Xray",
-        "X Rejs",
-        "X Rej",
-        "Xrejs",
-        "Xrej",
-        "Xzrake",
-        "Ikszrake"
+        "James Dewar",
+        "Džejms Devar",
+        "Džejms Devor",
+        "Dewar",
+        "Devor",
+        "Devar"
       ],
       "image": null
     },
     {
-      "id": "daily-b854d5cd",
+      "id": "daily-07dd8bba",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Na koju su karipsku otočnu državu SAD 1983.g. poslale vojsku kako bi tamo srušile komunistički režim?",
+      "question": "Kako se zove 'dom' New York Knicksa iz NBA-a i New York Rangersa iz NHL-a, a koji je ime dobio po četvrtom predsjedniku SAD-a?",
       "answers": [
-        "Granada",
-        "Granadu",
-        "Granade"
+        "Madison Square Garden",
+        "Madison Square",
+        "Medison Skver",
+        "Medison Skver Garden",
+        "MSG"
       ],
       "image": null
     },
     {
-      "id": "daily-b8fc6fc4",
+      "id": "daily-a420655a",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Koji mač je Aragorn dobio nakon što je ponovno iskovan od Narsila, kako bi u boj pozvao vojsku mrtvih?",
+      "topic": "AntickiRim",
+      "question": "Koji je rimski car sazvao drugi ekumenski crkveni sabor 381.g. koji se sastao u Carigradu?",
       "answers": [
-        "Anduril"
+        "Teodozije",
+        "Theodosius"
       ],
       "image": null
     },
     {
-      "id": "daily-e8dc9ae1",
+      "id": "daily-a58fc117",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Uz obalu kojeg se današnjeg tuniskog otoka 1560.g. odigrala velika pomorska bitka u kojoj je osmanska flota porazila kršćanski savez?",
+      "topic": "Nogomet",
+      "question": "Koja reprezentacija je osvojila SP u nogometu 2022.g.?",
       "answers": [
-        "Đerba",
-        "Djerba",
-        "Jerba",
-        "Džerba",
-        "Djerbe",
-        "Džerbe",
-        "Jerbe"
+        "Argentina",
+        "Argentinska",
+        "Argentinci",
+        "Arg",
+        "Argentinas"
       ],
       "image": null
     },
@@ -88,45 +82,53 @@
       "image": null
     },
     {
-      "id": "daily-513787e3",
+      "id": "daily-89591b21",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Kako se zove čuveni špijun s kodnim imenom 007?",
+      "topic": "svastara",
+      "question": "Čija škrinja označava dno oceana koje služi kao vječno počivalište utopljenim mornarima i potonulim brodovima.",
       "answers": [
-        "James Bond",
-        "Džems Bond",
-        "Bond"
+        "Škrinja Davyja Jonesa",
+        "Davyja Jonesa",
+        "Davy Jones",
+        "Dejvi Džons",
+        "Dejvija Džonsa",
+        "Davyja",
+        "Davy",
+        "Dejvijeva",
+        "Dejvija",
+        "Dejvi"
       ],
       "image": null
     },
     {
-      "id": "daily-4482109f",
+      "id": "daily-fc190744",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Kako se zove znanost koja proučava pelud?",
+      "topic": "Književnost",
+      "question": "Kako se zvao vlasnik Dahlove fiktivne tvornice čokolade?",
       "answers": [
-        "Palinologija"
+        "Willy Wonka",
+        "Vili Vonka",
+        "Wonka",
+        "Vonka",
+        "Willy",
+        "Vili"
       ],
-      "image": null,
-      "rarity": "golden"
+      "image": null
     },
     {
-      "id": "daily-cac47989",
+      "id": "daily-b46c0d74",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koja je država, uz Nizozemsku, bila domaćin Europskog nogometnog prvenstva 2000.g.?",
+      "question": "U kojoj se državi odigralo Svjetsko nogometno prvenstvo 2022.g.?",
       "answers": [
-        "Belgija",
-        "Belgium",
-        "Beldžum",
-        "Belđum",
-        "Belgijanci",
-        "Belgijci",
-        "Belg",
-        "Bel"
+        "Katru",
+        "Katar",
+        "Qatars",
+        "Qatar",
+        "Katars"
       ],
       "image": null
     },
@@ -163,15 +165,15 @@
       "image": null
     },
     {
-      "id": "daily-31b3bf74",
+      "id": "daily-36514a84",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se naziva najveća vrsta slanog vodenog prostranstva na Zemlji?",
+      "topic": "Gaming",
+      "question": "Kako se zvala arkadna videoigra iz 1976.g. koju se često navodi kao jednog od najranijih prethodnika kasnije popularne igre Snake?",
       "answers": [
-        "Ocean",
-        "Okean",
-        "Ošen"
+        "Blockade",
+        "Blokejd",
+        "Blokada"
       ],
       "image": null
     },
@@ -201,43 +203,43 @@
       "image": null
     },
     {
-      "id": "daily-c43b1cb4",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se naziva sustav u kojem država posjeduje sredstva za proizvodnju, a cilj je društvena jednakost?",
-      "answers": [
-        "Socijalizam"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-75c61f99",
+      "id": "daily-8646233f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Od kojeg je kemijskog elementa primarno bio kovan rimski novac Sestercij?",
+      "question": "Koji car iz razdoblja pet dobrih careva nasljeđuje Trajana?",
       "answers": [
-        "Bakra",
-        "Cu",
-        "Bakar",
-        "Copper",
-        "Koper",
-        "Cuprum"
+        "Hadrijan",
+        "Hadrianus"
       ],
       "image": null
     },
     {
-      "id": "daily-0787855a",
+      "id": "daily-8d1f39b0",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AntickiRim",
+      "question": "Kroz koliko stoljeća se odvijala vlast cara Dioklecijana nad rimskim carstvom?",
+      "answers": [
+        "2",
+        "Dva",
+        "II"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-04c11acf",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove Nintendova prijenosna igraća konzola iz 1989.g. koja je postala veliki svjetski hit, između ostalog zahvaljujući Tetrisu?",
+      "question": "Koliko različitih labirinata ima arkadna videoigra Ms. Pac-Man, za razliku od jednog osnovnog labirinta originalnog Pac-Mana?",
       "answers": [
-        "Game Boy",
-        "Gameboy",
-        "Gejm Boj",
-        "Gejmboj"
+        "4",
+        "Četiri",
+        "Four",
+        "For",
+        "IV",
+        "Četri"
       ],
       "image": null
     },
@@ -301,42 +303,54 @@
       "image": null
     },
     {
-      "id": "daily-a2385366",
+      "id": "daily-078b2229",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove sveta knjiga Judaizma koja obuhvaća Petoknjižje?",
+      "topic": "Showbiz",
+      "question": "Gospodin Glas je poznati nadimak kojeg hrvatskog pjevača i tekstopisca?",
       "answers": [
-        "Tora",
-        "Torah"
+        "Jacques Houdek",
+        "Žaka",
+        "Jacquesa",
+        "Jacques",
+        "Žak",
+        "Žaka Houdeka",
+        "Žaka Hudeka",
+        "Houdek",
+        "Houdeka",
+        "Hudek",
+        "Hudeka"
       ],
       "image": null
     },
     {
-      "id": "daily-d2f168b6",
+      "id": "daily-a4f30ca6",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Kako zovemo vrstu vivarija koja oponaša vodena staništa uz rubove rijeka, potoka ili jezera?",
+      "topic": "Književnost",
+      "question": "U bajci o kojoj djevojci, svi bivaju uspavani na 100 godina, sve dok kraljević nije došao i poljupcem probudio djevoju pa tako i sve ostale stanovnike kraljevstva?",
       "answers": [
-        "Riparij",
-        "Riparium"
+        "Trnoružici",
+        "Trnoružica",
+        "Uspavanoj Ljepotici",
+        "Uspavana Ljepotica",
+        "Sleeping Beauty",
+        "Sliping Bjuti"
       ],
       "image": null
     },
     {
-      "id": "daily-ca876d8a",
+      "id": "daily-a3ad9e77",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Jedan od najvećih klupskih hitova 2010. godine u cijelom svom tekstu sadrži samo dvije riječi, koje zapravo čine ime i prezime jedne od najvećih živućih holivudskih i glazbenih diva. Kojoj je to slavnoj umjetnici DJ dvojac Duck Sauce posvetio ovu zaraznu klupsku himnu?",
+      "question": "Koji je legendarni američki gitarist na festivalu Woodstock 1969. godine izveo nezaboravnu verziju američke himne 'The Star-Spangled Banner', koristeći distorziju i zvučne efekte električne gitare kako bi dočarao zvukove rata?",
       "answers": [
-        "Barbari Streisand",
-        "Barbara Streisand",
-        "Barbari Strejsend",
-        "Streisand",
-        "Strejsend",
-        "Barbri"
+        "Jimi Hendrix",
+        "Džimi Hendriks",
+        "Hendrix",
+        "Hendriks",
+        "Johnny Allen Hendrix"
       ],
       "image": null
     },
@@ -358,98 +372,89 @@
       "image": null
     },
     {
-      "id": "daily-115a2a79",
+      "id": "daily-d2ad594f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Koji je poznati francuski brend senfa nekoć bio službeni dobavljač francuskog kraljevskog dvora Luja XV.?",
+      "question": "Koje je boje akut iznad posljednjeg slova u logotipu Nescaféa?",
       "answers": [
-        "Maille",
-        "Maile",
-        "Mail",
-        "Mejle",
-        "Meil"
+        "Crvene",
+        "Red",
+        "Crvena",
+        "Reds",
+        "Rot",
+        "Rotte",
+        "Roten",
+        "Crljene"
       ],
       "image": null
     },
     {
-      "id": "daily-3633de0f",
+      "id": "daily-08381a7f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je američka pjevačica i glumica zelenom Versace haljinom na Grammyjima 2000.g. izazvala toliku potragu za fotografijama da je događaj poslužio kao poticaj za Google Images?",
+      "question": "Koja je pjevačica uz višedesetljetnu estradnu karijeru stekla i dvije fakultetske diplome u Sarajevu, jednu iz prava i drugu iz engleskog jezika i književnosti?",
       "answers": [
-        "Jennifer Lopez",
-        "Dženifer Lopez",
-        "Lopez",
-        "J Lo",
-        "Džej Lo"
+        "Neda Ukraden",
+        "Ukraden"
       ],
       "image": null
     },
     {
-      "id": "daily-e4289e15",
+      "id": "daily-d9e62d01",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Prije nego je osnovao Foo Fighters, Dave Grohl je bio bubnjar u kojoj grupi?",
+      "question": "Veliko limeno puhačko glazbalo koje se obavija oko tijela svirača ime je dobilo po američkom dirigentu Johnu Philipu Sousi a zove se kako?",
       "answers": [
-        "Nirvani",
-        "Nirvana"
+        "Suzafon",
+        "Sousaphone",
+        "Sousafon"
       ],
       "image": null
     },
     {
-      "id": "daily-35318813",
+      "id": "daily-64f69cb1",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Dres sa brojem 10 su u AS Romi umirovili u čast kojoj legendi tog kluba?",
+      "question": "Jimmy Greaves, legenda engleskog nogometa, je preko 100 golova zabijao za dva engleska kluba, jedan je Tottenham, a drugi koji?",
       "answers": [
-        "Francescu Tottiju",
-        "Francesco Totti",
-        "Tottiju",
-        "Totiju",
-        "Totti",
-        "Toti",
-        "Totijevoj",
-        "Tottijevoj",
-        "Tottis",
-        "Totis",
-        "Totijev",
-        "Tottijev",
-        "Totijevu",
-        "Tottijevu"
+        "Chelsea",
+        "Čelzi"
       ],
       "image": null
     },
     {
-      "id": "daily-037f2beb",
+      "id": "daily-a69add73",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Najrasprostranjeniji spoj na Zemlji koji sadrži kisik nalazimo u kojoj tekućini?",
+      "question": "'EPR paradoks' je misaoni pokus kvantne mehanike nazvan po prvim slovima prezimena Borisa Podolskog, Nathana Rosena i koga još?",
       "answers": [
-        "Vodi",
-        "Voda",
-        "Water",
-        "Vater",
-        "H2O",
-        "Wasser",
-        "Vaser"
+        "Alberta Einsteina",
+        "Albert Einstein",
+        "Alberta Ajnštajna",
+        "Albert Ajnštajn",
+        "Einsteina",
+        "Einstein",
+        "Ajnštajna",
+        "Ajnštajn"
       ],
       "image": null
     },
     {
-      "id": "daily-c6307d7a",
+      "id": "daily-602571bd",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Nadopunite upozorenje da vanjski sjaj može varati: 'Nije zlato sve što...'",
+      "topic": "AmerickiPredsjednici",
+      "question": "Ostalo je zabilježeno u povijesti da je rijeka Mississippi jednog dana tekla 'uzvodno', zbog jakih potresa koji su poremetili korito rijeke. Sve se dogodilo 1812.g. u kojoj američkoj saveznoj državi?",
       "answers": [
-        "Sja",
-        "Sija",
-        "Sjaji"
+        "Missouri",
+        "Mizuri",
+        "Misouri",
+        "Misuri"
       ],
       "image": null
     }

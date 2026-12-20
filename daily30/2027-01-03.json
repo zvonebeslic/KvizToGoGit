@@ -1,111 +1,113 @@
 {
   "version": 2,
   "date": "2027-01-03",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-2c5f16b6",
+      "id": "daily-cc474901",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koja je država 2005.g. prvi put osvojila Davis Cup?",
+      "question": "Koliko bodova u košarci vrijedi svaki pogodak iz igre unutar linije izvan koje se postižu trice?",
       "answers": [
-        "Hrvatska",
-        "Croatia",
-        "Hrvati",
-        "Kroazien",
-        "Kroacija",
-        "Cro",
-        "Hrv",
-        "Rh",
-        "Hr"
+        "2",
+        "Dva",
+        "Dvica",
+        "Dvice",
+        "Dvojka",
+        "Dvojke",
+        "Two",
+        "II",
+        "tvu",
+        "Tu",
+        "Zweii",
+        "Cvaj",
+        "Cvaja"
       ],
       "image": null
     },
     {
-      "id": "daily-e2160989",
+      "id": "daily-7af9dafb",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kojim brojem možemo pomnožiti bilo koji broj, a da broju kojem se dodaje taj broj ne promijenimo vrijednost?",
+      "question": "Koji francuski grad, poznat po katedrali u kojoj su stoljećima krunjeni francuski kraljevi, predstavlja i jedno od glavnih središta proizvodnje šampanjca?",
       "answers": [
-        "1",
-        "Jedan",
-        "One",
-        "Von",
-        "Ein",
-        "Ajn",
-        "I"
+        "Reims",
+        "Rheims",
+        "Rems",
+        "Rem",
+        "Reim"
       ],
       "image": null
     },
     {
-      "id": "daily-5ab26c19",
+      "id": "daily-58121cb3",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kako se zovu razumna bića u obliku konja koja Gulliver upoznaje na svom posljednjem putovanju?",
+      "question": "Koji je poznati španjolski pisac bio ranjen u velikoj bitci kod Lepanta iz 1571.g. između Svete Lige i Osmanskog Carstva?",
       "answers": [
-        "Houyhnhnms",
-        "Huinumz",
-        "Huinmz",
-        "Hojhnhnmz"
+        "Miguel de Cervantes Saavedra",
+        "Miguel de Cervantes Savedra",
+        "Cervantes",
+        "Servantes"
       ],
       "image": null
     },
     {
-      "id": "daily-01b571e2",
+      "id": "daily-69bc2307",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kojom titulom u igri The Elder Scrolls V: Skyrim nazivaju protagonista koji može apsorbirati duše zmajeva?",
+      "question": "U koju se zvijer, junak prvi put može preobraziti u arkadnoj videoigri Altered Beast?",
       "answers": [
-        "Dragonborn",
-        "Dragon Born",
-        "Zmajorođeni",
-        "Dregonborn",
-        "Dregon Born"
+        "Vukodlak",
+        "Vukodlaka",
+        "Werewolf",
+        "Vervolf"
       ],
       "image": null
     },
     {
-      "id": "daily-397c864f",
+      "id": "daily-df074885",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "U kojem je bosansko-hercegovačkom gradu rođen nogometni trener te bivši igrač Sergej Jakirović?",
+      "question": "Za koji je švicarski klub Karl Heinz Rummenigge odigrao dvije sezone?",
       "answers": [
-        "Mostaru",
-        "Mostar"
+        "Servette",
+        "Servete",
+        "Servet"
       ],
       "image": null
     },
     {
-      "id": "daily-26fb6380",
+      "id": "daily-5c767592",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "Koju je životinju, po proročanstvu, Dioklecijan trebao ubiti kako bi postao rimski car?",
+      "question": "Prema legendi, rat između Rima i Alba Longe je odlučen u dvoboju 3 brata albske obitelji Curiatii protiv 3 brata koje rimske obitelji?",
       "answers": [
-        "Vepra",
-        "Vepar",
-        "Apera",
-        "Aper"
+        "Horatii",
+        "Horacijevi",
+        "Horacijevih"
       ],
       "image": null
     },
     {
-      "id": "daily-5a67957e",
+      "id": "daily-888b9a2f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji nogometni klub igra svoje utakmice na Olimpijskom stadionu u Londonu, koji je specijalno napravljen za OI 2012.g.?",
+      "question": "Kako se zvala službena lopta Svjetskog nogometnog prvenstva 2010.g. u Juznoafričkoj Republici?",
       "answers": [
-        "West Ham",
-        "Vest Hem"
+        "Jabulani",
+        "Džabulani",
+        "Žabulani"
       ],
       "image": null
     },
@@ -141,86 +143,86 @@
       "image": null
     },
     {
-      "id": "daily-5597544e",
+      "id": "daily-8e51f4b0",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koja se životinja iz reda žarnjaka većinom sastoji od oko 98 % vode, ima želatinozno tijelo te nema mozak, srce, pluća ni krv?",
+      "topic": "Gaming",
+      "question": "Koje su životinje glavni neprijatelji ptica u originalnoj videoigri Angry Birds, u kojoj kradu njihova jaja?",
       "answers": [
-        "Meduza",
-        "Meduze"
+        "Svinje",
+        "Svinja",
+        "Pigs",
+        "Piggies",
+        "Pigis",
+        "Krmad",
+        "Pujsići",
+        "Pujsad",
+        "Odojci",
+        "Krme",
+        "Pujse",
+        "Klempo"
       ],
       "image": null
     },
     {
-      "id": "daily-b1fcb367",
+      "id": "daily-2bda13b8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je francuski kralj, prema predaji, prije Bitke kod Ivryja 1590.g. svojim vojnicima poručio da slijede njegov 'bijeli perjanik' ako izgube svoje zastave?",
+      "topic": "Zemljopis",
+      "question": "Koja je najveća država s kojom indija graniči?",
       "answers": [
-        "Henrik IV.",
-        "Henrik 4.",
-        "Henrik četvrti",
-        "Henrik fourth",
-        "Henrik fort",
-        "Henrik 4th",
-        "Henri IV.",
-        "Henri 4.",
-        "Henri četvrti",
-        "Henri fourth",
-        "Henri fort",
-        "Henri 4th"
+        "Kina",
+        "China",
+        "Čajna",
+        "Chajna"
       ],
       "image": null
     },
     {
-      "id": "daily-ad599d7d",
+      "id": "daily-ceff34f2",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji je jedini horor film u povijesti koji je osvojio Oscara za najbolji film?",
+      "topic": "Brendovi",
+      "question": "Kad je legendarni Whopper predstavljen 1957. godine, namjerno je napravljen većim od burgera koje je nudila konkurencija kako bi opravdao ime koje u prijevodu znači 'golema stvar'. Koji je lanac brze hrane stvorio ovog 'kralja' među burgerima?",
       "answers": [
-        "Kad jaganjci utihnu",
-        "The Silence of the Lambs",
-        "Sajlenc of d lembs"
+        "Burger King",
+        "King Burger"
       ],
       "image": null
     },
     {
-      "id": "daily-cb032788",
+      "id": "daily-2767d421",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Tko je bio predsjednik međunarodno nepriznate Konfederacije Američkih Država?",
+      "question": "Dok je u Velikoj Britaniji kralj bio George III., u Americi je za predsjednika bio izabran George koji?",
       "answers": [
-        "Jefferson Davis",
-        "Davis",
-        "Džeferson Dejvis",
-        "Dejvis"
+        "Washington",
+        "Vašington"
       ],
       "image": null
     },
     {
-      "id": "daily-da1a2d60",
+      "id": "daily-6d9eb8d8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koje slovo Morseova koda dobijemo kada otipkama redom: jednu crtu, jednu točku, jednu crtu, jednu točku?",
+      "question": "Za jačinu svjetlosti koristimo kandelu, za svjetlosni tok koristimo lumen a za osvjetljenje što?",
       "answers": [
-        "C",
-        "Ce"
+        "Luks",
+        "Lux"
       ],
       "image": null
     },
     {
-      "id": "daily-5d166b91",
+      "id": "daily-7c3218b6",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "FloraFauna",
-      "question": "Kako nazivamo vanjski dio debla?",
+      "topic": "svastara",
+      "question": "Koji je dvorogi šešir postao neraskidivo povezan s Napoleonom, koji ga je često nosio postrance kako bi bio lako prepoznatljiv među svojim vojnicima",
       "answers": [
-        "Kora"
+        "Bicorne",
+        "Bikorn"
       ],
       "image": null
     },
@@ -255,13 +257,15 @@
       "image": null
     },
     {
-      "id": "daily-6c6d0363",
+      "id": "daily-d3b2d37d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja je američka kompanija 1981.g. objavila arkadnu videoigru Centipede?",
+      "question": "Koja je japanska kompanija razvila arkadnu videoigru Ghosts 'n Goblins?",
       "answers": [
-        "Atari"
+        "Capcom",
+        "Kapkom",
+        "Kepkom"
       ],
       "image": null
     },
@@ -284,163 +288,169 @@
       "image": null
     },
     {
-      "id": "daily-1c1fc021",
+      "id": "daily-d5bef3bd",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Kako se zove drevni egipatski bog s glavom sokola, bog neba i kraljevske moći?",
+      "topic": "AntickiRim",
+      "question": "Koji je katolički svetac i srijemski biskup pogubljen u vrijeme Dioklecijanovih progona kršćana na antičkom mostu Basentis, u blizini današnje Srijemske Mitrovice?",
       "answers": [
-        "Horus"
+        "Irenej",
+        "Sv. Irenej"
       ],
       "image": null
     },
     {
-      "id": "daily-b7d9fa94",
+      "id": "daily-37d87941",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Šminkom, kostimima i glasovnim imitacijama poznate osobe pretvaraju se u druge izvođače, ponekad i suprotnog spola, u kojem popularnom televizijskom showu?",
+      "question": "Ček na deset milijuna dolara za buduće glumačke usluge samome je sebi napisao koji američki komičar, koristeći ga kao motivaciju prije velikog hollywoodskog uspjeha?",
       "answers": [
-        "Tvoje lice zvuči poznato",
-        "Tlzp"
+        "Jim Carrey",
+        "Džim Keri",
+        "Carrey",
+        "Keri"
       ],
       "image": null
     },
     {
-      "id": "daily-0c03a164",
+      "id": "daily-03d90914",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Koje se legendarno filmsko čudovište nalazi na fiktivnom Otoku Lubanja?",
+      "topic": "svastara",
+      "question": "Koliko stranica ima deseterokut?",
       "answers": [
-        "King Kong",
-        "Kong"
+        "10",
+        "Deset",
+        "Ten",
+        "X"
       ],
       "image": null
     },
     {
-      "id": "daily-7fdf93e8",
+      "id": "daily-a2c92c55",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "Vitruvije je bio rimski pisac, arhitekt i vojni inženjer koji je živio u vrijeme kojeg rimskog cara?",
+      "question": "Jotapijan, Pakacijan i Silbanak su bili uzurpatori u rimskom carstvu za vladavine kojeg cara?",
       "answers": [
-        "Augusta",
-        "August",
-        "Gaj Julije Cezar Oktavijan",
-        "Julije Cezar Oktavijan",
-        "Oktavijan",
-        "Oktavijana",
-        "Gaius Julius Caesar Octavianus"
+        "Filipa Arapina",
+        "Filip Arapin",
+        "Philippus Arabus",
+        "Philipp Arabin",
+        "Filip",
+        "Filipa",
+        "Philippus",
+        "Philipp"
       ],
       "image": null
     },
     {
-      "id": "daily-dc68f81e",
+      "id": "daily-8489ad48",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "U znak pobjede nakon bitke za koji Libijski grad je prvi put u povijesti podignuta američka zastava van američkih granica?",
+      "question": "Kojim imenom nazivamo ekonomski program Ronalda Reagana?",
       "answers": [
-        "Derna",
-        "Dernu",
-        "Darnah",
-        "Darnu",
-        "Darna",
-        "Darnahu"
+        "Reaganomics",
+        "Reganomiks",
+        "Reaganomika",
+        "Reganomika"
       ],
       "image": null
     },
     {
-      "id": "daily-34e12cfc",
+      "id": "daily-aaedc13d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Status nacionalne zvijezde i humanitarca, čija je tragična smrt 2007. godine dovela do ispraćaja uz državne počasti, stekao je koji makedonski pjevač?",
+      "question": "Koja je kanadska pjevačica prije uspjeha 'Jagged Little Pilla' još kao djevojčica glumila u televizijskoj emisiji 'You Can't Do That on Television'?",
       "answers": [
-        "Toše Proeski",
-        "Toše",
-        "Proeski"
+        "Alanis Morissette",
+        "Alanis Moriset",
+        "Alanis Morise",
+        "Morissette",
+        "Moriset",
+        "Morise"
       ],
       "image": null
     },
     {
-      "id": "daily-ea586c06",
+      "id": "daily-1bd7244c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove prva knjiga Starog zavjeta?",
+      "topic": "AntickiRim",
+      "question": "Koji rimski car je podijelio carstvo na 12 dijeceza, u kojima je se nalazila 101 provincija?",
       "answers": [
-        "Postanak",
-        "Knjiga Postanka",
-        "Genesis"
+        "Dioklecijan",
+        "Diocletianus"
       ],
       "image": null
     },
     {
-      "id": "daily-9ba5c096",
+      "id": "daily-813d26b4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je pjevač grupe Arctic Monkeys?",
+      "question": "Pod kojim je jednorječnim umjetničkim imenom nastupao američki glazbenik koji je 1984.g. objavio album i pjesmu 'Purple Rain'?",
       "answers": [
-        "Alex Turner",
-        "Aleks Turner",
-        "Turner",
-        "Tarner"
+        "Prince",
+        "Prins",
+        "Princ"
       ],
       "image": null
     },
     {
-      "id": "daily-21baffa2",
+      "id": "daily-29c0451c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "U kojem je stoljeću završio Stogodišnji rat?",
+      "question": "Napoleonove pobjede i osnivanje Rajnskog saveza doveli su 1806.g. do ukidanja kojeg gotovo tisuću godina starog europskog carstva?",
       "answers": [
-        "15.",
-        "Petnaestom",
-        "Petnaest",
-        "15om",
-        "15th",
-        "Fifteenth",
-        "Fifteen",
-        "Fiftin",
-        "Fiftint",
-        "XV."
+        "Svetog Rimskog Carstva",
+        "Sveto Rimsko Carstvo",
+        "Svetog Rimskog",
+        "Sveto Rimsko",
+        "Holy Roman Empire",
+        "Holy Roman",
+        "Holi Roman Empajr",
+        "Holi Roman",
+        "Rimskog Svetog",
+        "Rimsko Sveto",
+        "Rimskog Svetog Carstva",
+        "Rimsko.Sveto Carstvo"
       ],
       "image": null
     },
     {
-      "id": "daily-64404fdf",
+      "id": "daily-e5cb87cd",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je švedski kralj 1630.g. iskrcao svoju discipliniranu vojsku u Njemačkoj, proslavio se modernijom uporabom pješaštva i topništva te zbog svojih pobjeda u Tridesetogodišnjem ratu stekao nadimak Lav sa sjevera?",
+      "question": "Na slici Pierra Narcissa Guerina Eneja Didoni prepričava događanja iz kojeg rata?",
       "answers": [
-        "Gustav II. Adolf",
-        "Gustav drugi Adolf",
-        "Gustav 2. Adolf",
-        "Gustav 2nd Adolf",
-        "Gustav Second Adolf",
-        "Gustav II.",
-        "Gustav 2.",
-        "Gustav 2nd",
-        "Gustav Second",
-        "Gustav drugi"
+        "Trojanskog",
+        "Trojanski",
+        "Troje",
+        "Troja",
+        "Trojskog",
+        "Trojski",
+        "Troyan",
+        "Troya",
+        "Troys",
+        "Trojs",
+        "Trojan"
       ],
       "image": null
     },
     {
-      "id": "daily-c77ac66c",
+      "id": "daily-3d67648b",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je golemi ledeni otok Erik Crveni naselio te mu dao izrazito optimistično ime kako bi privukao nove doseljenike?",
+      "topic": "Znanost",
+      "question": "Kako se zove znanost koja proučava fosile?",
       "answers": [
-        "Grenland",
-        "Gronland",
-        "Greenland"
+        "Paleontologija"
       ],
       "image": null
     }

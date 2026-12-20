@@ -1,25 +1,24 @@
 {
   "version": 2,
   "date": "2027-01-09",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-8417369b",
+      "id": "daily-57a74c20",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Tko je Kapetanu Kuki odsjekao šaku desne ruke?",
+      "question": "Koja je američka spisateljica napisala 'Most za Terabithiu'?",
       "answers": [
-        "Petar Pan",
-        "Peter Pan",
-        "Peter Pen",
-        "Piter Pen",
-        "Piter Pan",
-        "Pan",
-        "Pen"
+        "Katherine Paterson",
+        "Ketrin Peterson",
+        "Ketrine Paterson",
+        "Katarina Paterson",
+        "Paterson",
+        "Peterson"
       ],
       "image": null
     },
@@ -35,73 +34,84 @@
       "image": null
     },
     {
-      "id": "daily-564f9d09",
+      "id": "daily-3f2abfe7",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Prema narodnoj poslovici, ako negdje ima dima, čega još ondje vjerojatno ima iako to još ne vidimo?",
+      "topic": "Zemljopis",
+      "question": "Uz Rusiju, na grbu koje još države možemo vidjeti sv. Jurja kako ubija zmaja?",
       "answers": [
-        "Vatre",
-        "Vatra"
+        "Gruzije",
+        "Gruzija",
+        "Georgija",
+        "Georgije",
+        "Georgia",
+        "Georgie",
+        "Džordžije",
+        "Džordžija"
       ],
       "image": null
     },
     {
-      "id": "daily-e5b69490",
+      "id": "daily-717a2827",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je grad na Volgi postao mjesto goleme borbe od 1942.g. do 1943.g. nakon koje je cijela njemačka 6. armija završila opkoljena i prisiljena na predaju?",
+      "question": "Koji je britanski vojskovođa godinama potiskivao Francuze iz Portugala i Španjolske, a poslije postao Napoleonov glavni protivnik kod Waterlooa?",
       "answers": [
-        "Staljingrad"
+        "Duke of Wellington",
+        "Wellington",
+        "Arthur Wellesley",
+        "Artur Velesli",
+        "Djuk of Velington",
+        "Velington",
+        "Artur Velisli",
+        "Artur Vilisli",
+        "Arthur Wellington",
+        "Artur Velington"
       ],
       "image": null
     },
     {
-      "id": "daily-f0e0c186",
+      "id": "daily-3849d081",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Igrajući za koji klub, Cristiano Ronaldo osvaja svoj prvi Ballon d'Or?",
+      "question": "Koji je jedini nogometaš koji je zabijao na 6 Svjetskih prvenstava?",
       "answers": [
-        "Manchester United",
-        "Mančester Junajted",
-        "United",
-        "Junajted",
-        "Mufc",
-        "Man utd",
-        "Utd",
-        "Manchester",
-        "Mančester"
+        "Christiano Ronaldo",
+        "Kristiano Ronaldo",
+        "Ronaldo"
       ],
       "image": null
     },
     {
-      "id": "daily-7590bf08",
+      "id": "daily-dbc80d29",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Radnja knjige 'Alisa u Zemlji Čudesa' smještena je u ljeto, a njen nastavak 'Alisa s one strane ogledala' u koje godišnje doba?",
+      "question": "Koji od trojice unuka djeda Vjesta na kraju bajke Ivane Brlić Mažuranić, zajedno s njim odlazi na Svarožićev dvor?",
       "answers": [
-        "Zimu",
-        "Zima",
-        "Winter",
-        "Vinter",
-        "Winters",
-        "Vinters"
+        "Potjeh"
       ],
       "image": null
     },
     {
-      "id": "daily-1bd4780e",
+      "id": "daily-268d5ca7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji su modni brend 2000-ih osnovali nogometaši Paolo Maldini i Christian Vieri?",
+      "question": "Kako se zove stadion na kojem svoje domaće utakmice igra Barcelona?",
       "answers": [
-        "Sweet Years",
-        "Svit Jirs",
-        "Svit Jers"
+        "Camp Nou",
+        "Kamp Nou",
+        "Kamp Nju",
+        "Kamp Nu",
+        "Camp Nouu",
+        "Kamp Nouu",
+        "Nou Kamp",
+        "Nou Camp",
+        "Campnou",
+        "Noucamp"
       ],
       "image": null
     },
@@ -169,14 +179,15 @@
       "image": null
     },
     {
-      "id": "daily-779aa9ba",
+      "id": "daily-d90977da",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji bend potpisuje pjesmu 'Stairway to Heaven'?",
+      "question": "Dugačka drvena cijev i dubok, neprekinut zvuk obilježja su kojeg tradicionalnog puhačkog glazbala australskih Aboridžina?",
       "answers": [
-        "Led Zeppelin",
-        "Led Cepelin"
+        "Didgeridoo",
+        "Digeridu",
+        "Didžeridu"
       ],
       "image": null
     },
@@ -195,192 +206,191 @@
       "image": null
     },
     {
-      "id": "daily-1b6a11a3",
+      "id": "daily-da90b4e3",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Kako se zove pjevačica grupe Blondie?",
+      "question": "Kako se zove tradicionalno kinesko gudačko glazbalo s dvije žice, poznato po izražajnom zvuku koji često podsjeća na ljudski glas, a posebnost mu je što se gudalo nalazi između žica i ne može se odvojiti od instrumenta?",
       "answers": [
-        "Debbie Harry",
-        "Deborah Ann Harry",
-        "Debi Heri",
-        "Deborah En Heri",
-        "Harry",
-        "Heri"
+        "Erhu"
       ],
       "image": null
     },
     {
-      "id": "daily-fc1d2859",
+      "id": "daily-a80e21cb",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koji broj nedostaje: 10, 20, 30, __, 50?",
+      "question": "Potencijalni sudar asteroida sa Zemljom nije samo tema znanstvenofantastičnih filmova. Astronomi za procjenu takve opasnosti koriste ljestvicu od 0 do 10, nazvanu po jednom talijanskom gradu. Kojem?",
       "answers": [
-        "40",
-        "Četrdeset",
-        "Forty",
-        "Forti",
-        "XL"
+        "Torino",
+        "Torinos",
+        "Torinu",
+        "Torinska",
+        "Torinova"
       ],
       "image": null
     },
     {
-      "id": "daily-ca0adea8",
+      "id": "daily-2d076795",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Od drva nasukanog broda Santa María, Kolumbovi su ljudi podigli malu utvrdu. Nazvali su je po kojem blagdanu na koji se brodolom dogodio?",
+      "topic": "Glazba",
+      "question": "Koji je francuski skladatelj 1928. godine skladao poznati 'Boléro', orkestralno djelo prepoznatljivo po neprestanom ponavljanju iste melodije uz postupno pojačavanje zvuka i uključivanje sve većeg broja instrumenata?",
       "answers": [
-        "La Navidad",
-        "Božić",
-        "Christmas",
-        "Krismes",
-        "Krismas"
+        "Maurice Ravel",
+        "Mauris Ravel",
+        "Ravel"
       ],
       "image": null
     },
     {
-      "id": "daily-9dd9b5fc",
+      "id": "daily-c071920f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "U kojem se američkom gradu nalazi George Washington Masonic National Memorial?",
+      "question": "Kako se prvotno zvala rijeka u Brazilu koja je kasnije dobila ime po američkom predsjedniku Theodoreu Rooseveltu?",
       "answers": [
-        "Aleksandriji",
-        "Aleksandrija",
-        "Alexandria",
-        "Alexandriji"
+        "Rijeka Sumnje",
+        "River of Doubt",
+        "River of Daubt",
+        "Doubt River",
+        "Daubt River",
+        "Rio da Dúvida"
       ],
       "image": null
     },
     {
-      "id": "daily-25bb4726",
+      "id": "daily-fb3ea272",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je francuski rukometaš hrvatsko-srpskog podrijetla, rođen u Nišu, tri puta proglašen najboljim rukometašem svijeta prema IHF-u?",
+      "question": "Koliko je pravila sadržavao izvorni pravilnik košarke koji je sastavio James Naismith?",
       "answers": [
-        "Nikola Karabatić",
-        "Karabatić"
+        "13",
+        "Trinaest",
+        "Thirteen",
+        "Tirtin",
+        "Trtin",
+        "XIII",
+        "Trinest"
       ],
       "image": null
     },
     {
-      "id": "daily-7c96a1d3",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik u Gettysburškom govoru 1863.g. govorio o vlasti 'naroda, od naroda i za narod'?",
-      "answers": [
-        "Abraham Lincoln",
-        "Abraham Linkoln",
-        "Lincoln",
-        "Linkoln",
-        "Abe",
-        "Ejb"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-33807fca",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Gaming",
-      "question": "Koje je najtanje slovo koje možemo složiti.u tetrisu?",
-      "answers": [
-        "I"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-3ad2e2e2",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Portugalski je moreplovac Bartolomeu Dias, prolazeći uz južne obale Afrike 1488.g. doživio olujno nevrijeme uz jedan rt kojeg je kasnije nazvao Rt Oluja, no taj naziv je portugalski kraj Joao II. promijenio u koje ime koje stoji i danas, a tada je simboliziralo nadu da će se pomorski put prema Aziji ipak pronaći?",
-      "answers": [
-        "Rt Dobre Nade",
-        "Dobre Nade",
-        "Dobra Nada",
-        "Good Hope",
-        "Gud Hop"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-a2fd4c5e",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "AmerickiPredsjednici",
-      "question": "Građani na čelu sa Samuelom Adamsom su 1773.g. sa britanskih brodova u more pobacali 342 sanduka kineskog čaja u znak prosvjeda protiv loše uprave Britanije, što je u povijesti upamćeno kao čajanka 'tog grada' te jedan od događaja koji je predvodio ratu za neovisnost a zbio se u kojem gradu?",
-      "answers": [
-        "Bostonu",
-        "Boston"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-b386880a",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Film",
-      "question": "Kako se zove fiktivni otok na kojem se odvija radnja filma 'Jurassic Park' Stevena Spielberga?",
-      "answers": [
-        "Isla Nublar",
-        "Nublar",
-        "Otok Oblaka",
-        "Otok Nublar"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-5fa80add",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kako se naziva najveći kopneni mesožder na svijetu?",
-      "answers": [
-        "Polarni medvjed",
-        "Polar bear",
-        "Polar ber"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-804917e6",
+      "id": "daily-20014579",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Koji je slavni španjolski nadrealistički slikar 1969.g. oblikovao osnovu logotipa Chupa Chupsa?",
+      "question": "Koji je danas svjetski poznati prehrambeni brend nastao 1891. godine u maloj njemačkoj ljekarni, gdje je njegov osnivač August razvio prašak za pecivo, a danas je poznat i po pudinzima, kolačima i smrznutim pizzama?",
       "answers": [
-        "Salvador Dali",
-        "Dali"
-      ],
-      "image": null,
-      "rarity": "silver"
-    },
-    {
-      "id": "daily-3f48151d",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove tradicionalno japansko jelo od riže, sirove ribe i algi?",
-      "answers": [
-        "Sushi",
-        "Suši"
+        "Dr. Oetker",
+        "Dr Etker",
+        "Oetker",
+        "Etker",
+        "Doctor Oetker",
+        "Doktor Etker",
+        "Otkar",
+        "Otker"
       ],
       "image": null
     },
     {
-      "id": "daily-49d5839e",
+      "id": "daily-f5470e46",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Gaming",
+      "question": "Kako se zove studio koji razvija serijal videoigara Gran Turismo?",
+      "answers": [
+        "Polyphony Digital",
+        "Polifoni Digital",
+        "Polyphony",
+        "Polifoni"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-3f775742",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Koju međunarodnu mjernu jedinicu koristimo za električni otpor?",
+      "answers": [
+        "Om",
+        "Ohm"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-dce36928",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Kada bi se 20. predsjednik SAD-a, prezimena Garfield, potpisao samo inicijalima, dobili bi koja slova?",
+      "answers": [
+        "JAG"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-41265720",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Prema svojstvima, periodni sustav elemenata se dijeli na polumetale, nemetale i što još?",
+      "answers": [
+        "Metale",
+        "Metal",
+        "Metals"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-494c34b4",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Zemljopis",
+      "question": "AfriSki je jedno od rijetkih ski-resorta u Africi. Na njemu je moguće skijati u lipnju (Juni) i srpnju (Juli). Nalazi se na preko 3000m iznad razine mora, ali u kojoj državi?",
+      "answers": [
+        "Lesoto",
+        "Lesotho",
+        "Lesotu",
+        "Lesothu"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-07de9d11",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Brendovi",
+      "question": "Koja je danas svjetski poznata kompanija iz svijeta videoigara svoj poslovni put započela još 1889.g. u Kyotu proizvodnjom tradicionalnih japanskih igraćih karata Hanafuda?",
+      "answers": [
+        "Nintendo"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-29e41439",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Godine 1819. španjolska ustupa amerikancima područje koje današnje savezne američke države?",
+      "answers": [
+        "Floride",
+        "Florida"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-2b655145",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "Koji je najveći broj koji se može zapisati rimskim brojevima ako se svako rimsko slovo smije upotrijebiti samo jednom?",
+      "question": "Koja ilirska kraljica je uzrokovala početak Rimsko - Ilirskih ratova?",
       "answers": [
-        "1666",
-        "MDCLXVI"
+        "Teuta",
+        "Kraljica Teuta"
       ],
       "image": null
     },
@@ -416,25 +426,31 @@
       "image": null
     },
     {
-      "id": "daily-76a6f6b6",
+      "id": "daily-a34f9b67",
       "type": "blitz",
       "difficulty": 2,
       "topic": "Zemljopis",
-      "question": "Koja rijeka je najduža rijeka europske Rusije, ali i cijele Europe?",
+      "question": "Koje more se nalazi između Ancone i Zadra?",
       "answers": [
-        "Volga"
+        "Jadransko more",
+        "Jadran",
+        "Jadransko",
+        "Adria",
+        "Adriatic"
       ],
       "image": null
     },
     {
-      "id": "daily-5b8bbd79",
+      "id": "daily-1d2f4665",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Koji film završava rečenicom: 'Louis, mislim da je ovo početak jednog divnog prijateljstva'?",
+      "topic": "AntickiRim",
+      "question": "Papa Siksto II., sv. Ciprijan Kartaški i sv. Lovro stradaju u progonima kojeg rimskog cara?",
       "answers": [
-        "Casablanca",
-        "Kazablanka"
+        "Valerijana",
+        "Valerijan",
+        "Valerianusa",
+        "Valerianus"
       ],
       "image": null
     }

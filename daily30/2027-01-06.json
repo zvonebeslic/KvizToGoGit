@@ -1,37 +1,36 @@
 {
   "version": 2,
   "date": "2027-01-06",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-f11a5906",
+      "id": "daily-44ee9a46",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove američki borac iz serijala videoigara Tekken, prepoznatljiv po izrazito visokoj plavoj frizuri i snažnom udarcu šakom poznatom kao Phoenix Smasher?",
+      "question": "Koja je japanska kompanija razvila arkadnu pucačinu '1942', jednu od svojih prvih velikih međunarodnih uspješnica?",
       "answers": [
-        "Paul Phoenix",
-        "Paul",
-        "Pol Feniks",
-        "Paul Feniks",
-        "Pol"
+        "Capcom",
+        "Kapkom"
       ],
       "image": null
     },
     {
-      "id": "daily-468fbde3",
+      "id": "daily-ff3449b5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik 1987.g. pred Brandenburškim vratima pozvao sovjetskog vođu riječima 'Gospodine Gorbačov, srušite ovaj zid!'?",
+      "topic": "Brendovi",
+      "question": "Od kojeg su drveta bačve u kojima dozrijeva smjesa papričica za izvorni Tabasco?",
       "answers": [
-        "Ronald Reagan",
-        "Ronald Regan",
-        "Reagan",
-        "Regan"
+        "Hrast",
+        "Hrasta",
+        "Rasta",
+        "Rast",
+        "Oak",
+        "Ouk"
       ],
       "image": null
     },
@@ -48,14 +47,14 @@
       "image": null
     },
     {
-      "id": "daily-f617a266",
+      "id": "daily-6986240d",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koji biološki proces dramatične preobrazbe oblika, strukture i načina života možemo vidjeti kod leptira i žaba?",
+      "topic": "AntickiRim",
+      "question": "Septimije Sever i Konstancije I. Klor bili su rimski carevi koji su umrli u kojem današnjem engleskom gradu, ako znamo da se tada zvao Eboracum?",
       "answers": [
-        "Metamorfozu",
-        "Metamorfoza"
+        "York",
+        "Jork"
       ],
       "image": null
     },
@@ -75,17 +74,15 @@
       "image": null
     },
     {
-      "id": "daily-dbf4498e",
+      "id": "daily-9ed817d5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "'Šampioni nastavljaju igrati sve dok ne naprave kako treba' je poznata izreka koje legendarne američke tenisačice?",
+      "topic": "Zemljopis",
+      "question": "Kako se zove glavni grad Izraela?",
       "answers": [
-        "Billie Jean King",
-        "Bili Džin King",
-        "Jean King",
-        "Džin King",
-        "King"
+        "Jeruzalem",
+        "Yerushalayim",
+        "Jeruzalaim"
       ],
       "image": null
     },
@@ -156,43 +153,39 @@
       "image": null
     },
     {
-      "id": "daily-788a2235",
+      "id": "daily-6d7dad52",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove prva i jedna od najpoznatijih mapa videoigre PUBG, izmišljeni otok na kojem se odvijaju battle royale mečevi?",
+      "question": "Koji je poznati povijesni vođa, poznat po miru, zbog računalne pogreške u igri Civilization postao agresivni manijak koji baca nuklearne bombe?",
       "answers": [
-        "Erangel",
-        "Erandžel"
+        "Mahatma Gandhi",
+        "Mahatma Gandi",
+        "Gandhi",
+        "Gandi"
       ],
       "image": null
     },
     {
-      "id": "daily-8af965de",
-      "type": "blitz",
-      "difficulty": 4,
-      "topic": "Glazba",
-      "question": "Koji je njemački skladatelj i orguljaš bio poznat i kao 'Peti Evanđelist'?",
-      "answers": [
-        "Johann Sebastian Bach",
-        "Johan Sebastian Bah",
-        "Johann Bach",
-        "Johan Bah",
-        "Sebastian Bach",
-        "Sebastian Bah",
-        "Bach",
-        "Bah"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-cf087a19",
+      "id": "daily-dc4d7278",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koja grana zoologije se bavi proučavanjem riba?",
+      "topic": "Glazba",
+      "question": "Koje se tradicionalno mađarsko glazbalo, prepoznatljivo po velikom trapezastom obliku, svira udaranjem po žicama posebnim batićima, umjesto njihovim trzanjem?",
       "answers": [
-        "Ihtiologija"
+        "Cimbal"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-0fcaa8b1",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Koji poglavica indijanskog plemena Ottawa dijeli ime s jednom automobilskom markom čija je proizvodnja ugašena 2009.g.?",
+      "answers": [
+        "Pontiac",
+        "Pontiak"
       ],
       "image": null
     },
@@ -229,29 +222,27 @@
       "rarity": "gold"
     },
     {
-      "id": "daily-594cdeb0",
+      "id": "daily-7b83aa3b",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Američki književnik Edgar Rice Burroughs ostao je upamćen po kojem svom izmišljenom fiktivnom liku?",
+      "question": "Koji je pisac za djecu u svojoj knjizi osmislio dobroćudnog diva koji u torbu skuplja lijepe snove te ih dijeli djeci dok spavaju, a noćne more uništava?",
       "answers": [
-        "Tarzan",
-        "Tarzanu",
-        "Tarzans"
+        "Roald Dahl",
+        "Dahl",
+        "Dal",
+        "Rouald Dal"
       ],
       "image": null
     },
     {
-      "id": "daily-45162d3b",
+      "id": "daily-ab0f8c65",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Koji je američki predsjednik potpisao Proglas o emancipaciji robova 1863. godine?",
+      "topic": "Znanost",
+      "question": "Bijele krvne stanice se dijele na 5 glavnih tipova, neutrofili, eozinofili, bazofili , limfociti i koje još?",
       "answers": [
-        "Abraham Lincoln",
-        "Abraham Linkoln",
-        "Lincoln",
-        "Linkoln"
+        "Monociti"
       ],
       "image": null
     },
@@ -287,50 +278,43 @@
       "image": null
     },
     {
-      "id": "daily-bdcb5720",
+      "id": "daily-9c355931",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Formulom C3H4 prikazujemo koji ugljikovodik?",
+      "question": "Koji je astrološki prikaz položaja Sunca, Mjeseca i planeta u trenutku nečijeg rođenja, Johannes Kepler pisao za brojne velikaše?",
       "answers": [
-        "Propin",
-        "Propyne",
-        "Propine",
-        "Alilen",
-        "Metilacetilen"
+        "Horoskop",
+        "Horoscope",
+        "Horoscop"
       ],
       "image": null
     },
     {
-      "id": "daily-ff333e22",
+      "id": "daily-ddfc4f5f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Mura i Koper su nogometni klubovi iz koje države?",
+      "question": "Kako se zove najveći škotski derbi između Celtica i Rangersa?",
       "answers": [
-        "Slovenije",
-        "Slovenija",
-        "Slovenia",
-        "Slovenie",
-        "Slo"
+        "Old Firm",
+        "Old Frm"
       ],
       "image": null
     },
     {
-      "id": "daily-86249051",
+      "id": "daily-db6f2470",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "U kojem švicarskom gradu, svoje domaće utakmice igraju nogometaši Servete FC?",
+      "question": "Clarence Seedorf je osvajao Ligu Prvaka sa tri različita kluba, Milanom, Real Madridom i kojim još klubom?",
       "answers": [
-        "Ženevi",
-        "Ženeva",
-        "Geneve",
-        "Ženev",
-        "Geneva",
-        "Ženeve",
-        "Žinev",
-        "Žineve"
+        "Ajaxom",
+        "Ajax",
+        "Ajaksom",
+        "Ajaks",
+        "Ajaxss",
+        "Ajaksem"
       ],
       "image": null
     },
@@ -349,118 +333,97 @@
       "image": null
     },
     {
-      "id": "daily-d414ea55",
+      "id": "daily-d8ac6224",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "S kojom ćete valutom platiti u Chengduu, Qujingu i Zhaotongu?",
+      "question": "Koji se planinski lanac Karpata, najviše prostire na području Slovačke?",
       "answers": [
-        "Yuan",
-        "Juan",
-        "¥",
-        "Yuanom",
-        "Juanom",
-        "Renminbi",
-        "Renminbiom",
-        "Renminbiu",
-        "Renminbia"
+        "Tatre",
+        "Tatry",
+        "Tatri"
       ],
       "image": null
     },
     {
-      "id": "daily-d20c699a",
+      "id": "daily-2b516c74",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "J. M. Barrie stvorio je Kapetana Kuku bez šake, a Robert Louis Stevenson Dugog Johna Silvera bez kojeg dijela tijela?",
+      "question": "Koji europski grad označava početak ali i kraj romana Julesa Verna 'Put oko svijeta u 80 dana?",
       "answers": [
-        "Noge",
-        "Leg",
-        "Legs",
-        "Noga",
-        "Potkoljenice",
-        "Stopala",
-        "Foot",
-        "Fut"
+        "London"
       ],
       "image": null
     },
     {
-      "id": "daily-79b699a3",
+      "id": "daily-d7fc2dc3",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Andrew Johnson je prisegao za mjesto američkog predsjednika u 10h ujutro, samo dan nakon čijeg ubojstva?",
+      "question": "U noći za vrijeme kojeg kršćanskog blagdana, George Washington prelazi rijeku Delaware i napada britanske plaćenike u Trentonu?",
       "answers": [
-        "Abrahama Lincolna",
-        "Abraham Lincoln",
-        "Abrahama Linkolna",
-        "Abraham Linkoln",
-        "Lincolna",
-        "Lincoln",
-        "Linkolna",
-        "Linkoln"
+        "Božića",
+        "Božić",
+        "Christmas",
+        "Kristmas"
       ],
       "image": null
     },
     {
-      "id": "daily-1a642ff2",
+      "id": "daily-8c12e07b",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Kako se zove glavni zlikovac u 'Harryju Potteru'?",
+      "topic": "Zemljopis",
+      "question": "Koji glavni grad okružuju planine Trebević, Igman i Romanija?",
       "answers": [
-        "Lord Voldemort",
-        "Voldemort"
+        "Sarajevo"
       ],
       "image": null
     },
     {
-      "id": "daily-f16bb4c5",
+      "id": "daily-e584f83e",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je ratni brod engleskog kralja Henrika VIII. potonuo 1545.g. u morskom prolazu Solent, a velik dio njegova trupa izvađen je 1982.g.?",
+      "topic": "Nogomet",
+      "question": "Službena lopta Europskog nogometnog prvenstva u Portugalu iz 2004.g. je dobila ime po dnevniku putovanja Vasca da Game, a zove se kako?",
       "answers": [
-        "Mary Rose",
-        "Meri Rouz",
-        "Meri Roz",
-        "Meri Ros"
+        "Roteiro",
+        "Roteira",
+        "Rotejra",
+        "Rotera"
       ],
       "image": null
     },
     {
-      "id": "daily-d5ccbf50",
+      "id": "daily-33be9f3f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Kako se zove najstariji brat obitelji Vragec iz Smogovaca?",
+      "topic": "Povijest",
+      "question": "Koja je drevna civilizacija najzaslužnija za širenje fonetskog pisma koje je postalo temelj grčkog, a posredno i latiničnog pisma?",
       "answers": [
-        "Dragec"
+        "Fenička",
+        "Feničani",
+        "Fenics",
+        "Feniks",
+        "Fenic",
+        "Fenik",
+        "Feničanska",
+        "Fenicija",
+        "Fenicijska"
       ],
       "image": null
     },
     {
-      "id": "daily-7f135dd3",
+      "id": "daily-00db8c81",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Dok je nizozemski moreplovac Abel Tasman 1642.g. plovio uz obale Tasmanije i Novog Zelanda, koji je veliki rat započet 1618.g. još bjesnio Europom?",
+      "topic": "Showbiz",
+      "question": "Koji je portorikanski pjevač 2010.g. na vlastitoj internetskoj stranici javno objavio da je homoseksualac, nakon godina nagađanja tabloida o njegovu privatnom životu?",
       "answers": [
-        "Tridesetogodišnji",
-        "Trideset godišnji",
-        "30 godišnji",
-        "Thirty Years",
-        "Tirti Jirs",
-        "30",
-        "30 godina",
-        "Trideset",
-        "Thirty",
-        "Tirti",
-        "30godišnji",
-        "Tridesetogodišnjem",
-        "Trideset godišnjem",
-        "30 godišnjem"
+        "Ricky Martin",
+        "Riki Martin",
+        "Martin"
       ],
       "image": null
     }

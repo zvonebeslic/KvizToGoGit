@@ -1,59 +1,46 @@
 {
   "version": 2,
   "date": "2027-01-07",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-26b4dcce",
+      "id": "daily-39d5366f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je nogometni vratar zabijao golove u Ligi Prvaka dok je branio za Hamburg, Leverkusen te Bayern, a sve je zabio protiv istog protivnika, Juventusa?",
+      "question": "Koji je klub uz Tottenham, Liverpool i Barcelonu, igrao završnicu nogometne Lige Prvaka u sezoni 2018/19?",
       "answers": [
-        "Hans Jorg Butt",
-        "Hans Žorg But",
-        "Hans Jorg But",
-        "Jorg Butt",
-        "Žorg But",
-        "Jorg But",
-        "Butt",
-        "But"
+        "Ajax",
+        "Ajaks"
       ],
       "image": null
     },
     {
-      "id": "daily-1bb377d7",
+      "id": "daily-8f26357d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko pjeva pjesmu 'Flowers', hit iz 2023. godine?",
+      "question": "Pod kojim je imenom četvero Šveđana osvojilo Eurosong 1974.g. izvevši pjesmu 'Waterloo'?",
       "answers": [
-        "Miley Cyrus",
-        "Majli Sajrus",
-        "Cyrus",
-        "Sajrus",
-        "Miley Ray Cyrus",
-        "Destiny Hope Cyrus"
+        "ABBA",
+        "Aba",
+        "Ejba",
+        "Eba"
       ],
       "image": null
     },
     {
-      "id": "daily-91ba8e9d",
+      "id": "daily-efa6ccb2",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Kako se naziva mirovni sporazum koji su Napoleon i ruski car Aleksandar I. dogovorili nakon susreta na splavi usred rijeke Njemen?",
+      "question": "Kako se zvao komunistički vojno-politički savez istočnoeuropskih država na čelu sa SSSR-om osnovan 1955.?",
       "answers": [
-        "Mir u Tilzitu",
-        "Tilzitski Mir",
-        "Tilstski Mir",
-        "Peace of Tilsit",
-        "Pis.of Tilsit",
-        "Tilsits Peace",
-        "Tilsits Pis"
+        "Varšavski pakt",
+        "Warszawski pakt"
       ],
       "image": null
     },
@@ -71,18 +58,16 @@
       "image": null
     },
     {
-      "id": "daily-cbcf2dbe",
+      "id": "daily-1ae0a8de",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Raketna kriza na kojem otoku je zamalo dovela do 3. svjetskog rata?",
+      "question": "Koji je jedini američki predsjednik koji je vodio komercijalnu destileriju viskija?",
       "answers": [
-        "Kuba",
-        "Cuba",
-        "Kubi",
-        "Cubi",
-        "Cubas",
-        "Kubas"
+        "George Washington",
+        "Washington",
+        "Džordž Vašington",
+        "Vašington"
       ],
       "image": null
     },
@@ -99,78 +84,84 @@
       "image": null
     },
     {
-      "id": "daily-8a8592ea",
+      "id": "daily-c1557cd3",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Fiktivne države Lilliput i Blefuscu Jonathan Swift je smjestio na istočne obale koje velike, stvarne države?",
+      "question": "Kako se zove družica te velika ljubavi Robina Hooda iz knjige o njegovim pustolovinama, autora Howarda Pylea?",
       "answers": [
-        "Indije",
-        "Indie",
-        "Indija",
-        "India",
-        "Indias",
-        "Indijas"
+        "Marian",
+        "Marijen",
+        "Marion",
+        "Marijon"
       ],
       "image": null
     },
     {
-      "id": "daily-009a3ffd",
+      "id": "daily-fc5f3801",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Obnovom austrijskog dvorca Ebenfurth i javnim predstavljanjem njegova raskošnog interijera pozornost je privlačila koja regionalna pjevačica?",
+      "question": "Koja je američka televizijska voditeljica 2004.g. iznenadila sve članove studijske publike poklonjenim automobilima, pretvorivši darivanje u jedan od najpoznatijih trenutaka dnevne televizije?",
       "answers": [
-        "Dragana Mirković",
-        "Dragana",
-        "Mirković"
+        "Oprah Winfrey",
+        "Opra Vinfri",
+        "Oprah",
+        "Opra",
+        "Winfrey",
+        "Vinfri"
       ],
       "image": null
     },
     {
-      "id": "daily-cba3a2e4",
+      "id": "daily-805f4e29",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "FloraFauna",
-      "question": "Ono što na nebu s'ja visoko, mjesec je il' sivi.. tko?",
+      "topic": "Zemljopis",
+      "question": "Koji je glavni grad države koju poznajemo i kao 'Suomi'?",
       "answers": [
-        "Sokol"
+        "Helsinki"
       ],
       "image": null
     },
     {
-      "id": "daily-a17714b9",
+      "id": "daily-20a1eb7a",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Izraz 'Kruha i igara' kritizirao je rimsko društvo koje se zadovoljavalo hranom i zabavom umjesto političkom slobodom. Koji ga je rimski satiričar proslavio?",
+      "topic": "Brendovi",
+      "question": "U logotipu Amazona, strelica se od slova A proteže do kojeg drugog slova?",
       "answers": [
-        "Juvenal",
-        "Juvenalis"
+        "Z",
+        "Ze"
       ],
       "image": null
     },
     {
-      "id": "daily-f87dfcd4",
+      "id": "daily-fcb4310c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koje je boje karton kojim sudac u rukometu pokazuje diskvalifikaciju igrača ili službene osobe?",
+      "question": "Koliko pokušaja dizač utega ima u svakoj od dvije discipline na standardnom natjecanju u dizanju utega?",
       "answers": [
-        "Crveni",
-        "Crvena",
-        "Red"
+        "3",
+        "Tri",
+        "Three",
+        "Tre",
+        "Drei",
+        "Draj",
+        "III"
       ],
       "image": null
     },
     {
-      "id": "daily-e3db0f9b",
+      "id": "daily-5eb2de1e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja je japanska kompanija 1989.g. objavila iznimno popularnu arkadnu videoigru Teenage Mutant Ninja Turtles?",
+      "question": "Koje tradicionalno japansko bacačko oružje Joe Musashi koristi protiv neprijatelja u arkadnoj videoigri Shinobi?",
       "answers": [
-        "Konami"
+        "Shuriken",
+        "Šuriken"
       ],
       "image": null
     },
@@ -203,71 +194,78 @@
       "image": null
     },
     {
-      "id": "daily-52d747f2",
+      "id": "daily-d6c60faa",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U kojoj bajci možemo pročitati da je u laži dug nos?",
+      "question": "Koji je dio tijela Pinokiju najbrže rastao?",
       "answers": [
-        "Pinokiju",
-        "Pinokijo",
-        "Pinokiu",
-        "Pinokio",
-        "Pinocchio",
-        "Pinocchiu",
-        "Pinochio",
-        "Pinochiu"
+        "Nos",
+        "Nose",
+        "Naze",
+        "Nase"
       ],
       "image": null
     },
     {
-      "id": "daily-8171f208",
+      "id": "daily-ee3078e6",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se nazivaju velike monumentalne grobnice faraona u Egiptu trokutastog oblika?",
+      "topic": "Zemljopis",
+      "question": "Pretoria, Cape Town i Bloemfontein su glavni gradovi koje države?",
       "answers": [
-        "Piramide"
+        "Južnoafrička Republika",
+        "Južnoafričke Republike",
+        "Južnoafrička",
+        "Južnoafričke",
+        "JAR",
+        "JAR-a",
+        "SAR-a",
+        "SAR",
+        "SAR-u",
+        "JAR-u",
+        "South Africa",
+        "South African",
+        "Saut Afrika",
+        "Saut Afrikan",
+        "Sout Afrika",
+        "Sout Afrikan"
       ],
       "image": null
     },
     {
-      "id": "daily-2e0967d1",
+      "id": "daily-288c4b48",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je reper suprug pjevačice Beyoncé?",
+      "question": "Kako se zove tradicionalno afričko glazbalo posebno povezano s narodom Shona u Zimbabveu, na kojem se svira trzanjem metalnih jezičaka palčevima?",
       "answers": [
-        "Jay Z",
-        "Džej Zi",
-        "Shawn Corey Carter",
-        "Corey",
-        "Korej",
-        "Carter",
-        "Karter"
+        "Mbira",
+        "Embira"
       ],
       "image": null
     },
     {
-      "id": "daily-cbd24e7d",
+      "id": "daily-bd5baab5",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koja je rimska božica rodila bogove Marsa i Vulkana?",
+      "question": "Koje ime su dijelili vođe plemena Dezidijata i Breuka za ilirskog ustanka protiv Rima?",
       "answers": [
-        "Junona",
-        "Juno"
+        "Baton",
+        "Batoni"
       ],
       "image": null
     },
     {
-      "id": "daily-ea72f18b",
+      "id": "daily-98836ec5",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koja je ptica s Mauricijusa izumrla u 17. stoljeću?",
+      "topic": "AntickiRim",
+      "question": "Koje je utvrđeno galsko naselje Cezar uspio osvojiti 52.g. pr. Kr.?",
       "answers": [
-        "Dodo"
+        "Avarik",
+        "Avaricum"
       ],
       "image": null
     },
@@ -283,28 +281,43 @@
       "image": null
     },
     {
-      "id": "daily-16fb999f",
+      "id": "daily-c9c6b379",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koje je boje sivi kamion u srpskom filmu iz 2004.?",
+      "topic": "Povijest",
+      "question": "Koju je božicu Paris izabrao ako mu je Hera obećavala vlast, Atena mudrost i pobjede, a  božica Afrodita ljubav najljepše žene na svijetu?",
       "answers": [
-        "Crvene"
+        "Afroditu",
+        "Afrodita",
+        "Aphroditu",
+        "Aphrodita"
       ],
       "image": null
     },
     {
-      "id": "daily-2cfb73d4",
+      "id": "daily-78ce88e5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je njemački kartograf na svojoj karti svijeta iz 1507.g. prvi upotrijebio ime Amerika?",
+      "topic": "Glazba",
+      "question": "Kako se zove neobična skladba američkog skladatelja Johna Cagea, premijerno izvedena 1952. godine, u kojoj pijanist tijekom cijelog izvođenja ne odsvira nijednu notu, već publika sluša zvukove iz svoje okoline, a sam naslov označava trajanje skladbe?",
       "answers": [
-        "Martin Waldseemüller",
-        "Waldseemüller",
-        "Martin Valdzemiler",
-        "Valdzemiler",
-        "Valdsemiler"
+        "4 33",
+        "433",
+        "Četiri trideset tri",
+        "Četiri tri tri",
+        "Četiri sata trideset tri minute",
+        "4 sata 33 minute",
+        "4h33min",
+        "4h33m",
+        "4h 33min",
+        "4h 33m",
+        "Četiri h trideset tri min",
+        "Four three three",
+        "For tre tre",
+        "Four thirty three",
+        "For tirti tre",
+        "IV III III",
+        "IV XXXIII"
       ],
       "image": null
     },
@@ -320,30 +333,38 @@
       "image": null
     },
     {
-      "id": "daily-6cc19866",
+      "id": "daily-39fca044",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Samo je jedan danac osvajao Ballon d'Or, bilo je to davne 1977.g. a nogometaš se zove kako?",
+      "question": "Koji talijan je u finalu svjetskog nogometnog prvenstva 1994.g. protiv Brazila promašio odlučujući jedanaesterac u raspucavanju?",
       "answers": [
-        "Allan Simonsen",
-        "Alan Simonsen",
-        "Simonsen",
-        "Rodenkam"
+        "Roberto Baggio",
+        "Roberto Bađo",
+        "Roverto Bagio",
+        "Baggio",
+        "Bađo",
+        "Bagio",
+        "Bagijo"
       ],
       "image": null
     },
     {
-      "id": "daily-b2dd4352",
+      "id": "daily-cc1f39eb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Na području koje se današnje države nalaze ostaci gradova Mohenjo-daro, Harappa i Kot Diji, koji su se razvili u sklopu civilizacije doline Inda tijekom brončanog doba?",
+      "question": "Westfalskim mirom iz 1648.g. okončan je Tridesetogodišnji i koji još, dugotrajniji rat?",
       "answers": [
-        "Pakistan",
-        "Pakistana",
-        "Pakisten",
-        "Pakistens"
+        "Osamdesetogodišnji",
+        "80",
+        "80ogodišnji",
+        "Eighty years war",
+        "Ejti jirs var",
+        "LXXX",
+        "80 godina",
+        "80 years war",
+        "80 jirs var"
       ],
       "image": null
     },
@@ -371,17 +392,14 @@
       "image": null
     },
     {
-      "id": "daily-cb0273e8",
+      "id": "daily-7b6fa677",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Ljubav prema motociklima pretvorio je u poslovni pothvat suosnivanjem tvrtke ARCH Motorcycle s Gardom Hollingerom koji glumac iz filmova 'Matrix' i 'John Wick'?",
+      "question": "Odbijanjem Oscara za 'Kuma' 1973. godine i slanjem Sacheen Littlefeather na pozornicu kako bi prosvjedovala protiv prikazivanja američkih domorodaca pozornost je izazvao koji glumac?",
       "answers": [
-        "Keanu Reeves",
-        "Keanu Rivs",
-        "Kinu Rivs",
-        "Reeves",
-        "Rivs"
+        "Marlon Brando",
+        "Brando"
       ],
       "image": null
     },
@@ -416,30 +434,28 @@
       "image": null
     },
     {
-      "id": "daily-30e6aef9",
+      "id": "daily-9649ce30",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "Na koje razdoblje da upravljaju, su birani konzuli u starom Rimu?",
+      "question": "Trajanov most iz 105.g., inače najduži most ikad napravljen u rimskom carstvu, bio je duži od 1 km, a da je ostao do danas spajao bi Rumunjsku sa kojom državom?",
       "answers": [
-        "1 godinu",
-        "Godinu",
-        "Godinu dana",
-        "1g",
-        "1 god",
-        "Jednu godinu"
+        "Srbijom",
+        "Srbija",
+        "RS",
+        "Srb",
+        "Serbia"
       ],
       "image": null
     },
     {
-      "id": "daily-134c503e",
+      "id": "daily-f6975260",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja američka vrsta whiskeyja prema zakonskoj definiciji mora biti proizvedena od žitne smjese koja sadrži najmanje 51 % kukuruza?",
+      "question": "Kako se nazvao mornarski napitak koji je nastao kada je britanska Kraljevska mornarica počela dnevnu porciju ruma razrjeđivati vodom?",
       "answers": [
-        "Bourbon",
-        "Burbon"
+        "Grog"
       ],
       "image": null
     }

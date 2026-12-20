@@ -1,36 +1,35 @@
 {
   "version": 2,
   "date": "2027-01-01",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-ec2b590f",
+      "id": "daily-6cbf8b7b",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Dovršite poznatu zdravstvenu mudrost: 'Bolje spriječiti nego...'?",
+      "topic": "Znanost",
+      "question": "Tko je 1609.g. demonstrirao rad svog teleskopa sa zvonika crkve sv. Marka u Veneciji?",
       "answers": [
-        "Liječiti",
-        "Ličiti"
+        "Galileo Galilei",
+        "Galilei",
+        "Galileji"
       ],
       "image": null
     },
     {
-      "id": "daily-21f3e428",
+      "id": "daily-7c5e13d9",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "U kojem je njemačkom gradu nakon 2. svjetskog rata održano veliko međunarodno suđenje vodećim nacističkim dužnosnicima optuženima za ratne zločine i zločine protiv čovječnosti?",
+      "question": "Koje je prezime nosio britanski matematičar Alan Mathison koji je imao važnu ulogu u razbijanju šifri Enigme i poslije postao jedna od ključnih figura rane računalne znanosti te umjetne inteligencije?",
       "answers": [
-        "Nurnbergu",
-        "Nurnberg",
-        "Nirbergu",
-        "Nirberg",
-        "Nurnbergs",
-        "Nirbergs"
+        "Turing",
+        "Taring",
+        "Alan Turing",
+        "Alan Taring"
       ],
       "image": null
     },
@@ -49,25 +48,14 @@
       "image": null
     },
     {
-      "id": "daily-3e681b5b",
+      "id": "daily-20979e76",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Rimski car Konstantin I. Veliki pobjeđuje Maksencija u bitci kod Mulvijeva mosta i postaje vladar zapada, a pobjedu mu je navodno donio kristogram s natpisom 'In Hoc Signo Vinces' kojeg je vidio na nebu, što u prijevodu znači 'pod ovim ćeš znakom pobijediti', a isti taj natpis se nalazi na zastavi koje hrvatske gardijske brigade?",
+      "question": "U mitologiji, koji je grad, trojanski junak Eneja, osnovao u današnjoj talijanskoj pokrajini Laciji?",
       "answers": [
-        "Pauci",
-        "Pauka",
-        "4. Gardijske",
-        "4 gardijske",
-        "Četvrte gardijske",
-        "4.",
-        "Četvrte",
-        "4",
-        "Četiri",
-        "Četvrta",
-        "IV",
-        "IV.",
-        "IV. gardijske"
+        "Lavinij",
+        "Lavinium"
       ],
       "image": null
     },
@@ -116,71 +104,61 @@
       "image": null
     },
     {
-      "id": "daily-9025f6d3",
+      "id": "daily-4a860234",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik tijekom posjeta Zapadnom Berlinu 1963.g. izgovorio čuvene riječi 'Ich bin ein Berliner'?",
+      "topic": "Brendovi",
+      "question": "Koji je talijanski brend tunjevine, osnovan 1965. godine, postao poznat po svojim ružičastim konzervama i reklamnom sloganu da je njegova tunjevina toliko mekana da se može rezati čak i grisinom?",
       "answers": [
-        "John F. Kennedy",
-        "Džon F. Kenedi",
-        "John Fitzgerald Kennedy",
-        "Džon Ficgerald Kenedi",
-        "John Kennedy",
-        "Džon Kenedi",
-        "Kennedy",
-        "Kenedi"
+        "Rio Mare"
       ],
       "image": null
     },
     {
-      "id": "daily-9d9ba2db",
+      "id": "daily-ecaa0c9d",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "S kojim oružjem Robin Hood otima bogatima i daje siromašnima?",
+      "question": "S kojim kemijskim elementom možemo povezati pet karata koje su sretni pronalazači pronašli u čokoladicama i tako osvojili ulazak u Wonkinu tvornicu čokolade?",
       "answers": [
-        "Luk i strijela",
-        "Lukom i strijelom",
-        "Bow",
-        "Luk",
-        "Arch",
-        "Arč",
-        "Lukom",
-        "Strijela",
-        "Strijelom",
-        "Luk Strijela",
-        "Bow and arch",
-        "Bov end arč",
-        "Bov",
-        "Arč"
+        "Zlato",
+        "Zlatom",
+        "Zlatno",
+        "Zlatna",
+        "Zlatnom",
+        "Au",
+        "Aureus",
+        "Gold",
+        "Golden",
+        "Golds"
       ],
       "image": null
     },
     {
-      "id": "daily-3f7a3239",
+      "id": "daily-69991120",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je popularni nadimak hrvatske vaterpolske reprezentacije?",
+      "question": "Koliko je naslova svjetskog prvaka Valentino Rossi osvojio kroz sve klase motociklističkog SP-a?",
       "answers": [
-        "Barakude"
+        "9",
+        "Devet",
+        "Nine",
+        "Najn",
+        "IX"
       ],
       "image": null
     },
     {
-      "id": "daily-cb96b6da",
+      "id": "daily-5a082334",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Samo su 3 nizozemska kluba u povijesti nogometa osvajala neka od europskih kupova. To su Ajax, PSV i koji još klub?",
+      "question": "Pod kojim je nadimkom ostao poznat dvojac iz Bayern Munchena, Ribery - Robben, koji je činio ubojita krila tog kluba?",
       "answers": [
-        "Feyenoord",
-        "Fenjord",
-        "Fevenord",
-        "Fevenjord",
-        "Fejenjord",
-        "Fejenord"
+        "Robbery",
+        "Roberi",
+        "Robery"
       ],
       "image": null
     },
@@ -231,48 +209,42 @@
       "image": null
     },
     {
-      "id": "daily-f8e8b2ae",
+      "id": "daily-b896e762",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "U kojoj od tri mačevalačke discipline je cijelo tijelo valjana površina za pogodak?",
+      "question": "Koji košarkaški klub iz Istanbula nosi isto ime kao poznati turski nogometni klub i tradicionalno nastupa u žuto-plavim bojama?",
       "answers": [
-        "Mač",
-        "Sword",
-        "Sord",
-        "Svord"
+        "Fenerbahçe",
+        "Fener",
+        "Fenerbahče"
       ],
       "image": null
     },
     {
-      "id": "daily-7f787841",
+      "id": "daily-23f6428c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove poznata biblijska knjiga koja opisuje apokaliptične vizije i kraj vremena?",
+      "topic": "Povijest",
+      "question": "Koji je boljševički vođa, nakon preuzimanja vlasti u Rusiji 1917.g., inzistirao na izlasku zemlje iz rata čak i po cijenu velikih teritorijalnih ustupaka Njemačkoj?",
       "answers": [
-        "Otkrivenje",
-        "Apokalipsa",
-        "Knjiga Otkrivenja",
-        "Otkrivenja"
+        "Vladimir Lenjin",
+        "Lenjin"
       ],
       "image": null
     },
     {
-      "id": "daily-fe3099a1",
+      "id": "daily-a2ebc734",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji je francuski astronom, promatrajući pomrčinu Sunca 1868. godine, u Sunčevoj atmosferi otkrio plin helij?",
+      "question": "Koji je veliki znanstvenik bio upravitelj britanske kovnice novca Royal Mint te se ozbiljno borio protiv krivotvoritelja novca u London?",
       "answers": [
-        "Pierre Janssen",
-        "Jules Janssen",
-        "Janssen",
-        "Pjer Džensen",
-        "Jul Džensen",
-        "Džensen",
-        "Jensen",
-        "Jansen"
+        "Isaac Newton",
+        "Isak Njutn",
+        "Izak Njutn",
+        "Newton",
+        "Njutn"
       ],
       "image": null
     },
@@ -291,123 +263,142 @@
       "image": null
     },
     {
-      "id": "daily-29233125",
+      "id": "daily-89dd61ba",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Moreplovci",
-      "question": "Koji je domorodački narod s područja današnje Kolumbije bio poznat po vještim zlatarima, a obredi njegovih vladara povezani su s nastankom legende o El Doradu?",
+      "question": "'Carreira de indija' je bila pomorska ruta koja je polazila na dugačak put iz kojeg portugalskog grada?",
       "answers": [
-        "Muisca",
-        "Muiske",
-        "Chibcha",
-        "Čibča",
-        "Muiska"
+        "Lisabona",
+        "Lisabon",
+        "Lisboa",
+        "Lisboe",
+        "Lisbo"
       ],
       "image": null
     },
     {
-      "id": "daily-9e1e1d9c",
+      "id": "daily-345cc389",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji instrument svira Elton John?",
+      "question": "Koji je njemački skladatelj 1721. godine markgrofu Christianu Ludwigu od Brandenburga posvetio šest orkestralnih koncerata, danas poznatih kao 'Brandenburški koncerti'?",
       "answers": [
-        "Klavir"
+        "Johann Sebastian Bach",
+        "Johan Sebastian Bah",
+        "Bach",
+        "Bah"
       ],
       "image": null
     },
     {
-      "id": "daily-87d0f92a",
+      "id": "daily-a3cb5f3c",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "U blizini kojeg je egipatskog grada 1799.g. pronađena kamena ploča s istim tekstom na starogrčkom, demotskom pismu i hijeroglifima, koja je poslije postala ključ za njihovo dešifriranje?",
+      "question": "Bliski susreti prve, druge i treće vrste nisu samo izrazi iz popularne kulture. Potječu iz sustava kojim je jedan američki astronom klasificirao prijavljene susrete s neidentificiranim letećim objektima. Kako se zove ta klasifikacija?",
       "answers": [
-        "Rosetta",
-        "Rosette",
-        "Rašid",
-        "Rashid",
-        "Rosette",
-        "Rosete",
-        "Rašida",
-        "Rashida",
-        "Rozeta"
+        "Hynekova ljestvica",
+        "Hynekova klasifikacija",
+        "Hynekova",
+        "Hajnekova",
+        "Hajneks",
+        "Hyneks"
       ],
       "image": null
     },
     {
-      "id": "daily-3a04ce45",
+      "id": "daily-9b4b699a",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji horor film uključuje ukletu videokasetu, koju, tko god pogleda umire za 7 dana?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Komunistički režim kojeg vođe je na Kubi pokušao srušiti JFK?",
       "answers": [
-        "Krug",
-        "The Ring",
-        "D ring",
-        "Ring"
+        "Fidel Castro",
+        "Castro",
+        "Castra",
+        "Kastra",
+        "Kastro",
+        "Fidela",
+        "Fidel"
       ],
       "image": null
     },
     {
-      "id": "daily-a4e32113",
+      "id": "daily-4f38c981",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koji grad na Neretvi dodajemo iza 'vilin' i 'morski' u nazivima životinja?",
+      "topic": "Gaming",
+      "question": "Za koju je nekad popularnu igru, dizajner Toru Iwatani dobio inspiraciju gledajući u Pizzu kojoj je nedostajao jedan komad?",
       "answers": [
-        "Konjic"
+        "Pac Man",
+        "Pacman",
+        "Pekmen",
+        "Pek Men",
+        "Pak Man",
+        "PAC men",
+        "Pakman",
+        "Pakmen",
+        "Pak Men",
+        "Pac Men",
+        "Pac Mana",
+        "Pakmana",
+        "Pakmena",
+        "Pak Mena"
       ],
       "image": null
     },
     {
-      "id": "daily-77296db9",
+      "id": "daily-9e91522e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Tijekom svog najvećeg teritorijalnog proširenja veliko se Perzijsko carstvo prostiralo na koliko kontinenata?",
+      "question": "Koji je francuski grad 1429.g. postao mjesto prvog velikog uspjeha Ivane Orleanske u Stogodišnjem ratu, kada je njezin dolazak pomogao prekinuti englesku opsadu i dramatično podići moral gotovo poražene Francuske?",
       "answers": [
-        "Tri",
-        "3",
-        "III.",
-        "Three",
-        "Tre",
-        "Drei",
-        "Draj",
-        "Troje",
-        "Trije",
-        "Trojica"
+        "Orleans",
+        "Orlean",
+        "Orlen",
+        "Orlens"
       ],
       "image": null
     },
     {
-      "id": "daily-a2fba900",
+      "id": "daily-e758b9b2",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "Film",
-      "question": "Koji glumac igra svećenika Lankestera koji pokušava istjerati đavla iz djevojčice Regan u klasiku 'Egzorcist'?",
+      "topic": "AntickiRim",
+      "question": "Za vrijeme kojeg rimskog kralja je sagrađen 'Circus Maximus', ogromni hipodrom za utrke dvokolica i gladijatorske borbe?",
       "answers": [
-        "Max von Sydow",
-        "Maks von Sidov",
-        "Von Sydow",
-        "Von sidov",
-        "Sydow",
-        "Sidov",
-        "Carl Adolf Max von Sydow"
+        "Tarkvinija 1.",
+        "Tarkvinija I",
+        "Tarkvinije 1.",
+        "Tarkvinije I",
+        "Lucije Tarkvinije 1.",
+        "Lucija Tarkvinija 1.",
+        "Lucije Tarkvinije I",
+        "Lucija Tarkvinija I",
+        "Lucije Tarkvinije Prisk",
+        "Lucius Tarquinius Priscus",
+        "Lucija Tarkvinija Priska",
+        "Lucija Tarkvinija Priska 1.",
+        "Lucija Tarkvinija Priska I",
+        "Lucije Tarkvinije Prisk 1.",
+        "Lucije Tarkvinije Prisk I"
       ],
-      "image": null,
-      "rarity": "golden"
+      "image": null
     },
     {
-      "id": "daily-1a2412e7",
+      "id": "daily-de325f98",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koju se ženu, iz ugledne slavonske plemićke obitelji smatra prvom hrvatskom skladateljicom?",
+      "question": "Album 'The Miseducation of Lauryn Hill' 1999.g. osvojio je Grammy za album godine. Koja je bivša članica grupe Fugees njegova autorica?",
       "answers": [
-        "Dora Pejačević",
-        "Doru Pejačević",
-        "Pejačević"
+        "Lauryn Hill",
+        "Lauryn Noelle Hill",
+        "Laurin Hil",
+        "Hill",
+        "Hil"
       ],
       "image": null
     },
@@ -425,16 +416,20 @@
       "image": null
     },
     {
-      "id": "daily-70e5401d",
+      "id": "daily-bf3e00ca",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U kojoj europskoj metropoli fiktivni lik Ivana Kušana, Koko Milić istražuje slučaj pokušaja otmice slike Mona Lise?",
+      "question": "Iz pera kojeg je književnika nastao Oliver Twist?",
       "answers": [
-        "Parizu",
-        "Pariz",
-        "Parisu",
-        "Paris"
+        "Charlesa Dickensa",
+        "Charles Dickens",
+        "Čarlsa Dikensa",
+        "Čarls Dikens",
+        "Dickensa",
+        "Dickens",
+        "Dikensa",
+        "Dikens"
       ],
       "image": null
     },
@@ -455,13 +450,16 @@
       "image": null
     },
     {
-      "id": "daily-e70c8bc6",
+      "id": "daily-2fa218f8",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koji napitak potječe od biljke 'Camellia sinensis'?",
+      "topic": "AntickiRim",
+      "question": "Kojeg cara tražimo ako znamo da je rođen kao Avit Varije Basijan u Siriji, te postao rimskim carem sa samo 14 godina a pogubljen kad mu je bilo 18g.?",
       "answers": [
-        "Čaj"
+        "Elegabal",
+        "Elagabalus",
+        "Heliogabal",
+        "Heliogabalus"
       ],
       "image": null
     }

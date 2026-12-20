@@ -1,10 +1,10 @@
 {
   "version": 2,
   "date": "2027-01-08",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
       "id": "daily-8f49ffe2",
@@ -40,141 +40,158 @@
       "image": null
     },
     {
-      "id": "daily-e97b0545",
+      "id": "daily-e79432a5",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koje ime je nosio najveći brončani novac kovan za vrijeme rimskog caratva?",
+      "question": "Koji oblik rimske vojne discipline se provodi ako su svakog desetog vojnika u grupi pogubili članovi njegove kohorte zbog pobune ili dezertiranja.",
       "answers": [
-        "Sestercij",
-        "Sestertius",
-        "Sesterac"
+        "Desetkovanje",
+        "Decimacija"
       ],
       "image": null
     },
     {
-      "id": "daily-ff6a5c31",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kako nazivamo sposobnost nekih vrsta životinja i biljaka, da se izgledom prilagode okolini radi zaštite od prirodnih neprijatelja?",
-      "answers": [
-        "Mimikrija"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-5560f847",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Nogomet",
-      "question": "Uz pobjedu i poraz, jedan nogometni klub može završiti utakmicu i kako još?",
-      "answers": [
-        "Neriješeno",
-        "Neodlučeno",
-        "X",
-        "Iks",
-        "Draw",
-        "Džrav",
-        "Jednako",
-        "Equal",
-        "Ikvol",
-        "Remi",
-        "Remijem",
-        "Remizirano"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-b6e7661e",
-      "type": "blitz",
-      "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koje tropsko voće bodljikave ljuske iz jugoistočne Azije ima bogat okus ali i jako neugodan miris?",
-      "answers": [
-        "Durian",
-        "Durijan"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-8396180b",
+      "id": "daily-51acbb30",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koja se kineska pustinja nalazi bok uz bok pustinji Gobi?",
+      "question": "Prokletije su planinski masiv koji se nalazi u Crnoj Gori, Kosovu i kojoj još državi?",
       "answers": [
-        "Takla Makan",
-        "Taklamakan"
+        "Albaniji",
+        "Albanija",
+        "Albanias",
+        "Albanijas",
+        "Albans"
       ],
       "image": null
     },
     {
-      "id": "daily-46a88396",
+      "id": "daily-1ccc0047",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Nogomet",
+      "question": "'Sir Matt Busby player of the year' je nagrada za najboljeg igrača godine po izboru navijača u kojem nogometnom klubu?",
+      "answers": [
+        "Manchester Unitedu",
+        "Manchester United",
+        "Mančester Junajtedu",
+        "Mančester Junajted",
+        "Unitedu",
+        "United",
+        "Junajtedu",
+        "Junajted",
+        "Man utd",
+        "Man utdu",
+        "Utd",
+        "Utdu",
+        "Mu",
+        "Mutd",
+        "Mnu"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-6a666501",
+      "type": "blitz",
+      "difficulty": 4,
+      "topic": "AntickiRim",
+      "question": "Po kojem rimskom caru ime nosi najveći od svih rimskih slavoluka?",
+      "answers": [
+        "Konstantinu 1.",
+        "Konstantinu 1. Velikom",
+        "Konstantin 1.",
+        "Konstantin 1. Veliki",
+        "Konstantin prvi",
+        "Konstantin prvi Veliki",
+        "Flavius Valerius Aurelius Constantinus Augustus"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-a2c0b18c",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Zemljopis",
+      "question": "Koliko se zvona nalazi na vrhu kosog tornja u Pisi?",
+      "answers": [
+        "Sedam",
+        "7",
+        "Seven",
+        "VII",
+        "Sevn"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-d6b7f3c6",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je novozelandska pjevačica kraljevski nadahnuti nadimak uzela još kao tinejdžerica, dodajući slovo E engleskoj riječi 'lord'?",
+      "question": "Koji je američki reper svoj luksuzni poslovni imidž povezao sa šampanjcem Armand de Brignac, čije su boce poznate po zlatnoj boji i znaku pika?",
       "answers": [
-        "Lorde",
-        "Ella Marija Lani Yelich-O'Connor",
-        "Yelich O Connor",
-        "Jelih O Konor"
+        "Jay-Z",
+        "Džej Zi",
+        "Džej Z",
+        "Shawn Corey Carter"
       ],
       "image": null
     },
     {
-      "id": "daily-cd6546f7",
+      "id": "daily-298f07f8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koja životinja, prema poslovici, često mnogo laje, ali ne grize?",
+      "topic": "Zemljopis",
+      "question": "Iz kojeg jezera polazi tok Bijelog Nila?",
       "answers": [
-        "Pas"
+        "Viktorijinog jezera",
+        "Viktorijinog",
+        "Viktorija",
+        "Viktorije",
+        "Viktorijino",
+        "Victorijino",
+        "Victorija",
+        "Victorije",
+        "Victorijinog",
+        "Victorias",
+        "Viktorias",
+        "Viktorijas"
       ],
       "image": null
     },
     {
-      "id": "daily-a508500d",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "AmerickiPredsjednici",
-      "question": "'Our American Cousin' je predstava za čijeg igranja je ubijen tko?",
-      "answers": [
-        "Abraham Lincoln",
-        "Lincoln",
-        "Abraham Linkoln",
-        "Linkoln"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-5cb5e5fd",
+      "id": "daily-b015a26f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Po kojem je alkoholnom piću ime dobila revolucija koja se protivila Georgeu Washingtonu i njegovu uvođenju poreza na žestoka pića 1791.g.?",
+      "question": "Koja je fotografska tehnika korištena za prvu predsjedničku fotografiju u Bijeloj kući?",
       "answers": [
-        "Viskiju",
-        "Viski",
-        "Whiskey",
-        "Viskej",
-        "Whiskeyu",
-        "Viskeju"
+        "Dagerotipija"
       ],
       "image": null
     },
     {
-      "id": "daily-21eb6e0a",
+      "id": "daily-ac4eebdc",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se zvao brod američkog kapetana Roberta Graya koji je postao prvo američko plovilo koje je oplovilo svijet, a po kojem je 1792.g. nazvana velika rijeka što dijelom čini granicu između Washingtona i Oregona?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Znamo da je Prvi svjetski rat trajao od 28. srpnja (jula) 1914.g. do 11. studenog (novembra) 1918.g., a koje godine su u taj rat ušle Sjedinjene Američke Države?",
       "answers": [
-        "Columbia Rediviva",
-        "Kolumbija Rediviva",
-        "Columbia",
-        "Kolumbija"
+        "1917",
+        "Tisuću devetsto sedamnaest",
+        "MCMXVII"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-e1714fd7",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Showbiz",
+      "question": "Pred američkim predsjednikom Ronaldom Reaganom na božićnom koncertu u Washingtonu 1987. godine, još kao glazbeno čudo od djeteta, nastupio je koji srpski violinist?",
+      "answers": [
+        "Stefan Milenković",
+        "Milenković"
       ],
       "image": null
     },
@@ -222,13 +239,14 @@
       "image": null
     },
     {
-      "id": "daily-78bb66b3",
+      "id": "daily-ce8de3c7",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se zove religija čiji su sveti tekstovi Vede i koja priznaje mnoge bogove poput Višne i Šive?",
+      "topic": "AntickiRim",
+      "question": "Koji je najveći broj koji se može zapisati standardnim rimskim brojevima bez da se isto slovo ponavlja više od tri puta uzastopno?",
       "answers": [
-        "Hinduizam"
+        "3999",
+        "MMMCMXCIX"
       ],
       "image": null
     },
@@ -246,26 +264,25 @@
       "image": null
     },
     {
-      "id": "daily-f1274333",
+      "id": "daily-5b02e5b5",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Ostalo",
-      "question": "Kako se naziva blagdan u kršćanstvu kojim se slavi uskrsnuće Isusa Krista?",
+      "topic": "svastara",
+      "question": "Koji je japanski grad 2020. godine, nakon tragične smrti legendarnog NBA košarkaša, u njegovu čast osvijetlio svoj poznati gradski natpis ljubičastom bojom Los Angeles Lakersa, a kojem je taj košarkaš ranije bio i počasni ambasador?",
       "answers": [
-        "Uskrs",
-        "Vazam",
-        "Easter"
+        "Kobe"
       ],
       "image": null
     },
     {
-      "id": "daily-68c8f03f",
+      "id": "daily-dd0f2b31",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Kako se zove umjetna inteligencija koja upravlja brodom u Kubrickovoj '2001: Odiseji u svemiru'?",
+      "topic": "AntickiRim",
+      "question": "Od svih pet dobrih rimskih careva, koji je vladao najduže, čak 23 godine?",
       "answers": [
-        "HAL 9000"
+        "Antonin Pio",
+        "Antoninus Pius"
       ],
       "image": null
     },
@@ -284,24 +301,38 @@
       "image": null
     },
     {
-      "id": "daily-71689c49",
+      "id": "daily-af474525",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Tko se smatra utemeljiteljem Ahemenidskog Perzijskog Carstva a u Bibliji ima iznimno važnu ulogu kao osloboditelj Židova iz babilonskog sužanjstva? Bog ga je u knjizi proroka Izaije nazvao svojim 'pomazanikom', a izdao je i dekret koji im je omogućio povratak u Jeruzalem i obnovu hrama?",
+      "question": "Ratovi dijadoha vodili su se nakon smrti kojeg velikog vojskovođe?",
       "answers": [
-        "Kir Veliki",
-        "Kir",
-        "Cir Veliki",
-        "Cir",
-        "Cyrus the Great",
-        "Cyrus d Grejt",
-        "Cyrus",
-        "Kirus",
-        "Kirus Veliki",
-        "Kirus d Grejt",
-        "Kir drugi Veliki",
-        "Kir II. Veliki"
+        "Aleksandra Velikog",
+        "Aleksandra",
+        "Alexandra Velikog",
+        "Alexandra",
+        "Alexanders the Great",
+        "Aleksanders d Grejt",
+        "Aleksandra Makedonskog",
+        "Alexandra Makedonskog",
+        "Aleksanders Makedonijan",
+        "Alexanders Macedonian",
+        "Aleksandra III. Makedonskog",
+        "Aleksandra trećeg Makedonskog",
+        "Aleksandra 3. Makedonskog",
+        "Aleksandar Veliki",
+        "Aleksandar",
+        "Alexander Veliki",
+        "Alexander",
+        "Alexander the Great",
+        "Aleksander d Grejt",
+        "Aleksandar Makedonski",
+        "Alexander Makedonski",
+        "Aleksander Makedonijan",
+        "Alexander Macedonian",
+        "Aleksandar III. Makedonski",
+        "Aleksandar treći Makedonski",
+        "Aleksandar 3. Makedonski"
       ],
       "image": null
     },
@@ -318,78 +349,86 @@
       "image": null
     },
     {
-      "id": "daily-70843c57",
+      "id": "daily-168981d2",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Od čega, prema poslovici, glava ne boli?",
+      "topic": "Brendovi",
+      "question": "Koja je južnokorejska kompanija osnovana 1938.g. kao trgovačko poduzeće koje se bavilo robom poput sušene ribe, povrća i rezanaca, mnogo prije ulaska u svijet elektronike?",
       "answers": [
-        "Viška"
+        "Samsung"
       ],
       "image": null
     },
     {
-      "id": "daily-30883997",
+      "id": "daily-a96ff65c",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Bartolomeo Cristofori je talijanski izrađivač glazbala kojemu se pripisuje izum kojeg, danas popularnog glazbenog instrumenta?",
+      "question": "Iz kojeg je oratorija njemačko-britanskog skladatelja Georga Friedricha Händela, praizvedenog 1742. godine, poznati zbor 'Hallelujah', koji se često izvodi i kao samostalna skladba?",
       "answers": [
-        "Klavira",
-        "Klavir",
-        "Glasovir",
-        "Glasovira",
-        "Piano"
+        "Mesija",
+        "Messiah",
+        "Mesaja",
+        "Mesajah",
+        "Mesijah"
       ],
       "image": null
     },
     {
-      "id": "daily-8e122d51",
+      "id": "daily-c083bb8b",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koje slovo koristimo kao oznaku za mjernu jedinicu magnetske indukcije?",
+      "question": "Koji je kemijski element nazvan po talijanskom znanstveniku Enricu Fermiju?",
       "answers": [
-        "T"
+        "Fermij",
+        "Fermium",
+        "Fermijum",
+        "Fm"
       ],
       "image": null
     },
     {
-      "id": "daily-db837386",
+      "id": "daily-df69efa7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koji je finski studio razvio prve dvije videoigre Max Payne?",
+      "question": "Kako se zove serijal pucačkih videoigara otvorenog svijeta čiji nastavci često smještaju igrača u udaljena područja pod kontrolom opasnih antagonista?",
       "answers": [
-        "Remedy Entertainment",
-        "Remedy",
-        "Remedi"
+        "Far Cry",
+        "Far Kraj"
       ],
       "image": null
     },
     {
-      "id": "daily-0b19f828",
+      "id": "daily-1f9cdcb8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Za koji je francuski klub, legendarni francuski nogometaš Raymond Kopa, u svojoj karijeri upisao najviše nastupa te zabio najviše golova?",
+      "question": "Koji je europski klub bio prva stanica Ronaldu Nazariu nakon što je napustio Cruzeiro i otišao iz Južne Amerike?",
       "answers": [
-        "Angers",
-        "Anžer",
-        "Anger",
-        "Anžers"
+        "PSV",
+        "Pe es ve",
+        "Pesve",
+        "Peesve",
+        "Eindhoven",
+        "Ajndhoven",
+        "Psv Eindhoven",
+        "Psv Ajndhoven"
       ],
       "image": null
     },
     {
-      "id": "daily-8116b50d",
+      "id": "daily-7c7036a5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji navigacijski instrument s magnetiziranom iglom pomorcima pokazuje smjer prema magnetskom sjeveru i omogućava održavanje smjera plovidbe?",
+      "topic": "Gaming",
+      "question": "Kako se zove antagonist videoigre Far Cry 4, ekscentrični diktator izmišljene države Kyrat?",
       "answers": [
-        "Kompas",
-        "Compass"
+        "Pagan Min",
+        "Pejgan Min",
+        "Min",
+        "Pagan"
       ],
       "image": null
     },
@@ -429,26 +468,19 @@
       "image": null
     },
     {
-      "id": "daily-62947130",
+      "id": "daily-83e69f13",
       "type": "blitz",
-      "difficulty": 5,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Andrea Amati, slavni tvorac violina iz Cremone, 1560. godine pravi 24 violine za kojeg francuskog kralja?",
+      "question": "David Bowie stvorio je izmišljenog rock-glazbenika upečatljive crvenkaste kose koji je postao središnji lik njegova albuma iz 1972.g. a dao mu je koje ime",
       "answers": [
-        "Karlo IX",
-        "Karla 9.",
-        "Karlo 9",
-        "Karla devetog",
-        "Karla IX",
-        "Karla 9",
-        "Charles IX",
-        "Čarls IX",
-        "Charles 9",
-        "Čarls 9",
-        "Charles Maximilien"
+        "Ziggy Stardust",
+        "Zigi Stardust",
+        "Stardust",
+        "Ziggy",
+        "Zigi"
       ],
-      "image": null,
-      "rarity": "platinum"
+      "image": null
     }
   ]
 }

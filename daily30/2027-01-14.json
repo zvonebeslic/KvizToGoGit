@@ -1,26 +1,20 @@
 {
   "version": 2,
   "date": "2027-01-14",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-616fd623",
+      "id": "daily-216b2316",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Koji glumac igra ulogu tiranina Immortan Joea u filmu 'Pobješnjeli Max: Divlja cesta' (Mad Max: Fury Road)?",
+      "topic": "AntickiRim",
+      "question": "Koji je današnji francuski grad rimski car Aurelijan nazvao po sebi, Aurelianum?",
       "answers": [
-        "Hugh Keays Byrne",
-        "Hug Kis Birn",
-        "Keays Byrne",
-        "Kis Birn",
-        "Byrne",
-        "Birn",
-        "Hugh Byrne",
-        "Hug Birn"
+        "Orleans",
+        "Orlean"
       ],
       "image": null
     },
@@ -37,47 +31,49 @@
       "image": null
     },
     {
-      "id": "daily-87663a4f",
+      "id": "daily-4d26ed05",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "U kojem njemačkom gradu BMW ima svoje sjedište te poznati muzej uz Olimpijski park?",
+      "question": "Kako se zvalo IBM-ovo računalo koje je 1997.g. u meču pobijedilo svjetskog šahovskog prvaka Garija Kasparova?",
       "answers": [
-        "München",
-        "Minhen",
-        "Minken"
+        "Deep Blue",
+        "Dip Blu"
       ],
       "image": null
     },
     {
-      "id": "daily-4f4c1fa5",
+      "id": "daily-83a20468",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "U kojem stoljeću prije Krista nastaje Rimska Republika?",
+      "question": "Na koliko glavnih razdoblja dijelimo rimsko pravo?",
       "answers": [
-        "6.",
-        "6",
-        "Šestom",
-        "6.st",
-        "6. Stoljeće",
-        "6 stoljeće",
-        "U šestom",
-        "VI.",
-        "Šesto stoljeće",
-        "Šestom stoljeću"
+        "4",
+        "Četiri",
+        "IV",
+        "Four",
+        "For"
       ],
       "image": null
     },
     {
-      "id": "daily-e6ddc562",
+      "id": "daily-05ae8862",
       "type": "blitz",
       "difficulty": 1,
       "topic": "Sport",
-      "question": "Kako se zove hrvatski nogometni izbornik koji je vodio reprezentaciju do srebra na SP 2018. i bronce na SP 2022.?",
+      "question": "U kojoj smo sezoni Formule 1 posljednji put gledali nadolijevanje goriva u bolide tijekom zaustavljanja u boksu?",
       "answers": [
-        "Zlatko Dalić",
-        "Dalić"
+        "2009.",
+        "Dvije tisuće devete",
+        "Devete",
+        "09",
+        "9",
+        "IX",
+        "Dvije hiljade devete",
+        "Dvi iljade devete",
+        "Two thousand nine",
+        "Tvu tauzend najn"
       ],
       "image": null
     },
@@ -94,57 +90,56 @@
       "image": null
     },
     {
-      "id": "daily-c1491f91",
+      "id": "daily-2cfd0bd3",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koliki se dio krivnje, prema poslovici, prašta onome tko prizna?",
+      "topic": "Glazba",
+      "question": "Koju je operu Giuseppe Verdi napisao s radnjom smještenom u drevni Egipat, a praizvedena je u Kairu 1871. godine?",
       "answers": [
-        "Pola",
-        "Half",
-        "50%"
+        "Aida",
+        "Aidu"
       ],
       "image": null
     },
     {
-      "id": "daily-9faca481",
+      "id": "daily-ada81850",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koji je američki predsjednik jedini obnašao dužnost više od dva mandata?",
+      "topic": "Nogomet",
+      "question": "Kada je Marco Van Basten osvajao Zlatnu Loptu '88 i '89 na postolju su stajali igrači samo jednog kluba, kojeg?",
       "answers": [
-        "Franklin Delano Roosevelt",
-        "Franklin Roosevelt",
-        "Frenklin Ruzvelt",
-        "Ruzvelt"
+        "Milana",
+        "Milan",
+        "Milano",
+        "Milanos"
       ],
       "image": null
     },
     {
-      "id": "daily-87734b52",
+      "id": "daily-13309ec0",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je američka country zvijezda 1995.g. pokrenula Imagination Library, program koji djeci besplatno šalje knjige i potiče ljubav prema čitanju?",
+      "question": "Koja je američka pjevačica nakon života u Švicarskoj 2013.g. postala švicarska državljanka i odrekla se američkog državljanstva?",
       "answers": [
-        "Dolly Parton",
-        "Doli Parton",
-        "Parton"
+        "Tina Turner",
+        "Tina Tarner",
+        "Turner",
+        "Tarner"
       ],
       "image": null
     },
     {
-      "id": "daily-18cafb96",
+      "id": "daily-e6119ded",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je pisar iz ekspedicije moreplovca Pedra Cabeala, portugalskom kralju poslao znamenito pismo s jednim od prvih europskih opisa Brazila?",
+      "topic": "Znanost",
+      "question": "Na kojoj je rijeci izgrađena prva hidroelektrana u Europi?",
       "answers": [
-        "Pêro Vaz de Caminha",
-        "Pero Vaz de Kaminja",
-        "Pedro Vaz de Caminha",
-        "Caminha",
-        "Kaminja"
+        "Krki",
+        "Krka",
+        "Krkas",
+        "Krci"
       ],
       "image": null
     },
@@ -163,100 +158,114 @@
       "image": null
     },
     {
-      "id": "daily-7e37c898",
+      "id": "daily-fcd1d687",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "S kim se izležava Milo Hrnić u pjesmi 'Budi noćas mirno more'?",
+      "topic": "Sport",
+      "question": "S kojeg japanskog otoka potječe borilačka vještina karate?",
       "answers": [
-        "S cvrčkom",
-        "Cvrčkom",
-        "Cvrčak"
+        "Okinawa",
+        "Okinawe",
+        "Okinava",
+        "Okinave"
       ],
       "image": null
     },
     {
-      "id": "daily-6a0d117b",
+      "id": "daily-f7e3f51a",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Onaj koji se, prema poslovici, najslađe smije, smije se koji po redu?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Pomorski rat između SAD-a i 1. Francuske Republike vođen je od 1798. do 1801.g., naziva ga se 'Kvazi Ratom' jer nikada službeno nije objavljen, a za vrijeme rata, predsjednik SAD-a je bio tko?",
       "answers": [
-        "Zadnji",
-        "Najzadnji",
-        "Last one",
-        "Last",
-        "Posljednji",
-        "Krajnji"
+        "John Adams",
+        "Džon Adams",
+        "Adams"
       ],
       "image": null
     },
     {
-      "id": "daily-42f1a260",
+      "id": "daily-a0bb3c17",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je bio otac Lise Marie, prve žene Michaela Jacksona?",
+      "question": "Koja je britanska pjevačica objavila album 'Back to Black' i u pjesmi 'Rehab' otvoreno progovorila o odbijanju odlaska na liječenje?",
       "answers": [
-        "Elvis Presley",
-        "Elvis Presli",
-        "Presley",
-        "Presli",
-        "Elvis"
+        "Amy Winehouse",
+        "Ejmi Vajnhaus",
+        "Ajmi Vajnhaus",
+        "Emi Vajnhaus",
+        "Winehouse",
+        "Vajnhaus"
       ],
       "image": null
     },
     {
-      "id": "daily-2882d5a5",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Vasco da Gama nije stigao u Indiju na područje današnjeg Mumbaija ili Goe, nego u luku kojeg grada na obali Kerale?",
-      "answers": [
-        "Calicut",
-        "Kalikut"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-c2edef25",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Povijest",
-      "question": "Kako se zvao brat feničanina Hanibala koji je kao vojskovođa poginuo u bitci na Metauru 207.g. pr. Kr. vodeći feničke vojne snage u pomoć svom bratu koji je tada već prešao Alpe i krenuo na Rim?",
-      "answers": [
-        "Hasdrubal Barka",
-        "Hazdrubal Barka",
-        "Hasdrubal",
-        "Hazdrubal",
-        "Barka",
-        "Barca",
-        "Azrubal"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-298a6fb4",
-      "type": "blitz",
-      "difficulty": 1,
-      "topic": "Glazba",
-      "question": "Koja je najuglednija glazbena nagrada u Republici Hrvatskoj?",
-      "answers": [
-        "Porin"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-4945c9ca",
+      "id": "daily-67f9e25e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Kada je Michael Owen osvojio Ballon d'Or, jedan španjolac je 'ostao' na drugom mjestu, a to je bio tko?",
+      "question": "Tko je 1956.g. osvojio prvi Ballon d'Or?",
       "answers": [
-        "Raul Gonzales",
-        "Raul"
+        "Stanley Matthews",
+        "Stenli Matjus",
+        "Matthews",
+        "Matjus",
+        "Methjus",
+        "Metjus",
+        "Matjes",
+        "Mathjus"
       ],
       "image": null
+    },
+    {
+      "id": "daily-e2cc2c0c",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Povijest",
+      "question": "Od staroperzijske riječi za ograđeni kraljevski vrt nastala je koja današnja riječ koja označava mjesto vječnog blagostanja?",
+      "answers": [
+        "Raj",
+        "Paradise",
+        "Paradajz",
+        "Paradiso",
+        "Paradizo"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-a206e5b2",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Glazba",
+      "question": "Album 'DAMN.' iz 2017.g. donio je kojem američkom reperu Pulitzerovu nagradu za glazbu 2018.g.?",
+      "answers": [
+        "Kendrick Lamar",
+        "Kendricku Lamaru",
+        "Lamar",
+        "Lamaru",
+        "Kendricku",
+        "Kendriku",
+        "Kendrik",
+        "Kendriku Lamaru",
+        "Kendrik Lamar",
+        "Kendrick Lamar Duckworth"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-75842efd",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Nogomet",
+      "question": "'Derbi Srama' iz 2013.g. se odnosi na susret 3. talijanske nogometne lige gdje je gostujućim navijačima bilo zabranjeno ići na utakmicu pa su igračima svojeg kluba prijetili smrću ako tamo zaigraju. Igrači su to shvatili ozbiljno pa su lažirali razne ozljede do te mjere da klub do 21. minute tog susreta više nije imao dovoljno igrača za nastaviti utakmicu. Utakmica je prekinuta a kasnija istraga je rezultirala izbacivanjem gostujućeg kluba iz lige te doživotnom suspenzijom nekih od igrača. Tada je domaćin bila Salernitana a nesretni gost je bila koja ekipa?",
+      "answers": [
+        "Nocerina",
+        "Noćerina",
+        "Nokerina"
+      ],
+      "image": null,
+      "rarity": "platinum"
     },
     {
       "id": "daily-b935ca0e",
@@ -283,76 +292,73 @@
       "image": null
     },
     {
-      "id": "daily-4a2bf0f3",
-      "type": "blitz",
-      "difficulty": 1,
-      "topic": "Film",
-      "question": "Kako se zove izmišljeni grad u kojem živi Batman?",
-      "answers": [
-        "Gotham",
-        "Gotham City",
-        "Gotem"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-76be4288",
+      "id": "daily-492fc0ab",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koliko ukupno točkica ima standardna igraća kocka?",
+      "question": "Posljednja 3 slova u riječi 'Benelux' simboliziraju koju državu?",
       "answers": [
-        "21",
-        "Dvadeset jedan",
-        "Twenty one",
-        "Tventi von",
-        "XXI"
+        "Luksemburg",
+        "Luxembourg",
+        "Luxemburg"
       ],
       "image": null
     },
     {
-      "id": "daily-57fcfb69",
+      "id": "daily-def48560",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Filmski zvučni efekt, prvi put snimljen u filmu 'Udaljeni bubnjevi (Distant Drums) 1951.g., se kao interna šala tonskih majstora ponavlja u stotinama filmova i dan danas a poznat je pod kojim imenom?",
+      "question": "U kojem je sibirskom području 1908.g. došlo do goleme eksplozije koja je sravnila više od 2.000 km² šume, a pritom nije ostavila klasični udarni krater?",
       "answers": [
-        "Wilhelm Scream",
-        "Wilhelmov vrisak",
-        "Vilhelm Scream",
-        "Vilhelmov vrisak",
-        "Wilhelm",
-        "Vilhelm",
-        "Wilhelmov",
-        "Vilhelmov",
-        "Vilemov",
-        "Vilem"
+        "Tunguzija",
+        "Tunguška",
+        "Tunguško",
+        "Tunguzijska"
       ],
       "image": null
     },
     {
-      "id": "daily-59be1180",
+      "id": "daily-6561a0ef",
+      "type": "blitz",
+      "difficulty": 1,
+      "topic": "svastara",
+      "question": "Koliko je 3 na četvrtu?",
+      "answers": [
+        "81",
+        "Osamdeset jedan",
+        "Eighty one",
+        "Ejti von",
+        "LXXXI"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-5c92438f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Kada bi se 15. predsjednik SAD-a, prezimena Buchanan, potpisao samo inicijalima, dobili bi koja slova?",
+      "question": "Tko je bio jedini američki predsjednik koji se oženio za vrijeme trajanja predsjedničkog mandata?",
       "answers": [
-        "JB"
+        "Grover Cleveland",
+        "Cleveland",
+        "Klivelend",
+        "Klevelend",
+        "Kleveland"
       ],
       "image": null
     },
     {
-      "id": "daily-e744e797",
+      "id": "daily-2fff2d00",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koja je najveća katedrala u Parizu koja je djelomično stradala u požaru 2019. godine?",
+      "topic": "Glazba",
+      "question": "Album 'Folklore', objavljen bez prethodne najave u srpnju (julu) 2020., osvojio je Grammy za album godine. Koja ga je pjevačica objavila?",
       "answers": [
-        "Notre Dame",
-        "Noterdam",
-        "Notre Dam",
-        "Notredame",
-        "Noterdam"
+        "Taylor Swift",
+        "Tejlor Svift",
+        "Swift",
+        "Svift"
       ],
       "image": null
     },
@@ -372,14 +378,18 @@
       "image": null
     },
     {
-      "id": "daily-6962c696",
+      "id": "daily-c34b3e39",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove demon koji daje ime serijalu akcijskih RPG videoigara Diablo i nosi titulu Lord of Terror (Gospodar terora)?",
+      "question": "Kako se zove britanski kapetan iz videoigre Call of Duty: Modern Warfare, prepoznatljiv po brkovima i šeširu?",
       "answers": [
-        "Diablo",
-        "Dijablo"
+        "Captain Price",
+        "Kapetan Price",
+        "John Price",
+        "Price",
+        "Kapetan Prajs",
+        "Prajs"
       ],
       "image": null
     },
@@ -400,37 +410,51 @@
       "rarity": "platinum"
     },
     {
-      "id": "daily-c1bfa06b",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koja životinja se nalazi na grbu NK Osijeka?",
-      "answers": [
-        "Kuna"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-07f7627e",
-      "type": "blitz",
-      "difficulty": 2,
-      "topic": "Zemljopis",
-      "question": "Koja planina je najviši vrh Afrike?",
-      "answers": [
-        "Kilimandžaro",
-        "Kilimanjaro"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-110b7b10",
+      "id": "daily-272c3b44",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je hrvatski tenisač u osvajanju Davis Cupa 2005.g. ostvario 11 pobjeda u 12 odigranih mečeva, uključujući pojedinačne i parove?",
+      "question": "Koliko igrača jedne momčadi u hokeju na ledu standardno istodobno može biti na ledu, uključujući vratara?",
       "answers": [
-        "Ivan Ljubičić",
-        "Ljubičić"
+        "6",
+        "Šest",
+        "Six",
+        "Siks",
+        "Šes",
+        "VI"
+      ],
+      "image": null,
+      "rarity": "silver"
+    },
+    {
+      "id": "daily-cc85511d",
+      "type": "blitz",
+      "difficulty": 2,
+      "topic": "Zemljopis",
+      "question": "Kako se zove glavni grad Španjolske?",
+      "answers": [
+        "Madrid"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-66a48451",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Sa kojom životinjom ime dijeli gimnastička sprava koja na sebi ima dvije karakteristične hvataljke?",
+      "answers": [
+        "Konj",
+        "Konjem",
+        "Konjom",
+        "Konja",
+        "Konju",
+        "Konji",
+        "Horse",
+        "Hors",
+        "Horses",
+        "Pferd",
+        "Pfead"
       ],
       "image": null
     }

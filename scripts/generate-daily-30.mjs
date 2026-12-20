@@ -120,6 +120,11 @@ function discoverQuestionFiles() {
     .sort((left, right) => left.localeCompare(right, "hr"));
 }
 
+const FOUR_MONTH_POLICY = "unique-in-month-and-not-used-in-previous-four-months-prefer-never-used";
+const STRICT_HISTORY_POLICY = "unique-in-month-never-used-in-daily-history";
+const normalizedStem = text => String(text || "").toLocaleLowerCase("hr")
+  .replaceAll("đ", "d").normalize("NFKD").replace(/[^a-z0-9]/g, "");
+
 function loadQuestionPool(files) {
   const seenQuestions = new Set();
   const pool = [];
@@ -133,8 +138,9 @@ function loadQuestionPool(files) {
       if (!Array.isArray(question.answers) || !question.answers.some(answer => String(answer || "").trim())) return;
 
       const normalizedText = question.question.toLocaleLowerCase("hr").replace(/\s+/g, " ").trim();
-      if (seenQuestions.has(normalizedText)) return;
-      seenQuestions.add(normalizedText);
+      const stem = normalizedStem(question.question);
+      if (!stem || seenQuestions.has(stem)) return;
+      seenQuestions.add(stem);
 
       const sourceId = question.id ?? index;
       const topic = String(question.topic || source || "Ostalo").trim() || "Ostalo";
@@ -159,9 +165,15 @@ function loadQuestionPool(files) {
   return pool;
 }
 
-function selectMonthlyQuestions(pool, dates, excludedIds = new Set()) {
+function selectMonthlyQuestions(pool, dates, exclusions, earlier) {
   const required = dates.length * questionsPerDay;
-  const eligible = pool.filter(item => !excludedIds.has(item.question.id));
+  const allowed = pool.filter(item => !exclusions.has(normalizedStem(item.question.question)));
+  const fresh = allowed.filter(item => !earlier.has(normalizedStem(item.question.question)));
+  const month = dates[0]?.slice(0, 7);
+  const eligible = month === "2027-01" || fresh.length >= required ? fresh : [...fresh, ...shuffled(
+    allowed.filter(item => earlier.has(normalizedStem(item.question.question))),
+    createRandom(`kviztogo-older:${month}`)
+  ).slice(0, required - fresh.length)];
   if (eligible.length < required) {
     throw new Error(`Za ${dates[0]?.slice(0, 7)} treba ${required} novih pitanja, a dostupno ih je ${eligible.length}.`);
   }
@@ -217,27 +229,34 @@ function readJson(filePath) {
   catch { return null; }
 }
 
-function questionIdsForMonth(value) {
-  const ids = new Set();
-  datesInMonth(value).forEach(dateKey => {
+function historyForMonth(value, overwrite) {
+  const earlier = new Set(), exclusions = new Set();
+  const cutoff = addMonths(value, -4);
+  for (const dateKey of listGeneratedDates()) {
+    const month = monthKey(dateKey);
+    if (month > value || (month === value && overwrite)) continue;
     const saved = readJson(path.join(outputDir, `${dateKey}.json`));
-    (Array.isArray(saved?.questions) ? saved.questions : []).forEach(question => {
-      if (question?.id) ids.add(String(question.id));
-    });
-  });
-  return ids;
+    if (!Array.isArray(saved?.questions) || saved.questions.length !== questionsPerDay) {
+      throw new Error(`Nije moguće provjeriti povijest za ${dateKey}.`);
+    }
+    for (const row of saved.questions) {
+      const key = normalizedStem(row?.question);
+      if (!key) throw new Error(`${dateKey} sadrži prazno pitanje.`);
+      if (month < value) earlier.add(key);
+      if (month >= cutoff) exclusions.add(key);
+    }
+  }
+  return { earlier, exclusions };
 }
 
-function generateMonth(value, pool, files, { overwrite = false, excludedIds = new Set() } = {}) {
+function generateMonth(value, pool, files, { overwrite = false } = {}) {
   const dates = datesInMonth(value);
   const targetDates = overwrite
     ? dates
     : dates.filter(dateKey => !fs.existsSync(path.join(outputDir, `${dateKey}.json`)));
-  if (!targetDates.length) return { written: 0, questionIds: questionIdsForMonth(value) };
-
-  const exclusions = new Set(excludedIds);
-  if (!overwrite) questionIdsForMonth(value).forEach(id => exclusions.add(id));
-  const schedule = selectMonthlyQuestions(pool, targetDates, exclusions);
+  if (!targetDates.length) return { written: 0 };
+  const {earlier, exclusions} = historyForMonth(value, overwrite);
+  const schedule = selectMonthlyQuestions(pool, targetDates, exclusions, earlier);
   const generatedAt = new Date().toISOString();
 
   targetDates.forEach(dateKey => {
@@ -248,12 +267,12 @@ function generateMonth(value, pool, files, { overwrite = false, excludedIds = ne
       generatedAt,
       questionCount: questions.length,
       sourceFileCount: files.length,
-      selectionPolicy: "unique-in-month-and-not-used-in-previous-month",
+      selectionPolicy: value === "2027-01" ? STRICT_HISTORY_POLICY : FOUR_MONTH_POLICY,
       questions
     });
   });
 
-  return { written: targetDates.length, questionIds: questionIdsForMonth(value) };
+  return { written: targetDates.length };
 }
 
 function listGeneratedDates() {
@@ -266,6 +285,7 @@ function listGeneratedDates() {
 
 function verifyGeneratedSchedule(dates) {
   const monthlyQuestions = new Map();
+  const fourMonthDates = new Map(), strictDates = new Map();
 
   dates.forEach(dateKey => {
     const saved = readJson(path.join(outputDir, `${dateKey}.json`));
@@ -280,7 +300,13 @@ function verifyGeneratedSchedule(dates) {
     const monthQuestions = monthlyQuestions.get(currentMonth);
 
     questions.forEach(question => {
-      const normalizedText = String(question?.question || "").toLocaleLowerCase("hr").replace(/\s+/g, " ").trim();
+      const normalizedText = normalizedStem(question?.question);
+      const policySet = saved.selectionPolicy === FOUR_MONTH_POLICY ? fourMonthDates :
+        saved.selectionPolicy === STRICT_HISTORY_POLICY ? strictDates : null;
+      if (policySet) {
+        if (!policySet.has(currentMonth)) policySet.set(currentMonth, new Set());
+        policySet.get(currentMonth).add(normalizedText);
+      }
       if (!normalizedText) throw new Error(`${dateKey} sadrži prazno pitanje.`);
       if (dailyKeys.has(normalizedText)) throw new Error(`${dateKey} sadrži ponovljeno pitanje.`);
       if (monthQuestions.has(normalizedText)) throw new Error(`${currentMonth} sadrži pitanje više od jednom.`);
@@ -289,14 +315,23 @@ function verifyGeneratedSchedule(dates) {
     });
   });
 
-  const months = [...monthlyQuestions.keys()].sort();
-  for (let index = 1; index < months.length; index += 1) {
-    const previousMonth = months[index - 1];
-    const currentMonth = months[index];
-    if (addMonths(previousMonth, 1) !== currentMonth) continue;
-    const previousQuestions = monthlyQuestions.get(previousMonth);
-    const repeated = [...monthlyQuestions.get(currentMonth)].find(question => previousQuestions.has(question));
-    if (repeated) throw new Error(`${currentMonth} ponavlja pitanje iz prethodnog mjeseca ${previousMonth}.`);
+  // Archive files keep their original policy; stricter markers apply only to new sets.
+  for (const [month, keys] of monthlyQuestions) {
+    for (let back = 1; back <= 4; back += 1) {
+      const older = addMonths(month, -back);
+      const used = monthlyQuestions.get(older);
+      const tested = back === 1 ? keys : (fourMonthDates.get(month) || []);
+      if (used && [...tested].some(key => used.has(key))) {
+        throw new Error(`${month} ponavlja pitanje iz ${older}.`);
+      }
+    }
+  }
+  for (const [month, keys] of strictDates) {
+    for (const [older, used] of monthlyQuestions) {
+      if (older < month && [...keys].some(key => used.has(key))) {
+        throw new Error(`${month} ponavlja pitanje iz povijesti (${older}).`);
+      }
+    }
   }
 }
 
@@ -329,12 +364,9 @@ writeJson(manifestPath, {
 let written = 0;
 if (regenerate) {
   const through = requestedThrough || currentDate;
-  let previousMonthIds = questionIdsForMonth(addMonths(monthKey(requestedFrom), -1));
-
   monthsBetween(requestedFrom, through).forEach(value => {
-    const result = generateMonth(value, pool, files, { overwrite: true, excludedIds: previousMonthIds });
+    const result = generateMonth(value, pool, files, { overwrite: true });
     written += result.written;
-    previousMonthIds = result.questionIds;
   });
 } else {
   const monthsToEnsure = new Set();
@@ -346,8 +378,7 @@ if (regenerate) {
   }
 
   [...monthsToEnsure].sort().forEach(value => {
-    const previousMonthIds = questionIdsForMonth(addMonths(value, -1));
-    const result = generateMonth(value, pool, files, { excludedIds: previousMonthIds });
+    const result = generateMonth(value, pool, files);
     written += result.written;
   });
 }
@@ -373,4 +404,4 @@ writeJson(indexPath, {
 
 console.log(`Dnevnih 30: ${pool.length} jedinstvenih pitanja iz ${files.length} JSON datoteka.`);
 console.log(`Napisani setovi: ${written}. Dostupni datumi: ${dates.length}.`);
-console.log("Provjera rasporeda: bez ponavljanja unutar mjeseca i između susjednih mjeseci.");
+console.log("Provjera: novi setovi ne ponavljaju prethodna četiri mjeseca; prednost imaju nikad korištena pitanja.");

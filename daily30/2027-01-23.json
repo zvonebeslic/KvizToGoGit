@@ -1,109 +1,105 @@
 {
   "version": 2,
   "date": "2027-01-23",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-c2b8f8d2",
+      "id": "daily-38446554",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kojim je španjolskim nazivom poznata noć iz 1520.g. tijekom koje su se Cortés i njegovi ljudi morali povući iz Tenochtitlána uz velike gubitke?",
+      "topic": "Showbiz",
+      "question": "Koji je američki punk rocker, poznat po nastupima bez majice, 2016.g. pozirao gol na satu crtanja akta, čiji su radovi potom izloženi u Brooklyn Museumu?",
       "answers": [
-        "Noche Triste",
-        "Tužna noć",
-        "Noć tuge",
-        "Noće Triste",
-        "Sadly Night",
-        "Sedli Najt"
+        "Iggy Pop",
+        "Igi Pop",
+        "Iggy",
+        "Igi",
+        "Pop",
+        "James Newell Osterberg",
+        "Osterberg"
       ],
       "image": null
     },
     {
-      "id": "daily-90ed97e9",
+      "id": "daily-ecf7407d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Kada bi se 45. i 47. predsjednik SAD-a potpisao samo inicijalima, dobili bi koja slova?",
+      "question": "Koliko američkih predsjednika ima registriran patent na izum?",
       "answers": [
-        "DJT"
+        "Jedan",
+        "Jedno",
+        "1.",
+        "1",
+        "I",
+        "I.",
+        "One"
       ],
       "image": null
     },
     {
-      "id": "daily-e627ad9d",
+      "id": "daily-88a39731",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "U kojem filmu John Travolta kao Vincent Vega i Uma Thurman kao Mia Wallace plešu kultni ples?",
+      "topic": "AntickiRim",
+      "question": "Na slici Karla Bryullova iz 1836.g. prikazana je Gajzerikova pljačka kojeg grada?",
       "answers": [
-        "Pakleni šund",
-        "Pulp Fiction",
-        "Pulp Fikšn"
+        "Rima",
+        "Rim",
+        "Rome",
+        "Rome"
       ],
       "image": null
     },
     {
-      "id": "daily-059a6e54",
+      "id": "daily-a1743a77",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je francuski filozof u 17. stoljeću svoj sustav potrage za sigurnim znanjem sažeo u znamenitu misao „Mislim, dakle jesam“?",
+      "topic": "AntickiRim",
+      "question": "Tko je rimski bog neba, pandan grčkom Uranu?",
       "answers": [
-        "René Descartes",
-        "Descartes",
-        "Rene Dekart",
-        "Dekart",
-        "Deskart",
-        "Dekartes"
+        "Cel",
+        "Caelus",
+        "Coelus"
       ],
       "image": null
     },
     {
-      "id": "daily-3622f06f",
+      "id": "daily-bf4d47d3",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kada je industrija prelazila s 2D grafike na 3D, programeri nisu znali kako riješiti kretanje. Zato je 1996. godine izašla revolucionarna igrica koja je morala izmisliti sustav kontrole kamere u tri dimenzije, a u kojoj je glavni lik prvi put skočio u pravi 3D prostor i tako zauvijek promijenio gaming svijet. Koji je to lik?",
+      "question": "Kako se zove japanski borac iz Street Fightera, prepoznatljiv po bijelom giju i crvenoj traci oko glave, koji je jedan od zaštitnih likova serijala?",
       "answers": [
-        "Super Mario",
-        "Mario"
+        "Ryu",
+        "Rju"
       ],
       "image": null
     },
     {
-      "id": "daily-9f726a54",
+      "id": "daily-c39aff4e",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kojeg su fiktivnog lika, kojeg je napisao škotski romanopisac J. M. Barrie, letjeti učile ptice i vile?",
+      "question": "Kako se zove bajka u kojoj glavni lik cijelo djetinjstvo trpi ruganje zbog svojeg izgleda, a na kraju otkriva da je labud?",
       "answers": [
-        "Petra Pana",
-        "Petar Pan",
-        "Pana",
-        "Pan",
-        "Pans",
-        "Pen",
-        "Pens",
-        "Piter Pen"
+        "Ružno Pače",
+        "Ugly Duck",
+        "Agli Dak"
       ],
       "image": null
     },
     {
-      "id": "daily-5d149fe9",
+      "id": "daily-0fc2a1bb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je bio pjevač grupe 'The Doors' sve do svoje smrti 1971. u Parizu?",
+      "question": "Ravi Shankar svjetski je proslavio koje indijsko žičano glazbalo dugog vrata i prepoznatljivog rezonantnog zvuka?",
       "answers": [
-        "Jim Morrison",
-        "Džim Morison",
-        "Morrison",
-        "Morison",
-        "James Douglas Morrison"
+        "Sitar"
       ],
       "image": null
     },
@@ -154,45 +150,43 @@
       "image": null
     },
     {
-      "id": "daily-0426d6e6",
-      "type": "blitz",
-      "difficulty": 4,
-      "topic": "Znanost",
-      "question": "Kako se zove najpoznatiji algoritam za pronalazak najkraćeg puta u grafu koji je osmislio nizozemski informatičar Edsger Dijkstra?",
-      "answers": [
-        "Dijkstrin algoritam",
-        "Dijkstra",
-        "Dijkstrin"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-75ff2c97",
+      "id": "daily-355ab399",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "'Ne pada snijeg da pokrije brijeg, nego da svaka zvijer pokaže svoj...' Što?",
+      "topic": "Znanost",
+      "question": "Koliko nula treba izbrisati jednom nanometru da bi postao jedan metar?",
       "answers": [
-        "Trag",
-        "Clue",
-        "Klu",
-        "Otisak"
+        "9",
+        "Devet",
+        "Nine",
+        "Najn",
+        "IX"
       ],
       "image": null
     },
     {
-      "id": "daily-704beb3b",
+      "id": "daily-b0079140",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Kako se zvao jedini afro-američki član ekspedicije Lewis & Clark, kojoj je zadaća bila pronaći put kroz unutrašnjost Amerike do Pacifika, te istražiti, do tada neistražene teritorije, a ime dijeli sa jednim engleskim gradom?",
+      "answers": [
+        "York",
+        "Jork"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-64a4923d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koliko je točaka sadržavao mirovni program američkog predsjednika Woodrowa Wilsona, predstavljen početkom 1918.g. kao prijedlog uređenja svijeta nakon završetka 1. svjetskog rata?",
+      "question": "Kako se zvala međunarodna organizacija osnovana nakon Prvog svjetskog rata s idejom da države buduće sporove rješavaju pregovorima i kolektivnom sigurnošću umjesto novim velikim ratom?",
       "answers": [
-        "14",
-        "Četrnaest",
-        "Fourteen",
-        "Fortin",
-        "Forteen",
-        "XIV"
+        "Liga Naroda",
+        "Narodna Liga",
+        "League of Nations",
+        "Lig of Nejšns"
       ],
       "image": null
     },
@@ -237,20 +231,14 @@
       "image": null
     },
     {
-      "id": "daily-57a87e1f",
+      "id": "daily-915670a1",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Zemljopis",
-      "question": "'Tavisupleba' je himna koje države?",
+      "question": "Maurice Yameogo, rođen u gradu Koudougou, bio je prvi predsjednik koje afričke države?",
       "answers": [
-        "Gruzije",
-        "Gruzija",
-        "Georgija",
-        "Georgije",
-        "Georgia",
-        "Georgie",
-        "Džordžije",
-        "Džordžija"
+        "Burkine Faso",
+        "Burkina Faso."
       ],
       "image": null
     },
@@ -279,165 +267,174 @@
       "image": null
     },
     {
-      "id": "daily-d84cfcd9",
+      "id": "daily-f382e7d4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "S kojim prirodnim satelitom možemo povezati Michaela Jacksona?",
+      "question": "Prepoznatljivi duboki glas i pjesme 'Ring of Fire' te 'Folsom Prison Blues' obilježile su karijeru kojeg američkog country-glazbenika?",
       "answers": [
-        "Mjesecom",
-        "Mjesec",
-        "Moons",
-        "Moon",
-        "Muns",
-        "Mun",
-        "Mon",
-        "Mons",
-        "Misecom",
-        "Misec"
+        "Johnny Cash",
+        "Džoni Keš",
+        "Cash",
+        "Keš"
       ],
-      "image": null,
-      "rarity": "silver"
+      "image": null
     },
     {
-      "id": "daily-278607d5",
+      "id": "daily-e048aafc",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Koji je legendarni kineski car i bog poljoprivrede po kineskoj predaji otkrio čaj?",
+      "topic": "Književnost",
+      "question": "Koji je pisac osmislio Veliku vrhovnu vješticu i njezin plan protiv djece?",
       "answers": [
-        "Shennong",
-        "Šenong",
-        "Shen nung",
-        "Šen nong"
+        "Roald Dahl",
+        "Dahl",
+        "Dal",
+        "Rouald Dal"
       ],
-      "image": null,
-      "rarity": "golden"
+      "image": null
     },
     {
-      "id": "daily-31bb220e",
+      "id": "daily-ffc3fba3",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je jamajčanska pjevačica i manekenka 1981.g. tijekom televizijskog gostovanja ošamarila voditelja Russella Hartyja jer je razgovor usmjerio drugom gostu?",
+      "question": "Koji je američki kantautor 2016.g. dobio Nobelovu nagradu za književnost, ali nije došao na svečanost u Stockholm, dodatno potaknuvši raspravu o toj odluci?",
       "answers": [
-        "Grace Jones",
-        "Grejs Džons",
-        "Jones",
-        "Džons"
+        "Bob Dylan",
+        "Bob Dilan",
+        "Dylan",
+        "Dilan"
       ],
       "image": null
     },
     {
-      "id": "daily-6451cb01",
+      "id": "daily-7b4525e2",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kojim dvjema riječima počinje čuveni besmisleni tekst koji se desetljećima koristi kao privremeni sadržaj pri grafičkom dizajnu i prijelomu stranica?",
+      "question": "Kolika je vjerojatnost da običan novčić padne na glavu, izražena u postocima?",
       "answers": [
-        "Lorem ipsum",
-        "Loremipsum",
-        "Lorimipsum",
-        "Lorim ipsum"
+        "50",
+        "Pedeset",
+        "Fifty",
+        "Fifti",
+        "L"
       ],
       "image": null
     },
     {
-      "id": "daily-0ae14370",
+      "id": "daily-c8728865",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se na engleskom naziva kruti slamnati šešir ravnog vrha i oboda koji je krajem 19. i početkom 20. stoljeća postao posebno popularan među veslačima?",
+      "question": "U pokemon svijetu, koje stvorenje ima IQ od nevjerojatnih 5000?",
       "answers": [
-        "Boater",
-        "Boter"
+        "Alakazam",
+        "Alacazam",
+        "Fudin"
       ],
       "image": null
     },
     {
-      "id": "daily-fdaf802d",
+      "id": "daily-ec02515d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Kako se naziva udarac kojim tenisač udara lopticu prije nego što ona odskoči od podloge?",
+      "question": "Koji je srpski košarkaš izabran tek kao 41. izbor NBA drafta dok se tijekom televizijskog prijenosa njegova izbora prikazivala reklama za Taco Bell?",
       "answers": [
-        "Volej",
-        "Volley"
+        "Nikola Jokić",
+        "Jokić",
+        "Joker",
+        "Džoker",
+        "Doker"
       ],
-      "image": null
+      "image": null,
+      "rarity": "gold"
     },
     {
-      "id": "daily-caa37721",
+      "id": "daily-358d6cb8",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Zakon o jednoličnosti, zakon segregacije i zakon nezavisnog nasljeđivanja se jednim imenom zovu kako?",
+      "topic": "Znanost",
+      "question": "Kako se zove poznati misaoni eksperiment o mački koja je istovremeno živa i mrtva dok ne otvorimo kutiju?",
       "answers": [
-        "Mendelovi zakoni"
+        "Schrodingerova mačka",
+        "Šrodingerova mačka",
+        "Schrodinger's cat"
       ],
       "image": null
     },
     {
-      "id": "daily-6efc6057",
+      "id": "daily-bbb67207",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Rodom s kojeg kontinenta je rimski car Septimije Sever?",
+      "question": "Koje carstvo je svoje vojnike naoružavalo gladiusom, scutumom, pugiom i pilumom?",
       "answers": [
-        "Afrika",
-        "Afrike"
+        "Rimsko",
+        "Rimsko carstvo"
       ],
       "image": null
     },
     {
-      "id": "daily-1f4ec9b7",
+      "id": "daily-95dcdd9e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja se američka pjevačica početkom 2004.g. u Las Vegasu udala za prijatelja iz djetinjstva Jasona Alexandera, a brak je poništen nakon približno 55 sati?",
+      "question": "Koji je senegalsko-talijanski internetski autor slavu stekao bez govora, ismijavajući komplicirane 'life hackove' jednostavnim rješenjem i prepoznatljivim pokretom dlanova?",
       "answers": [
-        "Britney Spears",
-        "Britni Spirs",
-        "Spears",
-        "Spirs",
-        "Britney",
-        "Britni"
+        "Khaby Lame",
+        "Kabi Lejm",
+        "Khaby",
+        "Khabi",
+        "Kabi",
+        "Khabi Lejm",
+        "Lame",
+        "Lejm"
       ],
       "image": null
     },
     {
-      "id": "daily-3e81d2e4",
+      "id": "daily-9fc9da63",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako glasi izreka koja kaže da je bolje djelovati odmah nego kasnije rješavati posljedice?",
+      "topic": "Gaming",
+      "question": "Koji borac iz Mortal Kombata, odjeven tradicionalno u žuto, koristi kunai na užetu i poznat je po uzviku 'Get over here!'?",
       "answers": [
-        "Bolje spriječiti nego liječiti"
+        "Scorpion",
+        "Skorpion",
+        "Škorpion"
       ],
       "image": null
     },
     {
-      "id": "daily-ed0f8d57",
+      "id": "daily-3ad7a01b",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "Film",
-      "question": "Kako se preziva bogata obitelj u filmu 'Parazit'?",
+      "topic": "Književnost",
+      "question": "Koja bi se fiktivna djevojčica posebno trebala paziti Jaberwocka, Jubjub ptice i Bandersnatcha?",
       "answers": [
-        "Park"
+        "Alisa",
+        "Alice",
+        "Alis"
       ],
       "image": null
     },
     {
-      "id": "daily-2001a491",
+      "id": "daily-d268cc32",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove brzina iznad koje se let zrakoplova smatra nadzvučnim?",
+      "topic": "Showbiz",
+      "question": "Rafaelu Dropuliću Rafi pobjedu 2003. godine, u vrijeme kada su televizijski gledatelji glasovima birali buduće glazbene zvijezde, donio je koji hrvatski talent show?",
       "answers": [
-        "Nadzvučna brzina",
-        "Nadzvučna"
+        "Story Super Nova",
+        "Stori Super Nova",
+        "Super Nova Story",
+        "Super Nova Stori"
       ],
-      "image": null
+      "image": null,
+      "rarity": "silver"
     }
   ]
 }

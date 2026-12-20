@@ -1,10 +1,10 @@
 {
   "version": 2,
   "date": "2027-01-21",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
       "id": "daily-2d5954d3",
@@ -37,16 +37,16 @@
       "image": null
     },
     {
-      "id": "daily-e5ee8b24",
+      "id": "daily-7c8bb81d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove protagonist videoigre Mafia III, vijetnamski veteran koji vodi osvetnički rat protiv mafije u New Bordeauxu?",
+      "question": "Kako se zove Terran odmetnik i jedan od glavnih protagonista serijala videoigara StarCraft, dugogodišnji saveznik i protivnik Sarah Kerrigan?",
       "answers": [
-        "Lincoln Clay",
-        "Linkoln Klej",
-        "Clay",
-        "Klej"
+        "Jim Raynor",
+        "Džim Rejnor",
+        "Raynor",
+        "Rejnor"
       ],
       "image": null
     },
@@ -63,13 +63,25 @@
       "image": null
     },
     {
-      "id": "daily-a21903a3",
+      "id": "daily-c4be27f0",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Kada bi se 33. predsjednik SAD-a, prezimena Truman, potpisao samo inicijalima, dobili bi koja slova?",
+      "question": "Ljubavna veza sa sekretaricom Lucy Mercer, ostala je tajna do kraja života kojeg američkog predsjednika?",
       "answers": [
-        "HST"
+        "Franklin Delano Roosevelt",
+        "Delano Roosevelt",
+        "Roosevelt",
+        "Ruzvelt",
+        "Franklin Delano Roosevelta",
+        "Delano Roosevelta",
+        "Roosevelta",
+        "Ruzvelta",
+        "FDR",
+        "F. D. Roosevelt",
+        "F. D. Ruzvelt",
+        "FD Roosevelt",
+        "FD Ruzvelt"
       ],
       "image": null
     },
@@ -85,111 +97,120 @@
       "image": null
     },
     {
-      "id": "daily-dddb6034",
+      "id": "daily-7507bb74",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koji nadimak rimski car Klaudije daje svom sinu nakon što osvoji Britaniju?",
+      "question": "Nadimak kojeg rimskog cara poistovjećujemo sa latinskom riječju za malenu čizmu?",
       "answers": [
-        "Britanik",
-        "Britannicus"
+        "Kaligula",
+        "Caligula",
+        "Gaius Caesar Augustus Germanicus",
+        "Gaj Julije Cezar Germanik"
       ],
       "image": null
     },
     {
-      "id": "daily-d4dbc368",
+      "id": "daily-9acd4afc",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koja je zemlja pobijedila na Euroviziji s pjesmom 'Euphoria'?",
+      "question": "Koje kinesko puhačko glazbalo sastavljeno od više cijevi može proizvesti nekoliko tonova istodobno zahvaljujući slobodnim metalnim jezičcima?",
       "answers": [
-        "Švedska",
-        "Sweden",
-        "Sviden",
-        "Sverige",
-        "Swe"
+        "Sheng",
+        "Šeng"
       ],
       "image": null
     },
     {
-      "id": "daily-b2d8521f",
+      "id": "daily-c4fcc52e",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je grad na obali Meksičkog zaljeva Hernan Cortés osnovao 1519.g. i preko njegova gradskog vijeća pokušao osigurati zakonitu osnovu za svoj pohod?",
+      "topic": "Znanost",
+      "question": "Postupak modulacije kod koje se informacija prenosi promjenom frekvencije prijenosnog signala dijeli istu kraticu kao kemijski element atomskog broja 100, a ta kratica je koja?",
       "answers": [
-        "Veracruz",
-        "Vera Cruz",
-        "Villa Rica de la Vera Cruz",
-        "Vera Kruz",
-        "Verakruz"
+        "FM",
+        "Ef em"
       ],
       "image": null
     },
     {
-      "id": "daily-56af4e3e",
+      "id": "daily-37bec4fd",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Kada kažemo da nešto ne treba procjenjivati samo po vanjštini, upozoravamo da knjigu ne treba suditi po čemu?",
+      "topic": "AntickiRim",
+      "question": "U kojem krugu Danteova pakla se nalaze Kasije i Brut, izdajnici Julija Cezara?",
       "answers": [
-        "Koricama",
-        "Korama",
-        "Kora",
-        "Kore",
-        "Korice"
+        "Devetom",
+        "9.",
+        "9",
+        "U devetom",
+        "U 9.",
+        "U 9",
+        "IX.",
+        "IX",
+        "Izdajice",
+        "U izdajničkom",
+        "Izdajničkom",
+        "Zadnjem",
+        "Posljednjem",
+        "U zadnjem"
       ],
       "image": null
     },
     {
-      "id": "daily-31ba57f6",
+      "id": "daily-64c37c89",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "'Tamnu fazu fotosinteze' su 1950-ih  otkrili Melvin Calvin, James Bassham i Andrew Benson na kojem kalifornijskom sveučilištu?",
+      "topic": "AntickiRim",
+      "question": "U velikoj erupciji Vezuva 79 g. bivaju uništeni gradovi: Pompeji, Stabije, Oplontis i koji još antički grad?",
       "answers": [
-        "Berkeley",
-        "Berkli",
-        "UC Berkeley",
-        "UC Berkli"
+        "Herkulanej",
+        "Herculaneum"
       ],
       "image": null
     },
     {
-      "id": "daily-815210aa",
+      "id": "daily-c215137a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je izraelski kralj ujedinio dvanaest izraelskih plemena, osvojio Jeruzalem i učinio ga prijestolnicom svojega kraljevstva?",
+      "question": "Kod kojeg se mjesta odvijala bitka iz 1809.g. koja je u trenutku održavanja bila najveća dotad vođena bitka u europskoj povijesti, s više od 80.000 poginulih, ranjenih, nestalih ili zarobljenih, s Napoleonove Francuske te Austrijske s druge strane?",
       "answers": [
-        "David"
+        "Wagrama",
+        "Wagram",
+        "Vagrama",
+        "Vagram",
+        "Deutsch Wagram",
+        "German Wagram",
+        "Džerman Vagram",
+        "Dojč Vagram"
       ],
       "image": null
     },
     {
-      "id": "daily-681e7431",
+      "id": "daily-0f820174",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "U filmu 'Početak' (Inception), koji predmet služi kao rekvizit Domu Cobbu kako bi znao sanja li?",
+      "topic": "Gaming",
+      "question": "Koja je američka kompanija 1972.g. predstavila Magnavox Odyssey, prvu komercijalnu kućnu igraću konzolu?",
       "answers": [
-        "Zvrk",
-        "Spinning top",
-        "Vrtilica",
-        "Spinner",
-        "Spiner"
+        "Magnavox",
+        "Magnavoks"
       ],
       "image": null
     },
     {
-      "id": "daily-5ae19ae7",
+      "id": "daily-61c95e0a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Zbog velikog poraza kod Horseshoe Benda 1814.g., indijansko pleme Creek je SAD-u prepustilo područje koje današnje savezne države?",
+      "question": "Za koliko milijuna dolara su amerikanci od francuza kupili područje zvano Louisiana?",
       "answers": [
-        "Alabame",
-        "Alabama"
+        "15",
+        "Xv",
+        "Petnaest",
+        "Fifteen"
       ],
       "image": null
     },
@@ -267,104 +288,101 @@
       "image": null
     },
     {
-      "id": "daily-7d5fbf8e",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove planet na kojem se nalazi planina Olympus Mons, najveći vulkan u Sunčevu sustavu?",
-      "answers": [
-        "Mars"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-e766e535",
-      "type": "blitz",
-      "difficulty": 1,
-      "topic": "Sport",
-      "question": "Vremenski najduža utrka u povijesti Formule 1 se 2011.g. vozila čak 4h i 5min. Tijekom nje je safety car izlazio 6 puta na stazu a pljuskala je i obilna kiša. Jenson Button je na kraju pobijedio a ova velika nagrada se održala u kojoj državi?",
-      "answers": [
-        "Kanadi",
-        "Kanada",
-        "Canada",
-        "Canadas",
-        "Kenada",
-        "Kenadas"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-cf825585",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Od tri Kolumbova broda jedan se nasukao kraj tadašnje Hispaniole i nije se vratio u Europu. Koji?",
-      "answers": [
-        "Santa María",
-        "Santa Marija"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-437d3ea9",
+      "id": "daily-c9c60df6",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kojim malim slovom u fizici uvijek označavamo 'vrijeme'?",
+      "question": "Po kojem je austrijskom znanstveniku ime dobila temeljna jednadžba kvantne mehanike koja je od 1925.g. pokrenula revolucionarne promjene u većini područja fizike i kemije?",
       "answers": [
-        "T",
-        "Te"
+        "Erwinu Schrodingeru",
+        "Erwin Schrodinger",
+        "Ervinu Šrodingeru",
+        "Ervin Šrodinger",
+        "Schrodingeru",
+        "Schrodinger",
+        "Šrodingeru",
+        "Šrodinger"
       ],
       "image": null
     },
     {
-      "id": "daily-541d91a1",
+      "id": "daily-8a5892a3",
+      "type": "blitz",
+      "difficulty": 1,
+      "topic": "Sport",
+      "question": "Koji je legendarni NBA košarkaš, ime dobivši po poznatoj japanskoj govedini, 2001. godine proglašen počasnim ambasadorom japanskog grada Kobea?",
+      "answers": [
+        "Kobe Bryant",
+        "Kobi Brajant",
+        "Bryant",
+        "Brajant"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-c3a10df7",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Koliko Grand Slam turnira tenisač mora osvojiti tijekom iste kalendarske godine da bi ostvario kalendarski Grand Slam?",
+      "answers": [
+        "4",
+        "Četiri",
+        "Four",
+        "For",
+        "IV",
+        "Četri"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-60105dfb",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Koju međunarodnu mjernu jedinicu koristimo za svjetlosni tok?",
+      "answers": [
+        "Lumen"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-330c3896",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Pod kojim nadimkom je poznatiji Zvezdin 'Rajko Mitić Stadion'?",
+      "question": "Tko je do danas ostao najbolji strijelac ukrajinske nogometne reprezentacije?",
       "answers": [
-        "Marakana"
+        "Andriy Shevchenko",
+        "Andrij Ševčenko",
+        "Shevchenko",
+        "Ševčenko"
       ],
       "image": null
     },
     {
-      "id": "daily-179450af",
+      "id": "daily-ccd3ba72",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koju je književnu ‘medalju’, koja se dodjeljuje piscima za djecu i mlade odrasle, C. S. Lewis 1956.g. dobio za posljednju knjigu iz franšize Kronike iz Narnije: Posljednja bitka?",
+      "question": "Mačka u čemu je u svojoj bajci opisao francuski pisac Charles Perrault?",
       "answers": [
-        "Carnegie Medal",
-        "Carnegie",
-        "Karnedž",
-        "Karnegi",
-        "Karneg",
-        "Kernedž",
-        "Kerneg",
-        "Karnedži",
-        "Karnedžovu",
-        "Karnegovu",
-        "Carnegies",
-        "Karnegijevu",
-        "Karnedžijevu",
-        "Karnedžs",
-        "Karnegs"
+        "Čizmama",
+        "Boots",
+        "Buts",
+        "Čizme"
       ],
       "image": null
     },
     {
-      "id": "daily-e2037e15",
+      "id": "daily-e5033db3",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Kako se zove najpoznatiji dokument koji počinje riječima 'Mi, narodi Ujedinjenih naroda'?",
+      "topic": "Povijest",
+      "question": "Kako se naziva razdoblje rimskog mira od oko 27. pr. Kr. do 180. po. Kr., kada je carstvo bilo relativno stabilno?",
       "answers": [
-        "Povelja Ujedinjenih naroda",
-        "Povelja UN",
-        "UN Charter",
-        "Povelja UN-a",
-        "Povelja"
+        "Pax Romana",
+        "Paks Romana"
       ],
       "image": null
     },
@@ -383,13 +401,19 @@
       "image": null
     },
     {
-      "id": "daily-2041b5a6",
+      "id": "daily-4a72ce5b",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koja se međunarodna mjerna jedinica koristi za električni kapacitet?",
+      "question": "Kako se zvao nobelovac i suprug Marie Curie?",
       "answers": [
-        "Farad"
+        "Pierre",
+        "Pier",
+        "Pjer",
+        "Pijer",
+        "Piere",
+        "Pjere",
+        "Pijere"
       ],
       "image": null
     },
@@ -417,17 +441,16 @@
       "image": null
     },
     {
-      "id": "daily-588686e7",
+      "id": "daily-fcf29d07",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koliko je 50 % od 50?",
+      "question": "Koji je lik iz 'Alise u zemlji čudesa', prikazan na čajanki s velikim šeširom na glavi, vjerojatno najpoznatiji šeširdžija u književnosti?",
       "answers": [
-        "25",
-        "Dvadeset pet",
-        "Twenty five",
-        "Tventi fajv",
-        "XXV"
+        "Mad Hatter",
+        "Med Hater",
+        "Ludi Šeširdžija",
+        "Ludi Klobučar"
       ],
       "image": null
     }

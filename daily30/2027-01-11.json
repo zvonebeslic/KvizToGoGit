@@ -1,103 +1,104 @@
 {
   "version": 2,
   "date": "2027-01-11",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-2d779640",
+      "id": "daily-66c6c184",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koji roman Frances Hodgson Burnett prati djevojčicu koja od bogate učenice postaje služavka u londonskom internatu?",
+      "question": "Kako se zove najpoznatija vila iz priča o Petru Panu?",
       "answers": [
-        "Mala Princeza",
-        "A Little Princess",
-        "Litl Princes",
-        "Lidl Princes"
+        "Zvončica",
+        "Zvonka",
+        "Zvonkica",
+        "Tinker Bell",
+        "Tinker Bel"
       ],
       "image": null
     },
     {
-      "id": "daily-650e74ca",
+      "id": "daily-49d3ebb0",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kako se zove glavni antagonist dječjeg romana Emil i detektivi?",
+      "question": "U kojem stvarnom gradu 1900. godine kronološki počinje radnja The Chronicles of Narnia?",
       "answers": [
-        "Max Grundeis",
-        "Maks Grundajs",
-        "Grundeis",
-        "Grundajs",
-        "Max Grundajs",
-        "Grundajz",
-        "Max",
-        "Maks"
+        "Londonu",
+        "London",
+        "Londons"
       ],
       "image": null
     },
     {
-      "id": "daily-36bfba07",
+      "id": "daily-6464b2a8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je moreplovac svojim imenom, premda nije bio Kolumbo, završio u nazivu dvaju američkih kontinenata nakon što su njegovi opisi putovanja uvjerili europske kartografe da je riječ o 'Novom svijetu'?",
+      "topic": "Glazba",
+      "question": "Kako se zove francuski elektronički dvojac prepoznatljiv po robotskim kacigama, koji je 2014.g. s albumom 'Random Access Memories' osvojio Grammy za album godine?",
       "answers": [
-        "Amerigo Vespucci",
-        "Amerigo Vespući",
-        "Vespucci",
-        "Vespući"
+        "Daft Punk",
+        "Daft Pank"
       ],
       "image": null
     },
     {
-      "id": "daily-2288a8de",
+      "id": "daily-b004d46e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koje kodno ime je Tajna služba dodijelila 38. predsjedniku SAD-a Geraldu Fordu?",
+      "question": "Tko je došao na mjesto američkog predsjednika nakon skandala Watergate?",
       "answers": [
-        "Passkey",
-        "Paski"
+        "Gerald Ford",
+        "Džerald Ford",
+        "Ford"
       ],
       "image": null
     },
     {
-      "id": "daily-8addb294",
+      "id": "daily-f92c2e3e",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Bebek, Tifa i Islamović su se izmijenili kao vokalisti koje rock grupe?",
+      "question": "Koji je jamajčanski glazbenik pjesmama 'One Love', 'No Woman, No Cry' i 'Redemption Song' postao globalni simbol reggae glazbe?",
       "answers": [
-        "Bijelo Dugme",
-        "Bijelog Dugmeta"
+        "Bob Marley",
+        "Bob Marli",
+        "Marley",
+        "Marli",
+        "Robert Nesta Marley"
       ],
       "image": null
     },
     {
-      "id": "daily-1b1355dc",
+      "id": "daily-92497a00",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Koji je film poznat po rečenici: 'E.T. phone home'?",
+      "topic": "svastara",
+      "question": "Koji je benediktinski redovnik iz 17. stoljeća postao toliko povezan s poviješću Champagnea da danas njegovo ime nosi jedna od najpoznatijih etiketa šampanjca?",
       "answers": [
-        "E.T.",
-        "ET",
-        "I Ti",
-        "Iti"
+        "Dom Pérignon",
+        "Dom Perignon",
+        "Dom Perinjon",
+        "Pérignon",
+        "Perignon",
+        "Perinjon",
+        "Don Perinjon"
       ],
       "image": null
     },
     {
-      "id": "daily-84d95371",
+      "id": "daily-a53384f5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove izvanzemaljski gospodar i glavni neprijatelj čovječanstva u serijalu videoigara Serious Sam?",
+      "question": "Kako se zove pleme u kojem Aloy odrasta u videoigri Horizon Zero Dawn?",
       "answers": [
-        "Mental"
+        "Nora"
       ],
       "image": null
     },
@@ -135,62 +136,59 @@
       "image": null
     },
     {
-      "id": "daily-b1e84ab1",
-      "type": "blitz",
-      "difficulty": 2,
-      "topic": "Glazba",
-      "question": "Tko je pjevač grupe Coldplay?",
-      "answers": [
-        "Chris Martin",
-        "Kris Martin",
-        "Martin",
-        "Christopher Anthony John Martin"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-588b968b",
+      "id": "daily-07d5a99f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "'Tko je bez grijeha, neka prvi baci kamen' jedna je od najpoznatijih rečenica iz koje svete religijske knjige?",
+      "topic": "Glazba",
+      "question": "'Jolene' je pjesma iz 1973.g. u kojoj pjevačica moli drugu ženu da joj ne preotme partnera. Koja je country-legenda napisala i izvela taj hit?",
       "answers": [
-        "Biblija",
-        "Bible",
-        "Bajbl",
-        "Biblije",
-        "Bibles",
-        "Bajbls"
+        "Dolly Parton",
+        "Doli Parton",
+        "Parton",
+        "Dolly Rebecca Parton"
       ],
       "image": null
     },
     {
-      "id": "daily-4ef441ae",
+      "id": "daily-c8a8b894",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Zemljopis",
+      "question": "Prezime kojeg fiktivnog boksača se koristi i kao službeno sredstvo plaćanja u Panami?",
+      "answers": [
+        "Balboa"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-33d865f4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Dok je putovao svijetom Ulysses S. Granta je ugostio i koji japanski car?",
+      "question": "Ulysses S. Grant je tijekom svoje svjetske turneje, u Madridu, svjedočio neuspjelom pokušaju ubojstva kojeg kralja?",
       "answers": [
-        "Meiji",
-        "Meidži",
-        "Meiđi",
-        "Mutsuhito",
-        "Mucuhito",
-        "Mučuhito"
+        "Alfonsa XII.",
+        "Alfonsa 12.",
+        "Alfonsa dvanaestog",
+        "Alfonso XII.",
+        "Alfonso 12.",
+        "Alfonso dvanaesti",
+        "Alfonsa",
+        "Alfons 12.",
+        "Alfons XII.",
+        "Alfons dvanaesti",
+        "Alfons"
       ],
       "image": null
     },
     {
-      "id": "daily-9fd749e7",
+      "id": "daily-455e6464",
       "type": "blitz",
       "difficulty": 1,
       "topic": "AntickiRim",
-      "question": "Titule 'Princeps, Imperator, Caesar i Augustus' su se pripisivale kojim rimskim dužnosnicima?",
+      "question": "Koji današnji grad se prije spominjao kao Bizantij, Konstantinopol i Carigrad?",
       "answers": [
-        "Carevima",
-        "Car",
-        "Rimskim carevima",
-        "Rimski car"
+        "Istanbul"
       ],
       "image": null
     },
@@ -255,57 +253,60 @@
       "image": null
     },
     {
-      "id": "daily-c0c7197a",
+      "id": "daily-e72b8795",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Nije 'što? sve što sja.",
+      "topic": "Znanost",
+      "question": "Najvažniji minerali kojeg kemijskog elementa su pirit, sfalerit i halkopirit?",
       "answers": [
-        "Zlato"
+        "Sumpora",
+        "Sumpir",
+        "Sulfura",
+        "Sulfur",
+        "Sulphura",
+        "Sulphur"
       ],
       "image": null
     },
     {
-      "id": "daily-f4e7d2ca",
+      "id": "daily-4addef0d",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Koji broj dobijemo kad zbrojimo zadatke koje je Herkul morao ispuniti za oprost teških grijeha sa brojem ploča na kojima su pisani prvi rimski zakoni?",
+      "question": "Na čelu s kojim kraljem, godine 455. vandali ulaze u Rim te ga pljačkaju?",
       "answers": [
-        "24",
-        "Dvadeset četiri",
-        "Dvadeseti i četiri"
+        "Gajzerikom",
+        "Gajzerik"
       ],
       "image": null
     },
     {
-      "id": "daily-705fee13",
+      "id": "daily-d8cca3df",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "HMS Endeavour bio je slavni brod moreplovca Jamesa Cooka kojim je istraživao područja Novog Zelanda i Tihog oceana, no nakon svojih 'zlatnih dana' preimenovan je u Lord Sandwich te namjerno potopljen 1778.g., tijekom Američkog rata za neovisnost, u blizini kojeg američkog otoka?",
+      "topic": "Povijest",
+      "question": "Koji se rat naziva i 'Veliki rat' i odvijao se od 1914. do 1918.?",
       "answers": [
-        "Rhode Island",
-        "Rode Ajlend",
-        "Rhodea",
-        "Rhodesa",
-        "Rhoda",
-        "Rodea",
-        "Rodesa",
-        "Rode",
-        "Rodeo"
+        "Prvi svjetski rat",
+        "Prvi svjetski",
+        "1. svjetski",
+        "1. svjetski rat",
+        "WW1",
+        "WW 1"
       ],
       "image": null
     },
     {
-      "id": "daily-79454b94",
+      "id": "daily-7c8d6685",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "FloraFauna",
-      "question": "Koja životinja mijenja boju kože radi kamuflaže, a ima i jako brz jezik?",
+      "topic": "AntickiRim",
+      "question": "U progonima kojeg rimskog cara stradavaju Isusovi apostoli Petar i Pavao?",
       "answers": [
-        "Kameleon",
-        "Cameleon"
+        "Nerona",
+        "Nera",
+        "Neron",
+        "Nero"
       ],
       "image": null
     },
@@ -324,37 +325,44 @@
       "image": null
     },
     {
-      "id": "daily-bafc8ca6",
+      "id": "daily-f3ca36bc",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koje ime nosi dio generatora koji se okreće?",
+      "question": "U kojem je gradu rođen James Clerk Maxwell, škotski fizičar i matematičar?",
       "answers": [
-        "Rotor"
+        "Edinburgh",
+        "Edinburg",
+        "Edinburghu",
+        "Edinburgu",
+        "Edinburghs",
+        "Edinburgs"
       ],
       "image": null
     },
     {
-      "id": "daily-ca3294c3",
+      "id": "daily-3a08dc8f",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "FloraFauna",
-      "question": "Kojom zbirnom imenicom nazivamo kupus, mrkvu, češnjak i krastavac?",
+      "topic": "svastara",
+      "question": "Prva dva slova u riječi 'Benelux' simboliziraju koju državu?",
       "answers": [
-        "Povrće"
+        "Belgiju",
+        "Belgija",
+        "Belgium",
+        "Beldžum"
       ],
       "image": null
     },
     {
-      "id": "daily-24ea22f1",
+      "id": "daily-6042b9eb",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Koje ime Theodore Twombly daje sustavu umjetne inteligencije kojeg kupuje, a kasnije se i zaljubljuje u filmu 'Ona' (Her) ?",
+      "topic": "AntickiRim",
+      "question": "Kod kojeg rta su vandali 468.g. na čelu s kraljem Gajzerikom, porazili duplo veću vojsku istočnog rimskog carstva koja je brojala preko 1000 brodova i 100 000 vojnika?",
       "answers": [
-        "Samantha",
-        "Samanta",
-        "Sementa"
+        "Bon",
+        "Bona"
       ],
       "image": null
     },
@@ -401,15 +409,20 @@
       "image": null
     },
     {
-      "id": "daily-ffa45343",
+      "id": "daily-09f0ae4d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koja je mjerna jedinica dobila ime po francuskom matematičaru i fizičaru Blaiseu Pascalu?",
+      "question": "Kojem se škotskom kemičaru pripisuje otkriće i izolacija dušika?",
       "answers": [
-        "Paskal",
-        "Pascal",
-        "Pa"
+        "Danielu Rutherfordu",
+        "Daniel Rutherford",
+        "Danijelu Ruterfordu",
+        "Danijel Ruterford",
+        "Rutherfordu",
+        "Rutherford",
+        "Ruterfordu",
+        "Ruterford"
       ],
       "image": null
     },
@@ -430,17 +443,13 @@
       "image": null
     },
     {
-      "id": "daily-d1ebb3fc",
+      "id": "daily-3fdd93c2",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Ako nešto košta 200 € i pojeftini 25 %, koliko košta nakon pojeftinjenja?",
+      "question": "Kada bi u Nizozemskoj čuli 'De ooievaar brengt baby's' saznali bi da i kod njih bebe donosi koja životinja?",
       "answers": [
-        "150",
-        "Sto pedeset",
-        "Hundred fifty",
-        "Handred fifti",
-        "CL"
+        "Roda"
       ],
       "image": null
     }

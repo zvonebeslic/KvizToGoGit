@@ -1,30 +1,37 @@
 {
   "version": 2,
   "date": "2027-01-04",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-bd81e594",
+      "id": "daily-82cb4a13",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Koji planet je poznat po svojim prstenovima građenim od leda i stijena?",
+      "topic": "Zemljopis",
+      "question": "'Amhrán na bhFiann' je službena himna koje europske otočne države?",
       "answers": [
-        "Saturn"
+        "Irske",
+        "Irska",
+        "Ireland",
+        "Ajrlend",
+        "Irlend",
+        "Ajlend"
       ],
       "image": null
     },
     {
-      "id": "daily-961c4e1c",
+      "id": "daily-98ca2b7d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kako zovemo blisku, često dugotrajnu interakciju dvaju organizama različitih vrsta?",
+      "topic": "Zemljopis",
+      "question": "Koje Makedonsko-Albansko jezero svoje ime može pronaći i na popisu 'jezera' saturnovog prstena Titana?",
       "answers": [
-        "Simbioza"
+        "Ohridsko",
+        "Ohrid",
+        "Ohrids"
       ],
       "image": null
     },
@@ -60,58 +67,56 @@
       "image": null
     },
     {
-      "id": "daily-c937783d",
+      "id": "daily-a64e5543",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji kemijski element poznamo po simbolu 'Li'?",
+      "question": "Kako se zove prva faza diobe jezgre tjelesnih stanica, koja slijedi nakon interfaze?",
       "answers": [
-        "Litij",
-        "Litium",
-        "Lithium",
-        "Litijum"
+        "Mitoza"
       ],
       "image": null
     },
     {
-      "id": "daily-ac7beb35",
+      "id": "daily-b16a65ea",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Tko je Posejdonov pandan u rimskoj mitologiji?",
+      "question": "Koja ptica se često povezivala s Jupiterom, vrhovnim rimskim bogom, simbolizirajući njegovu moć i dominaciju?",
       "answers": [
-        "Neptun"
+        "Orao"
       ],
       "image": null
     },
     {
-      "id": "daily-34ec4343",
+      "id": "daily-232913b6",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Nakon Bitke za Britaniju, koji je britanski premijer izrekao znamenitu pohvalu pilotima riječima da 'nikada toliko mnogo ljudi nije dugovalo toliko malom broju'?",
+      "topic": "Brendovi",
+      "question": "Koji je geometrijski oblik zaštitno obilježje klasične pločice čokolade Ritter Sport?",
       "answers": [
-        "Winston Churchill",
-        "Vinston Črčil",
-        "Churchill",
-        "Čurčil",
-        "Črčil"
+        "Kvadrat",
+        "Kvadar",
+        "Square",
+        "Skver"
       ],
       "image": null
     },
     {
-      "id": "daily-e29fcbe9",
+      "id": "daily-6c91e403",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je britanski istraživač krenuo prema Južnom polu 1911.g. s ciljem da na njega dođe prvi u povijesti, stigao ondje tek nakon Roalda Amundsena, a zatim sa svojim ljudima stradao tijekom povratka?",
+      "topic": "Znanost",
+      "question": "Koji ugljikovodici u hrvatskom nazivlju završavaju na nastavak 'in' a u engleskom 'yne'?",
       "answers": [
-        "Robert Falcon Scott",
-        "Robert Falkon Skot",
-        "Falcon Scott",
-        "Falkon Skot",
-        "Scott",
-        "Skot"
+        "Alkini",
+        "Alcyne",
+        "Alkine",
+        "Alkin",
+        "Alcyn",
+        "Alcynes",
+        "Alkynes",
+        "Alkines"
       ],
       "image": null
     },
@@ -131,32 +136,32 @@
       "image": null
     },
     {
-      "id": "daily-4053989d",
+      "id": "daily-a3bcb38a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Kojim su planinskim lancem Španjolska i Portugal odvojeni od ostatka Europe?",
+      "question": "U kojem se glavnom gradu spajaju Bijeli i Plavi Nil?",
       "answers": [
-        "Pirinejima",
-        "Pirineji",
-        "Pyrenees",
-        "Pirinejs",
-        "Pirines",
-        "Pirenes"
+        "Khartoumu",
+        "Khartoum",
+        "Kartum",
+        "Kartumu",
+        "Kartom",
+        "Kartomu"
       ],
       "image": null
     },
     {
-      "id": "daily-7853e18e",
+      "id": "daily-a855a9fe",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Tko je režirao kultnu trilogiju 'Kum'?",
+      "topic": "Glazba",
+      "question": "Dvije žice od konjske dlake i rezbarena konjska glava na vrhu vrata prepoznatljiva su obilježja kojeg mongolskog glazbala?",
       "answers": [
-        "Francis Ford Coppola",
-        "Francis Ford Kopola",
-        "Coppola",
-        "Kopola"
+        "Morin khuur",
+        "Morin Kur",
+        "MorinKhur",
+        "Morinkur"
       ],
       "image": null
     },
@@ -175,38 +180,41 @@
       "image": null
     },
     {
-      "id": "daily-59aa9724",
+      "id": "daily-fd14ae70",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Jedna od najpopularnijih svjetskih bajki, ona o Ivici i Marici, nastala je iz pera koje braće?",
+      "question": "Kako se zove mladi protagonist Stevensonova romana 'Otok s blagom' u čije ruke dospijeva karta s označenim mjestom skrivenog blaga?",
       "answers": [
-        "Grimm",
-        "Grim"
+        "Jim Hawkins",
+        "Džim Havkins",
+        "Džim Havkin",
+        "Džim Hovkin"
       ],
       "image": null
     },
     {
-      "id": "daily-50df4f40",
+      "id": "daily-864be08c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Kako se zove planet s kojeg dolazi Superman?",
+      "topic": "Povijest",
+      "question": "Kako se zvao osnivač Akadskog Carstva, koji je ujedinio velik dio Mezopotamije, osnovao prvo veliko carstvo u povijesti i porazio sumerskog vladara Lugalzagesija?",
       "answers": [
-        "Krypton",
-        "Kripton"
+        "Sargon",
+        "Šaru Kinu",
+        "Šarukinu",
+        "Šargon"
       ],
       "image": null
     },
     {
-      "id": "daily-8903f378",
+      "id": "daily-f59dd797",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "S kojim singlom je debitirala Britney Spears te se odmah vinula na vrhove svjetskih ljestvica?",
+      "question": "Bez zvuka ovog glazbala s mijehom teško je zamisliti tradicionalni argentinski tango, kojemu njegov prepoznatljiv, pomalo sjetan zvuk daje poseban ugođaj. Kako se zove ovaj instrument srodan harmonici, koji umjesto klavirskih tipki ima gumbe s obje strane?",
       "answers": [
-        "Baby One More Time",
-        "Bejbi on mor tajm"
+        "Bandoneon"
       ],
       "image": null
     },
@@ -227,14 +235,16 @@
       "image": null
     },
     {
-      "id": "daily-7a8ca2ee",
+      "id": "daily-25d4f929",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "'Tupras Stadyumu' je nogometni stadion na kojem svoje domaće utakmice igra koji velikan turskog nogometa?",
+      "question": "Na kojem nogometnom stadionu svoje domaće utakmice igra Real Madrid?",
       "answers": [
-        "Besiktas",
-        "Bešiktaš"
+        "Santiago Bernabeu",
+        "Bernabeu",
+        "Santiago Bernabeuu",
+        "Bernabeuu"
       ],
       "image": null
     },
@@ -250,21 +260,13 @@
       "image": null
     },
     {
-      "id": "daily-2ea20dab",
+      "id": "daily-bfbe40ec",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koju ličnost tražimo, ako znamo da je izabran za gradonačelnika Buffaloa, za guvernera New Yorka i za predsjednika SAD-a?",
+      "question": "Kada bi se 40. predsjednik SAD-a, prezimena Reagan, potpisao samo inicijalima, dobili bi koja slova?",
       "answers": [
-        "Grover Cleveland",
-        "Cleveland",
-        "Klivelend",
-        "Klevelend",
-        "Kleveland",
-        "Clevelanda",
-        "Klivelenda",
-        "Klevelenda",
-        "Klevelanda"
+        "RWR"
       ],
       "image": null
     },
@@ -288,17 +290,15 @@
       "image": null
     },
     {
-      "id": "daily-975ad238",
+      "id": "daily-d08d6f5f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Što je, prema narodnoj poslovici, najbolje kovati dok je vruće?",
+      "topic": "Gaming",
+      "question": "Koja je kompanija 1981.g. objavila arkadnu videoigru Defender?",
       "answers": [
-        "Željezo",
-        "Metal",
-        "Čelik",
-        "Gožđe",
-        "Gvožđe"
+        "Williams",
+        "Vilijams",
+        "Viliams"
       ],
       "image": null
     },
@@ -317,35 +317,25 @@
       "image": null
     },
     {
-      "id": "daily-14570b07",
+      "id": "daily-722b094a",
       "type": "blitz",
-      "difficulty": 4,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je sa Justinom Bieberom otpjevao pjesmu 'Stay'?",
+      "question": "Dug vrat, dvije žice i važna uloga u kazahstanskoj tradiciji obilježja su kojeg glazbala na kojem se izvode skladbe zvane 'kuy'?",
       "answers": [
-        "The Kid Laroi",
-        "D Kid Laroi",
-        "Kid Laroi",
-        "Charlton Kenneth Jeffrey Howard",
-        "Laroi"
+        "Dombra"
       ],
       "image": null
     },
     {
-      "id": "daily-6e65a87a",
+      "id": "daily-956f601b",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "U kojoj bajci možemo susresti ‘Monstra’, divovsko morsko čudovište koje guta brodove i njihove posade?",
+      "question": "Koji je gusarski kapetan sakrio blago te ga označio na zemljovidnoj karti, a koja je kasnije u ruke došla Jimu Hawkinsu u knjizi 'Otok s blagom'?",
       "answers": [
-        "Pinokiju",
-        "Pinokijo",
-        "Pinokiu",
-        "Pinokio",
-        "Pinocchio",
-        "Pinocchiu",
-        "Pinochio",
-        "Pinochiu"
+        "Kapetan Flint",
+        "Flint"
       ],
       "image": null
     },
@@ -378,28 +368,44 @@
       "image": null
     },
     {
-      "id": "daily-f933457c",
+      "id": "daily-8f5477d2",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji ocean zapljuskuje zapadnu obalu Južne Amerike?",
+      "topic": "Showbiz",
+      "question": "Zlatnu medalju na natjecanju u brazilskom jiu-jitsuu u Milton Keynesu 2022. godine, iznenadivši javnost sportskim umijećem, osvojio je koji britanski glumac?",
       "answers": [
-        "Tihi ocean",
-        "Pacifik",
-        "Pacifički",
-        "Tihi",
-        "Pacific"
+        "Tom Hardy",
+        "Tom Hardi",
+        "Hardy",
+        "Hardi"
       ],
       "image": null
     },
     {
-      "id": "daily-97ecfe7b",
+      "id": "daily-837bd740",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kako se zove nastamba u kojoj žive pčele?",
+      "topic": "Gaming",
+      "question": "Koji je po redu PlayStation Sony predstavio 2000.g. i koji je poslije postao najprodavanija igraća konzola svih vremena?",
       "answers": [
-        "Košnica"
+        "PlayStation 2",
+        "PS2",
+        "Ps 2",
+        "Dvicu",
+        "Drugi",
+        "Dva",
+        "2",
+        "Two",
+        "Tvu",
+        "Tu",
+        "II",
+        "Dvojka",
+        "Plejstejšn 2",
+        "Playstation dva",
+        "2nd",
+        "Plejstejšn dva",
+        "Second",
+        "Seknd"
       ],
       "image": null
     },
@@ -417,16 +423,14 @@
       "image": null
     },
     {
-      "id": "daily-005a2159",
+      "id": "daily-efd93b01",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se naziva njemački stil piva čije ime doslovno upućuje na dim, a posebno se povezuje s Bambergom?",
+      "question": "Kako se zove rezultat množenja?",
       "answers": [
-        "Rauchbier",
-        "Rauhbir",
-        "Rauch beer",
-        "Dimljeno pivo"
+        "Umnožak",
+        "Produkt"
       ],
       "image": null
     }

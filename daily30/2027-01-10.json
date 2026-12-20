@@ -1,193 +1,215 @@
 {
   "version": 2,
   "date": "2027-01-10",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-358a8767",
+      "id": "daily-7df26b6c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koje slovo u periodnom sustavu elemenata predstavlja fosfor?",
+      "question": "Kako se zove matematički broj približno jednak 3,14159?",
       "answers": [
-        "P"
+        "Pi",
+        "π",
+        "Pi broj",
+        "Ludolfov",
+        "Ludolfov broj",
+        "Pi br",
+        "Ludolfov br"
       ],
       "image": null
     },
     {
-      "id": "daily-d52af441",
+      "id": "daily-d43036d3",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "Rimski konzul Marko Porcije Katon Stariji je većinu svojih govora u senatu završavao rečenicom da spaliti treba koga?",
+      "question": "Tko je bio vođa britanskih plemena koja su pružala otpor Cezaru za njegova osvajanja britanijom?",
       "answers": [
-        "Kartagu",
-        "Kartaga"
+        "Kasivelaun",
+        "Cassivellaunus",
+        "Kasivelaunus"
       ],
       "image": null
     },
     {
-      "id": "daily-6639de9e",
+      "id": "daily-672ead31",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji nogometni klub igra na Estadio de Dragao tj. Zmajevom Stadionu?",
+      "question": "Alessandro del Piero je u svojoj nogometnoj karijeri talijansku Seriu B igrao sa dva kluba. Dvije sezone s Padovom te jednu s kim?",
       "answers": [
-        "Porto"
+        "Juventusom",
+        "Juventus",
+        "Juveom",
+        "Juve",
+        "Juv"
       ],
       "image": null
     },
     {
-      "id": "daily-e35e4dd3",
+      "id": "daily-00431451",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je antički grčki filozof tradicionalno povezan s paradoksalnom izrekom 'Znam da ništa ne znam', kojom se naglašava svijest o granicama vlastitog znanja?",
+      "topic": "Glazba",
+      "question": "Oscarom nagrađenu pjesmu 'Streets of Philadelphia', napisanu za istoimeni film, izveo je koji američki rock-glazbenik?",
       "answers": [
-        "Sokrat",
-        "Socrates",
-        "Sokrates"
+        "Bruce Springsteen",
+        "Brus Springstin",
+        "Springsteen",
+        "Springstin"
       ],
       "image": null
     },
     {
-      "id": "daily-6cb40c4f",
+      "id": "daily-37d86680",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "7 rimskih brežuljaka su: Palatin, Aventin, Celij, Viminal, Kvirinal, Eskvilin i koji još?",
+      "question": "Koji je površinom najveći otok koji je u cijelosti bio pod rimskom vlašću?",
       "answers": [
-        "Kapitol",
-        "Kapitolij",
-        "Capitolium"
+        "Sicilija",
+        "Sicilia"
       ],
       "image": null
     },
     {
-      "id": "daily-1339a4a2",
+      "id": "daily-86e1353a",
       "type": "blitz",
       "difficulty": 1,
       "topic": "Zemljopis",
-      "question": "Koje je boje križ na švicarskoj zastavi?",
+      "question": "Keops, Kefren i Mikeren su svoje piramide sagradili na području koje današnje države?",
       "answers": [
-        "Bijele",
-        "Bijela",
-        "White",
-        "Vajt",
-        "Weiss",
-        "Vajs"
+        "Egipta",
+        "Egipat",
+        "Egypt",
+        "Edžipt",
+        "Egipt",
+        "Eđipt",
+        "Egipata",
+        "Egypta",
+        "Edžipta",
+        "Eđipta"
       ],
       "image": null
     },
     {
-      "id": "daily-e0e50567",
+      "id": "daily-b7ca6aea",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Slaven Bilić je u Premiership 2020. godine uveo West Bromwich Albion, a Sergej Jakirović je 2026. godine u najviši rang engleskog nogometa odveo koji klub?",
+      "question": "Koji je trener vratio Juventus iz druge u prvu talijansku nogometnu ligu 2007.g.?",
       "answers": [
-        "Hull City",
-        "Hull",
-        "Hal Siti",
-        "Hal",
-        "Hul"
+        "Didier Deschamps",
+        "Didijer Dešamp",
+        "Didie Dešamp",
+        "Deschamps",
+        "Dešamp"
       ],
       "image": null
     },
     {
-      "id": "daily-6e08e3af",
+      "id": "daily-84486709",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove zadani muški lik iz Minecrafta, prepoznatljiv po plavoj majici i plavim hlačama?",
+      "question": "Kako se zvala američka organizacija osnovana 1981.g. s ciljem bilježenja najboljih rezultata i rekorda u arkadnim videoigrama?",
       "answers": [
-        "Steve",
-        "Stiv"
+        "Twin Galaxies",
+        "Tvin Galaksis",
+        "Galaktičke blizanke",
+        "Glaktički blizanci"
       ],
       "image": null
     },
     {
-      "id": "daily-3eecc364",
+      "id": "daily-f723b875",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koji je američki predsjednik mandat obnašao svega 6 mjeseci i 15 dana?",
+      "question": "Koji je Edisonov izum zabilježio glas Benjamina Harrisona, 23-eg predsjednika SAD-a?",
       "answers": [
-        "James Abram Garfield",
-        "Garfield",
-        "Garfild"
+        "Fonograf",
+        "Phonograph"
       ],
       "image": null
     },
     {
-      "id": "daily-4ada1e60",
+      "id": "daily-0b39454b",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Tijekom 2. svjetskog rata, u kojem je britanskom mjestu djelovao tajni centar u kojem su matematičari, lingvisti i kriptoanalitičari radili na razbijanju njemačkih šifri?",
+      "question": "Neslužbeno geslo Američke Poštanske Službe (USPS) koje glasi: 'Niti snijeg, niti kiša, niti vrućina, niti tama noći ne sprečavaju ove pismonoše u brzom obavljanju njihovih zadataka', zapravo je posuđeni antički zapis koji je napisao koji starogrčki povjesničar, koji je ovim riječima opisivao bezprijekorne perzijske pismonoše?",
       "answers": [
-        "Bletchley Park",
-        "Bletlej Park",
-        "Bletchley",
-        "Bletlej",
-        "Blekli Park",
-        "Blekli",
-        "Bleklej",
-        "Bleklej Park",
-        "Blečli Park",
-        "Blečli"
+        "Herodot",
+        "Herodota",
+        "Herodoth",
+        "Herodotus"
       ],
       "image": null
     },
     {
-      "id": "daily-fb401523",
+      "id": "daily-2f479a35",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se naziva malo okruglo pokrivalo za glavu koje tradicionalno nose židovski muškarci kao znak poštovanja prema Bogu?",
+      "question": "Kako se naziva najizoliranija točka na Zemlji, od koje su najbliža kopna otok Ducie iz otočja Pitcairn, otočić Motu Nui uz Uskršnji otok te otok Maher uz obalu Antarktike, udaljeni gotovo 2700 kilometara od te točke?",
       "answers": [
-        "Kipa",
-        "Kippah",
-        "Jarmulka",
-        "Kipah"
+        "Point Nemo",
+        "Nemo Point",
+        "Nemo"
       ],
       "image": null
     },
     {
-      "id": "daily-848d7794",
+      "id": "daily-477d75a7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Kako se naziva najviša ocjena u judu kojom se borba može odmah završiti?",
+      "question": "Kako se naziva pobjeda kada se protivnik nakon brojanja ne može nastaviti boriti?",
       "answers": [
-        "Ippon",
-        "Ipon"
+        "Nokaut",
+        "Knockout",
+        "Nokaut",
+        "KO",
+        "Knock Out",
+        "Nok aut",
+        "NA"
       ],
-      "image": null
+      "image": null,
+      "rarity": "platinum"
     },
     {
-      "id": "daily-7971d4a2",
+      "id": "daily-5a5ddf59",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koja naizgled bezazlena voda, prema poslovici, 'brege dere'?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koji je političar i državnik iz Virginije obnašao dužnost četvrtog predsjednika SAD-a?",
       "answers": [
-        "Tiha voda",
-        "Tiha"
+        "James Madison",
+        "Dzejms Medison",
+        "Madison",
+        "Medison"
       ],
       "image": null
     },
     {
-      "id": "daily-2dd856ed",
+      "id": "daily-0cee95da",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koja biljka se nalazi na kovanici od 10 lipa?",
+      "topic": "Zemljopis",
+      "question": "Kako se zove velika poslovna četvrt u Parizu, ujedno i najveća u Europi, gdje svakodnevno na posao dolazi preko 150 000 osoba. U njoj je ujedno i sjedište europskog nadzornog tijela za bankaratvo?",
       "answers": [
-        "Duhan"
+        "La Defensa",
+        "Defensa",
+        "La Defens",
+        "Defens",
+        "Le Defensa",
+        "Le defens"
       ],
       "image": null
     },
@@ -205,25 +227,37 @@
       "image": null
     },
     {
-      "id": "daily-b2c91325",
+      "id": "daily-0db7665f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji je kemijski element otkrila Marie Curie a dobio je ime po državi u kojoj je rođena?",
+      "question": "Mjerna jedinica koja se koristi za električni kapacitet je dobila ime po kojem britanskom znanstveniku?",
       "answers": [
-        "Polonij",
-        "Po"
+        "Michaelu Faradayu",
+        "Majkelu Faradeju",
+        "Mihaelu Faradeju",
+        "Michael Faraday",
+        "Majkl Faradej",
+        "Mihael Faradej",
+        "Faradayju",
+        "Faraday",
+        "Faradays",
+        "Faradeju",
+        "Faradej",
+        "Faradejs"
       ],
       "image": null
     },
     {
-      "id": "daily-93f4170f",
+      "id": "daily-be7627d3",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Koji stručni naziv koristimo kad opisujemo sposobnost šišmiša da 'gleda' zvukom?",
+      "topic": "Zemljopis",
+      "question": "'Velika Plava Rupa' je kao podvodna rupa postala svjetski fenomen i popularno mjesto za turiste, a nalazi se u sklopu koraljnog grebena koje države?",
       "answers": [
-        "Eholokacija"
+        "Belize",
+        "Belizea",
+        "Beliza"
       ],
       "image": null
     },
@@ -244,60 +278,43 @@
       "image": null
     },
     {
-      "id": "daily-da09c212",
+      "id": "daily-948680f8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Švedski ratni brod 'Vasa' iz 17-og stoljeća koji se nije uspio proslaviti u ratu jer je potonuo prije nego je preplovio svoju prvu nautičku milju, bio je izgrađen za kojeg švedskog kralja?",
+      "topic": "Znanost",
+      "question": "Glavni sastojak većine računalnih čipova je koji kemijski element, ujedno i odličan poluvodič?",
       "answers": [
-        "Gustav II. Adolf",
-        "Gustava II.",
-        "Gustava 2.",
-        "Gustava drugog",
-        "Gustava 2nd",
-        "Gustavs second",
-        "Gustavs seknd",
-        "Gustav",
-        "Gustava",
-        "Adolf",
-        "Adolfa",
-        "Adolfs",
-        "Gustavs"
+        "Silicij",
+        "Silicon",
+        "Silikon",
+        "Silicium",
+        "Silicijum"
       ],
       "image": null
     },
     {
-      "id": "daily-07a3a90c",
+      "id": "daily-7d52e72c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je glazbenik poznat po hitu 'Rocket Man'?",
+      "question": "Koji je finski skladatelj 1899. godine skladao simfonijsku poemu 'Finlandia', koja je postala simbolom finskog nacionalnog identiteta i otpora ruskoj vlasti?",
       "answers": [
-        "Elton John",
-        "Elton Džon",
-        "John",
-        "Džon",
-        "Reginald Kenneth Dwight",
-        "Elton Hercules John"
+        "Jean Sibelius",
+        "Žan Sibelius",
+        "Sibelius",
+        "Sibelijus"
       ],
       "image": null
     },
     {
-      "id": "daily-78fcbc20",
+      "id": "daily-b1820c47",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je francuski bukanir iz 17. stoljeća, pravim imenom Jean-David Nau, dobio nadimak prema francuskom gradu Les Sables-d’Olonne?",
+      "topic": "Gaming",
+      "question": "Koja je japanska kompanija razvila arkadnu videoigru Snow Bros. iz 1990.g.?",
       "answers": [
-        "François l’Olonnais",
-        "Francois l’Olonnais",
-        "L’Olonnais",
-        "I olonnais",
-        "Iolonais",
-        "Iolnais",
-        "Iolonnais",
-        "Iolonai",
-        "I olonai"
+        "Toaplan",
+        "Toeplen"
       ],
       "image": null
     },
@@ -315,15 +332,20 @@
       "image": null
     },
     {
-      "id": "daily-6ad49ab3",
+      "id": "daily-58ab803e",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko pjeva hit 'Rolling in the Deep'?",
+      "question": "Maurice Martenot predstavio je 1928.g. elektronički instrument koji omogućuje promjenu visine tona pomicanjem prstena uz žicu. Koje je ime dobio taj instrument?",
       "answers": [
-        "Adele",
-        "Adele Laurie Blue Adkins",
-        "Adel"
+        "Martenotovi valovi",
+        "Ondes Martenot",
+        "Martenot",
+        "Martenotov",
+        "Martenotovi",
+        "Martenots",
+        "Ondes Musicales",
+        "Ondes Muzikales"
       ],
       "image": null
     },
@@ -343,40 +365,57 @@
       "image": null
     },
     {
-      "id": "daily-775c810e",
+      "id": "daily-1d0f9e9a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Pod kojim umjetničkim imenom nastupa Ivana Ranilović, pjevačica koja je od plesnih hitova grupe ET stigla do solo karijere i mentorske stolice u The Voiceu?",
+      "question": "Koja je američka pjevačica i flautistica 2022.g. zasvirala na kristalnoj flauti američkog predsjednika Jamesa Madisona, povijesnom instrumentu iz zbirke Kongresne knjižnice?",
       "answers": [
-        "Vanna",
-        "Vana"
+        "Lizzo",
+        "Lizo",
+        "Melissa Viviane Jefferson",
+        "Melissa Viviene",
+        "Viviene Jefferson",
+        "Vivijen Džeferson"
       ],
       "image": null
     },
     {
-      "id": "daily-188b0f8c",
+      "id": "daily-7448f748",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koji je američki predsjednik poznat po frazi 'Ask not what your country can do for you'?",
+      "topic": "Znanost",
+      "question": "Kojim bi stručnim pojmom jedan kemičar mogao opisati proces u kojem netko na slamku unosi tekućinu u sebe?",
       "answers": [
-        "John F. Kennedy",
-        "Džon Kenedi",
-        "Kennedy",
-        "Kenedi",
-        "JFK"
+        "Apsorpcija",
+        "Absorption",
+        "Apsorpcijom",
+        "Absorpšn"
       ],
       "image": null
     },
     {
-      "id": "daily-3d090670",
+      "id": "daily-8b7d9b5e",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "Pavle Čutura 'Paja' i Živadin Jarić 'Jare' protagonisti su koje humoristične tv serije?",
+      "topic": "AntickiRim",
+      "question": "Početkom kojeg stoljeća je sagrađen Burnum, rimski vojni logor nedaleko od Knina?",
       "answers": [
-        "Kamiondžije"
+        "1. Stoljeća",
+        "Prvog stoljeća",
+        "1 stoljeća",
+        "1. St",
+        "1 st",
+        "Prvog st",
+        "Početkom prvog stoljeća",
+        "Početkom 1. Stoljeća",
+        "Početkom 1. St",
+        "1",
+        "1.",
+        "Prvog",
+        "Jedan",
+        "First",
+        "1st"
       ],
       "image": null
     },
@@ -394,30 +433,13 @@
       "image": null
     },
     {
-      "id": "daily-f4d0ea1f",
+      "id": "daily-a7a9b11f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "John Wilkes Booth i Lee Harvey Oswald su usmrtili predsjednike koje države?",
+      "question": "Kada bi se 10. predsjednik SAD-a, prezimena Tyler, potpisao samo inicijalima, dobili bi koja slova?",
       "answers": [
-        "SAD-a",
-        "Američke",
-        "American",
-        "Sjedinjenih Američkih Država",
-        "Američkih Država",
-        "SAD",
-        "USA-ja",
-        "USA",
-        "United States",
-        "United States of America",
-        "US",
-        "US-a",
-        "Sjedinjenih Država",
-        "States of America",
-        "Junajted Stejts of Amerika",
-        "Stejts of Amerika",
-        "Junajted Stejts",
-        "Ameriken"
+        "JT"
       ],
       "image": null
     },

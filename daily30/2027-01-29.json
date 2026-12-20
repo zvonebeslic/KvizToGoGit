@@ -1,36 +1,33 @@
 {
   "version": 2,
   "date": "2027-01-29",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-6268c01b",
+      "id": "daily-08c36acb",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koji je najveći sisavac na Zemlji?",
+      "topic": "Showbiz",
+      "question": "Koji je hrvatski skladatelj, poznat po brojnim hitovima grupe Magazin i radu sa sastavom Madre Badessa, 2021. godine predstavio projekt 'Misa Mediterana', u kojem je spojio sakralnu i pop-glazbu?",
       "answers": [
-        "Plavi kit",
-        "kit",
-        "Blue whale",
-        "Plavetni Kit",
-        "Blu Vejl"
+        "Tonči Huljić",
+        "Huljić"
       ],
       "image": null
     },
     {
-      "id": "daily-574098ff",
+      "id": "daily-0d1bf10d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koju kraticu ima međunarodna organizacija koja upravlja svjetskim rukometom i organizira svjetska prvenstva?",
+      "question": "Kako se u golfu naziva štap koji se prvenstveno koristi za završne, kratke udarce po greenu prem rupi?",
       "answers": [
-        "IHF",
-        "I ha ef",
-        "Ihaef"
+        "Putter",
+        "Pater",
+        "Puter"
       ],
       "image": null
     },
@@ -47,86 +44,74 @@
       "image": null
     },
     {
-      "id": "daily-5a76fa44",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Film",
-      "question": "Tko glumi Jordana Belforta u filmu 'Vuk s Wall Streeta' (The Wolf of Wall Street)?",
-      "answers": [
-        "Leonardo DiCaprio",
-        "Leonardo Dikaprio",
-        "DiCaprio",
-        "Dikaprio",
-        "Leonardo Wilhelm DiCaprio"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-b8d33ba2",
+      "id": "daily-2248a34c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koja je država, iako je prije 1. svjetskog rata pripadala Trojnom savezu s Njemačkom i Austro-Ugarskom, 1915.g. promijenila stranu i objavila rat Austro-Ugarskoj?",
+      "question": "Koji babilonski bog svojom ulogom najviše podsjeća na grčkog Zeusa, rimskog Jupitera i nordijskog Odina?",
       "answers": [
-        "Italija",
-        "Italy",
-        "Itali",
-        "It",
-        "Ita",
-        "Talijani",
-        "Talians",
-        "Talijanska",
-        "Italijanska",
-        "Italije"
+        "Merduk",
+        "Marduk"
       ],
       "image": null
     },
     {
-      "id": "daily-7d0a741a",
-      "type": "blitz",
-      "difficulty": 2,
-      "topic": "Sport",
-      "question": "Koja država je osvojila Svjetsko prvenstvo u nogometu 2018. godine?",
-      "answers": [
-        "Francuska",
-        "France",
-        "Fra",
-        "Francuzi",
-        "Frenč",
-        "French"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-77ebe0b7",
+      "id": "daily-0208d198",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je francuski gusar navodno bacio kriptogram među gomilu ljudi neposredno prije pogubljenja i izazvao okupljene da pronađu njegovo blago, stvarajući jednu od najtrajnijih legendi o zakopanom gusarskom bogatstvu?",
+      "topic": "Povijest",
+      "question": "Kako se zvala mezopotamska božica majka, zaštitnica poroda i stvaranja ljudi, poznata i pod imenom Mami?",
       "answers": [
-        "La Buse",
-        "La Bouche",
-        "La Bus",
-        "La Buše",
-        "Olivier Levasseur",
-        "Olivie Levaser",
-        "Levasseur",
-        "Levaser"
+        "Nintu"
       ],
       "image": null
     },
     {
-      "id": "daily-89354286",
+      "id": "daily-07d5382e",
       "type": "blitz",
-      "difficulty": 5,
-      "topic": "Glazba",
-      "question": "Koji glazbeni instrument u kristalnom izadnju šalje Claude Laurent, Jamesu Madisonu za njegov drugi mandat predsjednika SAD-a?",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Koji je turski dizač utega, olimpijski prvak i svjetski pobjednik visok oko 147 cm zbog nevjerojatne snage dobio nadimak 'Džepni Herkul'?",
       "answers": [
-        "Flautu",
-        "Flauta"
+        "Naim Suleymanoglu",
+        "Suleymanoglu",
+        "Sulejmanoglu",
+        "Naim Sulejmanoglu"
       ],
-      "image": null,
-      "rarity": "golden"
+      "image": null
+    },
+    {
+      "id": "daily-40ec2f0c",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Koji se general konfederacije američkih država proslavio pobjedama u mnogim bitkama američkog građanskog rata, da bi se na kraju predao Uniji kod Appomattoxa?",
+      "answers": [
+        "Robert Edward Lee",
+        "Robert Lee",
+        "Edward Lee",
+        "Lee",
+        "Robert Edvard Li",
+        "Robert Li",
+        "Edvard Li",
+        "Li",
+        "Robert Edvard Le",
+        "Robert Le",
+        "Edvard Le",
+        "Le"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-f4694bf9",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Glazba",
+      "question": "Kako se zove tradicionalno zapadnoafričko žičano glazbalo s rezonatorom od tikve i najčešće 21 žicom, koje koriste grioti, glazbenici i pripovjedači koji čuvaju usmenu povijest svojih naroda?",
+      "answers": [
+        "Kora"
+      ],
+      "image": null
     },
     {
       "id": "daily-fa8e7720",
@@ -143,16 +128,16 @@
       "image": null
     },
     {
-      "id": "daily-e32d2abc",
+      "id": "daily-c0b04dfb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koji je poznati Nintendov dizajner osmislio likove Donkey Konga i Super Marija kao JumpMana te režirao originalnu igru Donkey Kong iz 1981.g.?",
+      "question": "Kako se igra Minecraft zvala na samom početku razvoja 2009. godine?",
       "answers": [
-        "Shigeru Miyamoto",
-        "Šigeru Mijamoto",
-        "Miyamoto",
-        "Mijamoto"
+        "Cave Game",
+        "Kejv Gejm",
+        "Cave",
+        "Kejv"
       ],
       "image": null
     },
@@ -168,43 +153,55 @@
       "image": null
     },
     {
-      "id": "daily-84b5589d",
+      "id": "daily-aac55128",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Kako se zove najveća burza dionica po tržišnoj kapitalizaciji u SAD-u smještena u New Yorku?",
+      "topic": "Zemljopis",
+      "question": "Otok Europa, u vodama Indijskog Oceana, se nalazi između Madagaskara i koje još kopnene države?",
       "answers": [
-        "NYSE",
-        "New York Stock Exchange",
-        "Nju Jork Stok Eksčendž"
+        "Mozambika",
+        "Mocambiquea",
+        "Mozambiquea",
+        "Mozambiqa",
+        "Mocambiqa",
+        "Mozambik",
+        "Mocambique",
+        "Mozambique",
+        "Mozambiq",
+        "Mocambiq"
       ],
       "image": null
     },
     {
-      "id": "daily-1cee980d",
+      "id": "daily-38e4fd40",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je finsko-švedski istraživač brodom Vega između 1878. i 1879.g. prvi uspješno preplovio cijeli Sjeveroistočni prolaz uz sjevernu obalu Euroazije?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Andrew Jackson, prije nego je postao američki predsjednik je jednom prilikom sudjelovao u dvoboju pištoljima sa smrtnim ishodom. Protivnika je ubio nakon što je bio ranjen u prsa, a taj njegov protivnik ime i prezime dijeli sa jednim američkim piscem, autorom novele 'Valcer u Maratonu'. Kako se zvao taj protivnik?",
       "answers": [
-        "Adolf Erik Nordenskiöld",
-        "Adolf Erik Nordenskiold",
-        "Nordenskiöld",
-        "Nordenskiold",
-        "Nordenskjold"
+        "Charles Dickinson",
+        "Čarls Dikinson",
+        "Dickinson",
+        "Dikinson"
       ],
       "image": null
     },
     {
-      "id": "daily-458f2c3f",
+      "id": "daily-b2f9f4b0",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Tko je pjevačica pjesme 'Hips Don't Lie'?",
+      "question": "U glazbenoj suiti 'Karneval životinja' različiti instrumenti dočaravaju životinje, a jedna od najpoznatijih skladbi nosi naziv 'Labud', u kojoj violončelo oponaša graciozno kretanje ove ptice. Koji je francuski skladatelj 1886. godine napisao ovu suitu?",
       "answers": [
-        "Shakira",
-        "Šakira",
-        "Shakira Isabel Mebarak Ripoll"
+        "Camille Saint Saëns",
+        "Kamij Sen Sans",
+        "Saint Saens",
+        "Sen Sans",
+        "Saens",
+        "Sans",
+        "Sens",
+        "Sen Sens",
+        "Kamij Sen Sens"
       ],
       "image": null
     },
@@ -223,14 +220,20 @@
       "image": null
     },
     {
-      "id": "daily-16710a8c",
+      "id": "daily-03c44c66",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koji fiktivni šegrt ostavlja pismo majstoru da odlazi u svijet razgaziti čizmice i da će mu ih vratiti kada više nebudu tijesne?",
+      "question": "Scrooge je glavni lik u kojem romanu Charlesa Dickensa kojeg tijekom Božićnih praznika posjećuju tri duha: prošlosti, sadašnjosti i budućnosti?",
       "answers": [
-        "Šegrt Hlapić",
-        "Hlapić"
+        "Božićna Priča",
+        "Božićna Pjesma",
+        "A Christmas Carol",
+        "Christmas Carol",
+        "Kristmes Kerol",
+        "Kristmes Karol",
+        "Krismes Kerol",
+        "Krismes Karol"
       ],
       "image": null
     },
@@ -251,98 +254,95 @@
       "image": null
     },
     {
-      "id": "daily-54583ca4",
+      "id": "daily-17a6c33c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je nogometni trener vodio Borussiju Dortmund od 2008.g. do 2015.g.?",
+      "question": "Koji je njemački nogometni trener osvajao Ligu Prvaka sa dva različita njemačka kluba, Bayernom i Dortmundom?",
       "answers": [
-        "Jurgen Klopp",
-        "Jurgen Klop",
-        "Klopp",
-        "Klop"
+        "Ottmar Hitzfeld",
+        "Otmar Hicfeld",
+        "Hitzfeld",
+        "Hicfeld"
       ],
       "image": null
     },
     {
-      "id": "daily-e919781e",
+      "id": "daily-f2a4ef0c",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "Vojnici kojeg budućeg rimskog cara s vlasti uklanjaju cara Vitelija?",
+      "question": "Kako se zvao drugi rimski kralj, Romulov nasljednik?",
       "answers": [
-        "Vespazijana",
-        "Vespazijan",
-        "Vespasianus",
-        "Vespazijanus"
+        "Numa Pompilije",
+        "Numa Pompilius"
       ],
       "image": null
     },
     {
-      "id": "daily-6b008ad7",
+      "id": "daily-f9ab6bac",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Biljke koje se oprašuju uz pomoć insekata nazivamo kako?",
+      "topic": "AntickiRim",
+      "question": "Vizigoti provaljuju i pljačkaju Rim 410.g., a Vandali to ponavljaju nekoliko desetljeća poslije, koje točno godine?",
       "answers": [
-        "Entomofilne biljke",
-        "Entomofilne"
+        "455.",
+        "CDLV"
       ],
       "image": null
     },
     {
-      "id": "daily-2cf6ca76",
+      "id": "daily-ce2fa7df",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Koji je prvi dugometražni film u povijesti, koji je potpuno napravljen CGI tehnikom?",
+      "topic": "Zemljopis",
+      "question": "Koja je službena valuta u Gani?",
       "answers": [
-        "Priča o igračkama",
-        "Toy Story",
-        "Toj Stori"
+        "Cedi"
       ],
       "image": null
     },
     {
-      "id": "daily-dd71ee8c",
+      "id": "daily-b433fef8",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Snjeguljica i Trnoružica poznate su bajke koje su zapisala koja braća?",
+      "question": "U Andersenovoj bajci, koji je dio tijela Mala Sirena dobila umjesto repa?",
       "answers": [
-        "Grimm",
-        "Grim"
+        "Noge",
+        "Nogu",
+        "Leg",
+        "Legs"
       ],
       "image": null
     },
     {
-      "id": "daily-7c0fe681",
+      "id": "daily-10697400",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Kruna sv. Stjepana se nalazi na grbu koje europske države?",
+      "question": "Čiji morski tjesnac dijeli Rusiju od SAD-a?",
       "answers": [
-        "Mađarske",
-        "Mađarska",
-        "Hungary",
-        "Hangari",
-        "Hungari",
-        "Hangary",
-        "Madžarske",
-        "Madžarska"
+        "Beringov",
+        "Berings",
+        "Bering"
       ],
       "image": null
     },
     {
-      "id": "daily-14077d4a",
+      "id": "daily-919921ea",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Što se, prema poslovici, poznaje po jutru?",
+      "topic": "Glazba",
+      "question": "Sa samo 17 godina ova je pjevačica objavila hit 'Bad Guy', a njezin debitantski album osvojio je Grammy za album godine 2020. Tko je ona?",
       "answers": [
-        "Dan",
-        "Day",
-        "Dej"
+        "Billie Eilish",
+        "Bili Ajliš",
+        "Eilish",
+        "Ajliš",
+        "Ejliš",
+        "Bili Ejliš",
+        "Billie Eilish Pirate Baird O'Connell"
       ],
       "image": null
     },
@@ -362,58 +362,45 @@
       "image": null
     },
     {
-      "id": "daily-874e5e0a",
+      "id": "daily-51176b97",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "U kojoj je europskoj državi nastala IKEA, čiji plavo-žuti vizualni identitet podsjeća na boje zastave te države?",
+      "question": "Koji je McDonaldsov burger poslužio ekonomistima kao neočekivano pomagalo za uspoređivanje kupovne moći valuta, pa su tako skovali i index sa njegovim imenom?",
       "answers": [
-        "Švedskoj",
-        "Švedska",
-        "Sweden",
-        "Swedens",
-        "Sviden",
-        "Svidens",
-        "Swe",
-        "Šve",
-        "Sverige",
-        "Sverig"
+        "Big Mac",
+        "Big Mek",
+        "BigMac",
+        "BigMek"
       ],
       "image": null
     },
     {
-      "id": "daily-5c1fca9b",
+      "id": "daily-7af0f993",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Kako se zovu navijači FK Sarajeva?",
+      "question": "Koji je vratar najviše puta osvajao UEFA-inu nagradu za najboljeg europskog vratara godine, čak 5 puta?",
       "answers": [
-        "Horde Zla",
-        "Horda Zla"
+        "Manuel Neuer",
+        "Manuel Noer",
+        "Neuer",
+        "Noer",
+        "Nojer"
       ],
       "image": null
     },
     {
-      "id": "daily-2a5b642b",
+      "id": "daily-b19dc07b",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji se naziv koristi za skupinu drevnih božanstava sumerske i kasnije akadskobabilonske mitologije, koja su u moderno doba česta tema pseudoznanstvenih teorija o izvanzemaljcima?",
+      "question": "Kod kojeg je njemačkog grada 1813. Napoleon poražen u golemoj „Bitci naroda“, u kojoj su se protiv njega udružile Rusija, Pruska, Austrija i Švedska?",
       "answers": [
-        "Anunnaki",
-        "Anunaki",
-        "Anunakiji",
-        "Anunnakiji",
-        "Anunakis",
-        "Anunnakis",
-        "Anuna",
-        "Anunaku",
-        "Anunnaku",
-        "Ananaki",
-        "Anannaki",
-        "Dananuna",
-        "Danunana",
-        "Danunakena"
+        "Leipzig",
+        "Lajpcig",
+        "Leipziga",
+        "Lajpciga"
       ],
       "image": null
     },
@@ -433,19 +420,20 @@
       "image": null
     },
     {
-      "id": "daily-7a646044",
+      "id": "daily-56dc16c1",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koje ime nosi službeno odmaralište američkog predsjednika, a nalazi se u saveznoj državi Maryland?",
+      "question": "Slika 'Pad Alama', iz 1903.g. koju je naslikao Robert Jenkins Onderdonk, uprizoruje koga, da nakon istrošene municije, koristi svoju pušku kao palicu u borbi protiv meksikanaca?",
       "answers": [
-        "Camp David",
-        "Kamp Dejvid",
-        "Dejvid",
-        "David",
-        "Naval Support Facility Thurmont",
-        "Thurmont",
-        "Turmont"
+        "Davyja Crocketta",
+        "Dejvija Kroketa",
+        "Crocketta",
+        "Kroketa",
+        "Davy Crockett",
+        "Dejvi Kroket",
+        "Crockett",
+        "Kroket"
       ],
       "image": null
     }

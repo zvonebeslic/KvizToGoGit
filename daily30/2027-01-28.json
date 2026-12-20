@@ -1,53 +1,54 @@
 {
   "version": 2,
   "date": "2027-01-28",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-531adb3e",
+      "id": "daily-d8481fd2",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Koji je sveti grad islama u kojem se nalazi Kaaba/Ćaba?",
+      "topic": "AntickiRim",
+      "question": "Od kojeg plemenitog metala je bila rađena muralna kruna, kojom se nagrađivalo vojnika u starom rimu, koji se u boju prvi popeo i stao na neprijateljske zidine?",
       "answers": [
-        "Meka",
-        "Mecca",
-        "Mekka"
+        "Zlata",
+        "Zlato",
+        "Gold",
+        "Au"
       ],
       "image": null
     },
     {
-      "id": "daily-c773091c",
+      "id": "daily-863883be",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Skulpture koje ptice su pronađene u ruševinama Velikog Zimbabvea te su i danas nacionalni simbol suvremenog Zimbabvea?",
+      "topic": "Književnost",
+      "question": "Koja djevojčica živi u svom fiktivnom dvorcu zvanom Villa Villekulla?",
       "answers": [
-        "Orla",
-        "Orao",
-        "Eagle",
-        "Igl"
+        "Pipi Duga Čarapa",
+        "Pipi",
+        "Duga Čarapa",
+        "Pipi Langstrump",
+        "Pipi Langštrunf",
+        "Pippilotta",
+        "Pipilota",
+        "Pipi Long Socks",
+        "Pipi Long Soks"
       ],
       "image": null
     },
     {
-      "id": "daily-5a2ac902",
+      "id": "daily-a71c3b9e",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja se boja nalazi u srednjoj okomitoj pruzi zastave Italije?",
+      "question": "Kako se naziva prirodna legura zlata i srebra od koje su u drevnoj Lidiji kovane neke od prvih poznatih kovanica u povijesti?",
       "answers": [
-        "Bijela",
-        "Bijele",
-        "White",
-        "Vajt",
-        "Blanco",
-        "Blanko",
-        "Bianco",
-        "Bijanko"
+        "Elektrum",
+        "Electrum",
+        "Elektrum"
       ],
       "image": null
     },
@@ -89,25 +90,25 @@
       "image": null
     },
     {
-      "id": "daily-e1798a7f",
+      "id": "daily-5ef74623",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koji se glavni grad nalazi u anagramu 'tobago?",
+      "question": "Koja valuta je službeno sredstvo plaćanja u Mjanmaru?",
       "answers": [
-        "Bogota"
+        "Kjat",
+        "Mmk"
       ],
       "image": null
     },
     {
-      "id": "daily-a65cdb91",
+      "id": "daily-7192fe36",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "FloraFauna",
-      "question": "Na aukciji 1987. japanski magnat Jasuo Goto kupuje sliku Vincenta Van Gogha za, tada rekordnih 39,9 milijuna dolara na kojoj je bilo naslikano 15 čega?",
+      "topic": "Znanost",
+      "question": "Kako se naziva znanost koja proučava stara pisma urezana u kamen, metal ili glinu?",
       "answers": [
-        "Suncokreta",
-        "Suncokret"
+        "Epigrafika"
       ],
       "image": null
     },
@@ -167,24 +168,36 @@
       "image": null
     },
     {
-      "id": "daily-cc422f7a",
+      "id": "daily-8e34fd20",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Dok je Francis Drake između 1577. i 1580.g. oplovljavao svijet, nizozemske su se pokrajine borile za neovisnost od Španjolske u kojem dugotrajnom ratu?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Thomas Jefferson i John Adams su se na francuskom kraljevskom dvoru susreli za vremena kojeg francuskog kralja?",
       "answers": [
-        "Osamdesetogodišnji",
-        "Osamdeset godišnji",
-        "80 godišnji",
-        "Eighty Years",
-        "Ejti Jirs",
-        "80 years",
-        "80 jirs",
-        "80",
-        "Osamdeset",
-        "Osamdesetogodišnjem",
-        "Osamdeset godišnjem",
-        "80 godišnjem"
+        "Luja XVI.",
+        "Luj XVI.",
+        "Lui XVI.",
+        "Lua XVI.",
+        "Luja šesnaestog",
+        "Luj šesnaesti",
+        "Lui šesnaesti",
+        "Lua šesnaestog",
+        "Luja 16.",
+        "Luj 16.",
+        "Lui 16.",
+        "Lua 16.",
+        "Louis šesnaesti",
+        "Louisa šesnaestog",
+        "Louis XVI.",
+        "Louisa XVI.",
+        "Louis 16.",
+        "Louisa 16.",
+        "Ljudevita 16.",
+        "Ljudevita XVI.",
+        "Ljudevit 16.",
+        "Ljudevit XVI.",
+        "Ljudevit šesnaesti",
+        "Ljudevita šesnaestog"
       ],
       "image": null
     },
@@ -203,54 +216,58 @@
       "image": null
     },
     {
-      "id": "daily-d65a3e01",
+      "id": "daily-c7e956df",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja talijanska modna kuća kao jedan od svojih najprepoznatljivijih simbola koristi glavu Meduze iz grčke mitologije?",
+      "question": "Koji se crveni sirup danas koristi u brojnim koktelima, a njegovo ime potječe od francuske riječi za nar, voće od kojeg se tradicionalno izrađivao?",
       "answers": [
-        "Versace",
-        "Versače",
-        "Versaće"
+        "Grenadine",
+        "Grenadin",
+        "Grenadina"
       ],
       "image": null
     },
     {
-      "id": "daily-6580dad7",
+      "id": "daily-819fcf48",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Koji je sveti grad kršćanstva i judaizma u kojem se nalazi Bazilika Svetog Groba i Zid plača?",
+      "topic": "Zemljopis",
+      "question": "U kojem zaljevu, Kuvajt ima svoj izlaz na more?",
       "answers": [
-        "Jeruzalem",
-        "Jerusalem"
+        "Perzijskom",
+        "Perzian",
+        "Perzija",
+        "Perzijan",
+        "Perzijski",
+        "Perzijska",
+        "Persian",
+        "Persia"
       ],
       "image": null
     },
     {
-      "id": "daily-d22ca1c3",
+      "id": "daily-3ae23451",
       "type": "blitz",
       "difficulty": 4,
       "topic": "AntickiRim",
-      "question": "Kraj kojega se antičkog naselja u današnjoj Grčkoj odvila odlučujuća bitka 31.g. pr. Kr. između Oktavijana i Marka Antonija za vlast nad Rimom?",
+      "question": "Kako se zvala druga žena Gaja Julija Cezara?",
       "answers": [
-        "Akcija",
-        "Akcij",
-        "Actiuma",
-        "Actium",
-        "Kod Akcija"
+        "Pompeja"
       ],
       "image": null
     },
     {
-      "id": "daily-30d85456",
+      "id": "daily-762e68cb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koji je glavni grad Eritreje?",
+      "question": "Ako gledamo s lijeva na desno, u kruni Hrvatskog grba na petom mjestu se nalazi mali štit koji simbolizira zastavu koje povijesne hrvatske regije?",
       "answers": [
-        "Asmara",
-        "Asmera"
+        "Slavonije",
+        "Slavonia",
+        "Slavonie",
+        "Slavonija"
       ],
       "image": null
     },
@@ -286,31 +303,26 @@
       "image": null
     },
     {
-      "id": "daily-9931cc6b",
+      "id": "daily-4fb8033d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Mudra izreka nam govori da čovjek uči dok je što?",
+      "topic": "Showbiz",
+      "question": "Koji se splitski pjevač 2022.g. oženio Hanom Huljić, nakon što je javnost godinama pratila njegovu vezu s Danijelom Martinović?",
       "answers": [
-        "Živ",
-        "Live",
-        "Lajv"
+        "Petar Grašo",
+        "Grašo"
       ],
       "image": null
     },
     {
-      "id": "daily-fb9d29b0",
+      "id": "daily-1c1e7dcf",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Kako se u snowboardu naziva disciplina u kojoj se izvode trikovi na velikoj snježnoj polucijevi?",
+      "question": "Ime koje borilačke vještine na japanskom znači 'borba bez oružja'?",
       "answers": [
-        "Halfpipe",
-        "Polukanal",
-        "Half pipe",
-        "Half pajp",
-        "Polu kanal",
-        "Hafpajp"
+        "Karate",
+        "Carate"
       ],
       "image": null
     },
@@ -329,90 +341,109 @@
       "image": null
     },
     {
-      "id": "daily-7fa38b75",
+      "id": "daily-b415e979",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Kako se danas zove najpoznatiji rimski amfiteatar u Italiji, izvornog imena Flavijev amfiteatar?",
+      "question": "Najpoznatiji stari perzijski novac je darik, visokokvalitetni zlatnik iz  6. stoljeća pr. Kr. Imao je masu od 8,385 grama i čistoću zlata od oko 95,8%, a na sebi je nosio prikaz kojeg kralja u klečećem stavu s lukom i strijelom koji ga je dao i kovati?",
       "answers": [
-        "Kolosej",
-        "Koloseum",
-        "Colosseum"
+        "Darija I. Velikog",
+        "Daria",
+        "Darja",
+        "Dario",
+        "Darijo",
+        "Darijo I. Veliki",
+        "Darijo I. Veliki",
+        "Daria I. Velikog",
+        "Daria I. Velikog",
+        "Darijo Prvi",
+        "Dario Prvi",
+        "Daria Prvog",
+        "Darija Prvog",
+        "Darija Prvog Velikog",
+        "Darijo Prvi Veliki",
+        "Dario Veliki",
+        "Darijo Veliki",
+        "Darija Velikog",
+        "Daria Velikog",
+        "Dario the Great",
+        "Dario d Grejt",
+        "Dario First",
+        "Dario Frst",
+        "Darayavahuš",
+        "Dario 1st"
       ],
       "image": null
     },
     {
-      "id": "daily-6c8e99df",
+      "id": "daily-6b8d3dbd",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja je dizajnerica zajedno s Edom Loggom radila na Atarijevoj arkadnoj videoigri Centipede?",
+      "question": "Koji je studio razvio originalnu trilogiju videoigara Spyro za prvi PlayStation?",
       "answers": [
-        "Dona Bailey",
-        "Dona Bejli",
-        "Bailey",
-        "Bejli"
+        "Insomniac Games",
+        "Insomniac",
+        "Insomnijak"
       ],
       "image": null
     },
     {
-      "id": "daily-90a3532f",
+      "id": "daily-c4d59d4e",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Kontra kojeg grada Dino Dvornik ne želi čuti ništa?",
+      "question": "Pjesma 'Feeling Good' dobila je jednu od najpoznatijih interpretacija na albumu 'I Put a Spell on You' iz 1965.g. Koja ju je američka pjevačica snimila?",
       "answers": [
-        "Splita",
-        "Split"
+        "Nina Simone",
+        "Simone",
+        "Eunice Kathleen Waymon"
       ],
       "image": null
     },
     {
-      "id": "daily-53e20e5e",
+      "id": "daily-5b7e8db2",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Protiv čega se Don Quijote bori misleći da su divovi?",
+      "question": "Koja je spisateljica za djecu napisala pustolovine Pipi Duge Čarape?",
       "answers": [
-        "Vjetrenjača",
-        "Vjetrenjače",
-        "Windmill",
-        "Windmills",
-        "Vindmil",
-        "Vindmils"
+        "Astrid Lindgren",
+        "Lindgren",
+        "Lindgrin"
       ],
       "image": null
     },
     {
-      "id": "daily-8566a1dd",
+      "id": "daily-52e6eb9a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Na kojem stadionu svoje domaće utakmice igra FC Bayern Munchen?",
+      "question": "U nogometu, koliko linijskih sudaca pomaže glavnom sucu dijeliti pravdu na terenu?",
       "answers": [
-        "Allianz Arena",
-        "Allianz Areni",
-        "Allianz",
-        "Alijanc Areni",
-        "Alijanc Arena",
-        "Alijanc",
-        "Alijancu",
-        "Allianzu",
-        "Alijanci"
+        "2",
+        "Dva",
+        "Two",
+        "Dvojica",
+        "Oba",
+        "Obadva",
+        "Dvoje",
+        "Tu",
+        "II",
+        "Cvaj",
+        "Zwei"
       ],
       "image": null
     },
     {
-      "id": "daily-1d47537f",
+      "id": "daily-688853de",
       "type": "blitz",
       "difficulty": 1,
       "topic": "Nogomet",
-      "question": "Kojeg nogometaša tražimo ako znamo da mu je otac Rudika bio nogometaš koji je igrao za slavonske klubove a brat Hrvoje, uglavnom nastupao kao nogometaš u hrvatskim međužupanijskim ligama?",
+      "question": "Osnovan je 1931. godine u Tampereu i prepoznatljiv je po žuto-zelenim bojama. Koji finski nogometni klub na svom grbu nema nikakav tekst ni slova, već samo glavu divlje mačke koja na finskom jeziku nosi isto ime kao i klub?",
       "answers": [
-        "Domagoj Vida",
-        "Vidu",
-        "Vida",
-        "Vid"
+        "Ilves",
+        "Ilves Tampere"
       ],
       "image": null
     },
@@ -428,63 +459,59 @@
       "image": null
     },
     {
-      "id": "daily-c7ed021b",
+      "id": "daily-5a51f56a",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se naziva zamišljena crta koja Zemlju dijeli na sjevernu i južnu polutku?",
+      "topic": "Showbiz",
+      "question": "Inicijativu FootPrint Coalition, koja povezuje tehnologiju i rješavanje ekoloških problema, 2019. godine predstavio je koji hollywoodski glumac, proslavljen i ulogom Iron Mana?",
       "answers": [
-        "Ekvator",
-        "Ecuator",
-        "Ecvator",
-        "Polutnik",
-        "Poluta",
-        "Equator"
+        "Robert Downey Jr.",
+        "Robert Dovni Junior",
+        "Robert Dovni Jr.",
+        "Downey Jr.",
+        "Dovni Jr",
+        "Downey Junior",
+        "Downey",
+        "Dovni"
       ],
       "image": null
     },
     {
-      "id": "daily-00d03b79",
+      "id": "daily-9560badf",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Domingo, Carreras i Pavarotti čine skupinu opernih pjevača kojeg imena?",
+      "question": "'My Way' je pjesma koju je 1969.g. popularizirao američki pjevač nadimka 'Ol' Blue Eyes', postala je jedan od njegovih zaštitnih znakova, a on je tko?",
       "answers": [
-        "Tri tenora"
+        "Frank Sinatra",
+        "Frenk Sinatra",
+        "Sinatra"
       ],
       "image": null
     },
     {
-      "id": "daily-6412b02e",
+      "id": "daily-f7d49fbd",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "Kako se zove otac Lukea Skywalkera?",
+      "topic": "AntickiRim",
+      "question": "Kako se latinskim nazivom naziva crta iznad rimskog broja koja se u proširenom sustavu rimskih brojeva koristi za označavanje tisućestruke vrijednosti?",
       "answers": [
-        "Darth Vader",
-        "Dart Vejder",
-        "Anakin Skywalker",
-        "Anakin Skajvoker",
-        "Vader",
-        "Vejder",
-        "Anakin",
-        "Darth"
+        "Vinculum",
+        "Vinkulum"
       ],
       "image": null
     },
     {
-      "id": "daily-503db395",
+      "id": "daily-83cc3676",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je perzijski vladar 539.g. pr. Kr. osvojio Babilon gotovo bez borbe, čime je završilo Novobabilonsko Carstvo?",
+      "question": "Perzijski kralj Kserkso I. pošao je u vojni pohod na Grčku kako bi osvetio poraz svog oca, kralja Darija Velikog koji je bitku protiv Grka izgubio kod kojeg mjesta?",
       "answers": [
-        "Kir Veliki",
-        "Kir",
-        "Cyrus the Great",
-        "Kirus d Grejt",
-        "Cyrus",
-        "Kirus"
+        "Maratona",
+        "Maraton",
+        "Marathon",
+        "Marathona"
       ],
       "image": null
     }

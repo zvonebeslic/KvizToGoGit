@@ -1,34 +1,33 @@
 {
   "version": 2,
   "date": "2027-01-25",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-ed1c00e1",
+      "id": "daily-6bd18e8e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je ženski bend otpjevao pjesmu 'Wannabe'?",
+      "question": "Koja je američka kantautorica 1988. godine stekla svjetsku slavu pjesmom 'Fast Car', u kojoj kroz priču o bijegu od siromaštva i teških životnih okolnosti izražava čežnju za boljim životom?",
       "answers": [
-        "Spice Girls",
-        "Spajs Grls"
+        "Tracy Chapman",
+        "Trejsi Čapman",
+        "Chapman",
+        "Čapman"
       ],
       "image": null
     },
     {
-      "id": "daily-20a14be3",
+      "id": "daily-068c6e68",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koji je američki brend motocikala kultan među bikerima, poznat po modelu Sportster?",
+      "topic": "Showbiz",
+      "question": "Pjevače, plesače, akrobate, iluzioniste i izvođače najrazličitijih neobičnih vještina pod istim reflektorima okuplja koji hrvatski talent show?",
       "answers": [
-        "Harley Davidson",
-        "Harli Dejvidson",
-        "Harley",
-        "Harli"
+        "Supertalent"
       ],
       "image": null
     },
@@ -47,25 +46,35 @@
       "image": null
     },
     {
-      "id": "daily-bb78f20e",
+      "id": "daily-b4a51108",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je sport poznat po izrazima kao što su birdie, eagle i bogey?",
+      "question": "Koja je reprezentacija osvojila olimpijsko zlato u muškom rukometu u Atlanti 1996.g. i zatim ponovila uspjeh u Ateni 2004.g.?",
       "answers": [
-        "Golf"
+        "Hrvatska",
+        "Croatia",
+        "Kroacija",
+        "Kroazija",
+        "Kro",
+        "Hr",
+        "Rh",
+        "Cro",
+        "Kroatien",
+        "Hrvati",
+        "Rvacka"
       ],
       "image": null
     },
     {
-      "id": "daily-ce86e5dc",
+      "id": "daily-54e37d42",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "Opsada kojeg grada na bliskom istoku se događala 70-e, 1099-e i 1187-e godine?",
+      "question": "Koje je igre, rimski car Teodozije, 393.g. odlučio zabraniti jer ih je smatrao kao poganske?",
       "answers": [
-        "Jeruzalema",
-        "Jeruzalem"
+        "Olimpijske",
+        "Olimpijadu"
       ],
       "image": null
     },
@@ -81,42 +90,48 @@
       "image": null
     },
     {
-      "id": "daily-f385042f",
+      "id": "daily-4c6eb493",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koliko bodova vrijedi crna kugla u snookeru?",
+      "question": "Koji je hrvatski strijelac u Londonu 2012.g. osvojio olimpijsko zlato u trapu?",
       "answers": [
-        "7",
-        "Seven",
-        "Sedam",
-        "VII"
+        "Giovanni Cernogoraz",
+        "Cernogoraz",
+        "Černogorac",
+        "Giovanni",
+        "Đovani"
       ],
       "image": null
     },
     {
-      "id": "daily-c16d2584",
+      "id": "daily-6a9e9009",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koji je južnokorejski izvođač 2012.g. s plesom koji oponaša jahanje i spotom 'Gangnam Style' prvi na YouTubeu dosegnuo milijardu pregleda?",
+      "question": "Svoju slavu pariške pjevačice i plesačice tijekom Drugog svjetskog rata za francuski pokret otpora koristila je koja američka umjetnica, prenoseći tajne poruke skrivene među notnim zapisima?",
       "answers": [
-        "PSY",
-        "Psaj",
-        "Park Jae-sang"
+        "Josephine Baker",
+        "Džozefin Bejker",
+        "Baker",
+        "Bejker"
       ],
       "image": null
     },
     {
-      "id": "daily-5acf8297",
+      "id": "daily-aeda93fc",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Čemu, prema poslovici, leti svaka ptica?",
+      "topic": "Showbiz",
+      "question": "Koja je američka pjevačica odrasla kao kći Billyja Raya Cyrusa, a za kumu ima Dolly Parton, koja se pojavljivala i u njezinoj seriji 'Hannah Montana'?",
       "answers": [
-        "Svome jatu",
-        "Jatu svome",
-        "Jatu"
+        "Miley Cyrus",
+        "Majli Sajrus",
+        "Cyrus",
+        "Sajrus",
+        "Kirus",
+        "Miley",
+        "Majli"
       ],
       "image": null
     },
@@ -132,26 +147,27 @@
       "image": null
     },
     {
-      "id": "daily-ec86d5b4",
+      "id": "daily-25ed40f4",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Koji film Stevena Spielberga govori o morskom psu ubojici?",
+      "topic": "svastara",
+      "question": "Kako se naziva sprava za pogubljenje koja je postala simbol Francuske revolucije, a ime je dobila po francuskom liječniku koji je zagovarao njezinu uporabu kao humaniji način izvršenja smrtne kazne?",
       "answers": [
-        "Ralje",
-        "Jaws",
-        "Džavs"
+        "Giljotina",
+        "Guillotine",
+        "Gilotina",
+        "Giljotin"
       ],
       "image": null
     },
     {
-      "id": "daily-5ff64583",
+      "id": "daily-084e0487",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "FloraFauna",
-      "question": "Koji opisni pridjev koristimo za životinje koje čovjek pripitomljava i uzgaja radi koristi i razonode?",
+      "topic": "Znanost",
+      "question": "Koji je kemijski simbol za kalij?",
       "answers": [
-        "Domaće"
+        "K"
       ],
       "image": null
     },
@@ -184,15 +200,16 @@
       "image": null
     },
     {
-      "id": "daily-0a5028d5",
+      "id": "daily-db20af72",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koji je američki reper 2021.g. sudskim putem promijenio službeno ime u Ye, napustivši dotadašnje puno ime i prezime?",
+      "question": "Koja je buduća kanadska zvijezda 'Spasilačke službe' 1989.g. na utakmici kanadskog nogometa završila na velikom ekranu stadiona, nakon čega je postala lice pivske reklame?",
       "answers": [
-        "Kanye West",
-        "Kenje Vest",
-        "Kanye Omari West"
+        "Pamela Anderson",
+        "Pam",
+        "Pamela",
+        "Anderson"
       ],
       "image": null
     },
@@ -209,132 +226,127 @@
       "image": null
     },
     {
-      "id": "daily-4bb16bd0",
+      "id": "daily-b5ac4c95",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Napoleon je 1805.g. planirao invaziju na Veliku Britaniju, ali je britanska mornarička pobjeda pod zapovjedništvom admirala Nelsona učinila francusku prevlast na moru gotovo nemogućom. Kod kojeg se rta odigrala ta slavna pomorska bitka?",
+      "question": "Lako je napisati ovo pitanje kada od malih nogu već pođemo učiti čitati i pisati, no netko je sve to, nekada davno trebao i izmisliti. Kroz stoljeća se sve usavršilo a počelo je od drevnih Sumerana. Prva slova su zapisivali u glinenim pločama a to prvo pismo u ljudskoj povijesti zovemo kako?",
       "answers": [
-        "Trafalgar",
-        "Trafalgara",
-        "Trafagar",
-        "Trafagara"
+        "Klinasto pismo",
+        "Klinasto",
+        "Cuneiform",
+        "Kunejform",
+        "Čunejform",
+        "Klinopis",
+        "Klinovo pismo",
+        "Klinovo"
       ],
       "image": null
     },
     {
-      "id": "daily-ef7a62a4",
+      "id": "daily-d1f5c4a3",
       "type": "blitz",
-      "difficulty": 5,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je ruski skladatelj iz 19.st napisao operu 'Boris Godunov' i klavirski ciklus 'Slike s izložbe'?",
+      "question": "Kako se zvao jedan od prvih elektroničkih ritamskih instrumenata, koji su oko 1931. godine razvili izumitelj Leon Theremin i skladatelj Henry Cowell, a koji je pomoću rotirajućih perforiranih diskova i svjetlosti mogao stvarati složene ritmove?",
       "answers": [
-        "Modest Petrovič Musorgski",
-        "Petrovič Musorgski",
-        "Modest Musorgski",
-        "Musorgski"
-      ],
-      "image": null,
-      "rarity": "golden"
-    },
-    {
-      "id": "daily-049e9197",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove grčki bog podzemlja?",
-      "answers": [
-        "Had",
-        "Hades"
+        "Ritmikon",
+        "Rhythmicon"
       ],
       "image": null
     },
     {
-      "id": "daily-3bb15a31",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Gaming",
-      "question": "Kako se zove Namcova arkadna videoigra iz 1982.g. u kojoj junak kopa tunele pod zemljom i pumpom napuhuje neprijatelje?",
-      "answers": [
-        "Dig Dug",
-        "Dig Dag"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-d160eb2d",
-      "type": "blitz",
-      "difficulty": 5,
-      "topic": "Književnost",
-      "question": "Koji je američki pisac izmislio Tarzana te napisao priče o njemu?",
-      "answers": [
-        "Edgar Rice Burroughs",
-        "Edgar Rajs Berouz",
-        "Edgar Rajs Borogs",
-        "Burroughs",
-        "Beroz",
-        "Borogs",
-        "Burogs",
-        "Edgar Rice",
-        "Edgar Rajs",
-        "Rice",
-        "Rajs"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-949ba2c3",
-      "type": "blitz",
-      "difficulty": 2,
-      "topic": "Film",
-      "question": "Koja je glumica utjelovila lik Hermione Granger?",
-      "answers": [
-        "Emma Watson",
-        "Ema Vatson",
-        "Watson",
-        "Vatson"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-78b59785",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je španjolski istraživač tijekom kopnene ekspedicije kroz jugoistok današnjih SAD-a 1541.g. postao prvi Europljanin za kojeg pouzdano znamo da je stigao do rijeke Mississippi?",
-      "answers": [
-        "Hernando de Soto",
-        "De Soto",
-        "Soto"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-648b9465",
+      "id": "daily-b42dce9a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Kojem predsjedniku SAD-a pripisujemo izreku 'The Bank is trying to kill me, Mr. Van Buren, but I shall kill it!'?",
+      "question": "U 'Shoppingu' od 7,2mil dolara, amerikanci su od rusa kupili koji teritorij?",
       "answers": [
-        "Andrewju Jacksonu",
-        "Andrew Jackson",
-        "Andreju Džeksonu",
-        "Jacksonu",
-        "Džeksonu",
-        "Andriji Džeksonu"
+        "Aljasku",
+        "Alasku",
+        "Aljaska",
+        "Alaska"
       ],
       "image": null
     },
     {
-      "id": "daily-e09c758e",
+      "id": "daily-33681da4",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se naziva organizirano putovanje pokrenuto radi istraživanja nepoznatih krajeva?",
+      "topic": "Gaming",
+      "question": "Kako se zvala posljednja igraća konzola koju je Sega proizvela prije povlačenja iz proizvodnje konzola?",
       "answers": [
-        "Ekspedicija",
-        "Expedition",
-        "Ekspedišn"
+        "Dreamcast",
+        "Drimkast",
+        "Drimkest"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-034486b5",
+      "type": "blitz",
+      "difficulty": 5,
+      "topic": "Književnost",
+      "question": "Koji je britanski pisac planirao i treći nastavak svoje knjige pod imenom 'Charlie u Bijeloj Kući', ali je nikada nije dovršio?",
+      "answers": [
+        "Roald Dahl",
+        "Dahl",
+        "Dal",
+        "Rouald Dal"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-b2aac99e",
+      "type": "blitz",
+      "difficulty": 2,
+      "topic": "Znanost",
+      "question": "Koji je kemijski simbol za srebro?",
+      "answers": [
+        "Ag"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-296afbd5",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Showbiz",
+      "question": "Pod kojim je umjetničkim imenom Reginald Kenneth Dwight izgradio karijeru uz klavir, raskošne naočale i kostime koji su postali gotovo jednako slavni kao njegove pjesme?",
+      "answers": [
+        "Elton John",
+        "Elton Džon",
+        "Elton",
+        "John",
+        "Džon"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-b5b84603",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Brana koja tvori jezero Mead i bar na kratko zaustavlja rijeku Colorado dobila je ime po prezimenu jednog američkog predsjednika, a ono glasi kako?",
+      "answers": [
+        "Hoover",
+        "Hover",
+        "Huver"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-0521ec54",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Tko je bio potpredsjednik u kabinetu Billa Clintona?",
+      "answers": [
+        "Al Gore",
+        "Gore",
+        "Al Gor",
+        "Gor",
+        "Albert Arnold Gore Jr"
       ],
       "image": null
     },
@@ -367,55 +379,65 @@
       "image": null
     },
     {
-      "id": "daily-b9317a04",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koji proces označava prenošenje cvjetnog ili peludnog praha s prašnika na stigmu tučka?",
-      "answers": [
-        "Oprašivanje",
-        "Polinacija"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-b077e221",
+      "id": "daily-f0a5d512",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koja je Unitedova legenda osvojila Ballon d'Or 1966.g.?",
+      "question": "Koji je nogometni trener odveo Južnu Koreju do polufinala na SP-u 2002.g., Australiju do osmine finala na SP-u 2006.g. i Rusiju do polufinala na EP-u 2008.g.?",
       "answers": [
-        "Sir Bobby Charlton",
-        "Bobby Charlton",
-        "Bobi Čarlton",
-        "Charlton",
-        "Čarlton",
-        "Čarton"
+        "Guus Hiddink",
+        "Gus Hidink",
+        "Hiddink",
+        "Hidink"
       ],
       "image": null
     },
     {
-      "id": "daily-d99c9bb6",
+      "id": "daily-c8e27e3e",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Nogomet",
+      "question": "Koji nogometaš je osvajao Ballon d'Or rekordnih 8 puta?",
+      "answers": [
+        "Lionel Messi",
+        "Lajonel Mesi",
+        "Leo Messi",
+        "Leo Mesi",
+        "Messi",
+        "Mesi"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-ab8816c2",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Kako se zvala prijestolnica Asirskog Carstva, čije se ruševine danas nalaze pokraj iračkog grada Mosula?",
+      "question": "Kako se naziva specifični oblik ratovanja koji je nastao tijekom španjolskog otpora Napoleonovoj okupaciji, a čiji naziv na španjolskom jeziku doslovno znači 'mali rat'?",
       "answers": [
-        "Niniva",
-        "Ninive",
-        "Ninue"
+        "Gerila",
+        "Gerilsko ratovanje",
+        "Guerrilla",
+        "Guerrila",
+        "Gerilski rat",
+        "Gerila rat",
+        "Guerilla rat",
+        "Guerilla warfare",
+        "Gerila varfer",
+        "Gerilsko",
+        "Gerilski"
       ],
       "image": null
     },
     {
-      "id": "daily-900066c7",
+      "id": "daily-42dd84e0",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se naziva slovo ili simbol koji u jednadžbi predstavlja nepoznatu vrijednost?",
+      "question": "Kako se naziva gruba vunena tkanina posebno povezana sa Škotskom i tradicionalnom britanskom odjećom, često korištena za sakoe, kapute i odijela?",
       "answers": [
-        "Nepoznanica",
-        "Varijabla"
+        "Tweed",
+        "Tvid"
       ],
       "image": null
     }

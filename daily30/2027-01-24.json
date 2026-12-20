@@ -1,55 +1,58 @@
 {
   "version": 2,
   "date": "2027-01-24",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-d2288da1",
+      "id": "daily-93c6f8f8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koje se veliko srednjoeuropsko carstvo 1918.g. raspalo zajedno s njemačkim, ruskim i osmanskim imperijalnim sustavima, nakon čega su na njegovu prostoru nastale brojne nove države?",
+      "question": "U kojoj je bitki 1356.g. Crni Princ s brojčano slabijom vojskom porazio Francuze i ostvario nevjerojatan uspjeh zarobivši čak i njihova kralja Ivana II.?",
       "answers": [
-        "Austro Ugarska",
-        "Austro Ugarsko",
-        "Austrougarska",
-        "Austrougarsko",
-        "Austrijsko",
-        "Austro",
-        "Ugarsko",
-        "Austrija",
-        "Ugarska"
+        "Poitiers",
+        "Potiera",
+        "Pvatje",
+        "Pvatjea",
+        "Potje",
+        "Potjea",
+        "Poitiersa",
+        "Poitiera",
+        "Bitka kod Poitiersa",
+        "Battle of Poitiers",
+        "Bitka kod Potjea",
+        "Batle of Potier"
       ],
       "image": null
     },
     {
-      "id": "daily-b79e225c",
+      "id": "daily-8b15733d",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Glavica žigice sastoji se od smjese kalijeva klorata, antimonova sulfida, staklenog praha i ljepila. Dok je površina kutije žigica, tj. onaj dio o koji se tare glavica pri paljenju, prekrivena smjesom antimonova sulfida, ljepila i kojeg još kemijskog elementa, u crvenom izdanju?",
+      "question": "Koji je kemijski element svojom atomskom masom, najbliži Ludolfovu broju?",
       "answers": [
-        "Fosfora",
-        "Fosfor",
-        "Phospor",
-        "Phosphor",
-        "Phospora"
+        "Helij",
+        "Helium",
+        "Helijum",
+        "He"
       ],
       "image": null
     },
     {
-      "id": "daily-63fbc615",
+      "id": "daily-3ea4b287",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koja je najstarija navijačka skupina u Europi, osnovana davne 1950-e godine?",
+      "question": "Koji nizozemac je zabio 'lob glavom' protiv Španjolske na SP-u u Brazilu, tijekom utakmice u grupnoj fazi natjecanja?",
       "answers": [
-        "Torcida Split",
-        "Torcida",
-        "Torca"
+        "Robin van Persie",
+        "Robin van Persi",
+        "Van Persie",
+        "Van Persi"
       ],
       "image": null
     },
@@ -66,85 +69,82 @@
       "image": null
     },
     {
-      "id": "daily-f42bfe11",
+      "id": "daily-b25fc0f6",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se naziva uzak morski prolaz koji povezuje dvije veće vodene površine?",
+      "topic": "Gaming",
+      "question": "Kako se u Fortniteu naziva pobjeda u Battle Royale meču?",
       "answers": [
-        "Tjesnac",
-        "Moreuz",
-        "Tesnac"
+        "Victory Royale",
+        "Viktori Rojal",
+        "Kraljevska pobjeda"
       ],
       "image": null
     },
     {
-      "id": "daily-a0660b67",
+      "id": "daily-c539bb01",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Ostalo",
-      "question": "Kako se zove religijska knjiga kršćana koja se sastoji od Starog i Novog zavjeta?",
+      "topic": "svastara",
+      "question": "Koliko je 200 % od 25?",
       "answers": [
-        "Biblija"
+        "50",
+        "Fifty",
+        "Fifti",
+        "L"
       ],
       "image": null
     },
     {
-      "id": "daily-5c899b4d",
+      "id": "daily-678f98f0",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Film",
-      "question": "Tko glumi Dianu Prince u filmovima o Wonder Woman iz 2017. i 2020.?",
+      "topic": "AntickiRim",
+      "question": "Koji je francuski grad za vrijeme rimskog carstva nosio ime Lutecija?",
       "answers": [
-        "Gal Gadot",
-        "Gal Gadot Varsano",
-        "Gadot"
-      ],
-      "image": null,
-      "rarity": "silver"
-    },
-    {
-      "id": "daily-2c526e18",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je njemački filozof 19. stoljeća kroz svoja djela proslavio provokativnu tvrdnju 'Bog je mrtav'?",
-      "answers": [
-        "Friedrich Nietzsche",
-        "Fridrih Niče",
-        "Nietzsche",
-        "Niče",
-        "Nitče",
-        "Nieče"
+        "Pariz",
+        "Paris"
       ],
       "image": null
     },
     {
-      "id": "daily-69c24d52",
+      "id": "daily-2c02cb6d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Naglašavajući odgovornost pojedinca za vlastite izbore, francuski je egzistencijalist Jean Paul Sartre tvrdio da je čovjek osuđen na što?",
+      "topic": "Showbiz",
+      "question": "Koja je hrvatska pjevačica na početku karijere obradom hita 'I'm So Excited' grupe The Pointer Sisters privukla pozornost talijanske dance scene i ostvarila uspjeh u europskim klubovima?",
       "answers": [
-        "Slobodu",
-        "Sloboda",
-        "Freedom",
-        "Fridom"
+        "Nina Badrić",
+        "Nina",
+        "Badrić",
+        "Badrićka"
       ],
       "image": null
     },
     {
-      "id": "daily-48117a53",
+      "id": "daily-25ce2e9e",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "AmerickiPredsjednici",
+      "question": "Koji je muzejski kompleks u SAD-u osnovan u vrijeme predsjedanja Jamesa Knoxa Polka?",
+      "answers": [
+        "Smithsonian",
+        "Smitsonian"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-0d6ec7d2",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je NBA klub osvojio najviše naslova prvaka do danas, ukupno 18?",
+      "question": "Koliko igrača jedne rukometne momčadi istodobno može biti na terenu?",
       "answers": [
-        "Boston Celtics",
-        "Biston Seltiks",
-        "Boston",
-        "Celtics",
-        "Seltiks"
+        "7",
+        "Sedam",
+        "Seven",
+        "Sevn",
+        "VII"
       ],
       "image": null
     },
@@ -160,14 +160,16 @@
       "image": null
     },
     {
-      "id": "daily-6eb8d786",
+      "id": "daily-6568bf7a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koja rijeka protječe pokraj Popes Creeka, rodnog mjesta Georga Washingtona, te kroz grad Washington DC?",
+      "question": "Kip kojeg američkog predsjednika se nalazi u centru Lafayette Square-a, u blizini Bijele Kuće?",
       "answers": [
-        "Potomac",
-        "Potomak"
+        "Andrew Jackson",
+        "Endžru Džeksom",
+        "Jackson",
+        "Džekson"
       ],
       "image": null
     },
@@ -186,25 +188,31 @@
       "image": null
     },
     {
-      "id": "daily-0e8cf3b2",
+      "id": "daily-85c40ba5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Kako se zove kratki mač, glavno oružje rimskog vojnika?",
+      "question": "Koji su grad u Španjolskoj na rijeci Ebro Rimljani osnovali kao Caesaraugusta?",
       "answers": [
-        "Gladijus",
-        "Gladius"
+        "Zaragoza",
+        "Zaragozu",
+        "Saragossa"
       ],
       "image": null
     },
     {
-      "id": "daily-92fba368",
+      "id": "daily-f78005fa",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koju su utvrdu branili William Travis, James Bowie i Davy Crockett?",
+      "question": "Tko je bio prvi američki predsjednik koji se vozio parnim automobilom?",
       "answers": [
-        "Alamo"
+        "William McKinley",
+        "McKinley",
+        "Mekinli",
+        "Mkenli",
+        "Mkinli",
+        "Mikinli"
       ],
       "image": null
     },
@@ -220,55 +228,62 @@
       "image": null
     },
     {
-      "id": "daily-64384422",
+      "id": "daily-d1d4661c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koja je katastrofalna epidemija sredinom 14. stoljeća odnijela milijune europskih života i usred Stogodišnjeg rata na neko vrijeme učinila bolest opasnijom od engleskih i francuskih vojski?",
+      "question": "'Osamnaesti Brumaire' označava datum u mjesecu francuskog revolucionarnog kalendara kada je koji vojskovođa izvršio državni udar i time označio kraj francuske revolucije a početak svoje diktature?",
       "answers": [
-        "Crna Smrt",
-        "Black Death",
-        "Blek Ded"
+        "Napoleon",
+        "Napoleon Bonaparte",
+        "Bonaparte",
+        "Napoleon I. Bonaparte",
+        "Napoleon 1. Bonaparte",
+        "Napoleon prvi Bonaparte",
+        "Napoleon I.",
+        "Napoleon 1.",
+        "Napoleon prvi"
       ],
       "image": null
     },
     {
-      "id": "daily-8de875b9",
+      "id": "daily-d81364ea",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Kojeg je talijanskog nogometaša Luis Suárez ugrizao tijekom utakmice na Svjetskom prvenstvu 2014. godine?",
+      "question": "Tko je jedini englez koji je u ovom tisućljeću,uz Kanea, osvojio Ballon d'Or?",
       "answers": [
-        "Giorgia Chiellinia",
-        "Giorgio Chiellini",
-        "Chiellini",
-        "Chiellinija",
-        "Đorđo Čielini",
-        "Đorđa Čielinija",
-        "Đorđo Kielini",
-        "Đorđa Kielinija",
-        "Čielini",
-        "Čielinija",
-        "Kielini",
-        "Kielinija"
+        "Michael Owen",
+        "Majkl Oven",
+        "Owen",
+        "Oven"
       ],
       "image": null
     },
     {
-      "id": "daily-029bc6d9",
+      "id": "daily-e9dc38c9",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Bez teorija kojeg bi znanstvenika, GPS navigacija bila znatno netočnija?",
+      "question": "U kojoj se periodi tj redu, na periodnom sustavu elemenata nalazi dušik?",
       "answers": [
-        "Alberta Einsteina",
-        "Albert Einstein",
-        "Alberta Ajnštajna",
-        "Albert Ajnštajn",
-        "Einsteina",
-        "Einstein",
-        "Ajnštajna",
-        "Ajnštajn"
+        "Drugom",
+        "Drugi",
+        "Druga",
+        "Drugog",
+        "2.",
+        "2 i",
+        "2i",
+        "Second",
+        "Seknd",
+        "2nd",
+        "2 nd",
+        "2om",
+        "2 om",
+        "II",
+        "2",
+        "Two",
+        "Tvo"
       ],
       "image": null
     },
@@ -293,30 +308,30 @@
       "image": null
     },
     {
-      "id": "daily-3287aec5",
+      "id": "daily-e396181c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koja glumica tumači lik Barbie u istoimenom filmu iz 2023. godine?",
+      "topic": "Gaming",
+      "question": "U kojoj videoigri se nalazi svijet imena Azeroth?",
       "answers": [
-        "Margot Robbie",
-        "Margot Robi",
-        "Robbie",
-        "Robi"
+        "World of Warcraft",
+        "Wow",
+        "Vorld of varkraft"
       ],
       "image": null
     },
     {
-      "id": "daily-3c9c7061",
+      "id": "daily-e25dbad1",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koja je žena, prerušena u muškarca i osuđena zbog piratstva, zajedno s Anne Bonny plovila u posadi Calica Jacka i postala jednom od najpoznatijih gusarica Zlatnog doba piratstva?",
+      "topic": "Glazba",
+      "question": "Koji je glazbenik 1950-ih postao poznat kao 'Kralj rock and rolla', a među njegovim hitovima su 'Hound Dog' i 'Jailhouse Rock'?",
       "answers": [
-        "Mary Read",
-        "Meri Rid",
-        "Read",
-        "Rid"
+        "Elvis Presley",
+        "Elvis Presli",
+        "Presley",
+        "Presli",
+        "Elvis Aaron Presley"
       ],
       "image": null
     },
@@ -334,17 +349,26 @@
       "image": null
     },
     {
-      "id": "daily-6114ec9c",
+      "id": "daily-36a915ac",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Svijet kojih ratnih strojeva je kompanija Wargaming oživjela u svojoj poznatoj online videoigri iz 2010.g.?",
+      "question": "Koju je arkadnu igricu 1979.g. osmislio mladi japanski dizajner Toru Iwatani?",
       "answers": [
-        "Tenkova",
-        "Tanks",
-        "Tenks",
-        "Tenk",
-        "Tenka"
+        "Pac Man",
+        "Pacman",
+        "Pekmen",
+        "Pek Men",
+        "Pak Man",
+        "PAC men",
+        "Pakman",
+        "Pakmen",
+        "Pak Men",
+        "Pac Men",
+        "Pac Mana",
+        "Pakmana",
+        "Pakmena",
+        "Pak Mena"
       ],
       "image": null
     },
@@ -372,52 +396,55 @@
       "image": null
     },
     {
-      "id": "daily-af3a033e",
+      "id": "daily-36173fb5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koje kraće ime koristimo za borealne šume? Najveći kopneni biom na svijetu koji obuhvaća goleme prostore crnogoričnih šuma u sjevernim dijelovima Europe i Azije te Sjeverne Amerike.",
+      "topic": "Znanost",
+      "question": "U carstvu u kojem je Nikola Tesla rođen, službena zastava je bila u dvije boje, crnoj i kojoj još?",
       "answers": [
-        "Tajga",
-        "Tajge"
+        "Žutoj",
+        "Žuta",
+        "Yellow",
+        "Jelov",
+        "Gelb"
       ],
       "image": null
     },
     {
-      "id": "daily-27a5a0f4",
+      "id": "daily-caf53fa0",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je sport, uz košarku, Michael Jordan profesionalno igrao nakon svog prvog povlačenja iz NBA lige?",
+      "question": "Vaterpolisti Mladosti iz Zagreba se nazivaju i žapcima sa koje rijeke?",
       "answers": [
-        "Bejzbol",
-        "Baseball",
-        "Bejzbal"
+        "Save",
+        "Sava"
       ],
       "image": null
     },
     {
-      "id": "daily-0380bf62",
+      "id": "daily-c1afc3ef",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koje pojačano španjolsko vino potječe iz područja oko Jerez de la Frontere, čije je ime u engleskom jeziku dalo i naziv samom piću?",
+      "question": "Kako povjesničari nazivaju razdoblje relativne stabilnosti pod mongolskom vlašću koje je tijekom 13. i 14. stoljeća olakšalo trgovinu i putovanja između Europe i Azije?",
       "answers": [
-        "Sherry",
-        "Šeri",
-        "Jerez"
+        "Pax Mongolica",
+        "Paks Mongolika",
+        "Mongloski Mir",
+        "Mir Mongolski"
       ],
       "image": null
     },
     {
-      "id": "daily-258f8c0a",
+      "id": "daily-0e55d414",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "'Bože pravde' je ime himne koje balkanske države?",
+      "question": "Sedam žica i drevna povezanost s kineskim učenjacima obilježja su kojeg tradicionalnog kineskog trzalačkog glazbala?",
       "answers": [
-        "Srbija",
-        "Srbije"
+        "Guqin",
+        "Gukin"
       ],
       "image": null
     }

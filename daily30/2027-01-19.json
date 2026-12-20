@@ -1,101 +1,90 @@
 {
   "version": 2,
   "date": "2027-01-19",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-282080aa",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Gary Lineker je jednom izjavio 'Nogomet je jednostavna igra: 22 čovjeka trče za loptom 90 minuta, a na kraju uvijek pobijede...' Tko?",
-      "answers": [
-        "Njemci",
-        "Švabe",
-        "Njemačka",
-        "Deutschland",
-        "Germani",
-        "Germany",
-        "Džermani",
-        "Džermani",
-        "Ger",
-        "De",
-        "Njem",
-        "Švabija",
-        "Švabska"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-c7c0c2bb",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove egipatski bog sa glavom šakala, zaštitnik balzamiranja i zagrobnog života?",
-      "answers": [
-        "Anubis"
-      ],
-      "image": null
-    },
-    {
-      "id": "daily-74da7311",
+      "id": "daily-0f66a885",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji je plin Alessandro Volta otkrio na jezeru Maggiore?",
+      "question": "Koji je talijanski znanstvenik izumio živin barometar i prvi dokazao postojanje atmosferskog tlaka?",
       "answers": [
-        "Metan",
-        "Methan",
-        "Methane",
-        "Metane",
-        "CH4"
+        "Evangelista Torricelli",
+        "Evanđelista Torićeli",
+        "Torricelli",
+        "Torićeli"
       ],
       "image": null
     },
     {
-      "id": "daily-94a1713c",
+      "id": "daily-b70ce291",
       "type": "blitz",
-      "difficulty": 2,
-      "topic": "Glazba",
-      "question": "Koji bend pjeva 'Sweet Child O' Mine'?",
+      "difficulty": 3,
+      "topic": "Sport",
+      "question": "Kako se naziva natjecanje sastavljeno od niza jedriličarskih utrka?",
       "answers": [
-        "Guns N Roses",
-        "Guns Roses",
-        "Gans n Roses",
-        "Gans Roses",
-        "Gunsi",
-        "Guns",
-        "Gansi",
-        "Gans"
+        "Regata",
+        "Regatta"
       ],
       "image": null
     },
     {
-      "id": "daily-2cae8547",
+      "id": "daily-f0986d9c",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Ako 1 herc označava 'jedan u sekundi', koliko onda herca označava 'sto u sekundi'?",
+      "answers": [
+        "100",
+        "Sto",
+        "Hundred",
+        "Handred",
+        "C",
+        "Stotinu",
+        "Hundert"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-ec697c48",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Glazba",
+      "question": "Koji je francuski impresionistički skladatelj autor glasovirske skladbe 'Clair de lune', dijela suite 'Suite bergamasque'?",
+      "answers": [
+        "Claude Debussy",
+        "Klod Debusi",
+        "Klaud Debusi",
+        "Debussy",
+        "Debusi",
+        "Debuzi"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-178ad5bb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove stariji prijatelj i mentor Nathana Drakea u serijalu videoigara Uncharted, kojeg protagonist najčešće zove Sully?",
+      "question": "Koja je japanska kompanija razvila arkadne videoigre Galaxian, Galaga i Pac-Man?",
       "answers": [
-        "Victor Sullivan",
-        "Viktor Sullivan",
-        "Sullivan",
-        "Saliven",
-        "Viktor Saliven"
+        "Namco"
       ],
       "image": null
     },
     {
-      "id": "daily-18c21cee",
+      "id": "daily-eb15dac8",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "Ostalo",
-      "question": "Kako se naziva misaoni eksperiment filozofa Zenaona o strijeli koja nikada ne stiže do cilja?",
+      "topic": "AntickiRim",
+      "question": "Tko je do svoje smrti bio suvladar svog brata i rimskog cara Karakale?",
       "answers": [
-        "Zenonov paradoks"
+        "Geta",
+        "Lucije"
       ],
       "image": null
     },
@@ -115,16 +104,37 @@
       "image": null
     },
     {
-      "id": "daily-477b21b5",
+      "id": "daily-268a84b7",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Kako se zvao najpoznatiji rimski vojskovođa koji je sa svojom 13. legijom prešao rijeku Rubikon?",
+      "question": "Koji je perzijski kralj u 5. stoljeću pr. Kr. dao dovršiti približno 80 do 85 kilometara dug kanal koji je preko doline Wadi Tumilat povezivao Nil s Crvenim morem, a svoju je gradnju ovjekovječio kamenim stelama postavljenima duž kanala, među ostalim kod Tell el-Maskhute i Kabreta nedaleko od Sueza, s natpisima na staroperzijskom, elamskom, babilonskom i egipatskom jeziku?",
       "answers": [
-        "Gaj Julije Cezar",
-        "Julius Caesar",
-        "Julije Cezar",
-        "Cezar"
+        "Darije I. Veliki",
+        "Daria",
+        "Darja",
+        "Dario",
+        "Darijo",
+        "Darija I. Velikog",
+        "Darijo I. Veliki",
+        "Daria I. Velikog",
+        "Daria I. Velikog",
+        "Darijo Prvi",
+        "Dario Prvi",
+        "Daria Prvog",
+        "Darija Prvog",
+        "Darija Prvog Velikog",
+        "Darijo Prvi Veliki",
+        "Dario Veliki",
+        "Darijo Veliki",
+        "Darija Velikog",
+        "Daria Velikog",
+        "Dario the Great",
+        "Dario d Grejt",
+        "Dario First",
+        "Dario Frst",
+        "Darijo 1st",
+        "Darayavahuš"
       ],
       "image": null
     },
@@ -160,74 +170,79 @@
       "image": null
     },
     {
-      "id": "daily-e748f9b2",
+      "id": "daily-de6589bc",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Falkirk i Aberdeen su nogometni klubovi u kojoj državi?",
+      "question": "U kojem je latinoameričkom klubu Pele ostavio neizbrisiv trag?",
       "answers": [
-        "Škotskoj",
-        "Škotska",
-        "Scotland",
-        "Scotlands",
-        "Skotlends",
-        "Skotlend",
-        "Scots",
-        "Skots",
-        "Sco"
+        "Santos",
+        "Santoš",
+        "Santosu",
+        "Santošu"
       ],
       "image": null
     },
     {
-      "id": "daily-44d3ba11",
+      "id": "daily-410b21fe",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koliko kutova ima jedno pčelinje saće?",
+      "topic": "Povijest",
+      "question": "Koji je perzijski vladar nakon pobjede nad egipatskom vojskom u bitci kod Peluzija 525.g. pr. Kr. osvojio Egipat, svrgnuo faraona Psamtika III. i postao prvi perzijski kralj koji je ponio titulu faraona?",
       "answers": [
-        "6",
-        "Šest"
+        "Kambiz II.",
+        "Kambiz 2.",
+        "Kambiz",
+        "Kambiz drugi",
+        "Kambis 2nd"
       ],
       "image": null
     },
     {
-      "id": "daily-c807ae35",
+      "id": "daily-47d7c7dd",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koje je utvrđeno mjesto u Kentuckyju postalo gotovo mitski simbol američkih zlatnih rezervi jer se ondje nalazi United States Bullion Depository?",
+      "question": "Koju manifestaciju gradonačelnik Münchena tradicionalno otvara otkucavanjem prve bačve piva i povikom 'O’zapft is!', što u prijevodu znači 'Natočeno je!'?",
       "answers": [
-        "Fort Knox",
-        "Fort Noks",
-        "Knox",
-        "Noks"
+        "Oktoberfest",
+        "Oktobarfest"
       ],
       "image": null
     },
     {
-      "id": "daily-0bf810d7",
+      "id": "daily-f3d3696e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je hrvatski centar postao prvi strani igrač primljen u Naismith Memorial Basketball Hall of Fame?",
+      "question": "Koju je reprezentaciju Hrvatska pobijedila u finalu Svjetskog prvenstva 2003.g. i tako prvi put postala svjetski prvak?",
       "answers": [
-        "Krešimir Ćosić",
-        "Ćosić"
+        "Njemačka",
+        "Germany",
+        "Deutschland",
+        "Njemačke",
+        "Njemce",
+        "Švabiju",
+        "Švabe",
+        "Švabsku",
+        "Džermani",
+        "Dojčland",
+        "Ger",
+        "Deu",
+        "Njem"
       ],
       "image": null
     },
     {
-      "id": "daily-1a636d4b",
+      "id": "daily-a1382304",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se naziva vrsta videoigre koja se izvorno igrala na posebnim automatima u igraonicama, najčešće uz ubacivanje kovanice ili žetona?",
+      "question": "Kojim predmetom Marge Simpson udara neprijatelje u arkadnoj videoigri The Simpsons iz 1991.g.?",
       "answers": [
-        "Arkada",
-        "Arcade",
-        "Arkejd",
-        "Arkeid",
-        "Arked"
+        "Usisavačem",
+        "Usisivač",
+        "Usisavač"
       ],
       "image": null
     },
@@ -243,97 +258,100 @@
       "image": null
     },
     {
-      "id": "daily-b5d18887",
+      "id": "daily-edb91192",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Koji je američki predsjednik bio poznat po ambidekstriji, jer je istovremeno mogao pisat latinski jednom rukom a grički drugom?",
+      "question": "Koji broj ćemo uvijek dobiti ako na grbu SAD-a zbrajamo strijele te listove i plodove masline koje drži orao, redove piramide, sve strane trake s natpisom 'Novus ordo seclorum', sva crveno-bijela polja na štitu, broj slova u geslu iznad orla i broj zvijezdica na grbu?",
       "answers": [
-        "James Abram Garfield",
-        "Garfield",
-        "Garfild"
+        "13",
+        "Trinaest",
+        "XIII",
+        "13.",
+        "Thirteen"
       ],
       "image": null
     },
     {
-      "id": "daily-4ed2e477",
+      "id": "daily-023621ca",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "U godini 69. Rimom vladaju 4 cara, a koji od njih je te godine na vlasti bio najduže, točnije 8 mjeseci?",
+      "question": "Kako se zvala greda duga 11m i široka do 3m koju su stari Rimljani koristili u pomorskim bitkama za ukrcavanje na neprijateljski brod?",
       "answers": [
-        "Vitelije",
-        "Vitellius"
+        "Corvus",
+        "Korvus",
+        "Abordažni most",
+        "Leteći most",
+        "Gavran"
       ],
       "image": null
     },
     {
-      "id": "daily-875182d2",
+      "id": "daily-00970d46",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Na EURU-u se 1968.g. pobjednik odlučivao u dvije utakmice. Prva finalna je završila 1-1 , a druga, ponovljena za 2 dana je završila pobjedom Italije od 2-0 protiv koje reprezentacije?",
+      "question": "Koji je trener vodio Bayer Leverkusen do naslova nogometnih prvaka njemačke Bundeslige u sezoni 2023/24?",
       "answers": [
-        "Jugoslavije",
-        "Jugoslavija",
-        "Yugoslavia",
-        "Yugoslavie"
+        "Xabi Alonso",
+        "Čabi Alonso",
+        "Ksavi Alonso",
+        "Čavi Alonso",
+        "Alonso",
+        "Xabi"
       ],
       "image": null
     },
     {
-      "id": "daily-6411914e",
+      "id": "daily-88da6ef8",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "FloraFauna",
-      "question": "Koje voće je ujedno i dom Spužvaboba Skockanog?",
+      "topic": "AntickiRim",
+      "question": "Kako se zvala najveća vojna jedinica u okviru rimske vojske?",
       "answers": [
-        "Ananas"
-      ],
-      "image": null,
-      "rarity": "silver"
-    },
-    {
-      "id": "daily-f4f90928",
-      "type": "blitz",
-      "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji tjesnac nosi ime moreplovca čija je ekspedicija 1520.g. kroz krajnji jug Južne Amerike pronašla prolaz iz Atlantika u ocean koji je potom nazvao 'mirnim'?",
-      "answers": [
-        "Magellanov tjesnac",
-        "Magellans",
-        "Magellan",
-        "Mageljanov",
-        "Mageljans",
-        "Mageljan"
+        "Legija"
       ],
       "image": null
     },
     {
-      "id": "daily-bf545ed8",
+      "id": "daily-dc56f606",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "S kojim se renesansnim političkim misliocem često povezuje tvrdnja 'Cilj opravdava sredstvo', iako te riječi u tom obliku nije zapisao?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Tko je bio prvi predsjednik SAD-a?",
       "answers": [
-        "Niccolò Machiavelli",
-        "Nikolo Makijaveli",
-        "Machiavelli",
-        "Makijaveli",
-        "Machiavelliem",
-        "Makijavelijem"
+        "George Washington",
+        "Washington",
+        "Džordž Vašington",
+        "Vašington"
       ],
       "image": null
     },
     {
-      "id": "daily-73a219db",
+      "id": "daily-1f33dc3e",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Kako se zove teorija u matematici koja se bavi vjerojatnostima i slučajnim događajima?",
+      "answers": [
+        "Teorija vjerojatnosti",
+        "Vjerojatnosti"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-c86b5db5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je talijanski grad bio dom obiteljima Amati, Guarneri i Stradivari?",
+      "question": "Koja je južnokorejska muška glazbena grupa ostvarila globalni uspjeh hitovima 'Dynamite' i 'Butter'?",
       "answers": [
-        "Cremona",
-        "Kremona"
+        "BTS",
+        "Bi ti es",
+        "Bities",
+        "Bangtan Boys",
+        "Bangtan Bojs"
       ],
       "image": null
     },
@@ -352,28 +370,26 @@
       "image": null
     },
     {
-      "id": "daily-53b9132c",
+      "id": "daily-edff693a",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "Tko je režirao 'Schindlerovu listu'?",
+      "topic": "Književnost",
+      "question": "Ep o kojem je legendarnom sumerskom kralju napisan na glinenim pločama, klinastim pismom?",
       "answers": [
-        "Steven Spielberg",
-        "Stiven Spilberg",
-        "Spielberg",
-        "Spilberg"
+        "Gilgamešu",
+        "Gilgameš"
       ],
       "image": null
     },
     {
-      "id": "daily-1f0cf7a6",
+      "id": "daily-e257c477",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji film iz 2018. prati život pjevača Freddieja Mercuryja te grupe Queen?",
+      "topic": "Showbiz",
+      "question": "Pod imenom Dravco na njemačkom je glazbenom tržištu sedamdesetih nastupao koji sarajevski pjevač, čije su pravo ime producenti smatrali preteškim za izgovor?",
       "answers": [
-        "Bohemian Rhapsody",
-        "Bohemijan Rapsodi"
+        "Zdravko Čolić",
+        "Čolić"
       ],
       "image": null
     },
@@ -402,29 +418,29 @@
       "image": null
     },
     {
-      "id": "daily-1baf9d77",
+      "id": "daily-2b96cde1",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je regionalna pjevačica dolazak na koncert u Sofiji 1990.g. pretvorila u spektakl spustivši se helikopterom na stadion Vasil Levski?",
+      "question": "Kojoj je Dubrovkinji 1998.g. oduzeta upravo osvojena kruna Miss Hrvatske, u skandalu nakon kojeg je titula dodijeljena prvoj pratilji Ivani Petković?",
       "answers": [
-        "Lepa Brena",
-        "Brena",
-        "Fahreta Živojinović",
-        "Fahreta",
-        "Živojinović"
+        "Lejla Šehović",
+        "Lejli Šehović",
+        "Šehović"
       ],
       "image": null
     },
     {
-      "id": "daily-5922bfa0",
+      "id": "daily-c2bff057",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja portugalska rijeka protječe kroz jednu od najstarijih zakonski razgraničenih vinskih regija svijeta, poznatu ponajprije po proizvodnji vina 'porta'?",
+      "question": "Koje ime dijele opservatorij za istraživanje neutrina smješten na Antarktici i američki reper i glumac koji je glumio u komediji 'Jesmo li stigli?' iz 2005. godine?",
       "answers": [
-        "Douro",
-        "Duero"
+        "Ice Cube",
+        "Ajs Kjub",
+        "IceCube",
+        "AjsKjub"
       ],
       "image": null
     },

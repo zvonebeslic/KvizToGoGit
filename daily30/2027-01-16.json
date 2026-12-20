@@ -1,97 +1,108 @@
 {
   "version": 2,
   "date": "2027-01-16",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-8c35cd72",
+      "id": "daily-8a433ba9",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se naziva ideologija koja zagovara ekstremni nacionalizam i autoritarnu vlast, često uz kult vođe?",
+      "topic": "Gaming",
+      "question": "Koji je dizajner videoigara osmislio originalni The Sims i prethodno stvorio SimCity?",
       "answers": [
-        "Fašizam"
+        "Will Wright",
+        "Vil Rajt",
+        "Wright",
+        "Rajt",
+        "Vrajt"
       ],
       "image": null
     },
     {
-      "id": "daily-caf3a854",
+      "id": "daily-9d4524b9",
       "type": "blitz",
-      "difficulty": 1,
+      "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koja je američka pjevačica meksičkog podrijetla, poznata kao „Kraljica tejano glazbe“, tragično ubijena 1995. godine u dobi od samo 23 godine, a njezin je život kasnije prikazan u filmu u kojem ju je utjelovila Jennifer Lopez?",
+      "question": "Koji irski rock sastav stoji iza hitova 'Zombie' i 'Linger' stajao čija je pjevačica bila Dolores O'Riordan.",
       "answers": [
-        "Selena Quintanilla",
-        "Selena Kvintanila",
-        "Quintanilla",
-        "Kvintanila",
-        "Selena"
+        "The Cranberries",
+        "D Krenberis",
+        "De Krenberis",
+        "Cranberries",
+        "Krenberis",
+        "Kranberis"
       ],
       "image": null
     },
     {
-      "id": "daily-9733859c",
+      "id": "daily-0c65b305",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Prezime kojeg američkog predsjednika je jednako imenu predsjednika nepriznate konfederacije američkih država?",
+      "question": "Koji je Medvjedić inspiriran američkim predsjednikom Theodoreom Rooseveltom?",
       "answers": [
-        "Jefferson",
-        "Džeferson"
+        "Teddy Bear",
+        "Teddy",
+        "Tedi",
+        "Teddys Bear",
+        "Teddys",
+        "Tedis"
       ],
       "image": null
     },
     {
-      "id": "daily-902ed9af",
+      "id": "daily-ee3df5a5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koji se šećer proizvodi fotosintezom?",
+      "topic": "Nogomet",
+      "question": "Koji nogometni magazin dodjeljuje prestižnu Ballon d'Or nagradu?",
       "answers": [
-        "Glukoza"
+        "France Football",
+        "Frenč Futbal",
+        "Frenč Futbol",
+        "Frenc Futbal",
+        "Frenc Futbol"
       ],
       "image": null
     },
     {
-      "id": "daily-f9af3517",
+      "id": "daily-9502aec5",
       "type": "blitz",
       "difficulty": 4,
-      "topic": "Ostalo",
-      "question": "Kako se zvala nordijska božica ljubavi i ljepote?",
+      "topic": "AntickiRim",
+      "question": "Rimsko kapitolijsko trojstvo čine božanstva Jupiter, Junona i tko još?",
       "answers": [
-        "Freja",
-        "Freyja"
+        "Minerva"
       ],
       "image": null
     },
     {
-      "id": "daily-ed68a973",
+      "id": "daily-10e0c949",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "O kome čitamo ako znamo da je španjolski prijevod Blancanieves a njemački Schneewittchen?",
+      "question": "Koja se bajkovita djevojka vozila u kočiji od bundeve te imala staklene cipelice?",
       "answers": [
-        "Snjeguljici",
-        "Snjeguljica",
-        "Snow White",
-        "Snov Vajt"
+        "Pepeljuga",
+        "Cinderella",
+        "Sinderela"
       ],
       "image": null
     },
     {
-      "id": "daily-6ee0a358",
+      "id": "daily-df685d2e",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki državnik i znanstvenik u djelu 'Advice to a Young Tradesman' zapisao misao koja je postala poznata kao 'Vrijeme je novac'?",
+      "topic": "Nogomet",
+      "question": "Pod kojim je imenom poznatiji nogometni stadion 'Estadio Alberto J. Armando' koji se nalazi u Buenos Airesu i na kojem utakmice igra ekipa Boca Juniorsa?",
       "answers": [
-        "Benjamin Franklin",
-        "Bendžamin Frenklin",
-        "Franklin",
-        "Frenklin"
+        "La Bombonera",
+        "La Bombonjera",
+        "Bombonera",
+        "Bombonjera"
       ],
       "image": null
     },
@@ -123,14 +134,22 @@
       "image": null
     },
     {
-      "id": "daily-25b967a7",
+      "id": "daily-8fb39a20",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Kako se zovu navijači FK Partizana?",
+      "question": "Reprezentacija koje je države osvojila Europsko nogometno prvenstvo 1996.g.?",
       "answers": [
-        "Grobari",
-        "Grobar"
+        "Njemačka",
+        "Deutschland",
+        "Germany",
+        "Njemačke",
+        "Džermani",
+        "Dojčland",
+        "Ger",
+        "De",
+        "Njem",
+        "Njemci"
       ],
       "image": null
     },
@@ -160,43 +179,44 @@
       "image": null
     },
     {
-      "id": "daily-3d6353c2",
+      "id": "daily-7d982940",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koje kraljevstvo izmišljaju Leslie Burke i Jesse Aarons, fiktivni likovi izišli iz pera američke spisateljice Katherine Paterson?",
+      "question": "Iako nikako nisu povezani u stvarnosti, prezime kojeg bismo pisca ipak mogli povezati sa eufamizmom za vraga ili neku zlu silu? Shakespeare je tu riječ koristio u svojem djelu kao izraz sličan današnjem 'what the hell', a pisac koji dijeli prezime s tom riječu se pojavio tek 200 godina kasnije. Dakle, riječ koju tražimo u Shakespeareovoj knjizi se pojavila kao prezime 2 stoljeća poslije a taj stari izraz bi zapisali kao 'what the ....' što?",
       "answers": [
-        "Terabithiju",
-        "Terabithia",
-        "Terabithia",
-        "Terabitija",
-        "Terabitiju"
+        "Dickens",
+        "Dikens"
       ],
-      "image": null
+      "image": null,
+      "rarity": "platinum"
     },
     {
-      "id": "daily-bc06849b",
+      "id": "daily-e4a8be8f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Nadopunite poslovicu koja podsjeća da se znanje i uspjeh rijetko stječu bez truda: 'Bez muke nema...'?",
+      "topic": "Povijest",
+      "question": "Kako se zvala babilonska božica prvobitnog oceana i kaosa koju je prema epu Enuma Eliš porazio Marduk?",
       "answers": [
-        "Nauke"
+        "Tijamat",
+        "Tiamat"
       ],
       "image": null
     },
     {
-      "id": "daily-7adcecd2",
+      "id": "daily-8f2b7874",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koje je boje kugla koja u snookeru vrijedi najviše bodova?",
+      "question": "Koji je košarkaš u sezoni 1961./62. prosječno postizao nestvarnih 50,4 poena po utakmici?",
       "answers": [
-        "Crna",
-        "Crne",
-        "Dark",
-        "Black",
-        "Blek"
+        "Wilt Chamberlain",
+        "Vilt Čamberlajn",
+        "Čamberlajn",
+        "Chamberlain",
+        "Kamberlejn",
+        "Kamberlajn",
+        "Čamberlejn"
       ],
       "image": null
     },
@@ -217,16 +237,17 @@
       "image": null
     },
     {
-      "id": "daily-256454c4",
+      "id": "daily-5f120bd6",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se zvao zastavni brod Horatia Nelsona u bitci kod Trafalgara a danas se čuva kao jedan od najslavnijih ratnih brodova britanske povijesti?",
+      "topic": "Sport",
+      "question": "Koji je košarkaš svoju posljednju NBA utakmicu pretvorio u osobni oproštajni spektakl postigavši 60 poena protiv Utah Jazza?",
       "answers": [
-        "HMS Victory",
-        "Victory",
-        "Viktori",
-        "HMS Viktori"
+        "Kobe Bryant",
+        "Kobi Brajant",
+        "Bryant",
+        "Brajant",
+        "Briant"
       ],
       "image": null
     },
@@ -246,49 +267,54 @@
       "image": null
     },
     {
-      "id": "daily-e24fc4bc",
+      "id": "daily-23db5246",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koji je američki reper u Detroitu 2021.g. otvorio restoran Mom's Spaghetti, pretvarajući poznati motiv iz pjesme 'Lose Yourself' u stvarni gastronomski posao?",
+      "question": "Koji je talijanski tenor završio studij prava i kratko radio u struci, prije nego što je njegov glas postao poznat i publici koja inače ne prati operu?",
       "answers": [
-        "Eminem",
-        "Marshall Bruce Mathers III",
-        "Marshall Mathers",
-        "Maršal Maters"
+        "Andrea Bocelli",
+        "Andrea Boćeli",
+        "Bocelli",
+        "Boćeli"
       ],
       "image": null
     },
     {
-      "id": "daily-97d2d4f2",
+      "id": "daily-4ccac36e",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "Za vrijeme vladavine kojeg rimskog cara je rođen Isus Krist?",
+      "question": "Koju su latinsku riječ stari Rimljani koristili za 'grad'?",
       "answers": [
-        "Augusta",
-        "August",
-        "Gaj Julije Cezar Oktavijan",
-        "Julije Cezar Oktavijan",
-        "Oktavijan",
-        "Oktavijana",
-        "Gaius Julius Caesar Octavianus"
+        "Urbs"
       ],
       "image": null
     },
     {
-      "id": "daily-05902e30",
+      "id": "daily-4dda72c5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kojem je danskom fizičaru, Zagrebačko Sveučilište 1958.g. dodijelilo počasni doktorat?",
+      "question": "'Za koje carstvo' je Max Planck dobio Nobelovu medalju?",
       "answers": [
-        "Nielsu Bohru",
-        "Niels Bohr",
-        "Bohru",
-        "Bohr",
-        "Boru",
-        "Bor"
+        "Njemačko",
+        "Njemačka",
+        "Germanys",
+        "Germany",
+        "German",
+        "Džermanis",
+        "Džermani",
+        "Džerman",
+        "Deutschland",
+        "Deutschlands",
+        "Deutsch",
+        "Dojčlands",
+        "Dojčland",
+        "Dojč",
+        "Ger",
+        "De",
+        "Njem"
       ],
       "image": null
     },
@@ -324,29 +350,35 @@
       "image": null
     },
     {
-      "id": "daily-32c8261b",
+      "id": "daily-99d573b4",
       "type": "blitz",
       "difficulty": 5,
-      "topic": "FloraFauna",
-      "question": "Koja grana entomologije proučava muhe?",
+      "topic": "AntickiRim",
+      "question": "Kraj kojeg, danas isušenog jezera su Rimljani 496.g. pr. Kr dobili najznačajniju bitku u ratu protiv Latinskih legija?",
       "answers": [
-        "Dipterologija"
+        "Regilskog",
+        "Regilskog jezera",
+        "Regillium",
+        "Reggilo",
+        "Lago Reggilo",
+        "Lake Regillus",
+        "Regillus"
       ],
-      "image": null,
-      "rarity": "platinum"
+      "image": null
     },
     {
-      "id": "daily-5078eb17",
+      "id": "daily-7d86acf3",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Kemijski element sa simbolom Mg je otkrio koji engleski znanstvenik?",
+      "question": "Koji je fizičar bio direktor tajnog američkog laboratorija u Los Alamosu, koji je nastao u sklopu Programa Manhattan?",
       "answers": [
-        "Humphry Davy",
-        "Hampri Dejvi",
-        "Hamfri Dejvi",
-        "Davy",
-        "Dejvi"
+        "Julius Robert Oppenheimer",
+        "Julijus Robert Openhajmer",
+        "Robert Oppenheimer",
+        "Robert Openhajmer",
+        "Oppenheimer",
+        "Openhajmer"
       ],
       "image": null
     },
@@ -362,25 +394,31 @@
       "image": null
     },
     {
-      "id": "daily-ff94f63f",
+      "id": "daily-d720757d",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Koja talijanska marka sportskih automobila koristi slavnog 'propetog konja', simbol koji je prije nje krasio avion talijanskog ratnog pilota Francesca Baracce?",
+      "question": "Koliko bridova ima kocka?",
       "answers": [
-        "Ferrari",
-        "Ferari"
+        "12",
+        "Dvanaest",
+        "Twelve",
+        "Tvelv",
+        "XII"
       ],
       "image": null
     },
     {
-      "id": "daily-cbedc98d",
+      "id": "daily-651d3b98",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "Kako se zove dječak iz obitelji McCallister koji ostane 'Sam u kući'?",
+      "topic": "svastara",
+      "question": "Koji je njemački grad dao ime Kölschu, lokalnom stilu piva čiji je naziv zaštićen zemljopisnim podrijetlom?",
       "answers": [
-        "Kevin"
+        "Köln",
+        "Koln",
+        "Keln",
+        "Cologne"
       ],
       "image": null
     },
@@ -426,19 +464,28 @@
       "image": null
     },
     {
-      "id": "daily-b2c405e2",
+      "id": "daily-f0c35d3e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Tko je bio prvi američki predsjednik koji se mogao koristiti telefonom i pisaćim strojem u Bijeloj Kući?",
+      "question": "Kojeg američkog predsjednika tražimo ako znamo da mu je prethodnik bio Woodrow Willson a nasljednik Calvin Coolidge?",
       "answers": [
-        "Rutherford B. Hayes",
-        "Hayes",
-        "Hajes",
-        "Hejes",
-        "Hejs",
-        "Rutford Hejes",
-        "Rutford Hejs"
+        "Warren Gamaliel Harding",
+        "Voren Gamaljel Harding",
+        "Warren G. Harding",
+        "Warren Harding",
+        "Voren Harding",
+        "Voren G. Harding",
+        "Harding",
+        "Hading",
+        "Warren Gamaliel Hardinga",
+        "Voren Gamaljel Hardinga",
+        "Warren G. Hardinga",
+        "Warren Hardinga",
+        "Voren Hardinga",
+        "Voren G. Hardinga",
+        "Hardinga",
+        "Hadinga"
       ],
       "image": null
     }

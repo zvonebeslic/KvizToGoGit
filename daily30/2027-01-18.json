@@ -1,69 +1,60 @@
 {
   "version": 2,
   "date": "2027-01-18",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-a5f89670",
+      "id": "daily-db79d219",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Nogometaši Paris Saint-Germaina osvojili su Ligu prvaka dvije godine zaredom, 2025. i 2026. U ta dva finala promijenio se samo vratar. Godine 2025. branio je Gianluigi Donnarumma, a tko je branio 2026.?",
+      "question": "Koji je nogometni trener osvojio naslove u svih 5 najjačih liga Europe?",
       "answers": [
-        "Matvei Safonov",
-        "Safonov"
+        "Carlo Ancelotti",
+        "Karlo Anćeloti",
+        "Ancelotti",
+        "Anćeloti"
       ],
       "image": null
     },
     {
-      "id": "daily-8fff1cf9",
+      "id": "daily-70ca7e01",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koja reprezentacija je osvojila SP u nogometu 2006.g.?",
+      "question": "U kojem je klubu Gianluigi Buffon započeo te završio svoju profesionalnu nogometnu karijeru?",
       "answers": [
-        "Italija",
-        "Talijani",
-        "Italijanska",
-        "Talijanska",
-        "Italy",
-        "Italys",
-        "Itali",
-        "Italis",
-        "Ita",
-        "It",
-        "Tal",
-        "Italijska",
-        "Italo"
+        "Parma",
+        "Parmi"
       ],
       "image": null
     },
     {
-      "id": "daily-608c8252",
+      "id": "daily-031c8e4f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Izreka 'Mašta je važnija od znanja' se pripisuje kojem velikom svjetskom znanstveniku?",
+      "topic": "Znanost",
+      "question": "Koji je astronom pokopan u katedrali u Fromborku u Poljskoj čak dva puta? Prvo 1543.g. a onda ponovno, uz počasti 2010.g.?",
       "answers": [
-        "Albertu Einsteinu",
-        "Albertu Ajnštajnu",
-        "Einstein",
-        "Einsteinu",
-        "Ajnštajnu"
+        "Nikola Kopernik",
+        "Kopernik",
+        "Copernicus",
+        "Kopernikus"
       ],
       "image": null
     },
     {
-      "id": "daily-9e65a639",
+      "id": "daily-6d04ae45",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "FloraFauna",
-      "question": "Koja je najotrovnija hrvatska a ujedno i europska zmija prepoznatljiva po roščiću na glavi?",
+      "topic": "AntickiRim",
+      "question": "Ime koje rimske božice mladosti povezujemo sa 'starom damom' iz Torina?",
       "answers": [
-        "Poskok"
+        "Juventas",
+        "Iuventas"
       ],
       "image": null
     },
@@ -80,56 +71,64 @@
       "image": null
     },
     {
-      "id": "daily-7271302b",
+      "id": "daily-499581d3",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kako se zove fiktivna zemlja u knjizi Charlie i veličanstveno stakleno dizalo, mračna i maglovita čistina te svojevrsno čistilište u kojem duhovi ljudi, poznati kao Minusi, čekaju ponovno rođenje, a koja je naseljena nevidljivim čudovištima zvanima Gnoolies?",
+      "question": "U pustolovinama kojeg fiktivnog lika upoznajemo dječake Bezubog, Gospodičića, Mrvicu i Kovrčavka?",
       "answers": [
-        "Minusland",
-        "Zemlja Minusa",
-        "Land of minuses",
-        "Lend of minuses",
-        "Minus Zemlja"
-      ],
-      "image": null,
-      "rarity": "platinum"
-    },
-    {
-      "id": "daily-bb7ac90c",
-      "type": "blitz",
-      "difficulty": 2,
-      "topic": "Glazba",
-      "question": "Koja pjevačica je poznata kao 'Riri'?",
-      "answers": [
-        "Rihanna",
-        "Riena",
-        "Robyn Rihanna Fenty",
-        "Riana"
+        "Petra Pana",
+        "Petar Pan",
+        "Pana",
+        "Pan",
+        "Pans",
+        "Pen",
+        "Pens",
+        "Piter Pen",
+        "Panovim"
       ],
       "image": null
     },
     {
-      "id": "daily-60783f3f",
+      "id": "daily-5b799107",
+      "type": "blitz",
+      "difficulty": 3,
+      "topic": "Glazba",
+      "question": "Tradicionalne laoske usne orgulje izrađene od više bambusovih cijevi, s metalnim jezičcima, poznate su pod kojim imenom?",
+      "answers": [
+        "Khaen",
+        "Kaen"
+      ],
+      "image": null
+    },
+    {
+      "id": "daily-ccd3e7cb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Hodgenville je rodno mjesto Abrahama Lincolna a smješteno je u kojoj američkoj saveznoj državi?",
+      "question": "Koje godine se dogodila legendarna bitka u kojoj su meksikanci osvojili utvrdu Alamo?",
       "answers": [
-        "Kentucky",
-        "Kentaki"
+        "1836",
+        "Tisuću osamsto trideset i šeste",
+        "Tisuću osamsto trideset šeste"
       ],
       "image": null
     },
     {
-      "id": "daily-57ed91cf",
+      "id": "daily-9fdda2fd",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "U kojem se organelu odvija fotosinteza?",
+      "topic": "Znanost",
+      "question": "Koja dva slova označavaju bozone koji prenose slabu nuklearnu silu?",
       "answers": [
-        "Kloroplastu",
-        "Kloroplast"
+        "W Z",
+        "Z W",
+        "WZ",
+        "ZW",
+        "W i Z",
+        "Z i W",
+        "Wiz",
+        "Ziw"
       ],
       "image": null
     },
@@ -146,69 +145,76 @@
       "image": null
     },
     {
-      "id": "daily-61f20dbf",
+      "id": "daily-d3bf1816",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "'Fiscus Judaicus' je bio nametnuti porez u starom Rimu kojeg je plaćala samo jedna etnoreligijska skupina. Koja?",
+      "question": "Koja rijeka je spasila tek rođene Romula i Rema te ih naposlijetku odvela vučici?",
       "answers": [
-        "Židovi",
-        "Judejci",
-        "Hebreji",
-        "Jews",
-        "Jevreji",
-        "Židovstvo"
+        "Tiber",
+        "Tevere"
       ],
       "image": null
     },
     {
-      "id": "daily-8d1039a1",
+      "id": "daily-11558584",
       "type": "blitz",
       "difficulty": 1,
-      "topic": "Film",
-      "question": "U kojem gradu žive 'Prijatelji' (Friends)?",
+      "topic": "svastara",
+      "question": "Koliki je zbroj svih brojeva koji se u Hrvatskoj koriste kao televizijske dobne oznake za sadržaj neprikladan mlađim gledateljima?",
       "answers": [
-        "New York",
-        "Nju Jork",
-        "NY",
-        "NYC"
+        "45",
+        "Četrdeset pet",
+        "Četrdeset i pet",
+        "Četrest pet",
+        "Fourty five",
+        "Forti fajv",
+        "XLV"
       ],
       "image": null
     },
     {
-      "id": "daily-9dae3d8d",
+      "id": "daily-33f4ea6c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je brod postao poprištem jedne od najpoznatijih pobuna u pomorskoj povijesti kada se 1789. dio posade okrenuo protiv kapetana Williama Bligha?",
+      "topic": "Glazba",
+      "question": "U simfonijskoj poemi 'Vltava' glazbom se prati put rijeke kroz češki krajolik, od njezinih izvora, preko šuma i sela, pa sve do Praga. Koji je češki skladatelj autor ovog djela, nastalog 1874. godine kao dijela ciklusa 'Moja domovina'?",
       "answers": [
-        "Bounty",
-        "Bonti",
-        "Bunti"
+        "Bedrich Smetana",
+        "Smetana",
+        "Bedrih Smetana"
       ],
       "image": null
     },
     {
-      "id": "daily-7a7f5609",
+      "id": "daily-2275a8c4",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Koji film je poznat po 'sceni pod tušem' i ubojstvu Marion Crane?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Tko je bio ruski car u vrijeme kad se Aljaska prodala amerikancima?",
       "answers": [
-        "Psiho",
-        "Psycho"
+        "Aleksandar II.",
+        "Aleksandar 2.",
+        "Alexandar II.",
+        "Alexandar 2.",
+        "Aleksandar Nikolajevič Romanov",
+        "Nikolajevič Romanov",
+        "Alexandar Nikolajevich Romanov",
+        "Aleksandar Romanov",
+        "Alexandar Romanov"
       ],
       "image": null
     },
     {
-      "id": "daily-a560d99f",
+      "id": "daily-2694b84e",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove kineski filozof čija učenja čine temelj konfucijanizma?",
+      "topic": "Showbiz",
+      "question": "Koja je Dubrovkinja, mnogo prije statusa velike regionalne dive, 1966.g. na Eurosongu predstavljala Monako, a ne Jugoslaviju?",
       "answers": [
-        "Konfucije",
-        "Confucius"
+        "Tereza Kesovija",
+        "Kesovija",
+        "Tereza"
       ],
       "image": null
     },
@@ -226,13 +232,16 @@
       "image": null
     },
     {
-      "id": "daily-9fe99673",
+      "id": "daily-9862a615",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Čak i loš događaj ponekad donese nešto korisno ili kako poslovica kaže: 'Svako zlo za neko...'?",
+      "topic": "Gaming",
+      "question": "Koji je studio razvio i 2010.g. objavio popularnu online videoigru World of Tanks?",
       "answers": [
-        "Dobro"
+        "Wargaming",
+        "Wargejming",
+        "War Gaming",
+        "Var Gejming"
       ],
       "image": null
     },
@@ -254,70 +263,87 @@
       "image": null
     },
     {
-      "id": "daily-9ce91548",
+      "id": "daily-fdb5a017",
       "type": "blitz",
-      "difficulty": 2,
+      "difficulty": 3,
       "topic": "Sport",
-      "question": "Koji je klub iz Münchena višestruki prvak Njemačke i osvajač Lige prvaka?",
+      "question": "Koliko metara iznosi najkraća standardna olimpijska sprinterska utrka na otvorenom?",
       "answers": [
-        "Bayern München",
-        "Bayern Munich",
-        "Bayern"
+        "100",
+        "Sto",
+        "C",
+        "Hundred",
+        "Handred",
+        "Stoja",
+        "Stotka",
+        "Stotinu"
       ],
       "image": null
     },
     {
-      "id": "daily-9f43b046",
+      "id": "daily-1321ff0c",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Tko je naslijedio carsku titulu od cara Augusta?",
+      "question": "U Sarajevu je do danas sačuvano nekoliko kamenih mostova preko kojih se može prijeći, a jedan takav, iako su ga gradili Osmanlije, dobio je ime po carstvu koje je tim prostorom vladalo mnogo prije. Kako se zove taj most?",
       "answers": [
-        "Tiberije",
-        "Tiberius Claudius Nero Caesar",
-        "Tiberije Klaudije Neron Cezar",
-        "Tiberije Cezar",
-        "Tiberius Caesar"
+        "Rimski most",
+        "Rimski"
       ],
       "image": null
     },
     {
-      "id": "daily-9dd75b9a",
+      "id": "daily-f6409c62",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Kako se naziva blagdan u islamu kojim se obilježava žrtva Abrahamova?",
+      "topic": "AntickiRim",
+      "question": "Nakon ubojstva rimskog cara Domicijana nestaje flavijevska dinastija, a dolaze godine u kojima vlada koliko 'dobrih careva'?",
       "answers": [
-        "Kurban-bajram",
-        "Eid al-Adha",
-        "Kurban Bajram"
+        "5",
+        "Pet",
+        "Petero",
+        "Petorica"
       ],
       "image": null
     },
     {
-      "id": "daily-55e3203d",
+      "id": "daily-1ee12090",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Prezime kojeg američkog predsjednika možemo pronaći uz obalu jezera Erie, jednog od 'velikih' sjevernoameričkih jezera?",
+      "question": "Koji je francuz odigrao jednu od ključnih uloga u bitci kod Yorktowna, pomažući Georgeu Washingtonu u američkom ratu za neovisnost, a poslije toga uvelike doprinio prvoj francuskoj revoluciji?",
       "answers": [
-        "Cleveland",
-        "Klivelend",
-        "Klevelend",
-        "Kleveland"
+        "Marquis de Lafayette",
+        "Markiz de Lafajet",
+        "De Lafayette",
+        "De Lafajet",
+        "Lafayette",
+        "Lafayet",
+        "Marie-Joseph Paul Yves Roch Gilbert du Motier Marquis de La Fayette",
+        "Marie-Joseph Paul Yves Roch Gilbert du Motier",
+        "Marquis de La Fayette",
+        "Markiz De La Fajet",
+        "De La Fayette",
+        "De La Fajet",
+        "La Fayette",
+        "La Fajet",
+        "Gilbert du Motier, marquis de Lafayette",
+        "Gilbert du Motier",
+        "Gilbert du Motie",
+        "Du Motier",
+        "Du Motie"
       ],
       "image": null
     },
     {
-      "id": "daily-0b9485a0",
+      "id": "daily-8e394c00",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove samozvani kralj Dream Landa i jedan od najpoznatijih likova iz serijala videoigara Kirby, prepoznatljiv po velikom drvenom čekiću koji koristi kao oružje?",
+      "question": "Kako se zove vukodlak, treći član originalnog trojca čudovišta iz arkadne videoigre Rampage?",
       "answers": [
-        "Dedede",
-        "Dididi",
-        "DDD"
+        "Ralph",
+        "Ralf"
       ],
       "image": null
     },
@@ -337,50 +363,48 @@
       "image": null
     },
     {
-      "id": "daily-13d22bd0",
+      "id": "daily-b9cfc685",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Od kojeg se voća proizvodi klasično vino poput crnog, bijelog i rosé vina?",
+      "question": "Kako se popularno naziva nizozemska pomama za lukovicama tulipana iz 17. stoljeća, često navođena kao jedan od najpoznatijih povijesnih primjera špekulativnog balona?",
       "answers": [
-        "Grožđe",
-        "Grožđa",
-        "Grozđe",
-        "Grozda",
-        "Grape",
-        "Grejp",
-        "Grapes"
+        "Tulipomanija",
+        "Tulip mania",
+        "Tulipmania",
+        "Tulip manija",
+        "Tulipomania"
       ],
       "image": null
     },
     {
-      "id": "daily-41ebda47",
+      "id": "daily-6f92c416",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je engleski gusar 1695.g. u Indijskom oceanu zarobio iznimno bogat mogulski brod Ganj-i-Sawai, a zatim nestao i nikada nije odgovarao za svoj najveći plijen?",
+      "topic": "Gaming",
+      "question": "Koja je igra iz 1980.g. dobila ime po japanskom izrazu za žvakanje i mljackanje hrane (paku-paku)?",
       "answers": [
-        "Henry Every",
-        "Henry Avery",
-        "Henri Everi",
-        "John Avery",
-        "Long Ben",
-        "Every",
-        "Avery",
-        "Everi",
-        "Averi"
+        "Pac Man",
+        "Pak Man",
+        "Pak Men",
+        "Pek Man",
+        "Pek Men",
+        "Pakman",
+        "Pacman",
+        "Pakmen",
+        "Pacmen",
+        "Pac Men"
       ],
       "image": null
     },
     {
-      "id": "daily-1b423139",
+      "id": "daily-10f4ee18",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koji je glavni grad Republike Kongo?",
+      "question": "Državu Trinidad i Tobago čine dva otoka, a veći je koji?",
       "answers": [
-        "Brazzaville",
-        "Brazavil"
+        "Trinidad"
       ],
       "image": null
     },
@@ -410,16 +434,17 @@
       "image": null
     },
     {
-      "id": "daily-f612fede",
+      "id": "daily-1df0b2f8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je grad Napoleon zauzeo u rujnu 1812., ali ga je zatekao uglavnom napuštenog i ubrzo zahvaćenog velikim požarima?",
+      "question": "Kako se nazivao narod koji je tijekom 2. tisućljeća pr. Kr. nastanio sjevernu Mezopotamiju i Siriju te odigrao ključnu ulogu u stvaranju kraljevstva Mitani?",
       "answers": [
-        "Moskvu",
-        "Moskva",
-        "Moscow",
-        "Moskov"
+        "Huriti",
+        "Hurites",
+        "Hurijci",
+        "Hurićani",
+        "Huritski"
       ],
       "image": null
     }

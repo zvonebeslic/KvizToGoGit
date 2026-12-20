@@ -1,140 +1,137 @@
 {
   "version": 2,
   "date": "2027-01-15",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-7240df4a",
+      "id": "daily-a521bde9",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koliko igrača ima jedna momčad na terenu u sportu Ragbi Union?",
+      "question": "Koji je legendarni igrač Boston Celticsa 1986.g. protiv Portlanda namjerno velik dio utakmice šutirao lijevom rukom, a svejedno završio s 47 poena, 14 skokova i 11 asistencija?",
       "answers": [
-        "15",
-        "Petnaest",
-        "Fifteen",
-        "Fiftin",
-        "XV",
-        "Petnest"
+        "Larry Bird",
+        "Leri Bird",
+        "Bird"
       ],
       "image": null
     },
     {
-      "id": "daily-4f78a1b6",
+      "id": "daily-5a80bc57",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Film",
-      "question": "U Velom Mistu je bio Jozo, u Jelenku je bio Mate, u Prosjacima i sinovima je bio Divac. Kojeg glumca tražimo?",
+      "topic": "AntickiRim",
+      "question": "Koja je boja bila toliko luksuzna u antičkom Rimu da je u određenim razdobljima njezino nošenje bilo rezervirano isključivo za careve?",
       "answers": [
-        "Špiru Guberinu",
-        "Špiro Guberina",
-        "Guberina"
+        "Tirski purpur",
+        "Tirs purpur",
+        "Purpur",
+        "Porpor",
+        "Purpurs",
+        "Porpors"
       ],
       "image": null
     },
     {
-      "id": "daily-6f4dbafd",
+      "id": "daily-97d2630f",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Davor Šuker je na EURO-u 1996.g. zabio, između ostalih, i svoja dva legendarna gola, 'lobovao' je Schmeichela, a 'zavaljao' koga?",
+      "question": "Tko je 2002.g. na SP-u u Japanu i Južnoj Koreji osvojio zlatnu loptu za najboljeg igrača cijelog turnira?",
       "answers": [
-        "Andreasa Kopkea",
-        "Adreas Kopke",
-        "Kopkea",
-        "Kopke",
-        "Kepkea",
-        "Kepketa",
-        "Kepke"
+        "Oliver Kahn",
+        "Kahn",
+        "Oliver Kan",
+        "Kan"
       ],
       "image": null
     },
     {
-      "id": "daily-e387fa47",
+      "id": "daily-b15e93e3",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kojim imenom Geralt u svijetu videoigara The Witcher naziva svoje konje, pa se isto ime koristi za različite životinje koje jaše tijekom svojih pustolovina?",
+      "question": "Kako se zove popularna online videoigra kompanije Wargaming u kojoj se dvije ekipe igrača sukobljavaju upravljajući povijesnim tenkovima i drugim oklopnim vozilima?",
       "answers": [
-        "Roach",
-        "Rouč",
-        "Roč",
-        "Roač"
+        "World of Tanks",
+        "Svijet Tenkova",
+        "Tenkovski svijet",
+        "Vorld of tenks"
       ],
       "image": null
     },
     {
-      "id": "daily-93be7222",
+      "id": "daily-af14d001",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je češki nogometaš 2003.g. osvojio Ballon d'Or?",
+      "question": "Koliko golova je zabio nogometaš, ako piše da je zabio Hat-Trick?",
       "answers": [
-        "Pavel Nedved",
-        "Nedved"
+        "3",
+        "Tri",
+        "Three",
+        "Tre",
+        "III",
+        "Čri"
       ],
       "image": null
     },
     {
-      "id": "daily-6a43db41",
+      "id": "daily-330a8544",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je američka pjevačica 2017.g. fotografijom s cvijećem i velom na Instagramu objavila trudnoću s blizancima, pretvorivši privatnu vijest u globalni medijski događaj?",
+      "question": "Koji je srpski televizijski voditelj, poznat po emisiji 'Amidži šou', prije voditeljske karijere s Marinkom Madžgaljem nastupao u glazbenom dvojcu Flamingosi?",
       "answers": [
-        "Beyoncé",
-        "Bijonse",
-        "Bejonse",
-        "Bijons",
-        "Bejons",
-        "Beyoncé Giselle Knowles",
-        "Beyonce Knowles"
+        "Ognjen Amidžić",
+        "Amidžić"
       ],
       "image": null
     },
     {
-      "id": "daily-a5e7b665",
+      "id": "daily-743cc594",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Zemljopis",
-      "question": "Koja država zauzima najveći dio Arapskog poluotoka?",
+      "question": "S kojom EuroAzijskom državom graniči Sjeverna Koreja?",
       "answers": [
-        "Saudijska Arabija",
-        "Saudi Arabia",
-        "Saudi Arabija"
+        "Rusijom",
+        "Rusija",
+        "Rusiom",
+        "Rusia",
+        "Russia",
+        "Russiom"
       ],
       "image": null
     },
     {
-      "id": "daily-bc94c087",
+      "id": "daily-7bdfa0d5",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako se zvao brod moreplovca Henryja Hudsona na kojem je izbila kobna pobuna 1611.g. nakon teške zime provedene u zaleđenim vodama današnje Kanade?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Jedini čovjek koji je bio američki predsjednik, a susreo se i sa Adolfom Hitlerom bio je tko?",
       "answers": [
-        "Discovery",
-        "Diskoveri"
+        "Thomas Woodrow Wilson",
+        "Woodrow Wilson",
+        "Vudrov Vilson",
+        "Wilson",
+        "Vilson"
       ],
       "image": null
     },
     {
-      "id": "daily-9b598573",
+      "id": "daily-63bf32b4",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je bend objavio album 'Appetite for Destruction'?",
+      "question": "Pjesma 'Waka Waka (This Time for Africa)' bila je službena pjesma Svjetskog nogometnog prvenstva 2010.g. a pjeva ju koja pjevačica?",
       "answers": [
-        "Guns N Roses",
-        "Guns Roses",
-        "Gans N Rozes",
-        "Gans Rozes",
-        "Gansi",
-        "Gans",
-        "Guns",
-        "Gunsi"
+        "Shakira",
+        "Šakira",
+        "Shakira Isabel Mebarak Ripoll"
       ],
       "image": null
     },
@@ -164,16 +161,17 @@
       "image": null
     },
     {
-      "id": "daily-31c1f753",
+      "id": "daily-57229228",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Koja godina stoji u Capcomovoj arkadnoj videoigri iz 1984.g. u kojoj igrač upravlja američkim borbenim avionom iznad Pacifika tijekom Drugog svjetskog rata?",
+      "question": "Koji je trosložni zmajski uzvik iz Skyrima, poznat kao Unrelenting Force, postao jedna od najprepoznatljivijih fraza iz igre?",
       "answers": [
-        "1942",
-        "Tisuću devetsto četrdeset dva",
-        "Hiljadu devet stotina četrdeset dva",
-        "MCMXLII"
+        "Fus Ro Dah",
+        "Fusrodah",
+        "Fus Ro Da",
+        "Fuš ro da",
+        "Fušroda"
       ],
       "image": null
     },
@@ -191,16 +189,16 @@
       "image": null
     },
     {
-      "id": "daily-4060b85a",
+      "id": "daily-604a97ab",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AmerickiPredsjednici",
-      "question": "Potpisivanjem deklaracije nezavisnosti, koliko se sjevernoameričkih kolonija odvojilo od Velike Britanije?",
+      "question": "Koji je potpisnik američke Deklaracije nezavisnosti 1753.g. dobio prestižnu britansku Copley medalju za istraživanja elektriciteta?",
       "answers": [
-        "13",
-        "13.",
-        "Trinaest",
-        "Trinaestero"
+        "Benjamin Franklin",
+        "Benjamin Frenklin",
+        "Franklin",
+        "Frenklin"
       ],
       "image": null
     },
@@ -217,36 +215,32 @@
       "image": null
     },
     {
-      "id": "daily-54d04af3",
+      "id": "daily-5d55b8e8",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Prema poznatoj narodnoj poslovici, tko rano rani, koliko sreća grabi?",
+      "topic": "Znanost",
+      "question": "Za rad na polju kvantne elektrodinamike, Nobelovu nagradu za fiziku 1965.g. dobili su Julian Schwinger, Sin-Itiro Tomonaga i koji utjecajni američki fizičar?",
       "answers": [
-        "Dvije",
-        "2",
-        "Dvi",
-        "Two",
-        "Tvu",
-        "Zweii",
-        "Zwei",
-        "Cvaj",
-        "Obe",
-        "Obadvi",
-        "Obe dvi"
+        "Richard Feynman",
+        "Ričard Fejman",
+        "Ričard Fajnmen",
+        "Feynman",
+        "Fejman",
+        "Fajnmen",
+        "Fejnmen"
       ],
       "image": null
     },
     {
-      "id": "daily-c081a962",
+      "id": "daily-200fc0ef",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koja se rijeka smatrala najistočnijom granicom Ahemenidskog Perzijskog caratva?",
+      "question": "Kod kojeg je španjolskog mjesta 1808.g. cijela francuska vojska generala Duponta položila oružje, što je bio jedan od prvih velikih poraza Napoleonovih snaga na otvorenom bojištu?",
       "answers": [
-        "Ind",
-        "Indus",
-        "Indes"
+        "Bailen",
+        "Baylen",
+        "Bajlen"
       ],
       "image": null
     },
@@ -263,60 +257,57 @@
       "image": null
     },
     {
-      "id": "daily-ad18f4c2",
+      "id": "daily-273dd81c",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "U kojoj se situaciji, prema narodnoj mudrosti, najbolje prepoznaje pravi prijatelj?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koju je vojnu operaciju 1991.g. George H. W. Bush u Kuvajtu pokrenuo protiv Iraka i njihovog vođe Saddama Husseina?",
       "answers": [
-        "U nevolji",
-        "Nevolji",
-        "Nevolja"
+        "Pustinjska oluja",
+        "Pustinjsku oluju",
+        "Desert storm",
+        "Dezert storm"
       ],
       "image": null
     },
     {
-      "id": "daily-70220da0",
+      "id": "daily-e80a58fe",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koja galaksija je udaljena 2,5 milijuna svjetlosnih godina od nas",
+      "topic": "Showbiz",
+      "question": "Gutanje vatre kao cirkusku vještinu naučio je prije filmske slave i kasnije njome iznenađivao televizijsku publiku koji irski glumac, poznat i po ulozi Jamesa Bonda?",
       "answers": [
-        "Andromeda"
+        "Pierce Brosnan",
+        "Pirs Brosnan",
+        "Brosnan"
       ],
-      "image": null
+      "image": null,
+      "rarity": "platinum"
     },
     {
-      "id": "daily-d7f0bf33",
+      "id": "daily-9862a247",
       "type": "blitz",
       "difficulty": 5,
       "topic": "AntickiRim",
-      "question": "Koji veliki sasanidsko-perzijski šah u bitci kod Edese nanosi sramotan poraz rimskoj vojsci te kao roba u Perziju odvodi cara Valerijana?",
+      "question": "Koji je francuski slikar naslikao 'Zakletvu Horacija' i 'Veneru i tri gracije razoružavaju Marsa'?",
       "answers": [
-        "Šapur 1.",
-        "Šapur I.",
-        "Šapur 1",
-        "Šapur I",
-        "Šapur",
-        "Šapur prvi",
-        "Sapor"
+        "Jacques Louis David",
+        "Žak Luis David",
+        "Louis David",
+        "Luis David"
       ],
       "image": null
     },
     {
-      "id": "daily-0cdf1f97",
+      "id": "daily-72f1495a",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Kako se naziva postupak proizvodnje pjenušavog vina u kojem se sekundarna fermentacija, odgovorna za nastanak mjehurića, odvija izravno u boci?",
+      "question": "Kako se naziva neobična fobija zbog koje osoba osjeća iracionalan strah od muškaraca s bradom, odnosno od same brade?",
       "answers": [
-        "Méthode traditionnelle",
-        "Methode traditionnelle",
-        "Tradicionalna metoda",
-        "Traditional method",
-        "Metoda tradicional",
-        "Metoda šampanjizacije",
-        "Šampanjska metoda"
+        "Pogonofobija",
+        "Pogonophobia",
+        "Pougonofoubija"
       ],
       "image": null
     },
@@ -333,14 +324,14 @@
       "image": null
     },
     {
-      "id": "daily-d92af4a3",
+      "id": "daily-a4003cda",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Kako se zove poznati glazbeni festival koji se održava u pustinji u Kaliforniji?",
+      "question": "Pod kojim je umjetničkim imenom poznata novozelandska pjevačica koja je kao tinejdžerica 2014. godine osvojila Grammy za pjesmu godine s hitom 'Royals'?",
       "answers": [
-        "Coachella",
-        "Koačela"
+        "Lorde",
+        "Lord"
       ],
       "image": null
     },
@@ -376,63 +367,55 @@
       "image": null
     },
     {
-      "id": "daily-159c6020",
+      "id": "daily-559f9517",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "Koji se znanstvenik našao na novčanici od 20 britanskih funti koje su printane od 1991.g. do 2001.g.?",
+      "question": "Koju mjernu jedinicu koristimo za tlak a koja, za razliku od Paskala, nije u Međunarodnom sustavu jedinica?",
       "answers": [
-        "Michael Faraday",
-        "Majkel Faradey",
-        "Mihael Faradey",
-        "Faraday",
-        "Faradej"
+        "Bar"
       ],
       "image": null
     },
     {
-      "id": "daily-0a0aa13e",
+      "id": "daily-7668a495",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Kojoj pasmini pripada Rin Tin Tin, pas spašen iz 1. Svjetskog rata koji je kasnije postao filmska zvijezda?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koliko je dana trajalo osvajanje utvrde Alamo?",
       "answers": [
-        "Njemački ovčar"
+        "13",
+        "Trinaest",
+        "Thirteen",
+        "Trtin",
+        "XIII"
       ],
       "image": null
     },
     {
-      "id": "daily-78f677cc",
+      "id": "daily-707ec837",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Kako su se nazivali kameni stupovi s portugalskim grbom koje su portugalski istraživači postavljali na novoistraženim obalama?",
+      "topic": "Znanost",
+      "question": "Tko je svoja prva astronomska otkrića objavio 1610. u djelu 'Vjesnik Zviježđa' (Siderius Nuncius)?",
       "answers": [
-        "Padrão",
-        "Padrao",
-        "Padrões",
-        "Padroes",
-        "Padros"
+        "Galileo Galilei",
+        "Galilei",
+        "Galileji"
       ],
       "image": null
     },
     {
-      "id": "daily-5495abe7",
+      "id": "daily-8d5b1146",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Koji je francuski pisac poznat pod nadimkom Saint Ex?",
+      "question": "U kojem romanu za djecu glavna junakinja tvrdi da su sve djevojčice princeze, bez obzira na to žive li u bogatstvu ili siromaštvu?",
       "answers": [
-        "Antoine de Saint Exupery",
-        "Antoan de Sen Egziperi",
-        "Saint Exupery",
-        "Sen Egzuperi",
-        "Exupery",
-        "Egziperi",
-        "Eksuperi",
-        "Ehuperi",
-        "Ekuperi",
-        "Esuperi"
+        "Mala Princeza",
+        "A Little Princess",
+        "Litl Princes",
+        "Lidl Princes"
       ],
       "image": null
     }

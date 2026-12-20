@@ -1,105 +1,111 @@
 {
   "version": 2,
   "date": "2027-01-17",
-  "generatedAt": "2026-12-01T10:42:29.672Z",
+  "generatedAt": "2026-12-20T15:27:23.990Z",
   "questionCount": 30,
   "sourceFileCount": 17,
-  "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
+  "selectionPolicy": "unique-in-month-never-used-in-daily-history",
   "questions": [
     {
-      "id": "daily-83a267ff",
+      "id": "daily-e06f47b0",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Serijalom 'U dobroj formi' i vježbanjem pred televizijskim kamerama u zaštitni znak svoje karijere pretvorila je koja hrvatska voditeljica i instruktorica fitnessa?",
+      "question": "Knjigama 'Šalabahter života' i 'Tuširanje duše' svoju je spisateljsku stranu publici otkrila koja splitska pjevačica, poznata po dugogodišnjoj glazbenoj karijeri?",
       "answers": [
-        "Renata Sopek",
-        "Sopek",
-        "Renata"
+        "Danijela Martinović",
+        "Danijela",
+        "Martinović"
       ],
       "image": null
     },
     {
-      "id": "daily-0374a151",
+      "id": "daily-bbf9d162",
       "type": "blitz",
       "difficulty": 2,
       "topic": "AntickiRim",
-      "question": "U kojem talijanskom gradu se nalaze Karakaline terme, kompleks koji je odjednom mogao primiti 1600 kupača?",
+      "question": "Kako prevodimo starorimsku uzrečicu 'Panem et circenses'?",
       "answers": [
-        "Rimu",
-        "U Rimu",
-        "Rim"
+        "Kruha i igara",
+        "Kruha igara"
       ],
       "image": null
     },
     {
-      "id": "daily-b85fab35",
+      "id": "daily-d3cf1333",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koje je boje središnji krug standardne streličarske mete?",
+      "question": "Uz Njemačku, koja još država ugošćuje novogodišnju turneju u skijaškim skokovima  '4 skakaonice'?",
       "answers": [
-        "Žute",
-        "Žuta",
-        "Žuti",
-        "Žut",
-        "Yellow",
-        "Jelov",
-        "Gelb"
+        "Austrija",
+        "Austrijanci",
+        "Osterreich",
+        "Osterajh",
+        "Aut",
+        "Osterajš"
       ],
       "image": null
     },
     {
-      "id": "daily-86909633",
+      "id": "daily-900161ec",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kako se zove vladar svih šumskih bjesova u bajci Kako je Potjeh tražio istinu?",
+      "question": "Na kraju knjige Roalda Dahla, Charlie Bucket u nasljeđe dobiva tvornicu čega?",
       "answers": [
-        "Bjesomar"
+        "Čokolade",
+        "Chocolate",
+        "Čokolete",
+        "Čoklete",
+        "Čokolada",
+        "Chocolate",
+        "Čokolet",
+        "Čoklet"
       ],
       "image": null
     },
     {
-      "id": "daily-4092be3c",
+      "id": "daily-12f0230a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Gaming",
-      "question": "Kako se zove Minecraftova opasna dimenzija ispunjena lavom, do koje igrač najčešće dolazi prolaskom kroz portal napravljen od opsidijana?",
+      "question": "Kako se zove kralj zelenih svinja i glavni antagonist u svijetu videoigara Angry Birds?",
       "answers": [
-        "Nether",
-        "Neder",
-        "Neter"
+        "King Pig",
+        "Kralj svinja",
+        "King Piggy",
+        "King Pigi",
+        "Kralj pujse",
+        "Kralj krme",
+        "Kralj krmak",
+        "Kralj odojak",
+        "Kralj klempo"
       ],
       "image": null
     },
     {
-      "id": "daily-73e65d21",
+      "id": "daily-da3b308d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Astronaut Neil Armstrong je nakon što je stupio nogom na Mjesec 1969.g. izgovorio jednu od najpoznatijih rečenica 20. stoljeća u kojoj spominje mali korak za čovjeka ali i veliki za koga?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Koje žensko ime tražimo ako znamo da je njime nazvan brod koji je 1820.g. preveo slobodne robove iz SAD-a u Afriku, te brod koji je iste godine preveo zarobljenike iz Europe u Australiju?",
       "answers": [
-        "Čovječanstvo",
-        "Humanity",
-        "Hjumeniti",
-        "Humaniti",
-        "Ljudstvo",
-        "Ljude",
-        "People",
-        "Pipl"
+        "Elizabeth",
+        "Elizabet"
       ],
       "image": null
     },
     {
-      "id": "daily-d9bd20d0",
+      "id": "daily-6ff488cb",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Povijest",
-      "question": "Koji je crveni cvijet, nakon što je procvao na razorenim bojištima Flandrije i bio opjevan u pjesmi 'Na poljima Flandrije', postao međunarodni simbol sjećanja na poginule u Prvom svjetskom ratu?",
+      "question": "Kako se zvala posljednja prijestolnica Asirskog Carstva, koju su 612.g. pr. Kr. osvojili Međani i Babilonci?",
       "answers": [
-        "Mak",
-        "Makov"
+        "Niniva",
+        "Ninive",
+        "Ninua"
       ],
       "image": null
     },
@@ -126,39 +132,51 @@
       "image": null
     },
     {
-      "id": "daily-4f9ec3d9",
+      "id": "daily-c5724513",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Samo je jedan bugarski nogometaš osvajao Ballon d'Or, a on je bio tko?",
+      "question": "Koji je bundesligaški klub, u sezoni 2023/24 ostao neporažen, te tako osvojio nogometno prvenstvo sa 28 pobjeda i 6 remija?",
       "answers": [
-        "Hristo Stoichkov",
-        "Hristo Stoičkov",
-        "Stoichkov",
-        "Stoičkov"
+        "Bayer Leverkusen",
+        "Bajer Leverkuzen",
+        "Leverkusen",
+        "Leverkuzen",
+        "Bayer",
+        "Bajer"
       ],
       "image": null
     },
     {
-      "id": "daily-577f0811",
+      "id": "daily-5d2b1c84",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Brendovi",
-      "question": "Koji su kozmetički brend 1932.g. pokrenula braća Charles i Joseph Revson s Charlesom Lachmanom, osvojivši tržište neprozirnim lakovima za nokte na bazi pigmenata?",
+      "question": "Nesquik se desetljećima reklamira likom zeca, a njegov se prašak najčešće miješa s kojim napitkom?",
       "answers": [
-        "Revlon"
+        "Mlijekom",
+        "Mlijeko",
+        "Milk",
+        "Mliko",
+        "Mlikom",
+        "Mleko",
+        "Mlekom",
+        "Milch",
+        "Milš"
       ],
       "image": null
     },
     {
-      "id": "daily-0035ce8c",
+      "id": "daily-1204812e",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Koji je bend poznat po pjesmi 'Don't Stop Believin''?",
+      "question": "Pjesma 'Rapper's Delight' iz 1979.g. jedan je od prvih velikih komercijalnih rap-hitova. Koja ju je američka grupa snimila?",
       "answers": [
-        "Journey",
-        "Džourni"
+        "The Sugarhill Gang",
+        "D Šugarhil Geng",
+        "Sugarhill Gang",
+        "Šugarhil Geng"
       ],
       "image": null
     },
@@ -182,53 +200,63 @@
       "image": null
     },
     {
-      "id": "daily-a6c59a53",
+      "id": "daily-95eca37b",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Kako se zove francuski desert od jaja, mlijeka, šećera i karamele, poznat po glatkoj teksturi?",
+      "topic": "Sport",
+      "question": "Kako se u hokeju na ledu naziva gumeni predmet koji se udara palicom u igri?",
       "answers": [
-        "Creme brulee",
-        "Krem Brule"
+        "Pak",
+        "Puck",
+        "Puk",
+        "Pločica"
       ],
       "image": null
     },
     {
-      "id": "daily-543068c1",
+      "id": "daily-6cabd070",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Glazba",
-      "question": "Kako se zove album pjevačice Beyoncé iz 2024. godine?",
+      "question": "Kad je MTV 1. kolovoza (augusta) 1981.g. započeo emitiranje, prvi prikazani videospot bio je 'Video Killed the Radio Star'. Koji je britanski sastav izveo tu pjesmu?",
       "answers": [
-        "Cowboy Carter",
-        "Covboj Karter",
-        "Kauboj Karter"
+        "The Buggles",
+        "D Bagls",
+        "D Bugls",
+        "D buglis",
+        "D baglis",
+        "Buggles",
+        "Bugls",
+        "Bagls",
+        "Buglis",
+        "Baglis"
       ],
       "image": null
     },
     {
-      "id": "daily-f64782d7",
+      "id": "daily-82b2e813",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Koju riječ je kreirao William Bateson 1905. na osnovu radova i istraživanja Gregora Mendela?",
+      "topic": "Gaming",
+      "question": "Koja kompanija posjeduje studio Polyphony Digital i izdaje serijal trkaćih videoigara Gran Turismo?",
       "answers": [
-        "Genetika",
-        "Genetiku"
+        "Sony Interactive Entertainment",
+        "Sony",
+        "Soni"
       ],
       "image": null
     },
     {
-      "id": "daily-8959e653",
+      "id": "daily-2e6458f0",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Film",
-      "question": "Tko glumi glavnu ulogu u filmu 'Elvis' (2022)?",
+      "topic": "Znanost",
+      "question": "Tko je 1921.g. dobio Nobelovu nagradu iz fizike za otkriće zakona o fotoelektričnom efektu?",
       "answers": [
-        "Austin Butler",
-        "Astim Batler",
-        "Butler",
-        "Batler"
+        "Albert Einstein",
+        "Albert Ajnštajn",
+        "Einstein",
+        "Ajnštajn"
       ],
       "image": null
     },
@@ -244,24 +272,14 @@
       "image": null
     },
     {
-      "id": "daily-de17690b",
+      "id": "daily-ace596c5",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "U kombinaciji sa kojim visoko zapaljivim plinom, plin koji podržava gorenje daje tekućinu koja gasi požare?",
+      "question": "Lavoisier je kisiku dao ime koje je ostalo sve do danas, Oxygen, a dušiku je dao koje ime, koje se danas koristi u Rusiji, Srbiji Francuskoj i nekim drugim zemljama?",
       "answers": [
-        "Vodikom",
-        "Vodik",
-        "Vodika",
-        "Hidrogenom",
-        "Hidrogen",
-        "Hydrogenom",
-        "Hydrogen",
-        "Hydrogens",
-        "Hidrogens",
-        "Hidrodžen",
-        "Hidrodženom",
-        "Hidrodžens"
+        "Azot",
+        "Azote"
       ],
       "image": null
     },
@@ -284,23 +302,18 @@
       "image": null
     },
     {
-      "id": "daily-7547e1e0",
+      "id": "daily-d3e598dc",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Koji je kineski moreplovac prema starim kronikama po zapovijedi cara Qin Shi Huanga otplovio prema istoku u potrazi za otocima besmrtnika, a kasnija ga je predaja povezala s dolaskom u Japan?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Od kojeg je kemijskog elementa bila izrađena tintarnica iz koje su deklaraciju neovisnosti potpisali mnogi 'očevi amerike'?",
       "answers": [
-        "Xu Fu",
-        "Hsu Fu",
-        "Sju Fu",
-        "Xufu",
-        "Sjufu",
-        "Ksufu",
-        "Šufu",
-        "Šjufu",
-        "Šu fu",
-        "Šju fu",
-        "Ksu fu"
+        "Srebra",
+        "Ag",
+        "Silvera",
+        "Silver",
+        "Srebrna",
+        "Argentuma"
       ],
       "image": null
     },
@@ -318,30 +331,26 @@
       "image": null
     },
     {
-      "id": "daily-4ee42056",
+      "id": "daily-54a5dc25",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Moreplovci",
-      "question": "Magellan nije doživio kraj putovanja oko svijeta. Koji je baskijski pomorac nakon njegove smrti preuzeo zapovjedništvo nad brodom Victoria i 1522. doveo ekspediciju natrag u Španjolsku?",
+      "topic": "Showbiz",
+      "question": "Pobjedu u prvoj sezoni Zvezda Granda 2004. godine u početak uspješne profesionalne karijere pretvorio je srpski pjevač poznat pod kojim imenom i prezimenom?",
       "answers": [
-        "Juan Sebastián Elcano",
-        "Huan Sebastian Elkano",
-        "Elcano",
-        "Elkano"
+        "Bane Mojićević",
+        "Mojićević"
       ],
       "image": null
     },
     {
-      "id": "daily-7998c62d",
+      "id": "daily-1a963b1a",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Showbiz",
-      "question": "Koja je američka pjevačica spor oko vlasništva nad izvornim snimkama pretvorila u novi poslovni potez, ponovno snimajući vlastite rane albume?",
+      "question": "Od pobjede u prvoj sezoni hrvatskog The Voicea 2015.g. do eurovizijskog nastupa s pjesmom 'Lighthouse' i raskošnim scenskim kostimom stigla je pjevačica kojeg imena i prezimena?",
       "answers": [
-        "Taylor Swift",
-        "Tejlor Svift",
-        "Swift",
-        "Svift"
+        "Nina Kraljić",
+        "Kraljić"
       ],
       "image": null
     },
@@ -360,34 +369,29 @@
       "image": null
     },
     {
-      "id": "daily-588ed499",
+      "id": "daily-f341ebb0",
       "type": "blitz",
       "difficulty": 1,
       "topic": "svastara",
-      "question": "Iz koje države potječe Scotch whisky?",
+      "question": "Koja je mađarska vinska regija toliko slavna po svojim povijesnim slatkim vinima da je njezin krajolik uvršten na UNESCO-ov popis svjetske baštine?",
       "answers": [
-        "Škotska",
-        "Škotske",
-        "Scotland",
-        "Scot",
-        "Škota",
-        "Skotlend"
+        "Tokaj",
+        "Tokay",
+        "Tokaji"
       ],
       "image": null
     },
     {
-      "id": "daily-bcecb2ea",
+      "id": "daily-abe4316f",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "MisliIzrekeCitati",
-      "question": "Edward Bulwer-Lytton je bio engleski književnik koji je skovao čuvenu rečenicu prema kojoj je pero moćnije od čega?",
+      "topic": "Showbiz",
+      "question": "Neobičnim scenskim nastupom uz sestru Mirelu i pjesmom 'Pokušaj', Bosnu i Hercegovinu je na Eurosongu 2008.g. predstavljao pjevač poznat pod kojim umjetničkim imenom?",
       "answers": [
-        "Mača",
-        "Mač",
-        "Swords",
-        "Sword",
-        "Svords",
-        "Svord"
+        "Laka",
+        "Elvir Laković Laka",
+        "Elvir Laković",
+        "Laković"
       ],
       "image": null
     },
@@ -420,30 +424,37 @@
       "image": null
     },
     {
-      "id": "daily-2aeacff1",
+      "id": "daily-b24c0074",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "S koje udaljenosti streličari gađaju metu u olimpijskoj 'recurve' disciplini?",
+      "question": "Koliko lopatica ima na veslu natjecatelj koji se natječe  u Kajakingu?",
       "answers": [
-        "70",
-        "Sedamdeset",
-        "Sedandeset",
-        "Seventy",
-        "Seventi",
-        "LXX"
+        "2",
+        "Dvije",
+        "Dvi",
+        "Two",
+        "Tu",
+        "Tvu",
+        "Zweii",
+        "Cvaj",
+        "Oba",
+        "Obje",
+        "Obadvi",
+        "Obadvije",
+        "II"
       ],
       "image": null
     },
     {
-      "id": "daily-fac3df48",
+      "id": "daily-8ca591a0",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "FloraFauna",
-      "question": "Dugouhi, afrički pigmejski i europski obični su vrste koje bodljikave životinje?",
+      "topic": "Znanost",
+      "question": "Kako se zove matematička konstanta koja opisuje omjer opsega kruga i njegova promjera?",
       "answers": [
-        "Ježa",
-        "Jež"
+        "Pi",
+        "π"
       ],
       "image": null
     }
