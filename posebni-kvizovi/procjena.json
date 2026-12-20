@@ -332,12 +332,12 @@
   {
     "id": 34,
     "type": "procjena",
-    "question": "Koliko je metara dugačka eliptična arena rimskog Koloseja po svojoj duljoj osi, približno?",
-    "answer": 87,
-    "unit": "m",
+    "question": "Koliko su dana prema Arheološkom parku Koloseja trajale igre koje je car Tit priredio povodom otvorenja rimskog Koloseja?",
+    "answer": 100,
+    "unit": "dana",
     "tolerance": 5,
-    "min": 82.65,
-    "max": 91.35
+    "min": 95,
+    "max": 105
   },
   {
     "id": 35,
@@ -442,7 +442,7 @@
   {
     "id": 45,
     "type": "procjena",
-    "question": "Koliko grama teži službena kugla za bacanje kugle u muškoj seniorskoj konkurenciji?",
+    "question": "Koliko grama prema pravilima Svjetske atletike iznosi najmanja dopuštena masa kugle u muškoj seniorskoj konkurenciji?",
     "answer": 7260,
     "unit": "g",
     "tolerance": 5,
@@ -542,7 +542,7 @@
   {
     "id": 55,
     "type": "procjena",
-    "question": "Koliko je metara Mike Powell skočio u dalj 1991. godine?",
+    "question": "Koliko je metara Mike Powell skočio u dalj kada je postavio svjetski rekord na Svjetskom prvenstvu u Tokiju 1991. godine?",
     "answer": 8.95,
     "unit": "m",
     "tolerance": 5,
@@ -2612,12 +2612,12 @@
   {
     "id": 262,
     "type": "procjena",
-    "question": "Koliko kilograma približno teži preparirano srce plavetnog kita izloženo u Kraljevskom muzeju Ontarija u Torontu?",
-    "answer": 180,
+    "question": "Koliko je kilograma, prema radu o plastinaciji, teško bilo srce plavetnog kita iz zbirke Kraljevskog muzeja Ontarija prije postupka konzerviranja?",
+    "answer": 175,
     "unit": "kg",
     "tolerance": 5,
-    "min": 171,
-    "max": 189
+    "min": 166.25,
+    "max": 183.75
   },
   {
     "id": 263,
@@ -2632,22 +2632,22 @@
   {
     "id": 264,
     "type": "procjena",
-    "question": "Koliko centimetara približno može dosegnuti visina odraslog carskog pingvina?",
-    "answer": 115,
-    "unit": "cm",
+    "question": "Koliko kilograma prema Australskom antarktičkom programu može težiti odrasli carski pingvin na početku sezone parenja?",
+    "answer": 40,
+    "unit": "kg",
     "tolerance": 5,
-    "min": 109.25,
-    "max": 120.75
+    "min": 38,
+    "max": 42
   },
   {
     "id": 265,
     "type": "procjena",
-    "question": "Koliko dana prosječno traje trudnoća žirafe?",
-    "answer": 450,
-    "unit": "dana",
+    "question": "Koliko mjeseci prema podacima zoološkog vrta u San Diegu traje trudnoća žirafe?",
+    "answer": 14,
+    "unit": "mjeseci",
     "tolerance": 5,
-    "min": 427.5,
-    "max": 472.5
+    "min": 13.3,
+    "max": 14.7
   },
   {
     "id": 266,
@@ -2742,12 +2742,12 @@
   {
     "id": 275,
     "type": "procjena",
-    "question": "Koliko kilograma približno teži odrasli mužjak zapadne nizinske gorile u divljini?",
-    "answer": 160,
+    "question": "Koliko kilograma prema podacima Smithsonianova Nacionalnog zoološkog vrta prosječno teži odrasli mužjak zapadne nizinske gorile?",
+    "answer": 136.1,
     "unit": "kg",
     "tolerance": 5,
-    "min": 152,
-    "max": 168
+    "min": 129.295,
+    "max": 142.905
   },
   {
     "id": 276,
@@ -4552,7 +4552,7 @@
   {
     "id": 456,
     "type": "procjena",
-    "question": "Koliko je kilometara dugačka obala Australije, bez obala okolnih otoka, prema Geoscience Australia?",
+    "question": "Koliko je kilometara duga obala kopnene Australije, bez obala otoka, prema podacima Geoscience Australia iz 2004. godine?",
     "answer": 35877,
     "unit": "km",
     "tolerance": 5,
@@ -4772,7 +4772,7 @@
   {
     "id": 478,
     "type": "procjena",
-    "question": "Koliko je metara prema službenim podacima lokaliteta visok slap Kravica na rijeci Trebižat kod Ljubuškog?",
+    "question": "Koliko je metara prema službenim podacima lokaliteta približno visok slap Kravica na rijeci Trebižat kod Ljubuškog?",
     "answer": 28,
     "unit": "m",
     "tolerance": 5,
@@ -5922,12 +5922,12 @@
   {
     "id": 593,
     "type": "procjena",
-    "question": "Koliko je navršenih godina imao osnivač KFC-a Harland Sanders kada je 1952. godine otvorena prva franšiza njegova restorana?",
-    "answer": 61,
-    "unit": "godina",
+    "question": "Koliko vrsta bilja i začina prema KFC-u sadrži tajna mješavina za piletinu po izvornom receptu pukovnika Sandersa?",
+    "answer": 11,
+    "unit": "",
     "tolerance": 5,
-    "min": 57.95,
-    "max": 64.05
+    "min": 10.45,
+    "max": 11.55
   },
   {
     "id": 594,
