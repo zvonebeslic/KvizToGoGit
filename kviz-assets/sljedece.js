@@ -9,19 +9,12 @@
   const keys = ["A", "B", "C"];
   const specialTopics = {procjena: "Procjena", "izbaci-uljeza": "Izbaci uljeza"};
   const specialBanks = new Map();
-  let revision = 0;
+  let loading = null;
   let leaving = false;
 
   function read(key) {
     try { return JSON.parse(sessionStorage.getItem(key)); }
     catch { return null; }
-  }
-
-  function hide() {
-    revision++;
-    section.hidden = true;
-    list.replaceChildren();
-    leaving = false;
   }
 
   // Require a recent selection in this tab. Use the destination bank's answers.
@@ -138,9 +131,14 @@
     }));
   }
 
-  async function show({pool = [], history = []} = {}) {
-    hide();
-    const current = revision;
+  // Suggestions belong to the page, not to a round. A quick start or reset
+  // reuses the visible cards or the same in-flight request.
+  function show(options) {
+    if (!section.hidden || leaving) return;
+    return loading ??= populate(options).finally(() => { loading = null; });
+  }
+
+  async function populate({pool = [], history = []} = {}) {
     const {quizTopic, scrollSource, game} = document.body.dataset;
     const previous = read(recentKey);
     const recent = Array.isArray(previous) ? previous : [];
@@ -164,7 +162,6 @@
         batch.push(fresh.length ? fresh.splice(Math.floor(Math.random() * fresh.length), 1)[0] : reserved.shift());
       }
       const banks = await Promise.all(batch.map(t => candidates(t, pool).catch(() => [])));
-      if (current !== revision) return;
       banks.forEach((bank, index) => {
         const [, , kind] = batch[index];
         const valid = bank.filter(q => !q.image && q.question && !used.has(q.question.trim()) &&
@@ -184,5 +181,5 @@
     section.hidden = false;
   }
 
-  window.KvizNext = {show, hide, take, takeSpecial};
+  window.KvizNext = {show, take, takeSpecial};
 })();

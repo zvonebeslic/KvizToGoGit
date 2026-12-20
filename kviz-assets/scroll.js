@@ -37,13 +37,47 @@ function render(n) {
     e.className = "end";
     e.textContent = tx("end");
     feed.append(e);
-    if (queue.length > 1) window.KvizNext?.show({history: queue});
   }
   busy = false;
+  if (nextPanel?.hidden) showSuggestions();
+}
+
+const nextPanel = $('#kt-next');
+async function showSuggestions() {
+  // Reserve the link's space before the preview banks arrive.
+  const jump = $('#kt-jump-next') || (pos < queue.length && createNextJump());
+  await window.KvizNext?.show({history: queue});
+  if (jump) jump.disabled = nextPanel.hidden;
+}
+
+function createNextJump() {
+  // Give long feeds a direct path to the three cards below the loaded questions.
+  const jump = document.createElement('button');
+  jump.id = 'kt-jump-next';
+  jump.type = 'button';
+  jump.disabled = true;
+  jump.dataset.labelHr = 'Odigraj sljedeće ↓';
+  jump.dataset.labelEn = 'Play next ↓';
+  jump.textContent = currentLang === 'en' ? jump.dataset.labelEn : jump.dataset.labelHr;
+  jump.setAttribute('aria-controls', 'kt-next');
+  jump.addEventListener('click', () => {
+    nextPanel.tabIndex = -1;
+    nextPanel.focus({preventScroll: true});
+    nextPanel.scrollIntoView({block: 'start', behavior: 'instant'});
+  });
+  $('.kt-heading').append(jump);
+  return jump;
 }
 function refreshCardLanguage(el){el.querySelector('.know').textContent=tx('know');const inp=el.querySelector('input');if(inp&&!inp.disabled)inp.placeholder=tx('placeholder');const ok=el.querySelector('.ok');ok.title=tx('confirm');ok.setAttribute('aria-label',tx('confirm'));el.querySelector('.more').textContent=tx('more');el.querySelector('.share').textContent=tx('share');const fb=el.querySelector('.scroll-feedback-btn');if(fb)fb.textContent=tx('feedbackBtn');const ta=el.querySelector('.scroll-feedback-box textarea');if(ta)ta.placeholder=tx('feedbackPlaceholder');const fst=el.querySelector('.scroll-feedback-title');if(fst)fst.textContent=tx('feedbackTitle');const fs=el.querySelector('.scroll-feedback-send');if(fs)fs.textContent=tx('feedbackSend');const fn=el.querySelector('.scroll-feedback-note');if(fn&&!fn.dataset.changed)fn.textContent=tx('feedbackNote')}
 function card(q){const el=document.createElement('article');el.className='q';el.dataset.topic=q.topic||'';el.dataset.correctAnswer=q.answers[0]||'';el.dataset.answers=JSON.stringify(q.answers||[]);el.innerHTML=`<div class="know"></div><div class="qt"></div><div class="answer"><input type="text" autocomplete="off" autocapitalize="sentences"><button class="ok"><span>✓</span></button></div><div class="scroll-answer-result"></div><div class="scroll-feedback-actions"><button class="scroll-feedback-btn" type="button"></button><button class="scroll-vote-btn scroll-like" type="button">👍</button><button class="scroll-vote-btn scroll-dislike" type="button">👎</button></div><div class="scroll-feedback-box"><div class="scroll-feedback-title"></div><textarea></textarea><button class="scroll-feedback-send" type="button"></button><div class="scroll-feedback-note"></div></div><div class="actions"><button class="more"></button><button class="share"></button></div>`;el.querySelector('.qt').textContent=q.question;refreshCardLanguage(el);const inp=el.querySelector('input'),res=el.querySelector('.scroll-answer-result'),ok=el.querySelector('.ok');function check(){if(!inp.value.trim())return;const match=getMatchInfo(inp.value,q.answers),good=!!match;el.dataset.matchedAnswer=good?match.answer:'';el.dataset.matchExact=good&&match.exact?'true':'false';el.dataset.matchReason=good?(match.exact?'exact':'tolerance'):'wrong';const safe=document.createElement('div');safe.textContent=inp.value;const user=safe.innerHTML;const main=String(q.answers[0]||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));if(good){const verdict=match.exact?tx('correctShort'):tx('acceptedShort');res.innerHTML=`<div class="scroll-history-a"><span class="label">${tx('yourAnswer')}</span> ${user}<br><span class="scroll-status good"><span>✓</span> ${verdict}</span>${match.exact?'':`<br><span class="label">${tx('perfectAnswer')}</span> <strong>${main}</strong>`}</div>`;}else{res.innerHTML=`<div class="scroll-history-a"><span class="label">${tx('yourAnswer')}</span> ${user}<br><span class="scroll-status bad"><span>✗</span> ${tx('incorrectShort')}</span><br><span class="label">${currentLang==='en'?'Correct answer:':'Točan odgovor:'}</span> <strong>${main}</strong></div>`;}res.classList.add('open');inp.disabled=true;ok.disabled=true}ok.onclick=check;inp.addEventListener('keydown',e=>{if(e.key==='Enter')check()});const fbBtn=el.querySelector('.scroll-feedback-btn'),fbBox=el.querySelector('.scroll-feedback-box'),fbText=fbBox.querySelector('textarea'),fbSend=fbBox.querySelector('.scroll-feedback-send'),fbNote=fbBox.querySelector('.scroll-feedback-note');fbBtn.onclick=()=>fbBox.classList.toggle('open');fbSend.onclick=()=>{const message=fbText.value.trim();fbNote.dataset.changed='1';if(!message){fbNote.className='scroll-feedback-note error';fbNote.textContent=currentLang==='en'?'Please write a message first.':'Prvo napiši poruku.';return}fbSend.disabled=true;fbNote.className='scroll-feedback-note';fbNote.textContent=currentLang==='en'?'Sending...':'Šaljem...';document.dispatchEvent(new CustomEvent('scroll-feedback',{detail:{card:el,message,done:(doneOk)=>{fbSend.disabled=false;fbNote.className='scroll-feedback-note '+(doneOk?'success':'error');if(doneOk){fbNote.innerHTML=currentLang==='en'?'<strong>Thank you for your feedback!</strong><br>Your message has been successfully received and will help us make KvizToGo even better. Thank you for helping us improve!':'<strong>Hvala na povratnim informacijama!</strong><br>Vaša poruka je uspješno zaprimljena i pomoći će nam da KvizToGo bude još bolji. Hvala što sudjelujete u njegovom razvoju!';fbText.value='';window.setTimeout(()=>fbBox.classList.remove('open'),2500);}else{fbNote.textContent=currentLang==='en'?'The message could not be sent. Please try again.':'Poruka nije poslana. Pokušaj ponovno.';}}}}))};for(const [sel,vote] of [['.scroll-like','like'],['.scroll-dislike','dislike']]){const b=el.querySelector(sel);b.onclick=()=>{if(b.disabled)return;el.querySelectorAll('.scroll-vote-btn').forEach(x=>x.disabled=true);document.dispatchEvent(new CustomEvent('scroll-vote',{detail:{card:el,vote,done:(doneOk)=>{if(doneOk)b.classList.add('selected');else el.querySelectorAll('.scroll-vote-btn').forEach(x=>x.disabled=false)}}}))}}el.querySelector('.more').onclick=()=>window.open('https://www.google.com/search?q='+encodeURIComponent(q.question+' '+q.answers[0]),'_blank','noopener');el.querySelector('.share').onclick=async()=>{const u=new URL('https://kviztogo.com/scroll-znanje.html');u.searchParams.set('q',shareKey(q.question));try{const file=await questionImageFile(q.question);if(navigator.share&&navigator.canShare?.({files:[file]})){await navigator.share({files:[file],text:u.toString()});}else if(navigator.share){await navigator.share({title:tx('shareTitle'),text:u.toString()});}else{await navigator.clipboard.writeText(u.toString())}}catch{}};return el}
-$('#langBtn').onclick=()=>{currentLang=currentLang==='hr'?'en':'hr';localStorage.setItem('kviztogo_lang',currentLang);applyLang()};new IntersectionObserver(es=>{if(es[0].isIntersecting&&queue.length&&pos<queue.length)render(12)},{rootMargin:'700px'}).observe($('#sentinel'));
+$('#langBtn').onclick=()=>{currentLang=currentLang==='hr'?'en':'hr';localStorage.setItem('kviztogo_lang',currentLang);applyLang()};
+new IntersectionObserver(([entry]) => {
+  if (!entry.isIntersecting || pos >= queue.length) return;
+  // A jump to the cards must not push them offscreen by adding another batch.
+  if (nextPanel?.contains(document.activeElement) &&
+      nextPanel.getBoundingClientRect().top < innerHeight) return;
+  render(12);
+}, {rootMargin:'700px'}).observe($('#sentinel'));
 applyLang();
 // Old shared-question URLs, old category links, and standalone pages.
 (async () => {

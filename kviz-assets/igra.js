@@ -3553,6 +3553,7 @@ if (!supabaseClient) {
       updateTimerUI();
       const opening = window.KvizNext?.take(currentAbcTopic, ALL_ABC_QUESTIONS);
       if (opening) launchRound(opening);
+      else showNextQuizzes();
     }
     window.KvizLeaderboards?.refreshAll?.();
   });
@@ -4401,24 +4402,15 @@ if (!supabaseClient) {
     if (isMobileQuizLayout()) activateQuizPlayingLayout();
     if (isAbcMode()) centerQuizCardForAbc();
     else focusAnswerInputSoon();
-    if (!isFiniteQuestionMode()) showNextQuizzes();
-  }
-
-  function hideNextQuizzes() {
-    document.body.classList.remove("kt-with-next");
-    window.KvizNext?.hide();
+    showNextQuizzes();
   }
 
   function showNextQuizzes() {
     document.body.classList.add("kt-with-next");
     window.KvizNext?.show({pool: ALL_ABC_QUESTIONS, history: currentGameHistory});
-    if (quizFinished && isMobileQuizLayout()) requestAnimationFrame(() => {
-      if (quizFinished) document.querySelector(".sidebar-card")?.scrollIntoView({block:"start", behavior:"instant"});
-    });
   }
 
   function startNewRound(startTimerAlso, opening = null) {
-    hideNextQuizzes();
     hideAtomicJokerToolkit();
     finalizeLocalGame(false);
     const tracking = startQuizTracking();
@@ -4485,6 +4477,9 @@ if (!supabaseClient) {
     closeMobileQuizFocus();
     document.body.classList.add("quiz-results-visible");
     showNextQuizzes();
+    if (isMobileQuizLayout()) requestAnimationFrame(() => {
+      if (quizFinished) document.querySelector(".sidebar-card")?.scrollIntoView({block:"start", behavior:"instant"});
+    });
   }
 
   function finishDaily30Round() {
@@ -5512,7 +5507,6 @@ feedbackNote.innerHTML = currentLang === "en"
   /* ------------------ RESET ------------------ */
 
   function resetQuiz() {
-    hideNextQuizzes();
     finalizeLocalGame(false);
     void finishQuizTracking(false);
     closeMobileQuizFocus();
@@ -5563,6 +5557,7 @@ feedbackNote.innerHTML = currentLang === "en"
     if (imgEl) { imgEl.src = ""; imgEl.style.display = "none"; }
     if (feedbackEl) { feedbackEl.textContent = ""; feedbackEl.classList.remove("correct", "incorrect"); }
     if (input) input.value = "";
+    showNextQuizzes();
   }
   // Gumb "Moj profil"
 document.getElementById("profile-btn").addEventListener("click", async () => {
