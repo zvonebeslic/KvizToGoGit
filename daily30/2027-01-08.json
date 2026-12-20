@@ -86,15 +86,14 @@
       "image": null
     },
     {
-      "id": "daily-jan27-08-06",
+      "id": "daily-b6e7661e",
       "type": "blitz",
       "difficulty": 4,
       "topic": "FloraFauna",
-      "question": "Koji australski sisavac s kljunom nalik pačjem polaže jaja?",
+      "question": "Koje tropsko voće bodljikave ljuske iz jugoistočne Azije ima bogat okus ali i jako neugodan miris?",
       "answers": [
-        "Čudnovati kljunaš",
-        "Kljunaš",
-        "Platypus"
+        "Durian",
+        "Durijan"
       ],
       "image": null
     },

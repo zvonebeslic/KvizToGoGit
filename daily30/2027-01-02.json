@@ -227,14 +227,14 @@
       "image": null
     },
     {
-      "id": "daily-jan27-02-17",
+      "id": "daily-6f77b8a8",
       "type": "blitz",
       "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "U kojem se indijskom gradu nalazi Zlatni hram, jedno od najsvetijih svetišta sikha?",
+      "topic": "AntickiRim",
+      "question": "Koji naziv koristimo za ranokršćanske grobnice koje su nastajale kao sustav podzemnih hodnika u vrijeme rimskog carstva?",
       "answers": [
-        "Amritsaru",
-        "Amritsar"
+        "Katakombe",
+        "Catacombs"
       ],
       "image": null
     },
@@ -388,7 +388,7 @@
       "type": "blitz",
       "difficulty": 3,
       "topic": "Znanost",
-      "question": "U kojoj je državi 1945. izveden Trinity, prvi nuklearni pokus u povijesti?",
+      "question": "Prve tri atomske bombe ikad napravljene nosile su ime Trinity (Trojstvo). Dvije su bačene na Japan a jedna je detonirana na području koje današnje države?",
       "answers": [
         "SAD-a",
         "SAD",

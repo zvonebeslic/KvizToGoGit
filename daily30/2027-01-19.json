@@ -310,15 +310,18 @@
       "image": null
     },
     {
-      "id": "daily-jan27-19-22",
+      "id": "daily-bf545ed8",
       "type": "blitz",
       "difficulty": 3,
       "topic": "MisliIzrekeCitati",
-      "question": "Koji je američki predsjednik prvi rođen nakon proglašenja neovisnosti SAD-a?",
+      "question": "S kojim se renesansnim političkim misliocem često povezuje tvrdnja 'Cilj opravdava sredstvo', iako te riječi u tom obliku nije zapisao?",
       "answers": [
-        "Martin Van Buren",
-        "Van Buren",
-        "Van Bjuren"
+        "Niccolò Machiavelli",
+        "Nikolo Makijaveli",
+        "Machiavelli",
+        "Makijaveli",
+        "Machiavelliem",
+        "Makijavelijem"
       ],
       "image": null
     },

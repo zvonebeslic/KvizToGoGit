@@ -267,16 +267,17 @@
       "image": null
     },
     {
-      "id": "daily-jan27-18-20",
+      "id": "daily-9f43b046",
       "type": "blitz",
       "difficulty": 3,
       "topic": "AntickiRim",
-      "question": "Za vladavine kojeg je rimskog cara eruptirao Vezuv i zatrpao Pompeje 79. godine?",
+      "question": "Tko je naslijedio carsku titulu od cara Augusta?",
       "answers": [
-        "Tita",
-        "Tit",
-        "Titus",
-        "Titusa"
+        "Tiberije",
+        "Tiberius Claudius Nero Caesar",
+        "Tiberije Klaudije Neron Cezar",
+        "Tiberije Cezar",
+        "Tiberius Caesar"
       ],
       "image": null
     },

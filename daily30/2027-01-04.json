@@ -89,7 +89,7 @@
       "type": "blitz",
       "difficulty": 3,
       "topic": "MisliIzrekeCitati",
-      "question": "Koji je britanski premijer usred Bitke za Britaniju, u govoru pred parlamentom 20. kolovoza 1940., rekao da nikad toliko mnogo ljudi nije toliko mnogo dugovalo tako malom broju ljudi?",
+      "question": "Nakon Bitke za Britaniju, koji je britanski premijer izrekao znamenitu pohvalu pilotima riječima da 'nikada toliko mnogo ljudi nije dugovalo toliko malom broju'?",
       "answers": [
         "Winston Churchill",
         "Vinston Črčil",
@@ -120,7 +120,7 @@
       "type": "blitz",
       "difficulty": 3,
       "topic": "Sport",
-      "question": "Koliko dodira lopte u dvoranskoj odbojci smije napraviti jedna momčad prije vraćanja lopte preko mreže, ne računajući dodir u bloku?",
+      "question": "U standardnoj dvoranskoj odbojci, koliko dodira lopte najviše smije napraviti jedna momčad prije slanja lopte preko mreže?",
       "answers": [
         "3",
         "Tri",
@@ -296,7 +296,9 @@
       "answers": [
         "Željezo",
         "Metal",
-        "Čelik"
+        "Čelik",
+        "Gožđe",
+        "Gvožđe"
       ],
       "image": null
     },

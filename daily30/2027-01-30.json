@@ -237,16 +237,14 @@
       "image": null
     },
     {
-      "id": "daily-jan27-30-18",
+      "id": "daily-129e793d",
       "type": "blitz",
       "difficulty": 3,
-      "topic": "Ostalo",
-      "question": "Koji je američki predsjednik u siječnju 1918. pred Kongresom iznio mirovni program od četrnaest točaka?",
+      "topic": "AmerickiPredsjednici",
+      "question": "Zbog koje afere je Richard Nixon dao ostavku na mjesto predsjednika SAD-a?",
       "answers": [
-        "Woodrow Wilson",
-        "Wilson",
-        "Vudro Vilson",
-        "Vilson"
+        "Watergate",
+        "Vatergejt"
       ],
       "image": null
     },
@@ -346,18 +344,22 @@
       "image": null
     },
     {
-      "id": "daily-jan27-hakan-sukur",
+      "id": "daily-3e07e6ed",
       "type": "blitz",
       "difficulty": 3,
       "topic": "Nogomet",
-      "question": "Koji je turski nogometaš zabio nakon 11 sekundi protiv Južne Koreje u utakmici za treće mjesto na Svjetskom prvenstvu 2002. godine?",
+      "question": "Protiv kojeg golmana je Antonín Panenka izveo svoj legendarni penal u finalu EURA-a 1976.g.?",
       "answers": [
-        "Hakan Şükür",
-        "Hakan Sukur",
-        "Hakan Šukur",
-        "Šukur",
-        "Sukur",
-        "Şükür"
+        "Sepp Maier",
+        "Maier",
+        "Majer",
+        "Maer",
+        "Seppa Maiera",
+        "Sepa Majera",
+        "Sep Majer",
+        "Maiera",
+        "Majera",
+        "Maera"
       ],
       "image": null
     },

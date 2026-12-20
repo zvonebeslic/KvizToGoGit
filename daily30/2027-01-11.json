@@ -7,29 +7,36 @@
   "selectionPolicy": "unique-in-month-and-not-used-in-previous-month",
   "questions": [
     {
-      "id": "daily-jan27-11-01",
+      "id": "daily-2d779640",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Kako se zove kapetan podmornice Nautilus u romanu Julesa Vernea Dvadeset tisuća milja pod morem?",
+      "question": "Koji roman Frances Hodgson Burnett prati djevojčicu koja od bogate učenice postaje služavka u londonskom internatu?",
       "answers": [
-        "Kapetan Nemo",
-        "Nemo"
+        "Mala Princeza",
+        "A Little Princess",
+        "Litl Princes",
+        "Lidl Princes"
       ],
       "image": null
     },
     {
-      "id": "daily-jan27-11-02",
+      "id": "daily-650e74ca",
       "type": "blitz",
       "difficulty": 5,
       "topic": "Književnost",
-      "question": "Tko je napisao roman Doktor Živago?",
+      "question": "Kako se zove glavni antagonist dječjeg romana Emil i detektivi?",
       "answers": [
-        "Boris Pasternak",
-        "Pasternak"
+        "Max Grundeis",
+        "Maks Grundajs",
+        "Grundeis",
+        "Grundajs",
+        "Max Grundajs",
+        "Grundajz",
+        "Max",
+        "Maks"
       ],
-      "image": null,
-      "rarity": "silver"
+      "image": null
     },
     {
       "id": "daily-36bfba07",
@@ -58,15 +65,14 @@
       "image": null
     },
     {
-      "id": "daily-jan27-11-05",
+      "id": "daily-8addb294",
       "type": "blitz",
       "difficulty": 1,
       "topic": "Glazba",
-      "question": "Koja američka grupa izvodi pjesmu Hotel California?",
+      "question": "Bebek, Tifa i Islamović su se izmijenili kao vokalisti koje rock grupe?",
       "answers": [
-        "Eagles",
-        "The Eagles",
-        "Igls"
+        "Bijelo Dugme",
+        "Bijelog Dugmeta"
       ],
       "image": null
     },
@@ -368,14 +374,14 @@
       "image": null
     },
     {
-      "id": "daily-jan27-11-26",
+      "id": "daily-f00ba469",
       "type": "blitz",
-      "difficulty": 2,
-      "topic": "Ostalo",
-      "question": "Koji se planet zbog nagiba osi od gotovo 98 stupnjeva okreće gotovo na boku?",
+      "difficulty": 3,
+      "topic": "Znanost",
+      "question": "Simbol 'Na' predstavlja koji kemijski element?",
       "answers": [
-        "Uran",
-        "Uranus"
+        "Natrij",
+        "Natrium"
       ],
       "image": null
     },
