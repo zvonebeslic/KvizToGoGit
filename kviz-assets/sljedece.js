@@ -7,6 +7,8 @@
   const recentKey = "ktg_next_topics_v1";
   const pendingKey = "ktg_next_question_v1";
   const keys = ["A", "B", "C"];
+  const specialTopics = {procjena: "Procjena", "izbaci-uljeza": "Izbaci uljeza"};
+  const specialBanks = new Map();
   let revision = 0;
   let leaving = false;
 
@@ -23,7 +25,7 @@
   }
 
   // Require a recent selection in this tab. Use the destination bank's answers.
-  function take(topic, pool) {
+  function takePending(topic) {
     if (!topic || !location.hash.startsWith("#igraj-")) return;
     const token = location.hash.slice(7);
     history.replaceState(history.state, "", location.pathname + location.search);
@@ -31,16 +33,29 @@
     if (!pending || pending.token !== token || pending.topic !== topic) return;
     sessionStorage.removeItem(pendingKey);
     if (!Number.isFinite(pending.time) || Date.now() - pending.time > 120000) return;
+    return pending;
+  }
+
+  function take(topic, pool) {
+    const pending = takePending(topic);
+    if (!pending) return;
     return pool.find(q => q.abcThemeEligible && q.topic === topic &&
       q.id === pending.id && q.question === pending.question);
   }
 
-  function play([topic, slug], q, button) {
+  function takeSpecial(slug, pool) {
+    if (!Object.hasOwn(specialTopics, slug)) return;
+    const pending = takePending(specialTopics[slug]);
+    if (!pending) return;
+    return pool.find(q => q.id === pending.id && q.question === pending.question && validSpecial(slug, q));
+  }
+
+  function play([topic, slug, kind], q, button) {
     if (leaving) return;
     leaving = true;
     for (const b of list.querySelectorAll("button")) b.disabled = true;
     button.setAttribute("aria-busy", "true");
-    const target = new URL("kvizovi/abc-" + slug + ".html", document.baseURI);
+    const target = new URL("kvizovi/" + (kind === "special" ? "" : "abc-") + slug + ".html", document.baseURI);
     try {
       const token = crypto.randomUUID?.() || Date.now() + "-" + Math.random().toString(36).slice(2);
       sessionStorage.setItem(pendingKey, JSON.stringify({
@@ -76,11 +91,41 @@
     button.textContent = document.documentElement.lang === "en" ? button.dataset.labelEn : button.dataset.labelHr;
     button.setAttribute("aria-describedby", question.id);
     button.addEventListener("click", () => play(topic, q, button));
+    if (topic[2] === "special") {
+      const label = document.createElement("small");
+      label.className = "kt-next-category";
+      label.textContent = topic[0];
+      article.append(label);
+    }
     article.append(question, button);
     return article;
   }
 
-  async function candidates([topic, slug], pool) {
+  function validSpecial(slug, q) {
+    if (!q || !Number.isSafeInteger(q.id) || typeof q.question !== "string" || !q.question.trim()) return false;
+    if (slug === "procjena") return [q.answer, q.min, q.max].every(Number.isFinite) && q.min <= q.answer && q.answer <= q.max;
+    return slug === "izbaci-uljeza" && /^[A-E]$/.test(q.correct) && Array.isArray(q.options) &&
+      q.options.length === 5 && q.options.every(o => typeof o === "string" && o.trim()) && q.explanation;
+  }
+
+  async function fetchSpecial(slug) {
+    const response = await fetch("posebni-kvizovi/" + slug + ".json", {cache: "no-cache", priority: "low"});
+    if (!response.ok) throw new Error(slug);
+    const rows = await response.json();
+    return Array.isArray(rows) ? rows.filter(q => validSpecial(slug, q)) : [];
+  }
+
+  async function candidates([topic, slug, kind], pool) {
+    if (kind === "special") {
+      if (!Object.hasOwn(specialTopics, slug)) return [];
+      if (!specialBanks.has(slug)) {
+        specialBanks.set(slug, fetchSpecial(slug).catch(error => {
+          specialBanks.delete(slug);
+          throw error;
+        }));
+      }
+      return specialBanks.get(slug);
+    }
     const loaded = pool.filter(q => q.abcThemeEligible && q.topic === topic);
     if (loaded.length) return loaded;
     const file = topic === "Povijest" ? "povijest" : topic;
@@ -96,15 +141,16 @@
   async function show({pool = [], history = []} = {}) {
     hide();
     const current = revision;
-    const {quizTopic, scrollSource} = document.body.dataset;
+    const {quizTopic, scrollSource, game} = document.body.dataset;
     const previous = read(recentKey);
     const recent = Array.isArray(previous) ? previous : [];
-    const available = topics.filter(([key]) => key !== quizTopic && key + ".json" !== scrollSource);
+    const available = topics.filter(([key, slug, kind]) =>
+      key !== quizTopic && key + ".json" !== scrollSource && !(kind === "special" && game === slug));
     // Prefer topics absent from the last three groups, then use the oldest ones.
     const fresh = available.filter(([key]) => !recent.includes(key));
     const reserved = available.filter(([key]) => recent.includes(key))
       .sort((a, b) => recent.indexOf(a[0]) - recent.indexOf(b[0]));
-    const used = new Set(history.map(q => q.question.trim()));
+    const used = new Set(history.map(q => q.question?.trim()).filter(Boolean));
     const lastText = document.querySelector("#question-text")?.textContent;
     if (lastText) used.add(lastText.trim());
     let seen;
@@ -120,9 +166,10 @@
       const banks = await Promise.all(batch.map(t => candidates(t, pool).catch(() => [])));
       if (current !== revision) return;
       banks.forEach((bank, index) => {
+        const [, , kind] = batch[index];
         const valid = bank.filter(q => !q.image && q.question && !used.has(q.question.trim()) &&
-          !blocked.has(q.id) && !(seen?.playedAt?.[q.id] > cutoff) &&
-          keys.includes(q.correctAnswerKey) && keys.every(k => q.abcOptions?.[k]?.trim()));
+          (kind === "special" || (!blocked.has(q.id) && !(seen?.playedAt?.[q.id] > cutoff) &&
+          keys.includes(q.correctAnswerKey) && keys.every(k => q.abcOptions?.[k]?.trim()))));
         if (!valid.length) return;
         const q = valid[Math.floor(Math.random() * valid.length)];
         used.add(q.question.trim());
@@ -137,5 +184,5 @@
     section.hidden = false;
   }
 
-  window.KvizNext = {show, hide, take};
+  window.KvizNext = {show, hide, take, takeSpecial};
 })();

@@ -9,8 +9,13 @@
 <link rel="canonical" href="https://kviztogo.com/izbaci-uljeza">
 <link rel="icon" href="images/KvizToGo-online-kviz-pitanja.png">
 <link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
-<link rel="stylesheet" href="kviz-assets/posebni.css?v=4fb0491237">
-<script src="kviz-assets/posebni.js?v=e7dbbcb3a2" defer></script>
+<!-- ktg:special-assets -->
+<link rel="stylesheet" href="kviz-assets/igra.css?v=bc2471fb08">
+<link rel="stylesheet" href="kviz-assets/izbor.css?v=baed738741">
+<link rel="stylesheet" href="kviz-assets/posebni.css?v=e44fc25782">
+<script src="kviz-assets/sljedece.js?v=e16962414b" defer></script>
+<script src="kviz-assets/posebni.js?v=efbc3eb76f" defer></script>
+<!-- /ktg:special-assets -->
 </head>
 <body class="kt-special" data-bank="posebni-kvizovi/izbaci-uljeza.json?v=c864ebc853" data-game="izbaci-uljeza">
 <!-- ktg:header.html -->
@@ -28,12 +33,37 @@
   <noscript>Za igranje uključi JavaScript.</noscript>
   <p id="special-status" class="kt-special-status" role="status">Učitavam pitanja…</p>
   <section id="special-game" class="kt-special-box" hidden>
-    <p id="special-score" class="kt-special-score"></p>
-    <h2 id="special-question" tabindex="-1"></h2>
+
+    <h2 id="question-text" tabindex="-1"></h2>
     <div id="special-options" class="kt-special-options"></div>
     <p id="special-feedback" class="kt-special-feedback" role="status"></p>
     <button id="special-next" type="button" hidden>Sljedeće pitanje</button>
+    <button id="special-reset" class="kt-special-reset" type="button">Reset kviza</button>
   </section>
+  <!-- ktg:special-history -->
+<aside class="sidebar-card kt-special-history" aria-labelledby="history-title">
+  <h2 id="history-title">Rezultati &amp; povijest</h2>
+  <div class="score-summary">
+    <div>
+      <div class="score-summary-main"><span id="special-points">0</span>/<span id="special-attempts">0</span> <span>točnih</span></div>
+      <div id="special-rate" class="kt-special-rate">0 % uspješnosti</div>
+    </div>
+    <div class="score-summary-badges">
+      <span class="score-badge score-badge--green">✓ <span id="special-points-small">0</span></span>
+      <span class="score-badge score-badge--red">✗ <span id="special-misses">0</span></span>
+    </div>
+  </div>
+  <p id="special-empty" class="kt-special-status">Tvoji odgovori prikazivat će se ovdje.</p>
+  <ul class="history-list" id="history-list" tabindex="0" aria-labelledby="history-title"></ul>
+</aside>
+<!-- /ktg:special-history -->
+  <!-- ktg:special-next -->
+<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
+<h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
+<div class="kt-next-list"></div>
+<script type="application/json">[["AntickiRim","anticki-rim"],["AmerickiPredsjednici","americki-predsjednici"],["Zemljopis","zemljopis"],["Nogomet","nogomet"],["FloraFauna","flora-fauna"],["Film","film"],["Znanost","znanost"],["Glazba","glazba"],["Knjizevnost","knjizevnost"],["Povijest","povijest"],["Gaming","gaming"],["Moreplovci","moreplovci"],["Sport","sport"],["Brendovi","brendovi"],["Showbiz","showbiz"],["Procjena","procjena","special"],["Izbaci uljeza","izbaci-uljeza","special"]]</script>
+</section>
+<!-- /ktg:special-next -->
   <p><a href="izbaci-uljeza-seo/">Pregledaj svih 600 pitanja i objašnjenja</a></p>
 </main>
 </body>

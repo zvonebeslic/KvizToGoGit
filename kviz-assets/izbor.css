@@ -98,3 +98,5 @@ body.kt-with-next .quiz-main-grid > .sidebar-card .history-list {
   [data-scroll-mode] .q { padding:14px; }
   [data-scroll-mode] .scroll-feedback-btn { padding-inline:.55rem; font-size:.8rem; }
 }
+
+.kt-next-category { display:block; margin:0 0 .35rem; color:var(--next); font-size:.82rem; font-weight:750; }

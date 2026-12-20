@@ -1,10 +1,14 @@
 (() => {
   'use strict';
   const get = id => document.getElementById('special-' + id);
-  const status = get('status'), box = get('game'), question = get('question');
-  const feedback = get('feedback'), score = get('score'), next = get('next');
+  const status = get('status'), box = get('game'), question = document.getElementById('question-text');
+  const feedback = get('feedback'), next = get('next');
+  const historyList = document.getElementById('history-list');
+  const empty = get('empty'), reset = get('reset');
+  const totals = ['points','attempts','rate','points-small','misses'].map(get);
   const form = get('form'), input = get('answer'), options = get('options');
-  const estimate = document.body.dataset.game === 'procjena';
+  const mode = document.body.dataset.game;
+  const estimate = mode === 'procjena';
   const fmt = new Intl.NumberFormat('hr-HR', {maximumFractionDigits: 10});
   let bank = [], queue = [], index = 0, attempts = 0, points = 0, locked = false;
 
@@ -29,7 +33,33 @@
     return /^[+-]?\d+(?:\.\d+)?$/.test(s) ? Number(s) : NaN;
   }
 
-  function updateScore() { score.textContent = 'Točno: ' + points + ' / ' + attempts; }
+  function updateScore() {
+    const values = [points, attempts, (attempts ? Math.round(100 * points / attempts) : 0) + ' % uspješnosti', points, attempts - points];
+    totals.forEach((node, i) => { node.textContent = values[i]; });
+  }
+
+  function logAnswer(ok, chosen, expected) {
+    const item = queue[index];
+    const row = document.createElement('li');
+    row.className = 'history-item ' + (ok ? 'correct' : 'incorrect');
+    const title = document.createElement('div');
+    title.className = 'history-q';
+    title.textContent = item.question;
+    const verdict = document.createElement('p');
+    verdict.className = 'history-status ' + (ok ? 'history-status--correct' : 'history-status--wrong');
+    verdict.textContent = ok ? '✓ Točno' : '✗ Netočno';
+    const response = document.createElement('p');
+    response.className = 'history-a';
+    response.textContent = 'Tvoj odgovor: ' + chosen + ' · Točan odgovor: ' + expected;
+    row.append(title, verdict, response);
+    if (!estimate) {
+      const explanation = document.createElement('p');
+      explanation.textContent = item.explanation;
+      row.append(explanation);
+    }
+    historyList.prepend(row);
+    empty.hidden = true;
+  }
   function show(focus = false) {
     const item = queue[index];
     updateScore();
@@ -56,11 +86,12 @@
     }
     if (focus) question.focus();
   }
-  function answered(ok, message) {
+  function answered(ok, message, chosen, expected) {
     locked = true;
     attempts++;
     if (ok) points++;
     updateScore();
+    logAnswer(ok, chosen, expected);
     feedback.textContent = (ok ? 'Točno! ' : 'Netočno. ') + message;
     next.textContent = index + 1 === queue.length ? 'Prikaži rezultat' : 'Sljedeće pitanje';
     next.hidden = false;
@@ -81,7 +112,8 @@
       }
     }
     answered(Number(button.dataset.option) === correct,
-      'Uljez je ' + item.options[correct] + '. ' + item.explanation);
+      'Uljez je ' + item.options[correct] + '. ' + item.explanation,
+      item.options[Number(button.dataset.option)], item.options[correct]);
   }
   form?.addEventListener('submit', event => {
     event.preventDefault();
@@ -98,7 +130,8 @@
     input.disabled = true;
     form.querySelector('button').disabled = true;
     answered(ok, 'Točan odgovor: ' + fmt.format(item.answer) + unit +
-      '. Prihvatljiv raspon: ' + fmt.format(item.min) + ' do ' + fmt.format(item.max) + unit + '.');
+      '. Prihvatljiv raspon: ' + fmt.format(item.min) + ' do ' + fmt.format(item.max) + unit + '.',
+      fmt.format(value) + unit, fmt.format(item.answer) + unit);
   });
   next.addEventListener('click', () => {
     if (index === queue.length) {
@@ -118,10 +151,14 @@
       question.focus();
     }
   });
-  function restart(focus = false) {
-    queue = shuffle(bank);
+  reset.addEventListener('click', () => restart(true));
+  function restart(focus = false, opening) {
+    queue = opening ? [opening, ...shuffle(bank.filter(q => q.id !== opening.id))] : shuffle(bank);
     index = attempts = points = 0;
+    historyList.replaceChildren();
+    empty.hidden = false;
     show(focus);
+    window.KvizNext?.show({history:[queue[0]]});
   }
   async function load() {
     try {
@@ -137,7 +174,7 @@
       bank = rows;
       status.hidden = true;
       box.hidden = false;
-      restart();
+      restart(false, window.KvizNext?.takeSpecial(mode,bank));
     } catch (error) {
       status.textContent = 'Pitanja se nisu mogla učitati. ';
       const retry = document.createElement('button');

@@ -138,6 +138,7 @@ def group_grid(group,heading=True):
 def next_quiz():
     # Use the same topic keys and destinations as the quiz menu.
     catalog = [[k,t['slug']] for k,t in topics.items()]
+    catalog += [["Procjena","procjena","special"],["Izbaci uljeza","izbaci-uljeza","special"]]
     data = json.dumps(catalog,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     return f'''<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
 <h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
@@ -294,6 +295,20 @@ def build(date):
         if re.search(r"""(?:href|src)\s*=\s*["']/""",output,re.I):
             raise ValueError(f'Root-relative link would leave the project directory in {slug}.html')
         if save(quiz_path(slug),output):changed.add(slug)
+    for slug in ('procjena','izbaci-uljeza'):
+        path = quiz_path(slug)
+        output = (ROOT/path).read_text(encoding='utf8')
+        styles = '\n'.join(f'<link rel="stylesheet" href="{asset(name)}">' for name in
+                           ('kviz-assets/igra.css','kviz-assets/izbor.css','kviz-assets/posebni.css'))
+        special_scripts = '\n'.join(f'<script src="{asset(name)}" defer></script>' for name in
+                                    ('kviz-assets/sljedece.js','kviz-assets/posebni.js'))
+        for key, markup in [('special-assets',styles+'\n'+special_scripts),
+                            ('special-history',fragment('special-history')),
+                            ('special-next',next_quiz())]:
+            output, count = re.subn(rf'<!-- ktg:{key} -->.*?<!-- /ktg:{key} -->',
+                                    lambda _:okvir.block(key,markup),output,flags=re.S)
+            if count != 1: raise ValueError(f'Expected one {key} block in {path}')
+        if save(path,output):changed.add(slug)
     # GitHub Pages has no server rewrites. Resolve bookmarks to moved files only.
     old_names = json.dumps(sorted([*pages,'multiplayer','procjena','izbaci-uljeza']),separators=(',',':'))
     save('404.html',fragment('404').replace('<!--QUIZ_NAMES-->',old_names))

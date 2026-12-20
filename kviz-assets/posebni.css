@@ -6,16 +6,24 @@ body.kt-special { margin:0; min-height:100vh; background:#0b1220; color:#f4f7ff;
 .kt-special-box { min-width:0; background:#131f32; border:1px solid #314866; border-radius:1rem; padding:clamp(.85rem,4vw,1.4rem); }
 .kt-special-box h2 { color:#f5f8ff; font-size:clamp(1.1rem,4.5vw,1.35rem); margin:0 0 .9rem; overflow-wrap:anywhere; }
 .kt-special form,.kt-special-options { display:grid; gap:.55rem; }
-.kt-special button,.kt-special input { box-sizing:border-box; border:1px solid #57769c; border-radius:.7rem; background:#1d3453; color:#fff; padding:.65rem .85rem; min-height:44px; font:inherit; }
-.kt-special button { font-weight:700; cursor:pointer; touch-action:manipulation; }
-.kt-special button:disabled { cursor:default; }
+.kt-special-box button,.kt-special-box input { box-sizing:border-box; border:1px solid #57769c; border-radius:.7rem; background:#1d3453; color:#fff; padding:.65rem .85rem; min-height:44px; font:inherit; }
+.kt-special-box button { font-weight:700; cursor:pointer; touch-action:manipulation; }
+.kt-special-box button:disabled { cursor:default; }
 .kt-special-options button { text-align:left; overflow-wrap:anywhere; }
-.kt-special button[data-result=correct] { border-color:#75deae; background:#1a4c40; }
-.kt-special button[data-result=wrong] { border-color:#ff9696; background:#522d42; }
-.kt-special button:focus-visible,.kt-special input:focus-visible,.kt-special a:focus-visible,.kt-special h2:focus-visible { outline:3px solid #ffda84; outline-offset:2px; }
-.kt-special-status,.kt-special-score { color:#c4cde0; }
+.kt-special-box button[data-result=correct] { border-color:#75deae; background:#1a4c40; }
+.kt-special-box button[data-result=wrong] { border-color:#ff9696; background:#522d42; }
+.kt-special-box button:focus-visible,.kt-special-box input:focus-visible,.kt-special a:focus-visible,.kt-special h2:focus-visible { outline:3px solid #ffda84; outline-offset:2px; }
+.kt-special-status { color:#c4cde0; }
 .kt-special-feedback { color:#e0ebff; overflow-wrap:anywhere; }
 .kt-special [hidden] { display:none; }
 .kt-special-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.62rem; margin:.62rem 0; }
 .kt-special-pair .kt-option { gap:.45rem; padding:.7rem clamp(.55rem,2.5vw,1rem); }
 .kt-special-pair .kt-option::after { margin-right:.12rem; }
+.kt-special .kt-special-history { margin-top:.8rem; max-height:none; min-width:0; }
+.kt-special .kt-special-history .history-list { max-height:min(32vh,16rem); margin:0; padding:0 .2rem 0 0; }
+.kt-special .kt-special-history .history-item { box-sizing:border-box; overflow-wrap:anywhere; }
+.kt-special .kt-special-history .history-item p { margin:.25rem 0; }
+.kt-special .kt-special-history .kt-special-rate { font-size:.75rem; color:var(--text-muted); }
+.kt-special .kt-special-history .kt-special-status { margin:0; }
+.kt-special .kt-special-reset { font-size:.85rem; margin-top:.55rem; }
+.kt-special .kt-next { width:100%; }
