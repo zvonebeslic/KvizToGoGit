@@ -246,7 +246,9 @@ def page(slug):
     back='./' if main else quiz_path('online-kviz')+(('#'+slug) if not hub else '')
     source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
-    body=[metadata(slug,scroll),f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
+    head=metadata(slug,scroll)
+    if main:head=head.replace('</head>',f'<link rel="stylesheet" href="{asset('kviz-assets/posebni.css')}">\n</head>')
+    body=[head,f'<body {attrs} data-title-en="{e(name)} | KvizToGo" class="kt-{"hub" if hub else "play"} kt-{group or "menu"}">']
     body.append(okvir.header(back,scroll=scroll))
     if scroll:
         body+=['<main class="wrap">',heading_html]
@@ -261,7 +263,7 @@ def page(slug):
         if main:
             body+=[wheel(),
                    '<div class="mode-pills" id="mode-pills">',fragment('featured'),fragment('daily-choice'),'</div>',
-                   '<div class="kt-standards">'+card('blitz-kviz')+card('kviz-bez-vremena')+'</div>']
+                   '<div class="kt-standards">'+card('blitz-kviz')+card('kviz-bez-vremena')+'</div>',fragment('special-cards')]
             body += [group_grid(k) for k in groups]
             body += [script('kviz-assets/stare-veze.js'),fragment('future')]
         elif hub:
@@ -293,7 +295,7 @@ def build(date):
             raise ValueError(f'Root-relative link would leave the project directory in {slug}.html')
         if save(quiz_path(slug),output):changed.add(slug)
     # GitHub Pages has no server rewrites. Resolve bookmarks to moved files only.
-    old_names = json.dumps(sorted([*pages,'multiplayer']),separators=(',',':'))
+    old_names = json.dumps(sorted([*pages,'multiplayer','procjena','izbaci-uljeza']),separators=(',',':'))
     save('404.html',fragment('404').replace('<!--QUIZ_NAMES-->',old_names))
     # Keep unrelated URLs and their timestamps. Quiz canonical URLs follow the existing Hostinger redirect.
     sm=ROOT/'sitemap.xml'
@@ -304,7 +306,7 @@ def build(date):
         key=loc.removeprefix(HOST+'/').removesuffix('.html')
         if key in pages or key=='multiplayer': loc=HOST+'/'+key
         urls[loc]=item.findtext('{*}lastmod')
-    for key in [*pages,'multiplayer','kompletni-kvizovi/pub-kvizovi']:
+    for key in [*pages,'multiplayer','kompletni-kvizovi/pub-kvizovi','procjena','izbaci-uljeza']:
         loc=HOST+'/'+key
         if loc not in urls or key in changed:urls[loc]=date
     xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

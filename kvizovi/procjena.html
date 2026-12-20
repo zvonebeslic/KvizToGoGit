@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Procjena | KvizToGo</title>
+<meta name="description" content="Upiši broj. Pogađaš ako je odgovor unutar ±5 % od točne vrijednosti.">
+<link rel="canonical" href="https://kviztogo.com/procjena">
+<link rel="icon" href="images/KvizToGo-online-kviz-pitanja.png">
+<link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
+<link rel="stylesheet" href="kviz-assets/posebni.css?v=4fb0491237">
+<script src="kviz-assets/posebni.js?v=e7dbbcb3a2" defer></script>
+</head>
+<body class="kt-special" data-bank="posebni-kvizovi/procjena.json?v=aedf536a97" data-game="procjena">
+<!-- ktg:header.html -->
+<header class="site-header kt-header">
+  <div class="kt-return-slot">
+    <a class="kt-return" href="kvizovi/online-kviz.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-kt-en="Back">Natrag</span></a>
+  </div>
+  <a class="brand-logo" href="./" aria-label="KvizToGo početna">
+    <span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span>
+  </a>
+</header>
+<main class="kt-special-main">
+  <h1>Procjena</h1>
+  <p class="kt-special-lead">Upiši broj. Pogađaš ako je odgovor unutar ±5 % od točne vrijednosti.</p>
+  <noscript>Za igranje uključi JavaScript.</noscript>
+  <p id="special-status" class="kt-special-status" role="status">Učitavam pitanja…</p>
+  <section id="special-game" class="kt-special-box" hidden>
+    <p id="special-score" class="kt-special-score"></p>
+    <h2 id="special-question" tabindex="-1"></h2>
+    <form id="special-form" hidden>
+      <label for="special-answer">Tvoja procjena <span id="special-unit"></span></label>
+      <input id="special-answer" type="text" autocomplete="off" maxlength="40" required>
+      <button type="submit">Provjeri odgovor</button>
+    </form>
+    <p id="special-feedback" class="kt-special-feedback" role="status"></p>
+    <button id="special-next" type="button" hidden>Sljedeće pitanje</button>
+  </section>
+</main>
+</body>
+</html>

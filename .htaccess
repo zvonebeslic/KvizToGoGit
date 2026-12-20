@@ -22,6 +22,11 @@ RewriteRule ^([a-z0-9-]+)$ kvizovi/$1.html [L]
 # Stare poveznice za kompletne kvizove (zadrži query parametre i pozivnice)
 RewriteRule ^(pub-kvizovi|kviz-uzivo|grupni-kviz|prijenos-pub-kvizova)(?:\.html)?/?$ /kompletni-kvizovi/$1 [R=302,L]
 
+# Zasebna arhiva Izbaci uljeza zadržava URL-ove iz vlastitog sitemapa.
+RewriteRule ^izbaci-uljeza-seo/index\.html$ /izbaci-uljeza-seo/ [R=301,L]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^izbaci-uljeza-seo/pitanja/[a-z0-9-]+\.html$ - [L]
+
 # Ukloni .html samo iz izravno zatražene putanje, ne iz parametra poput ?redirect=profil.html.
 RewriteCond %{THE_REQUEST} \s/+[^?\s]+\.html[\s?] [NC]
 RewriteRule ^(.+)\.html$ /$1 [R=301,L]

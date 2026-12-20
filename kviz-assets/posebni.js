@@ -1,0 +1,152 @@
+(() => {
+  'use strict';
+  const get = id => document.getElementById('special-' + id);
+  const status = get('status'), box = get('game'), question = get('question');
+  const feedback = get('feedback'), score = get('score'), next = get('next');
+  const form = get('form'), input = get('answer'), options = get('options');
+  const estimate = document.body.dataset.game === 'procjena';
+  const fmt = new Intl.NumberFormat('hr-HR', {maximumFractionDigits: 10});
+  let bank = [], queue = [], index = 0, attempts = 0, points = 0, locked = false;
+
+  function shuffle(items) {
+    const copy = [...items];
+    for (let i = copy.length - 1; i > 0; --i) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  function parseNumber(raw) {
+    let s = raw.trim().replace(/−/g, '-').replace(/[\s\u00a0\u202f]+/g, ' ');
+    if (/^[+-]?\d{1,3}(?: \d{3})+(?:[.,]\d+)?$/.test(s)) s = s.replace(/ /g, '');
+    if (s.includes(',')) {
+      if (/^[+-]?\d{1,3}(?:\.\d{3})+,\d+$/.test(s)) s = s.replace(/\./g, '');
+      s = s.replace(',', '.');
+    } else if (/^[+-]?[1-9]\d{0,2}(?:\.\d{3})+$/.test(s)) {
+      s = s.replace(/\./g, '');
+    }
+    return /^[+-]?\d+(?:\.\d+)?$/.test(s) ? Number(s) : NaN;
+  }
+
+  function updateScore() { score.textContent = 'Točno: ' + points + ' / ' + attempts; }
+  function show(focus = false) {
+    const item = queue[index];
+    updateScore();
+    feedback.textContent = '';
+    next.hidden = true;
+    locked = false;
+    question.textContent = item.question;
+    if (estimate) {
+      form.hidden = false;
+      form.querySelector('button').disabled = false;
+      input.disabled = false;
+      input.value = '';
+      get('unit').textContent = item.unit ? '(' + item.unit + ')' : '';
+      input.inputMode = item.min >= 0 ? 'decimal' : 'text';
+    } else {
+      options.replaceChildren(...shuffle(item.options.map((label, original) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.dataset.option = String(original);
+        button.addEventListener('click', () => choose(button));
+        return button;
+      })));
+    }
+    if (focus) question.focus();
+  }
+  function answered(ok, message) {
+    locked = true;
+    attempts++;
+    if (ok) points++;
+    updateScore();
+    feedback.textContent = (ok ? 'Točno! ' : 'Netočno. ') + message;
+    next.textContent = index + 1 === queue.length ? 'Prikaži rezultat' : 'Sljedeće pitanje';
+    next.hidden = false;
+    next.focus();
+  }
+  function choose(button) {
+    if (locked) return;
+    const item = queue[index];
+    const correct = 'ABCDE'.indexOf(item.correct);
+    for (const option of options.querySelectorAll('button')) {
+      option.disabled = true;
+      if (Number(option.dataset.option) === correct) {
+        option.dataset.result = 'correct';
+        option.textContent += ' ✓';
+      } else if (option === button) {
+        option.dataset.result = 'wrong';
+        option.textContent += ' ✗';
+      }
+    }
+    answered(Number(button.dataset.option) === correct,
+      'Uljez je ' + item.options[correct] + '. ' + item.explanation);
+  }
+  form?.addEventListener('submit', event => {
+    event.preventDefault();
+    if (locked) return;
+    const value = parseNumber(input.value);
+    if (!Number.isFinite(value)) {
+      feedback.textContent = 'Upiši broj bez mjerne jedinice. Za decimale možeš koristiti zarez.';
+      input.focus();
+      return;
+    }
+    const item = queue[index];
+    const ok = value >= item.min && value <= item.max;
+    const unit = item.unit ? ' ' + item.unit : '';
+    input.disabled = true;
+    form.querySelector('button').disabled = true;
+    answered(ok, 'Točan odgovor: ' + fmt.format(item.answer) + unit +
+      '. Prihvatljiv raspon: ' + fmt.format(item.min) + ' do ' + fmt.format(item.max) + unit + '.');
+  });
+  next.addEventListener('click', () => {
+    if (index === queue.length) {
+      restart(true);
+      return;
+    }
+    if (!locked) return;
+    index++;
+    if (index < queue.length) {
+      show(true);
+    } else {
+      if (form) form.hidden = true;
+      if (options) options.replaceChildren();
+      question.textContent = 'Završio si svih ' + queue.length + ' pitanja.';
+      feedback.textContent = 'Rezultat: ' + points + ' od ' + attempts + '.';
+      next.textContent = 'Igraj ponovno';
+      question.focus();
+    }
+  });
+  function restart(focus = false) {
+    queue = shuffle(bank);
+    index = attempts = points = 0;
+    show(focus);
+  }
+  async function load() {
+    try {
+      const response = await fetch(document.body.dataset.bank);
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const rows = await response.json();
+      if (!Array.isArray(rows) || !rows.length || new Set(rows.map(x => x.id)).size !== rows.length ||
+          !rows.every(x => x.question && (estimate
+            ? [x.answer, x.min, x.max].every(Number.isFinite) && x.min <= x.answer && x.answer <= x.max
+            : Array.isArray(x.options) && x.options.length === 5 && /^[A-E]$/.test(x.correct) && x.explanation))) {
+        throw new Error('Neispravna baza pitanja');
+      }
+      bank = rows;
+      status.hidden = true;
+      box.hidden = false;
+      restart();
+    } catch (error) {
+      status.textContent = 'Pitanja se nisu mogla učitati. ';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.textContent = 'Pokušaj ponovno';
+      retry.addEventListener('click', () => { status.textContent = 'Učitavam pitanja…'; load(); });
+      status.append(retry);
+      console.error(error);
+    }
+  }
+  load();
+})();
