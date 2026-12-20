@@ -1,0 +1,36 @@
+create or replace view public.quiz_statistics_by_day as  SELECT ((started_at AT TIME ZONE 'Europe/Sarajevo'::text))::date AS datum,
+    count(*) AS broj_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'blitz60'::text)) AS blitz_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'relax'::text)) AS bez_vremena_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'themed'::text)) AS tematska_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'daily30'::text)) AS daily30_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'scroll'::text)) AS scroll_pokretanja,
+    count(*) FILTER (WHERE (shared_question_entry = true)) AS ulazi_preko_podijeljenog_pitanja,
+    count(*) FILTER (WHERE (completed = true)) AS zavrseni_kvizovi,
+    COALESCE(sum(duration_seconds), (0)::bigint) AS ukupno_sekundi,
+    COALESCE(sum(correct_answers), (0)::bigint) AS tocni,
+    COALESCE(sum(wrong_answers), (0)::bigint) AS netocni,
+    COALESCE(sum(scrolled_questions), (0)::bigint) AS scrolled,
+    round(((100.0 * (COALESCE(sum(correct_answers), (0)::bigint))::numeric) / NULLIF(((COALESCE(sum(correct_answers), (0)::bigint) + COALESCE(sum(wrong_answers), (0)::bigint)))::numeric, (0)::numeric)), 2) AS postotak_tocnih,
+    COALESCE(sum(viewed_questions), (0)::bigint) AS prikazana_pitanja,
+    COALESCE(sum(learn_more_clicks), (0)::bigint) AS saznaj_vise_klikovi,
+    COALESCE(sum(share_clicks), (0)::bigint) AS posalji_prijatelju_klikovi,
+    count(*) FILTER (WHERE (quiz_mode = 'abc'::text)) AS abc_pokretanja,
+    count(*) FILTER (WHERE (quiz_mode = 'multiplayer'::text)) AS multiplayer_pokretanja,
+    count(*) FILTER (WHERE quiz_mode = 'procjena') AS procjena_pokretanja,
+    count(*) FILTER (WHERE quiz_mode = 'procjena' AND completed) AS procjena_zavrseni,
+    coalesce(sum(duration_seconds) FILTER (WHERE quiz_mode = 'procjena'),0::bigint) AS procjena_sekunde,
+    coalesce(sum(correct_answers + wrong_answers) FILTER (WHERE quiz_mode = 'procjena'),0::bigint) AS procjena_odgovori,
+    count(*) FILTER (WHERE quiz_mode = 'izbaci_uljeza') AS izbaci_uljeza_pokretanja,
+    count(*) FILTER (WHERE quiz_mode = 'izbaci_uljeza' AND completed) AS izbaci_uljeza_zavrseni,
+    coalesce(sum(duration_seconds) FILTER (WHERE quiz_mode = 'izbaci_uljeza'),0::bigint) AS izbaci_uljeza_sekunde,
+    coalesce(sum(correct_answers + wrong_answers) FILTER (WHERE quiz_mode = 'izbaci_uljeza'),0::bigint) AS izbaci_uljeza_odgovori,
+    count(*) FILTER (WHERE quiz_mode = 'pub_quiz') AS pub_kviz_pokretanja,
+    count(*) FILTER (WHERE quiz_mode = 'pub_quiz' AND completed) AS pub_kviz_zavrseni,
+    coalesce(sum(duration_seconds) FILTER (WHERE quiz_mode = 'pub_quiz'),0::bigint) AS pub_kviz_sekunde,
+    coalesce(sum(correct_answers + wrong_answers) FILTER (WHERE quiz_mode = 'pub_quiz'),0::bigint) AS pub_kviz_odgovori
+   FROM private.quiz_play_segments quiz_plays
+  GROUP BY (((started_at AT TIME ZONE 'Europe/Sarajevo'::text))::date)
+  ORDER BY (((started_at AT TIME ZONE 'Europe/Sarajevo'::text))::date) DESC;
+
+select cron.schedule('ktg-special-group-completion','* * * * *','select private.ktg_finish_due_pub_groups();');

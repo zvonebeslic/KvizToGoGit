@@ -1078,7 +1078,7 @@ if (!supabaseClient) {
   }
   function ensureSpecialPanelAssets() {
     if (!specialAssets) specialAssets = Promise.all([
-      window.KvizSpecialTracking || loadPanelScript("posebni-tracking.js?v=1"),
+      window.KvizSpecialTracking || loadPanelScript("posebni-tracking.js?v=2"),
       window.KTGProfileSpecial || loadPanelScript("profil-special.js?v=2"),
       window.KTGGroupHistory || loadPanelScript("../kompletni-kvizovi/moji-grupni-kvizovi.js?v=2")
     ]).catch(error => { specialAssets = null; throw error; });

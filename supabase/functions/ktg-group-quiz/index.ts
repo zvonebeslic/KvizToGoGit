@@ -70,53 +70,90 @@ function ok(res:any){if(res.error)throw Error(res.error.message);return res.data
 function int(v:any,lo:number,hi:number,def:number){const n=Number(v);return Number.isFinite(n)?Math.min(hi,Math.max(lo,Math.round(n))):def;}
 function code(){const chars="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";return Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>chars[x%32]).join("");}
 function question(vol:number,st:any){return (templates as any)[vol].quiz.rounds[st.r].sections[st.s].items[st.i];}
-function settings(x:any){return {seconds:int(x?.seconds,5,600,30),intro:int(x?.intro,5,120,20),media:int(x?.media,10,600,90),pause:int(x?.pause,0,60,10),review:x?.review==="all"?"all":"single",ranking:x?.ranking==="single"?"single":"all",reviewSeconds:int(x?.reviewSeconds,3,60,8),mode:x?.mode==="teams"?"teams":"individual"};}
-function timeline(vol:number,c:any){let t=0;const a:any[]=[];const add=(kind:string,d:number,meta:any={})=>{if(d>0){a.push({kind,from:t,to:t+d,...meta});t+=d;}};
+function settings(x:any){return {seconds:int(x?.seconds,5,600,30),intro:int(x?.intro,5,120,20),pause:int(x?.pause,0,60,10),review:x?.review==="all"?"all":"single",ranking:x?.ranking==="single"?"single":"all",reviewSeconds:int(x?.reviewSeconds,3,60,8),mode:x?.mode==="teams"?"teams":"individual"};}
+function movieDuration(buffer:ArrayBuffer){
+ const v=new DataView(buffer),n=v.byteLength;
+ function scan(start:number,end:number){
+  for(let at=start;at+8<=end;){
+   let size=v.getUint32(at),header=8;const type=String.fromCharCode(...new Uint8Array(buffer,at+4,4));
+   if(size===1){if(at+16>end)return NaN;size=Number(v.getBigUint64(at+8));header=16;}
+   if(size===0)size=end-at;
+   if(!Number.isSafeInteger(size)||size<header||at+size>end)return NaN;
+   const p=at+header;
+   if(type==="moov"){const d=scan(p,at+size);if(Number.isFinite(d))return d;}
+   if(type==="mvhd"&&p+20<=at+size){
+    const version=v.getUint8(p);if(version===1&&p+32<=at+size){const scale=v.getUint32(p+20),dur=Number(v.getBigUint64(p+24));return scale?dur/scale:NaN;}
+    if(version===0){const scale=v.getUint32(p+12),dur=v.getUint32(p+16);return scale?dur/scale:NaN;}
+   }
+   at+=size;
+  }
+  return NaN;
+ }
+ return scan(0,n);
+}
+const durationCache=new Map<string,number>();
+async function mediaDurations(vol:number){
+ const durations:Record<string,number>={};
+ for(const [id,a] of Object.entries((templates as any)[vol].assets) as [string,any][]){
+  if(!/^(audio|video)\//.test(a.type||""))continue;
+  const key=a.object_path||vol+":"+id;let d=durationCache.get(key);
+  if(d===undefined){
+   let buffer:ArrayBuffer;
+   if(a.object_path){const blob=ok(await db.storage.from("pub-quiz-media").download(a.object_path));buffer=await blob.arrayBuffer();}
+   else if(a.data){buffer=await (await fetch(a.data)).arrayBuffer();}
+   else throw Error("Nedostaje medij: "+id);
+   d=movieDuration(buffer);
+   if(!Number.isFinite(d)||d<=0||d>3600)throw Error("Nije moguće očitati trajanje medija "+(a.name||id)+".");
+   durationCache.set(key,d);
+  }
+  durations[id]=Math.ceil(d);
+ }
+ return durations;
+}
+function timeline(vol:number,c:any,durations:Record<string,number>){let t=0;const a:any[]=[];const add=(kind:string,d:number,meta:any={})=>{if(d>0){a.push({kind,from:t,to:t+d,...meta});t+=d;}};
  add("welcome",c.intro);
  ROUNDS.forEach((r,ri)=>{add("round",c.intro,{r:ri});const ids:number[]=[];
  r.sections.forEach((s,si)=>{add("section",c.intro,{r:ri,s:si});
- for(let i=0;i<s.count;i++){const q=question(vol,{r:ri,s:si,i});ids.push(a.length);add("question",q.mediaType?.match(/^(audio|video)\//)||["pjevaj","stihovi"].includes(s.code)?Math.max(c.media,c.seconds):c.seconds,{r:ri,s:si,i});}});
- add("ranking",20,{r:ri});
+ for(let i=0;i<s.count;i++){const q=question(vol,{r:ri,s:si,i});ids.push(a.length);const duration=durations[q.mediaId];if(/^(audio|video)\//.test(q.mediaType||"")&&!duration)throw Error("Nedostaje trajanje isječka.");add("question",duration?5+duration:c.seconds,{r:ri,s:si,i,...(duration?{mediaLead:5,mediaDuration:duration}:{})});}});
+ if(ri===0)add("connectionHint",c.reviewSeconds,{r:ri});
  if(c.review==="all")add("review_all",Math.max(30,c.reviewSeconds*ids.length),{r:ri,ids});
  else for(const index of ids)add("review",c.reviewSeconds,{r:ri,index});
+ add("ranking",20,{r:ri});
  if(ri<2)add("break",c.pause*60,{r:ri});});
  return a;}
 function expected(vol:number,st:any){const q=question(vol,st),s=ROUNDS[st.r].sections[st.s].code;return s==="abc"?q.correct+") "+q.options[["A","B","C"].indexOf(q.correct)]:s==="vjerovali"?q.truth:s==="pjevaj"?[q.answer,q.answer2].join(" · "):s==="nabroji"?q.five.join(" · "):s==="procjena"&&q.min&&q.max?q.answer+" ("+q.min+" – "+q.max+")":q.answer;}
 async function media(vol:number,id:string){if(!id)return null;const a=(templates as any)[vol].assets[id];if(!a)return null;if(a.object_path){const x=await db.storage.from("pub-quiz-media").createSignedUrl(a.object_path,900);return x.error?null:{url:x.data.signedUrl,type:a.type};}return a.data?{url:a.data,type:a.type}:null;}
-async function publicQuestion(vol:number,st:any){const q=question(vol,st),s=ROUNDS[st.r].sections[st.s];const images=await Promise.all((q.optionMediaIds||[]).map((id:string)=>media(vol,id)));return {question:q.question||"Koje je konačno rješenje?",code:s.code,rubric:s.name,index:st.i+1,count:s.count,max:pointsFor(st.r,st.s,st.i),options:s.code==="abc"?(images.some(Boolean)?["A","B","C"]:q.options):[],images,media:await media(vol,q.mediaId),mediaUrl:q.mediaUrl||"",lyricLengths:s.code==="stihovi"?String(q.answer||"").trim().split(/\s+/).map((x:string)=>x.replace(/[^\p{L}\p{N}]/gu,"").length):[]};}
+async function publicQuestion(vol:number,st:any){const q=question(vol,st),s=ROUNDS[st.r].sections[st.s];const images=await Promise.all((q.optionMediaIds||[]).map((id:string)=>media(vol,id)));return {question:q.question||"Koje je konačno rješenje?",code:s.code,rubric:s.name,index:st.i+1,count:s.count,max:pointsFor(st.r,st.s,st.i),options:s.code==="abc"?(images.some(Boolean)?["","",""]:q.options):[],images,questionScale:q.questionScale||1,optionMediaScales:q.optionMediaScales||[100,100,100],media:await media(vol,q.mediaId),mediaUrl:q.mediaUrl||"",lyricLengths:s.code==="stihovi"?String(q.answer||"").trim().split(/\s+/).map((x:string)=>x.replace(/[^\p{L}\p{N}]/gu,"").length):[]};}
 function score(vol:number,st:any,a:any){return soloAutoGrade(st.r,st.s,st.i,question(vol,st),a);}
 async function standings(room:any,through:number){const m=await db.from("ktg_group_members").select("user_id,display_name").eq("code",room.code).eq("viewer",false);const all:any[]=[];for(let from=0;;from+=500){const batch=ok(await db.from("ktg_group_answers").select("user_id,step,answer").eq("code",room.code).order("step").order("user_id").range(from,from+499));all.push(...batch);if(batch.length<500)break;}const rows=ok(m).map((u:any)=>({user_id:u.user_id,name:u.display_name,rounds:[0,0,0],correct:0,total:0}));const map=new Map(rows.map((r:any)=>[r.user_id,r]));for(const x of all){const st=room.timeline[x.step],r:any=map.get(x.user_id);if(!r||!st||st.kind!=="question"||st.r>through)continue;const p=score(room.volume,st,x.answer);r.rounds[st.r]+=p;r.total+=p;if(p>0)r.correct+=["pjevaj","nabroji"].includes(ROUNDS[st.r].sections[st.s].code)?p:1;}return rows.sort((a:any,b:any)=>b.total-a.total||b.correct-a.correct||a.name.localeCompare(b.name)).map((r:any)=>({name:r.name,rounds:r.rounds,correct:r.correct,total:r.total}));}
-// Analytics is enabled only after the staging SQL is approved and applied.
-async function recordFinishedGroup(room:any) {
- const cutoff=Date.parse(Deno.env.get("KTG_PUB_ANALYTICS_FROM")||"");
- const started=Date.parse(room.starts_at);
- if(!Number.isFinite(cutoff)||!Number.isFinite(started)||started<cutoff)return;
- const finished=started+Number(room.timeline.at(-1)?.to)*1000;
- if(!Number.isFinite(finished)||Date.now()<finished)return;
- const members=ok(await db.from("ktg_group_members").select("user_id").eq("code",room.code).eq("viewer",false));
- const ids=new Set((members||[]).map((m:any)=>m.user_id));
- const answers=new Map<string,any[]>();
- for(let from=0;;from+=500){
-  const batch=ok(await db.from("ktg_group_answers").select("user_id,step,answer,updated_at").eq("code",room.code).order("user_id").order("step").range(from,from+499));
-  for(const row of batch){
-   const st=room.timeline[row.step], values=Array.isArray(row.answer?.values)?row.answer.values:[];
-   if(!ids.has(row.user_id)||st?.kind!=="question"||!values.some((v:unknown)=>String(v??"").trim()))continue;
-   const q=question(room.volume,st),points=score(room.volume,st,row.answer);
-   const partial=["pjevaj","nabroji"].includes(ROUNDS[st.r].sections[st.s].code)&&points>0&&points<pointsFor(st.r,st.s,st.i);
-   const list=answers.get(row.user_id)||[];
-   list.push({id:"pub:"+room.volume+":"+st.r+":"+st.s+":"+st.i,question:q.question||"Konačno rješenje",given:values.map((v:unknown)=>String(v??"").trim()).filter(Boolean).join(" · "),expected:expected(room.volume,st)||null,correct:points>0,reason:partial?"partial":points>0?"pub_auto":"incorrect",answered_at:row.updated_at});
-   answers.set(row.user_id,list);
-  }
-  if(batch.length<500)break;
- }
- for(const [member,rows] of answers){
-  const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode("ktg-pub-group:v1:"+room.code+":"+member)));
-  const session="pub-group:"+Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("");
-  const times=rows.map(r=>Date.parse(r.answered_at)).filter(t=>Number.isFinite(t)&&t>=started&&t<=finished).sort((a,b)=>a-b);
-  const duration=Math.floor(times.reduce((sum,t,i)=>{const gap=i?t-times[i-1]:0;return sum+(gap<300000?gap:0);},0)/1000);
-  ok(await db.rpc("ktg_record_finished_pub_group",{p_session:session,p_member:member,p_volume:room.volume,p_started:new Date(started).toISOString(),p_finished:new Date(finished).toISOString(),p_duration:duration,p_answers:rows}));
- }
+
+const GROUP_ANALYTICS_DEFAULT_FROM="2026-12-20T15:06:00Z";
+function groupAnalyticsEligible(room:any){
+ const cutoff=Date.parse(Deno.env.get("KTG_PUB_ANALYTICS_FROM")||GROUP_ANALYTICS_DEFAULT_FROM),start=Date.parse(room.starts_at);
+ return Number.isFinite(cutoff)&&Number.isFinite(start)&&start>=cutoff;
 }
+async function groupAnalyticsSession(code:string,memberId:string){
+ const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode("ktg-pub-group:v1:"+code+":"+memberId)));
+ return "pub-group:"+Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("");
+}
+async function recordGroupAnswer(room:any,memberId:string,step:number){
+ const st=room.timeline[step];if(st?.kind!=="question")return;
+ const row=ok(await db.from("ktg_group_answers").select("answer,updated_at").eq("code",room.code).eq("user_id",memberId).eq("step",step).maybeSingle());if(!row)return;
+ const values=Array.isArray(row.answer?.values)?row.answer.values.map((v:unknown)=>String(v??"").trim()).filter(Boolean):[];
+ const q=question(room.volume,st),points=values.length?score(room.volume,st,row.answer):0;
+ const partial=["pjevaj","nabroji"].includes(ROUNDS[st.r].sections[st.s].code)&&points>0&&points<pointsFor(st.r,st.s,st.i);
+ const answer={id:"pub:"+room.volume+":"+st.r+":"+st.s+":"+st.i,question:q.question||"Konačno rješenje",given:values.length?values.join(" · "):null,expected:expected(room.volume,st)||null,correct:points>0,skipped:!values.length,reason:!values.length?"skipped":partial?"partial":points>0?"pub_auto":"incorrect",answered_at:row.updated_at};
+ ok(await db.rpc("ktg_upsert_pub_group_answer",{p_session:await groupAnalyticsSession(room.code,memberId),p_room:room.code,p_member:memberId,p_step:step,p_updated_at:row.updated_at,p_answer:answer}));
+}
+async function reconcileFinishedMember(room:any,memberId:string){
+ const rows=ok(await db.from("ktg_group_answers").select("step").eq("code",room.code).eq("user_id",memberId).order("step"));
+ for(const row of rows) await recordGroupAnswer(room,memberId,row.step);
+}
+async function backgroundGroupAnalytics(action:()=>Promise<void>){
+ const task=action().catch(()=>console.warn("Statistika grupnog kviza nije spremljena."));
+ const runtime=(globalThis as any).EdgeRuntime;if(runtime?.waitUntil)runtime.waitUntil(task);else await task;
+}
+
 async function roomBy(c:string){const room=ok(await db.from("ktg_group_rooms").select("*").eq("code",c).maybeSingle());if(!room)throw Error("Soba nije pronađena.");return room;}
 async function member(c:string,u:string){const m=ok(await db.from("ktg_group_members").select("viewer,display_name").eq("code",c).eq("user_id",u).maybeSingle());if(!m)throw Error("Prvo se pridruži sobi.");return m;}
 Deno.serve(async(req)=>{if(req.method==="OPTIONS")return new Response(null,{headers:cors});if(req.method!=="POST")return reply({error:"Method"},405);
@@ -124,26 +161,49 @@ try{const x=await req.json();const token=req.headers.get("Authorization")||"";le
  if(token){if(!token.startsWith("Bearer "))return reply({error:"Neispravna autorizacija."},401);const userClient=createClient(url,pub,{auth:{persistSession:false}});const {data,error}=await userClient.auth.getUser(token.slice(7));if(error||!data?.user||data.user.is_anonymous)return reply({error:"Neispravna sesija."},401);u=data.user;}
  else{const guest=String(x.guest||"");if(!/^[0-9a-f]{64}$/.test(guest))return reply({error:"Nedostaje valjana gostujuća sesija."},401);const hash=new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode("ktg-group-guest-v1:"+guest)));hash[6]=(hash[6]&15)|128;hash[8]=(hash[8]&63)|128;const h=Array.from(hash.slice(0,16),v=>v.toString(16).padStart(2,"0")).join("");u={id:h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20,32),user_metadata:{}};}
  const action=x.action,c=String(x.code||"").trim().toUpperCase(),name=String(x.name||u.user_metadata?.full_name||u.user_metadata?.name||"Igrač").trim().slice(0,60)||"Igrač";
- if(action==="create"){const v=Number(x.volume),start=new Date(x.starts_at),now=Date.now();if(![1,2].includes(v)||!Number.isFinite(+start)||+start<now+15000||+start>now+90*86400000)throw Error("Odaberi početak barem 15 sekundi unaprijed, unutar 90 dana.");const cfg=settings(x.settings);let room:any;
- for(let i=0;i<5;i++){const result=await db.from("ktg_group_rooms").insert({code:code(),owner_id:u.id,volume:v,starts_at:start.toISOString(),settings:cfg,timeline:timeline(v,cfg)}).select("code").single();if(!result.error){room=result.data;break;}if(result.error.code!=="23505")throw Error(result.error.message);}
+ if(action==="create"){const v=Number(x.volume),start=new Date(x.starts_at),now=Date.now();if(![1,2].includes(v)||!Number.isFinite(+start)||+start<now+15000||+start>now+90*86400000)throw Error("Odaberi početak barem 15 sekundi unaprijed, unutar 90 dana.");const cfg=settings(x.settings);const durations=await mediaDurations(v),steps=timeline(v,cfg,durations);if(+start<Date.now()+5000)throw Error("Odabrani početak je preblizu. Odaberi kasnije vrijeme.");let room:any;
+ for(let i=0;i<5;i++){const result=await db.from("ktg_group_rooms").insert({code:code(),owner_id:u.id,volume:v,starts_at:start.toISOString(),settings:cfg,timeline:steps}).select("code").single();if(!result.error){room=result.data;break;}if(result.error.code!=="23505")throw Error(result.error.message);}
  if(!room)throw Error("Nije moguće generirati kod.");ok(await db.rpc("ktg_group_join",{p_code:room.code,p_user:u.id,p_name:name,p_viewer:false}));return reply({code:room.code});}
  if(action==="history"){const r=ok(await db.from("ktg_group_members").select("code,viewer,ktg_group_rooms(volume,starts_at)").eq("user_id",u.id).eq("viewer",false).order("joined_at",{ascending:false}).limit(50));return reply({rooms:r});}
  if(!/^[A-HJ-NP-Z2-9]{12}$/.test(c))throw Error("Unesi valjani kod sobe.");
  if(action==="join"){ok(await db.rpc("ktg_group_join",{p_code:c,p_user:u.id,p_name:name,p_viewer:x.viewer===true}));return reply({code:c});}
  const room=await roomBy(c), m=await member(c,u.id);
- if(action==="answer"){const step=Number(x.step);if(!Number.isInteger(step))throw Error("Neispravno pitanje.");const values=Array.isArray(x.values)?x.values.slice(0,5).map((v:any)=>String(v??"").slice(0,300)):[];ok(await db.rpc("ktg_group_submit",{p_code:c,p_user:u.id,p_step:step,p_answer:{values,risk:x.risk===true}}));return reply({saved:true});}
+ if(action==="answer"){const step=Number(x.step);if(!Number.isInteger(step))throw Error("Neispravno pitanje.");const values=Array.isArray(x.values)?x.values.slice(0,5).map((v:any)=>String(v??"").slice(0,300)):[];ok(await db.rpc("ktg_group_submit",{p_code:c,p_user:u.id,p_step:step,p_answer:{values,risk:x.risk===true}}));if(!m.viewer&&groupAnalyticsEligible(room))await backgroundGroupAnalytics(()=>recordGroupAnswer(room,u.id,step));return reply({saved:true});}
+ if(action==="roundAnswers"){
+  if(m.viewer)throw Error("Ekran publike nema odgovore.");
+  const elapsed=(Date.now()-Date.parse(room.starts_at))/1000, r=Number(x.round);
+  if(!Number.isInteger(r)||r<0||r>2)throw Error("Neispravan krug.");
+  const steps=room.timeline.map((st:any,i:number)=>({...st,step:i})).filter((st:any)=>st.kind==="question"&&st.r===r);
+  const lockAt=Date.parse(room.starts_at)+Math.max(...steps.map((st:any)=>st.to))*1000;
+  const opened=steps.filter((st:any)=>st.from<=elapsed);
+  if(!opened.length||Date.now()>=lockAt)throw Error("Krug nije otvoren za izmjene.");
+  const own=ok(await db.from("ktg_group_answers").select("step,answer").eq("code",c).eq("user_id",u.id).in("step",opened.map((st:any)=>st.step)));
+  return reply({round:r,lockAt,questions:opened.map((st:any)=>{
+   const q=question(room.volume,st),section=ROUNDS[r].sections[st.s],imageChoices=(q.optionMediaIds||[]).some(Boolean);
+   return {step:st.step,question:q.question||"Koje je konačno rješenje?",rubric:section.name,code:section.code,index:st.i+1,options:section.code==="abc"?(imageChoices?["","",""]:q.options):[],images:imageChoices?[true,true,true]:[],answer:own.find((a:any)=>a.step===st.step)?.answer||null};
+  })});
+ }
  if(action!=="state")throw Error("Nepoznata radnja.");
  const now=Date.now(),start=Date.parse(room.starts_at),elapsed=(now-start)/1000,index=room.timeline.findIndex((s:any)=>elapsed>=s.from&&elapsed<s.to),st=index>=0?room.timeline[index]:null;
- const base:any={code:c,volume:room.volume,starts_at:room.starts_at,serverNow:now,settings:room.settings,viewer:m.viewer,index,kind:st?.kind||(elapsed<0?"lobby":"finished"),deadline:st?start+st.to*1000:start,phaseStart:st?start+st.from*1000:start,round:st?.r??null};
+ const base:any={code:c,volume:room.volume,starts_at:room.starts_at,serverNow:now,settings:room.settings,viewer:m.viewer,index,kind:st?.kind||(elapsed<0?"lobby":"finished"),deadline:st?start+st.to*1000:start,phaseStart:st?start+st.from*1000:start,round:st?.r??null,mediaLead:st?.mediaLead??0,mediaDuration:st?.mediaDuration??null};
+ if(!m.viewer&&groupAnalyticsEligible(room)){
+   if(x.track===true&&["welcome","question"].includes(base.kind)){
+     try{base.analyticsStarted=ok(await db.rpc("ktg_upsert_pub_group_answer",{p_session:await groupAnalyticsSession(room.code,u.id),p_room:room.code,p_member:u.id,p_step:-1,p_updated_at:null,p_answer:null}))===true;}
+     catch{console.warn("Pokretanje statistike grupnog kviza nije spremljeno.");}
+   }
+   if(x.analytics===true&&base.kind==="finished"&&x.knownKind!=="finished")
+     await backgroundGroupAnalytics(()=>reconcileFinishedMember(room,u.id));
+ }
+
+ if(st?.r!==undefined){const ends=room.timeline.filter((q:any)=>q.kind==="question"&&q.r===st.r).map((q:any)=>q.to);base.roundLockAt=ends.length?start+Math.max(...ends)*1000:null;}
  if(base.kind==="lobby"){base.players=ok(await db.from("ktg_group_members").select("display_name").eq("code",c).eq("viewer",false)).map((p:any)=>p.display_name);}
- if(st?.kind==="section")base.section=ROUNDS[st.r].sections[st.s];
+ if(st?.kind==="section"){base.section=ROUNDS[st.r].sections[st.s];base.sectionPoints=Array.from({length:base.section.count},(_,i)=>pointsFor(st.r,st.s,i)).reduce((a,b)=>a+b,0);}
+ if(st?.kind==="round"){const r=ROUNDS[st.r];base.roundMeta={name:r.name,questionCount:r.sections.reduce((n,s)=>n+s.count,0),sectionsCount:r.sections.length,maxPoints:r.sections.reduce((sum,s,si)=>sum+Array.from({length:s.count},(_,i)=>pointsFor(st.r,si,i)).reduce((a,b)=>a+b,0),0)};}
+ if(st?.kind==="connectionHint")base.connectionText=room.volume===1?"Svi odgovori u sebi kriju tipku sa standardne tastature.":'Svaki odgovor počinje sa ista tri slova "Bug".';
  if(st?.kind==="question"){if(x.known!==index)base.question=await publicQuestion(room.volume,st);base.answer=ok(await db.from("ktg_group_answers").select("answer").eq("code",c).eq("user_id",u.id).eq("step",index).maybeSingle())?.answer||null;}
  if((st?.kind==="ranking"||base.kind==="finished"||st?.kind==="break")&&!(x.known===index&&x.knownKind===base.kind))base.ranking=await standings(room,st?.r??2);
- if(base.kind==="finished"&&x.knownKind!=="finished"&&Deno.env.get("KTG_PUB_ANALYTICS_FROM")){
-  const task=recordFinishedGroup(room).catch(()=>console.warn("Statistika grupnog kviza nije spremljena."));
-  const runtime=(globalThis as any).EdgeRuntime;
-  if(runtime?.waitUntil)runtime.waitUntil(task);else await task;
+ if((st?.kind==="review"||st?.kind==="review_all")&&!(x.known===index&&x.knownKind===base.kind)){const ids=st.kind==="review"?[st.index]:st.ids;const own=ok(await db.from("ktg_group_answers").select("step,answer").eq("code",c).eq("user_id",u.id).in("step",ids));base.review=ids.map((i:number)=>{const p=room.timeline[i],q=question(room.volume,p),a=own.find((x:any)=>x.step===i)?.answer||{};return {question:q.question||"Konačno rješenje",expected:expected(room.volume,p),given:a.values||[],points:score(room.volume,p,a),max:pointsFor(p.r,p.s,p.i)};});
+ if(st.kind==="review"){const p=room.timeline[st.index],q=question(room.volume,p),pubQ=await publicQuestion(room.volume,p);base.reviewSlide={...pubQ,options:q.options||[],correct:pubQ.code==="abc"?q.correct:pubQ.code==="vjerovali"?q.truth:"",answer:expected(room.volume,p),truthExplanation:pubQ.code==="vjerovali"?q.note||"":"",associationExplanation:pubQ.code==="asocijacija"?q.explanation||"":"",estimateRange:pubQ.code==="procjena"&&q.min&&q.max?"("+q.min+" – "+q.max+")":""};}
  }
- if((st?.kind==="review"||st?.kind==="review_all")&&!(x.known===index&&x.knownKind===base.kind)){const ids=st.kind==="review"?[st.index]:st.ids;const own=ok(await db.from("ktg_group_answers").select("step,answer").eq("code",c).eq("user_id",u.id).in("step",ids));base.review=ids.map((i:number)=>{const p=room.timeline[i],q=question(room.volume,p),a=own.find((x:any)=>x.step===i)?.answer||{};return {question:q.question||"Konačno rješenje",expected:expected(room.volume,p),given:a.values||[],points:score(room.volume,p,a)};});}
  return reply(base);
 }catch(e){return reply({error:e instanceof Error?e.message:"Pogreška"},400);}});

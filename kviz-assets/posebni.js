@@ -9,7 +9,7 @@
   const form = get('form'), input = get('answer'), options = get('options');
   const mode = document.body.dataset.game;
   const estimate = mode === 'procjena';
-  let tracker = null;
+  let tracker = null, intentAt = null;
   const fmt = new Intl.NumberFormat('hr-HR', {maximumFractionDigits: 10});
   let bank = [], queue = [], index = 0, attempts = 0, points = 0, locked = false;
 
@@ -106,8 +106,9 @@
     if (focus) question.focus();
   }
   function answered(ok, message, chosen, expected, exact = ok) {
-    const item = queue[index];
+    const item = queue[index], seconds = intentAt === null ? null : (performance.now() - intentAt) / 1000;
     void tracker?.answer({id:item.id, question:item.question, chosen, expected, correct:ok, exact,
+      answerSeconds: seconds !== null && seconds >= 0 && seconds < 300 ? seconds : null,
       reason: exact ? 'exact' : ok ? 'tolerance' : 'wrong'});
     locked = true;
     attempts++;
@@ -170,6 +171,7 @@
     index++;
     if (index < queue.length) {
       tracker?.interact();
+      intentAt=performance.now();
       show(true);
     } else {
       void tracker?.finish(true);
@@ -182,12 +184,14 @@
     }
   });
   reset.addEventListener('click', () => restart(true));
-  input?.addEventListener('input', () => tracker?.interact());
+  input?.addEventListener('input', () => {intentAt??=performance.now();tracker?.interact();});
+  document.addEventListener('visibilitychange',()=>{intentAt=null;});
   window.addEventListener('pagehide', event => {
     if (!event.persisted) void tracker?.finish(false);
   });
   function restart(focus = false, opening) {
     void tracker?.finish(false);
+    intentAt=null;
     tracker = window.KvizSpecialTracking?.create({mode: estimate ? 'procjena' : 'izbaci_uljeza'});
     queue = opening ? [opening, ...shuffle(bank.filter(q => q.id !== opening.id))] : shuffle(bank);
     index = attempts = points = 0;

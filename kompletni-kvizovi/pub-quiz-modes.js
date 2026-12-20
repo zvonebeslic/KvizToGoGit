@@ -2,7 +2,7 @@
 "use strict";
 let hostReviewRound=null;
 let soloAt=0,soloAnswers={},soloDone=new Set(),soloTotals={},soloStarted=false;
-let soloAnalyticsId=null,soloAnalyticsStartedAt=null,soloActiveMs=0,soloLastActive=null;
+let soloAnalyticsTracker=null,soloKnownAnswers=new Set(),soloAnalyticsId=null,soloAnalyticsStartedAt=null,soloActiveMs=0,soloLastActive=null;
 let soloIdentity=null,soloDb=null,soloRevision=0,soloTimer=null,soloPending=null,soloChain=Promise.resolve(),soloWarned=false,soloStarting=false,soloSavedReview=null;
 async function soloGetIdentity(){
  if(soloIdentity)return;
@@ -36,27 +36,36 @@ function soloAnalyticsTick(){
  if(gap>0&&gap<300000)soloActiveMs+=gap;
  soloLastActive=now;
 }
-function soloRecordAnalytics(){
- const tracker=window.KvizSpecialTracking?.create({
+function soloRecordAnalytics(complete=false){
+ const tracker=soloAnalyticsTracker||=window.KvizSpecialTracking?.create({
   mode:"pub_quiz",topic:"Vol. "+soloVolume(),sessionId:soloAnalyticsId,startedAt:soloAnalyticsStartedAt,
   client:soloDb,userId:soloIdentity.guest?null:soloIdentity.id
  });
  if(!tracker)return;
+ void tracker.start();
  try{
   ROUNDS.forEach((round,r)=>round.sections.forEach((section,si)=>{
    for(let i=0;i<section.count;i++){
     const a=soloAnswers[keyOf(r,si,i)],q=itemAt(r,si,i);
-    if(!q||!a?.values?.some(v=>String(v??"").trim()))continue;
+    const id="pub:"+soloVolume()+":"+r+":"+si+":"+i;
+    const submitted=!!a?.values?.some(v=>String(v??"").trim());
+    if(!q||(!submitted&&!soloKnownAnswers.has(id)))continue;
+    if(!submitted){
+     tracker.answer({id,question:q.question||"Konačno rješenje",expected:soloExpected(r,si,i,q),skipped:true});
+     continue;
+    }
+    soloKnownAnswers.add(id);
     const pts=soloGrade(r,si,i,q,a),auto=soloAutoGrade(r,si,i,q,a);
     const partial=["pjevaj","nabroji"].includes(section.code)&&pts>0&&pts<pointsFor(r,si,i);
     tracker.answer({
-     id:"pub:"+soloVolume()+":"+r+":"+si+":"+i,question:q.question||"Konačno rješenje",
+     id,question:q.question||"Konačno rješenje",
      chosen:soloGiven(r,si,i,a,q),expected:soloExpected(r,si,i,q),correct:pts>0,
      exact:false,skipped:false,reason:pts>auto?"pub_manual":partial?"partial":pts>0?"pub_auto":"incorrect"
     });
    }
   }));
-  tracker.finish(true,Math.floor(soloActiveMs/1000));
+  if(complete)void tracker.finish(true,Math.floor(soloActiveMs/1000));
+  else void tracker.checkpoint(Math.floor(soloActiveMs/1000));
  }catch(error){console.warn("Statistika samostalnog kviza nije spremljena.",error);}
 }
 document.addEventListener("visibilitychange",()=>{soloLastActive=null;if(!document.hidden)soloAnalyticsTick();});
@@ -64,7 +73,7 @@ document.addEventListener("visibilitychange",()=>{soloLastActive=null;if(!docume
 function soloSave(status="active",immediate=false){
  if(!soloIdentity||(!soloStarted&&status!=="finished"))return;
  soloAnalyticsTick();
- if(status==="finished")soloRecordAnalytics();
+ if(status==="finished"||immediate)soloRecordAnalytics(status==="finished");
  const review=soloPlayback?{round:soloPlayback.round,cursor:soloPlayback.cursor}:soloSavedReview;
  const record={state:JSON.parse(JSON.stringify({at:soloAt,answers:soloAnswers,done:[...soloDone],totals:soloTotals,status,review:review||null,analytics:{id:soloAnalyticsId,startedAt:soloAnalyticsStartedAt,activeMs:Math.round(soloActiveMs)}})),revision:soloRevision=Math.max(Date.now(),soloRevision+1)};
  try{localStorage.setItem(soloKey(),JSON.stringify(record));}catch{}
@@ -95,6 +104,10 @@ async function soloOpen(){
   soloAnalyticsId=/^[0-9a-f-]{36}$/i.test(analytics?.id||"")?analytics.id:crypto.randomUUID();
   soloAnalyticsStartedAt=Number.isFinite(savedStart)&&savedStart<=Date.now()?new Date(savedStart).toISOString():new Date().toISOString();
   soloActiveMs=Math.max(0,Math.min(Number(analytics?.activeMs)||0,Date.now()-Date.parse(soloAnalyticsStartedAt)));
+  if(soloAnalyticsTracker)void soloAnalyticsTracker.finish(false);
+  soloAnalyticsTracker=null;
+  const localRun=window.KvizSpecialTracking?.read({userId:soloIdentity.guest?null:soloIdentity.id}).find(run=>run.mode==="pub_quiz"&&run.sessionId===soloAnalyticsId);
+  soloKnownAnswers=new Set((localRun?.answers||[]).map(answer=>answer.id));
   soloLastActive=null;
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
   if(soloSavedReview&&SLIDES[soloAt]?.kind==="score"&&SLIDES[soloAt].r===soloSavedReview.round)startSoloPlayback(soloSavedReview.round,soloSavedReview.cursor,true);

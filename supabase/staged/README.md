@@ -1,3 +1,5 @@
+> Arhiva prve faze. Nemoj pokretati ovaj SQL na produkciji; primijenjena verzija je u `../analytics/`.
+
 # KvizToGo Special: faza 2 (nije uključena)
  
 GitHub Pages ne mijenja Supabase. Procjena, Izbaci uljeza i završene solo partije u ovoj fazi čuvaju ograničen lokalni red, odvojen po računu/gostu. Profil pribraja dostupne lokalne i postojeće udaljene zapise samo jednom po sesiji. Lokalni red nije trajna povijest na svim uređajima.
