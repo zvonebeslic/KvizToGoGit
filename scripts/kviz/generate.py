@@ -82,7 +82,7 @@ def count_ids():
         file=('povijest' if key=='Povijest' else key)+'.json'
         prefix={'FloraFauna':'flora','questions-blitz':'blitz'}.get(key,key[:1].lower()+key[1:])
         for abc in [False,True]:
-            bank=(ROOT/'ABC pitanja' if abc else ROOT)/file
+            bank=ROOT/('ABC pitanja' if abc else 'pitanja')/file
             for i,q in enumerate(json.loads(bank.read_text(encoding='utf-8-sig'))):
                 qid=q.get('id')
                 if abc: ids.add('abc-'+slug+'-'+str(i if qid is None else qid))

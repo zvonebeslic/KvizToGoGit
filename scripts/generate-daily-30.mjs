@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(scriptDir, "..");
+// Keep bare filenames in the manifest and question IDs when moving the files.
+const questionDir = path.join(rootDir, "pitanja");
 const outputDir = path.join(rootDir, "daily30");
 const configPath = path.join(outputDir, "config.json");
 
@@ -105,11 +107,11 @@ function looksLikeQuestionCollection(value) {
 }
 
 function discoverQuestionFiles() {
-  return fs.readdirSync(rootDir)
+  return fs.readdirSync(questionDir)
     .filter(fileName => fileName.toLowerCase().endsWith(".json"))
     .filter(fileName => {
       try {
-        const value = JSON.parse(fs.readFileSync(path.join(rootDir, fileName), "utf8"));
+        const value = JSON.parse(fs.readFileSync(path.join(questionDir, fileName), "utf8"));
         return looksLikeQuestionCollection(value);
       } catch {
         return false;
@@ -124,7 +126,7 @@ function loadQuestionPool(files) {
 
   files.forEach(fileName => {
     const source = path.basename(fileName, ".json");
-    const data = JSON.parse(fs.readFileSync(path.join(rootDir, fileName), "utf8"));
+    const data = JSON.parse(fs.readFileSync(path.join(questionDir, fileName), "utf8"));
 
     data.forEach((question, index) => {
       if (!question || typeof question.question !== "string" || !question.question.trim()) return;

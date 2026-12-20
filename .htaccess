@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# Stare verzije kviza mogu tražiti baze pitanja na dosadašnjim adresama.
+RewriteCond %{DOCUMENT_ROOT}/pitanja/$1 -f
+RewriteRule ^([A-Za-z0-9_-]+\.json)$ pitanja/$1 [L]
+
 # Online kvizovi imaju jednu fizičku mapu i zadržavaju dosadašnje javne URL-ove.
 # Samo izravne zahtjeve prema mapi preusmjeri na kanonsku adresu.
 RewriteRule ^kvizovi(?:/index(?:\.html)?)?/?$ /online-kviz [R=301,L]

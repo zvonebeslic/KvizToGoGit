@@ -3783,7 +3783,7 @@ if (!supabaseClient) {
         // questions-blitz.json also contains individually tagged topic questions.
         const sources = OPEN_BANKS.filter(([, , topic]) => !currentThemeTopic || !topic || topic === currentThemeTopic);
         const sets = await Promise.all(sources.map(async ([file, prefix, topic]) => {
-          const rows = await readBank(file + ".json");
+          const rows = await readBank("pitanja/" + file + ".json");
           return rows.map((q, idx) => ({
             id: q.id ?? prefix + "-" + idx,
             type: q.type || "blitz",
