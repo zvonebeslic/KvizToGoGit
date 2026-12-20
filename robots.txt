@@ -4,3 +4,4 @@ Disallow: /profil.html
 Disallow: /login.html
 
 Sitemap: https://kviztogo.com/sitemap.xml
+Sitemap: https://kviztogo.com/izbaci-uljeza-seo/sitemap.xml

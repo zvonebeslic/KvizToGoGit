@@ -23,6 +23,8 @@ RewriteRule ^([a-z0-9-]+)$ kvizovi/$1.html [L]
 RewriteRule ^(pub-kvizovi|kviz-uzivo|grupni-kviz|prijenos-pub-kvizova)(?:\.html)?/?$ /kompletni-kvizovi/$1 [R=302,L]
 
 # Zasebna arhiva Izbaci uljeza zadržava URL-ove iz vlastitog sitemapa.
+# Poslužitelj može interno učitati index.html kad posjetitelj otvori mapu.
+RewriteCond %{THE_REQUEST} \s/+izbaci-uljeza-seo/index\.html[?\s] [NC]
 RewriteRule ^izbaci-uljeza-seo/index\.html$ /izbaci-uljeza-seo/ [R=301,L]
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^izbaci-uljeza-seo/pitanja/[a-z0-9-]+\.html$ - [L]
