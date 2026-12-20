@@ -17,7 +17,9 @@ body.kt-special { margin:0; min-height:100vh; background:#0b1220; color:#f4f7ff;
 .kt-special-feedback { color:#e0ebff; overflow-wrap:anywhere; }
 .kt-special [hidden] { display:none; }
 .kt-special-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.62rem; margin:.62rem 0; }
-.kt-special-pair .kt-option { gap:.45rem; padding:.7rem clamp(.55rem,2.5vw,1rem); }
+.kt-special-pair .kt-option { gap:.45rem; padding:.7rem clamp(.55rem,2.5vw,1rem); --tint:217,103,110; --accent:#ef9ba0; background-color:#32202a; }
+.kt-special-pair .kt-option small { color:#ebc5c8; }
+.kt-special-pair .kt-option:hover, .kt-special-pair .kt-option:focus-visible { background-color:#472831; border-color:var(--accent); }
 .kt-special-pair .kt-option::after { margin-right:.12rem; }
 .kt-special .kt-special-history { margin-top:.8rem; max-height:none; min-width:0; }
 .kt-special .kt-special-history .history-list { max-height:min(32vh,16rem); margin:0; padding:0 .2rem 0 0; }
