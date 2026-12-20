@@ -1126,7 +1126,7 @@
     "answer": -273.15,
     "unit": "°C",
     "tolerance": 5,
-    "min": -286.8075,
+    "min": -273.15,
     "max": -259.4925
   },
   {
@@ -2022,7 +2022,7 @@
   {
     "id": 203,
     "type": "procjena",
-    "question": "Koliko je kilometara dugačak Grand Canyon?",
+    "question": "Koliko je kilometara prema američkoj službi nacionalnih parkova dug Grand Canyon ako se mjeri duž rijeke Colorado od Lees Ferryja do Grand Wash Cliffsa?",
     "answer": 446,
     "unit": "km",
     "tolerance": 5,
@@ -2282,12 +2282,12 @@
   {
     "id": 229,
     "type": "procjena",
-    "question": "Koliko je metara približno visok vrh križa na kupoli bazilike svetog Petra u Vatikanu, mjereno od poda bazilike?",
-    "answer": 136.6,
+    "question": "Koliko je metara, prema službenim podacima bazilike, duga bazilika svetog Petra u Vatikanu?",
+    "answer": 187,
     "unit": "m",
     "tolerance": 5,
-    "min": 129.77,
-    "max": 143.43
+    "min": 177.65,
+    "max": 196.35
   },
   {
     "id": 230,
@@ -2532,7 +2532,7 @@
   {
     "id": 254,
     "type": "procjena",
-    "question": "Koliko je metara Javier Sotomayor preskočio pri postavljanju svjetskog rekorda 1993. godine?",
+    "question": "Koju je visinu u metrima Javier Sotomayor preskočio kad je 1993. postavio svjetski rekord u skoku u vis?",
     "answer": 2.45,
     "unit": "m",
     "tolerance": 5,
@@ -4782,12 +4782,12 @@
   {
     "id": 479,
     "type": "procjena",
-    "question": "Koliko je inča iznosila dijagonala zaslona prvog iPhonea koji je Apple predstavio 2007. godine?",
-    "answer": 3.5,
-    "unit": "inča",
+    "question": "Koliko je gigabajta prostora za pohranu imala prostranija od dviju inačica prvog iPhonea ponuđenih pri američkom izlasku 2007. godine?",
+    "answer": 8,
+    "unit": "GB",
     "tolerance": 5,
-    "min": 3.325,
-    "max": 3.675
+    "min": 7.6,
+    "max": 8.4
   },
   {
     "id": 480,
@@ -5222,12 +5222,12 @@
   {
     "id": 523,
     "type": "procjena",
-    "question": "Koliko metara približno iznosi raspon kamenog luka Starog mosta u Mostaru?",
-    "answer": 29,
-    "unit": "m",
+    "question": "Koliko je stupova u istanbulskoj Bazilici cisterni, podzemnom spremniku vode poznatom po kamenim glavama Meduze?",
+    "answer": 336,
+    "unit": "stupova",
     "tolerance": 5,
-    "min": 27.55,
-    "max": 30.45
+    "min": 319.2,
+    "max": 352.8
   },
   {
     "id": 524,
@@ -5422,12 +5422,12 @@
   {
     "id": 543,
     "type": "procjena",
-    "question": "Koliko je metara dugačak Pelješki most, bez pristupnih cesta?",
-    "answer": 2404,
-    "unit": "m",
+    "question": "Koliko središnjih pilona, odnosno glavnih stupova između najvećih raspona, nosi Pelješki most?",
+    "answer": 6,
+    "unit": "pilona",
     "tolerance": 5,
-    "min": 2283.8,
-    "max": 2524.2
+    "min": 5.7,
+    "max": 6.3
   },
   {
     "id": 544,

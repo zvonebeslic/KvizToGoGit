@@ -4737,7 +4737,7 @@
   },
   {
     "id": 149,
-    "question": "U četirima navedenim filmovima Brad Pitt glumi kriminalca. Izbaci uljeza!",
+    "question": "U četirima navedenim filmovima Brad Pitt glumi lik iz kriminalnog podzemlja. Izbaci uljeza!",
     "options": [
       "Oceanovih jedanaest",
       "Sedam",
@@ -4758,7 +4758,7 @@
       "relatedQuestions": [
         {
           "question": "Što povezuje Oceanovih jedanaest, Ubojstvo Jesseja Jamesa od kukavice Roberta Forda, Killing Them Softly, Meksikanac?",
-          "answer": "U četirima navedenim filmovima Brad Pitt glumi kriminalca."
+          "answer": "U četirima navedenim filmovima Brad Pitt glumi lik iz kriminalnog podzemlja."
         }
       ]
     }
@@ -12762,19 +12762,19 @@
       "London"
     ],
     "correct": "C",
-    "explanation": "Cambridge se nalazi na rijeci Cam, prema kojoj je dobio ime. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu ušća rijeke Kennet u Temzu. Windsor je poznat po kraljevskom dvorcu. London se razvio na objema obalama Temze. Temza je najduža rijeka koja u cijelosti protječe Engleskom. Poznata veslačka utrka sveučilišta Oxford i Cambridge održava se upravo na Temzi.",
+    "explanation": "Cambridge leži na rijeci Cam, nekada zvanoj Granta. Staro ime grada upućivalo je na most preko Grante, a današnji naziv rijeke Cam nastao je poslije iz imena grada. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu ušća rijeke Kennet u Temzu. Windsor je poznat po kraljevskom dvorcu. London se razvio na objema obalama Temze. Temza je najduža rijeka koja u cijelosti protječe Engleskom. Poznata veslačka utrka sveučilišta Oxford i Cambridge održava se upravo na Temzi.",
     "slug": "401-cetiri-navedena-mjesta-nalaze-se-na-obalama-rijeke-temze.html",
     "url": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/401-cetiri-navedena-mjesta-nalaze-se-na-obalama-rijeke-temze.html",
     "title": "Četiri navedena mjesta nalaze se na obalama rijeke Temze – kviz | KvizToGo",
-    "description": "Cambridge se nalazi na rijeci Cam, prema kojoj je dobio ime. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu…",
+    "description": "Cambridge leži na rijeci Cam, nekada zvanoj Granta.",
     "canonical": "https://kviztogo.com/izbaci-uljeza-seo/pitanja/401-cetiri-navedena-mjesta-nalaze-se-na-obalama-rijeke-temze.html",
     "seo": {
       "title": "Četiri navedena mjesta nalaze se na obalama rijeke Temze – kviz | KvizToGo",
-      "description": "Cambridge se nalazi na rijeci Cam, prema kojoj je dobio ime. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu…",
+      "description": "Cambridge leži na rijeci Cam, nekada zvanoj Granta.",
       "relatedQuestions": [
         {
           "question": "Koji je uljez među ponuđenim odgovorima: Oxford, Reading, Cambridge, Windsor, London?",
-          "answer": "Cambridge. Cambridge se nalazi na rijeci Cam, prema kojoj je dobio ime. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu ušća rijeke Kennet u Temzu. Windsor je poznat po kraljevskom dvorcu. London se razvio na objema obalama Temze. Temza je najduža rijeka koja u cijelosti protječe Engleskom. Poznata veslačka utrka sveučilišta Oxford i Cambridge održava se upravo na Temzi."
+          "answer": "Cambridge. Cambridge leži na rijeci Cam, nekada zvanoj Granta. Staro ime grada upućivalo je na most preko Grante, a današnji naziv rijeke Cam nastao je poslije iz imena grada. Kroz Oxford protječe Temza, koja se ondje tradicionalno naziva Isis. Reading se nalazi blizu ušća rijeke Kennet u Temzu. Windsor je poznat po kraljevskom dvorcu. London se razvio na objema obalama Temze. Temza je najduža rijeka koja u cijelosti protječe Engleskom. Poznata veslačka utrka sveučilišta Oxford i Cambridge održava se upravo na Temzi."
         },
         {
           "question": "Što povezuje Oxford, Reading, Windsor, London?",

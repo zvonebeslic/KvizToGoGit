@@ -21,14 +21,24 @@
     return copy;
   }
 
-  function parseNumber(raw) {
+  function parseNumber(raw, expected) {
     let s = raw.trim().replace(/−/g, '-').replace(/[\s\u00a0\u202f]+/g, ' ');
     if (/^[+-]?\d{1,3}(?: \d{3})+(?:[.,]\d+)?$/.test(s)) s = s.replace(/ /g, '');
     if (s.includes(',')) {
-      if (/^[+-]?\d{1,3}(?:\.\d{3})+,\d+$/.test(s)) s = s.replace(/\./g, '');
-      s = s.replace(',', '.');
+      if (/^[+-]?\d{1,3}(?:,\d{3})+\.\d+$/.test(s)) {
+        s = s.replace(/,/g, '');
+      } else {
+        if (/^[+-]?\d{1,3}(?:\.\d{3})+,\d+$/.test(s)) s = s.replace(/\./g, '');
+        s = s.replace(',', '.');
+      }
     } else if (/^[+-]?[1-9]\d{0,2}(?:\.\d{3})+$/.test(s)) {
-      s = s.replace(/\./g, '');
+      // A single dot followed by three digits is ambiguous. In decimal
+      // questions below 1000 it is a decimal point, e.g. 1.852 km/h.
+      // Keep Croatian grouping for integers and repeated separators.
+      if (Number.isInteger(expected) || Math.abs(expected) >= 1000 ||
+          s.indexOf('.') !== s.lastIndexOf('.')) {
+        s = s.replace(/\./g, '');
+      }
     }
     return /^[+-]?\d+(?:\.\d+)?$/.test(s) ? Number(s) : NaN;
   }
@@ -126,13 +136,13 @@
   form?.addEventListener('submit', event => {
     event.preventDefault();
     if (locked) return;
-    const value = parseNumber(input.value);
+    const item = queue[index];
+    const value = parseNumber(input.value, item.answer);
     if (!Number.isFinite(value)) {
       feedback.textContent = 'Upiši broj bez mjerne jedinice. Za decimale možeš koristiti zarez.';
       input.focus();
       return;
     }
-    const item = queue[index];
     if (Number.isInteger(item.answer) && !Number.isInteger(value)) {
       feedback.textContent = 'Za ovo pitanje upiši cijeli broj.';
       input.focus();
