@@ -83,8 +83,6 @@ if (!supabaseClient) {
       submitAnswer: "Potvrdi odgovor",
       skipBtn: "Preskoči pitanje",
       resetBtn: "Reset kviza",
-      finishBtn: "Završi kviz",
-      roundDone: "Kviz je završen.",
       resultsTitle: "Rezultati & povijest", leaderboardTitle: "🏆 Ljestvica znanja", leaderboardTypeAria: "Vrsta ljestvice", leaderboardPeriodAria: "Razdoblje ljestvice", leaderboardFull: "Prikaži cijelu ljestvicu",
       correctPlural: "točnih",
       success: "uspješnosti",
@@ -192,8 +190,6 @@ if (!supabaseClient) {
       submitAnswer: "Submit answer",
       skipBtn: "Skip question",
       resetBtn: "Reset quiz",
-      finishBtn: "Finish quiz",
-      roundDone: "Quiz finished.",
       resultsTitle: "Results & history", leaderboardTitle: "🏆 Knowledge leaderboard", leaderboardTypeAria: "Leaderboard type", leaderboardPeriodAria: "Leaderboard period", leaderboardFull: "View full leaderboard",
       correctPlural: "correct",
       success: "success rate",
@@ -256,8 +252,6 @@ if (!supabaseClient) {
   }
 
   function setStartButtonState(inProgress) {
-    const finish = document.getElementById("btn-finish");
-    if (finish) finish.hidden = !inProgress;
     const btnStart = document.getElementById("btn-start");
     if (btnStart) {
       btnStart.textContent = tr(inProgress ? "quizInProgress" : "startBtn");
@@ -4383,7 +4377,6 @@ if (!supabaseClient) {
       });
     }
 
-    document.getElementById("btn-finish")?.addEventListener("click", finishUntimedRound);
     if (btnReset) {
       btnReset.addEventListener("click", () => resetQuiz());
     }
@@ -4408,17 +4401,18 @@ if (!supabaseClient) {
     if (isMobileQuizLayout()) activateQuizPlayingLayout();
     if (isAbcMode()) centerQuizCardForAbc();
     else focusAnswerInputSoon();
+    if (!isFiniteQuestionMode()) showNextQuizzes();
   }
 
   function hideNextQuizzes() {
-    document.body.classList.remove("kt-round-over");
+    document.body.classList.remove("kt-with-next");
     window.KvizNext?.hide();
   }
 
   function showNextQuizzes() {
-    document.body.classList.add("kt-round-over");
+    document.body.classList.add("kt-with-next");
     window.KvizNext?.show({pool: ALL_ABC_QUESTIONS, history: currentGameHistory});
-    if (isMobileQuizLayout()) requestAnimationFrame(() => {
+    if (quizFinished && isMobileQuizLayout()) requestAnimationFrame(() => {
       if (quizFinished) document.querySelector(".sidebar-card")?.scrollIntoView({block:"start", behavior:"instant"});
     });
   }
@@ -4429,8 +4423,7 @@ if (!supabaseClient) {
     finalizeLocalGame(false);
     const tracking = startQuizTracking();
     if (opening && supabaseClient) {
-      // The first answer is immediate. Link it to the new play even on a slow
-      // connection, without delaying feedback or the second question.
+      // A quick first answer still belongs to this play on a slow connection.
       pendingOpening = tracking;
       tracking.then(() => {
         if (pendingOpening !== tracking) return;
@@ -4467,15 +4460,10 @@ if (!supabaseClient) {
       // The normal shuffled queue is drawn from the end. Move just this one
       // question to the top and keep the normal picker and history for all draws.
       ensureQueueReady();
-      questionQueue = questionQueue.filter(q => q.id !== opening.question.id && q.question !== opening.question.question);
-      questionQueue.push(opening.question);
+      questionQueue = questionQueue.filter(q => q.id !== opening.id && q.question !== opening.question);
+      questionQueue.push(opening);
     }
     loadNextQuestion();
-    if (opening && currentQuestion === opening.question) {
-      const selected = document.querySelector('.abc-answer-button[data-answer-key="' + opening.choice + '"]');
-      setQuizInteractionEnabled(false);
-      handleAbcAnswer(selected, opening.choice);
-    }
 
     if (currentMode === "daily30") window.KvizDaily30?.startStopwatch?.();
     else if (startTimerAlso && isTimedMode()) {
@@ -4497,17 +4485,6 @@ if (!supabaseClient) {
     closeMobileQuizFocus();
     document.body.classList.add("quiz-results-visible");
     showNextQuizzes();
-  }
-
-  function finishUntimedRound() {
-    if (isFiniteQuestionMode() || !localGameActive || quizFinished) return;
-    endRound();
-    const text = document.getElementById("question-text");
-    text.dataset.messageKey = "roundDone";
-    text.textContent = tr("roundDone");
-    document.getElementById("question-image").style.display = "none";
-    document.getElementById("question-type-label").textContent = "";
-    document.getElementById("abc-answer-options")?.replaceChildren();
   }
 
   function finishDaily30Round() {

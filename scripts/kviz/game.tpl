@@ -48,11 +48,10 @@
           <button class="btn btn--ghost btn--small" id="btn-reset" data-i18n="resetBtn">Reset kviza</button>
         </div>
       </div>
-      <!--FINISH-->
     </section>
 
     <aside class="sidebar-card">
-      <h2 data-i18n="resultsTitle">Rezultati & povijest</h2>
+      <h2 id="history-title" data-i18n="resultsTitle">Rezultati & povijest</h2>
       <div class="score-summary">
         <div>
           <div class="score-summary-main"><span id="score-correct">0</span>/<span id="score-total">0</span> <span data-i18n="correctPlural">točnih</span></div>
@@ -64,7 +63,7 @@
         </div>
       </div>
 
-      <ul class="history-list" id="history-list"></ul>
+      <ul class="history-list" id="history-list" tabindex="0" aria-labelledby="history-title"></ul>
       <div class="history-download-wrap">
         <button class="history-download-btn" id="download-history-btn" type="button" disabled>
           📥 Preuzmi cijelu odigranu povijest
@@ -77,4 +76,5 @@
         </button>
       </div>
     </aside>
+    <!--NEXT-->
   </section>

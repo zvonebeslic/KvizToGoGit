@@ -1,11 +1,11 @@
-// Offer real first questions only after the current round ends.
+// A preview opens the matching game. Only the game accepts and scores answers.
 (() => {
   const section = document.getElementById("kt-next");
   if (!section) return;
   const list = section.querySelector(".kt-next-list");
   const topics = JSON.parse(section.querySelector("script").textContent);
   const recentKey = "ktg_next_topics_v1";
-  const pendingKey = "ktg_next_answer_v1";
+  const pendingKey = "ktg_next_question_v1";
   const keys = ["A", "B", "C"];
   let revision = 0;
   let leaving = false;
@@ -22,8 +22,7 @@
     leaving = false;
   }
 
-  // Never start from a public URL alone. Match the actual question and options
-  // again on the destination page and consume the choice exactly once.
+  // Require a recent selection in this tab. Use the destination bank's answers.
   function take(topic, pool) {
     if (!topic || !location.hash.startsWith("#igraj-")) return;
     const token = location.hash.slice(7);
@@ -31,23 +30,21 @@
     const pending = read(pendingKey);
     if (!pending || pending.token !== token || pending.topic !== topic) return;
     sessionStorage.removeItem(pendingKey);
-    if (!pending.options || !Number.isFinite(pending.time) ||
-        Date.now() - pending.time > 120000 || !keys.includes(pending.choice)) return;
-    const question = pool.find(q => q.topic === topic && q.id === pending.id &&
-      q.question === pending.question && keys.every(k => q.abcOptions[k] === pending.options[k]));
-    if (question) return {question, choice: pending.choice};
+    if (!Number.isFinite(pending.time) || Date.now() - pending.time > 120000) return;
+    return pool.find(q => q.abcThemeEligible && q.topic === topic &&
+      q.id === pending.id && q.question === pending.question);
   }
 
-  function play([topic, slug], q, choice, button) {
+  function play([topic, slug], q, button) {
     if (leaving) return;
     leaving = true;
     for (const b of list.querySelectorAll("button")) b.disabled = true;
-    button.setAttribute("aria-pressed", "true");
+    button.setAttribute("aria-busy", "true");
     const target = new URL("kvizovi/abc-" + slug + ".html", document.baseURI);
     try {
       const token = crypto.randomUUID?.() || Date.now() + "-" + Math.random().toString(36).slice(2);
       sessionStorage.setItem(pendingKey, JSON.stringify({
-        token, topic, time: Date.now(), id: q.id, question: q.question, options: q.abcOptions, choice
+        token, topic, time: Date.now(), id: q.id, question: q.question
       }));
       target.hash = "igraj-" + token;
     } catch {
@@ -61,31 +58,25 @@
     leaving = false;
     for (const b of list.querySelectorAll("button")) {
       b.disabled = false;
-      b.removeAttribute("aria-pressed");
+      b.removeAttribute("aria-busy");
     }
   });
 
   function card(topic, q) {
     const article = document.createElement("article");
     article.className = "kt-next-card";
-    const heading = document.createElement("h3");
-    heading.dataset.labelHr = topic[2];
-    heading.dataset.labelEn = topic[3];
-    heading.textContent = document.documentElement.lang === "en" ? topic[3] : topic[2];
     const question = document.createElement("p");
+    question.id = "kt-next-" + topic[1];
     question.lang = "hr";
     question.textContent = q.question;
-    article.append(heading, question);
-    for (const key of keys) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.lang = "hr";
-      const letter = document.createElement("b");
-      letter.textContent = key;
-      button.append(letter, q.abcOptions[key]);
-      button.addEventListener("click", () => play(topic, q, key, button));
-      article.append(button);
-    }
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.labelHr = "Odgovori";
+    button.dataset.labelEn = "Answer";
+    button.textContent = document.documentElement.lang === "en" ? button.dataset.labelEn : button.dataset.labelHr;
+    button.setAttribute("aria-describedby", question.id);
+    button.addEventListener("click", () => play(topic, q, button));
+    article.append(question, button);
     return article;
   }
 
@@ -93,7 +84,7 @@
     const loaded = pool.filter(q => q.abcThemeEligible && q.topic === topic);
     if (loaded.length) return loaded;
     const file = topic === "Povijest" ? "povijest" : topic;
-    const response = await fetch("ABC pitanja/" + file + ".json", {cache: "no-cache"});
+    const response = await fetch("ABC pitanja/" + file + ".json", {cache: "no-cache", priority: "low"});
     if (!response.ok) throw new Error(file);
     const rows = await response.json();
     return rows.map((q, i) => ({

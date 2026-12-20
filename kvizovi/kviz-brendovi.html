@@ -25,7 +25,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Kviz o poznatim brendovima, imenima i logotipima", "description": "Pogodi marku po opisu znaka, sloganu ili priči o nastanku imena. Upiši odgovor bez pomoći ponuđenih rješenja.", "url": "https://kviztogo.com/kviz-brendovi", "inLanguage": "hr", "isPartOf": {"@type": "WebSite", "name": "KvizToGo", "@id": "https://kviztogo.com/#web", "url": "https://kviztogo.com/"}}</script>
 <link rel="stylesheet" href="kviz-assets/igra.css?v=bc2471fb08">
 <link rel="stylesheet" href="daily30.css?v=914b0e5fce">
-<link rel="stylesheet" href="kviz-assets/izbor.css?v=0a2b22889f">
+<link rel="stylesheet" href="kviz-assets/izbor.css?v=46f8a468e0">
 <!-- ktg:assets -->
 <link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
 <script src="kviz-assets/okvir.js?v=b33297f9ed" defer></script>
@@ -108,11 +108,10 @@
           <button class="btn btn--ghost btn--small" id="btn-reset" data-i18n="resetBtn">Reset kviza</button>
         </div>
       </div>
-      <button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>
     </section>
 
     <aside class="sidebar-card">
-      <h2 data-i18n="resultsTitle">Rezultati & povijest</h2>
+      <h2 id="history-title" data-i18n="resultsTitle">Rezultati & povijest</h2>
       <div class="score-summary">
         <div>
           <div class="score-summary-main"><span id="score-correct">0</span>/<span id="score-total">0</span> <span data-i18n="correctPlural">točnih</span></div>
@@ -124,7 +123,7 @@
         </div>
       </div>
 
-      <ul class="history-list" id="history-list"></ul>
+      <ul class="history-list" id="history-list" tabindex="0" aria-labelledby="history-title"></ul>
       <div class="history-download-wrap">
         <button class="history-download-btn" id="download-history-btn" type="button" disabled>
           📥 Preuzmi cijelu odigranu povijest
@@ -137,14 +136,13 @@
         </button>
       </div>
     </aside>
-  </section>
-<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
+    <section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
 <h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
-<p data-label-en="Choose an answer to start that quiz. It counts as your first answer.">Odaberi odgovor i kreni u novi kviz. Ovo ti je prvo pitanje.</p>
 <div class="kt-next-list"></div>
-<script type="application/json">[["AntickiRim","anticki-rim","Antički Rim","Ancient Rome"],["AmerickiPredsjednici","americki-predsjednici","Američki predsjednici","U.S. Presidents"],["Zemljopis","zemljopis","Zemljopis","Geography"],["Nogomet","nogomet","Nogomet","Football"],["FloraFauna","flora-fauna","Flora i fauna","Flora & Fauna"],["Film","film","Film","Film"],["Znanost","znanost","Znanost","Science"],["Glazba","glazba","Glazba","Music"],["Knjizevnost","knjizevnost","Književnost","Literature"],["Povijest","povijest","Povijest","History"],["Gaming","gaming","Gaming","Gaming"],["Moreplovci","moreplovci","Moreplovci","Seafarers"],["Sport","sport","Sport","Sport"],["Brendovi","brendovi","Brendovi","Brands"],["Showbiz","showbiz","Showbiz","Showbiz"]]</script>
+<script type="application/json">[["AntickiRim","anticki-rim"],["AmerickiPredsjednici","americki-predsjednici"],["Zemljopis","zemljopis"],["Nogomet","nogomet"],["FloraFauna","flora-fauna"],["Film","film"],["Znanost","znanost"],["Glazba","glazba"],["Knjizevnost","knjizevnost"],["Povijest","povijest"],["Gaming","gaming"],["Moreplovci","moreplovci"],["Sport","sport"],["Brendovi","brendovi"],["Showbiz","showbiz"]]</script>
 </section>
-<script src="kviz-assets/sljedece.js?v=c0532b4038"></script>
+  </section>
+<script src="kviz-assets/sljedece.js?v=6f923b1be0"></script>
 </main>
 <!-- ktg:footer.html -->
 <footer class="site-footer kt-footer">
@@ -171,6 +169,6 @@
 <script src="leaderboards.js?v=32bf364f17"></script>
 <script src="moderation-messages.js?v=ba695cd0f2"></script>
 <script src="push-notifications.js?v=5bfa02f34c"></script>
-<script src="kviz-assets/igra.js?v=1f930aaca2"></script>
+<script src="kviz-assets/igra.js?v=fc005bb5ea"></script>
 </body>
 </html>

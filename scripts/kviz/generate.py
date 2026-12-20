@@ -136,12 +136,11 @@ def group_grid(group,heading=True):
     return result
 
 def next_quiz():
-    # Keep the topic, link and translated name in sync with the quiz menu.
-    catalog = [[k,t['slug'],t.get('scroll',k),t.get('scroll_en','History')] for k,t in topics.items()]
+    # Use the same topic keys and destinations as the quiz menu.
+    catalog = [[k,t['slug']] for k,t in topics.items()]
     data = json.dumps(catalog,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     return f'''<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
 <h2 id="kt-next-title" data-label-en="Play next">Odigraj sljedeće</h2>
-<p data-label-en="Choose an answer to start that quiz. It counts as your first answer.">Odaberi odgovor i kreni u novi kviz. Ovo ti je prvo pitanje.</p>
 <div class="kt-next-list"></div>
 <script type="application/json">{data}</script>
 </section>'''
@@ -272,9 +271,9 @@ def page(slug):
                 body+=['<div class="kt-countdown">Dnevnih 30 · ⏳ <strong id="daily30-countdown">--:--:--</strong></div>',fragment('daily')]
             game=fragment('game').replace('>Blitz kviz</h2>',f'>{e(hr)}</h2>').replace('Brza pitanja u 60 sekundi','ABC pitanja' if group=='abc' else 'KvizToGo')
             if mode not in ('blitz60','abc_blitz'): game=game.replace('>60.0</span>','>0:00</span>' if mode=='daily30' else '>∞</span>')
-            finish_button = '<button class="btn btn--small" type="button" id="btn-finish" hidden data-i18n="finishBtn">Završi kviz</button>'
-            game=game.replace('      <!--FINISH-->\n','' if mode in ('blitz60','abc_blitz','daily30') else '      '+finish_button+'\n')
-            body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game,next_quiz(),script('kviz-assets/sljedece.js')]
+            # The grid is the scrollable window while the player is on a phone.
+            game=game.replace('<!--NEXT-->',next_quiz())
+            body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game,script('kviz-assets/sljedece.js')]
         if main or mode=='daily30':body.append(fragment('leaderboard'))
         if main:body.append(fragment('how'))
         body+=['</main>',okvir.footer(),SUPABASE,script('kviz-assets/profil.js'),script('daily30.js'),script('leaderboards.js'),script('moderation-messages.js'),script('push-notifications.js'),script('kviz-assets/igra.js')]
