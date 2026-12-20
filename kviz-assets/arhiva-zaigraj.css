@@ -1,0 +1,15 @@
+#kt-arhiva-zaigraj { margin: 1rem 0 1.75rem; }
+#kt-arhiva-zaigraj a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 0.6rem 1.1rem;
+  border-radius: 0.65rem;
+  background: #1455a0;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+#kt-arhiva-zaigraj a:hover { background: #0e427e; }
+#kt-arhiva-zaigraj a:focus-visible { outline: 3px solid #1455a0; outline-offset: 3px; }
