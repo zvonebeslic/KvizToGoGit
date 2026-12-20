@@ -301,8 +301,8 @@ def build(date):
         styles = '\n'.join(f'<link rel="stylesheet" href="{asset(name)}">' for name in
                            ('kviz-assets/igra.css','kviz-assets/izbor.css','kviz-assets/posebni.css'))
         special_scripts = '\n'.join(f'<script src="{asset(name)}" defer></script>' for name in
-                                    ('kviz-assets/sljedece.js','kviz-assets/posebni.js'))
-        for key, markup in [('special-assets',styles+'\n'+special_scripts),
+                                    ('kviz-assets/sljedece.js','kviz-assets/posebni-tracking.js','kviz-assets/posebni.js'))
+        for key, markup in [('special-assets',styles+'\n'+'<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0" defer></script>'+'\n'+special_scripts),
                             ('special-history',fragment('special-history')),
                             ('special-next',next_quiz())]:
             output, count = re.subn(rf'<!-- ktg:{key} -->.*?<!-- /ktg:{key} -->',

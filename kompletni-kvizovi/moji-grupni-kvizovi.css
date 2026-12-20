@@ -1,0 +1,17 @@
+#ktgUpcomingGroupQuizzes { margin: 12px 0 18px; text-align: left; }
+.ktg-room-heading { color: var(--green,#22c55e); font-weight: 850; font-size: .78rem; letter-spacing: .08em; margin-bottom: 8px; }
+.ktg-room-active,.ktg-room-past { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+.ktg-room-active { margin-bottom:9px; padding:12px 14px; border:2px solid var(--green,#22c55e); background:var(--card-bg,#162235); border-radius:14px; }
+.ktg-room-info { flex:1 1 170px; min-width:0; }
+.ktg-room-info strong,.ktg-room-info small,.ktg-room-clock { display:block; }
+.ktg-room-info strong { color:var(--text-main,#f5f7fb); font-size:.98rem; }
+.ktg-room-info small { color:var(--text-muted,#a8b3c7); font-size:.8rem; }
+.ktg-room-clock { color:#86efac; margin-top:4px; font-weight:800; font-variant-numeric:tabular-nums; }
+.ktg-room-enter { display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:8px 16px; background:var(--blue,#2f80ff); border-radius:999px; color:#fff; text-decoration:none; font-weight:800; font-size:.85rem; }
+.ktg-room-enter:hover { background:var(--blue-dark,#1d5fd6); }
+#ktgPastGroupQuizzes { margin:20px 0 0; }
+#ktgPastGroupQuizzes > summary { width:fit-content; max-width:100%; cursor:pointer; color:var(--text-muted,#a8b3c7); padding:8px 12px; border:1px solid var(--border,rgba(148,163,184,.22)); border-radius:999px; font-size:.82rem; font-weight:700; }
+#ktgPastGroupQuizzes > summary:hover { color:var(--text-main,#f5f7fb); }
+#ktgPastGroupQuizzes > summary:focus-visible { outline:3px solid var(--blue,#2f80ff); outline-offset:3px; }
+.ktg-room-past { padding:10px 0; border-bottom:1px solid var(--border,rgba(148,163,184,.22)); }
+.ktg-room-result { color:#a9ccff; font-weight:700; font-size:.85rem; }

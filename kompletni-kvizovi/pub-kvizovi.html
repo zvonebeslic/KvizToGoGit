@@ -47,6 +47,7 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 <link rel="stylesheet" href="../kviz-assets/okvir.css?v=9373a9d86f">
 <script src="../kviz-assets/okvir.js?v=b33297f9ed" defer></script>
 <!-- /ktg:assets -->
+<link rel="stylesheet" href="moji-grupni-kvizovi.css?v=1">
 </head>
 <body>
 <!-- ktg:header.html -->
@@ -79,6 +80,7 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 <p class="note">Prijava nije potrebna. Ekran za publiku možeš povezati kodom voditelja.</p>
 <section class="join"><h2>👥 Imaš pozivnicu za grupni kviz?</h2><p>Pridruži se postojećoj privatnoj sobi putem koda ili pregledaj svoje zakazane kvizove.</p><a class="play" style="text-decoration:none" href="grupni-kviz.html?join=1">Pridruži se kvizu <span aria-hidden="true">›</span></a></section>
 <section class="join"><h2>📺 Spoji ekran za publiku</h2><p>Otvori ovu stranicu na TV-u ili drugom uređaju, unesi kod koji je generirao voditelj i spoji ekran. Ponovi postupak na svakom dodatnom TV-u.</p><form id="join"><input id="room" required maxlength="12" autocomplete="off" autocapitalize="characters" aria-label="Kod ekrana" placeholder="Kod ekrana"><button type="submit">Spoji ekran</button></form></section>
+<details id="ktgPastGroupQuizzes" hidden><summary>Povijest grupnih kvizova</summary><div data-ktg-room-history></div></details>
 </main>
 <!-- ktg:footer.html -->
 <footer class="site-footer kt-footer">
@@ -100,5 +102,5 @@ header.site-header{position:sticky;top:0;z-index:1000;display:grid;grid-template
 </footer>
 <!-- /ktg:footer.html -->
 <script>(()=>{let selected="";const labels={host:"Za voditelje",solo:"Igraj sam",group:"Igraj s prijateljima"},actions={host:"Otvori voditeljski način",solo:"Započni kviz",group:"Zakaži kviz"};const buttons=[...document.querySelectorAll(".mode-choice")],volumes=[...document.querySelectorAll(".volume")];function choose(mode){if(!labels[mode])return;selected=mode;buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode)));volumes.forEach(a=>{a.href=(mode==="group"?"grupni-kviz.html?vol=":"kviz-uzivo.html?vol=")+a.dataset.volume+(mode==="group"?"":"&mode="+mode);a.removeAttribute("aria-disabled");a.querySelector(".play-label").textContent=actions[mode];});document.getElementById("modeStatus").textContent="Odabrani način: "+labels[mode]+". Odaberi komplet.";try{sessionStorage.setItem("ktg-pub-selected-mode",mode);}catch{}}buttons.forEach(b=>b.addEventListener("click",()=>choose(b.dataset.mode)));volumes.forEach(a=>a.addEventListener("click",e=>{if(!selected){e.preventDefault();buttons[0].focus();}}));choose("solo");})();</script><script src="kviz-uzivo-sync.js?v=9"></script><script>document.getElementById("join").addEventListener("submit",function(e){e.preventDefault();const code=document.getElementById("room").value.trim().toUpperCase();if(!window.KTGSync?.validRoom(code)){document.getElementById("room").setCustomValidity("Unesi valjani kod ekrana.");document.getElementById("room").reportValidity();return;}location.href="kviz-uzivo.html?stage=1&room="+encodeURIComponent(code);});document.getElementById("room").addEventListener("input",function(){this.setCustomValidity("");});</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
-<script src="moji-grupni-kvizovi.js?v=1" defer></script>
+<script src="moji-grupni-kvizovi.js?v=2" defer></script>
 </body></html>

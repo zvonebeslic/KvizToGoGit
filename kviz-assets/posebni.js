@@ -9,6 +9,7 @@
   const form = get('form'), input = get('answer'), options = get('options');
   const mode = document.body.dataset.game;
   const estimate = mode === 'procjena';
+  let tracker = null;
   const fmt = new Intl.NumberFormat('hr-HR', {maximumFractionDigits: 10});
   let bank = [], queue = [], index = 0, attempts = 0, points = 0, locked = false;
 
@@ -104,7 +105,10 @@
     }
     if (focus) question.focus();
   }
-  function answered(ok, message, chosen, expected) {
+  function answered(ok, message, chosen, expected, exact = ok) {
+    const item = queue[index];
+    void tracker?.answer({id:item.id, question:item.question, chosen, expected, correct:ok, exact,
+      reason: exact ? 'exact' : ok ? 'tolerance' : 'wrong'});
     locked = true;
     attempts++;
     if (ok) points++;
@@ -155,7 +159,7 @@
     input.disabled = true;
     form.querySelector('button').disabled = true;
     answered(ok, 'Točan odgovor: ' + fmt.format(item.answer) + unit + '.' + range,
-      fmt.format(value) + unit, fmt.format(item.answer) + unit);
+      fmt.format(value) + unit, fmt.format(item.answer) + unit, value === item.answer);
   });
   next.addEventListener('click', () => {
     if (index === queue.length) {
@@ -165,8 +169,10 @@
     if (!locked) return;
     index++;
     if (index < queue.length) {
+      tracker?.interact();
       show(true);
     } else {
+      void tracker?.finish(true);
       if (form) form.hidden = true;
       if (options) options.replaceChildren();
       question.textContent = 'Završio si svih ' + queue.length + ' pitanja.';
@@ -176,7 +182,13 @@
     }
   });
   reset.addEventListener('click', () => restart(true));
+  input?.addEventListener('input', () => tracker?.interact());
+  window.addEventListener('pagehide', event => {
+    if (!event.persisted) void tracker?.finish(false);
+  });
   function restart(focus = false, opening) {
+    void tracker?.finish(false);
+    tracker = window.KvizSpecialTracking?.create({mode: estimate ? 'procjena' : 'izbaci_uljeza'});
     queue = opening ? [opening, ...shuffle(bank.filter(q => q.id !== opening.id))] : shuffle(bank);
     index = attempts = points = 0;
     historyList.replaceChildren();

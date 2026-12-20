@@ -2,6 +2,7 @@
 "use strict";
 let hostReviewRound=null;
 let soloAt=0,soloAnswers={},soloDone=new Set(),soloTotals={},soloStarted=false;
+let soloAnalyticsId=null,soloAnalyticsStartedAt=null,soloActiveMs=0,soloLastActive=null;
 let soloIdentity=null,soloDb=null,soloRevision=0,soloTimer=null,soloPending=null,soloChain=Promise.resolve(),soloWarned=false,soloStarting=false,soloSavedReview=null;
 async function soloGetIdentity(){
  if(soloIdentity)return;
@@ -29,10 +30,43 @@ function soloFlush(keepalive=false){
  const send=()=>soloRequest("save",record,keepalive).then(()=>{soloWarned=false;}).catch(()=>{if(!soloPending||soloPending.revision<record.revision)soloPending=record;if(!soloWarned){soloWarned=true;toast("Napredak je spremljen lokalno. Sinkronizacija trenutačno nije dostupna.",true);}});
  if(keepalive){void send();return soloChain;}soloChain=soloChain.then(send,send);return soloChain;
 }
+function soloAnalyticsTick(){
+ if(!soloStarted||document.hidden){soloLastActive=null;return;}
+ const now=performance.now(),gap=soloLastActive===null?0:now-soloLastActive;
+ if(gap>0&&gap<300000)soloActiveMs+=gap;
+ soloLastActive=now;
+}
+function soloRecordAnalytics(){
+ const tracker=window.KvizSpecialTracking?.create({
+  mode:"pub_quiz",topic:"Vol. "+soloVolume(),sessionId:soloAnalyticsId,startedAt:soloAnalyticsStartedAt,
+  client:soloDb,userId:soloIdentity.guest?null:soloIdentity.id
+ });
+ if(!tracker)return;
+ try{
+  ROUNDS.forEach((round,r)=>round.sections.forEach((section,si)=>{
+   for(let i=0;i<section.count;i++){
+    const a=soloAnswers[keyOf(r,si,i)],q=itemAt(r,si,i);
+    if(!q||!a?.values?.some(v=>String(v??"").trim()))continue;
+    const pts=soloGrade(r,si,i,q,a),auto=soloAutoGrade(r,si,i,q,a);
+    const partial=["pjevaj","nabroji"].includes(section.code)&&pts>0&&pts<pointsFor(r,si,i);
+    tracker.answer({
+     id:"pub:"+soloVolume()+":"+r+":"+si+":"+i,question:q.question||"Konačno rješenje",
+     chosen:soloGiven(r,si,i,a,q),expected:soloExpected(r,si,i,q),correct:pts>0,
+     exact:false,skipped:false,reason:pts>auto?"pub_manual":partial?"partial":pts>0?"pub_auto":"incorrect"
+    });
+   }
+  }));
+  tracker.finish(true,Math.floor(soloActiveMs/1000));
+ }catch(error){console.warn("Statistika samostalnog kviza nije spremljena.",error);}
+}
+document.addEventListener("visibilitychange",()=>{soloLastActive=null;if(!document.hidden)soloAnalyticsTick();});
+
 function soloSave(status="active",immediate=false){
  if(!soloIdentity||(!soloStarted&&status!=="finished"))return;
+ soloAnalyticsTick();
+ if(status==="finished")soloRecordAnalytics();
  const review=soloPlayback?{round:soloPlayback.round,cursor:soloPlayback.cursor}:soloSavedReview;
- const record={state:JSON.parse(JSON.stringify({at:soloAt,answers:soloAnswers,done:[...soloDone],totals:soloTotals,status,review:review||null})),revision:soloRevision=Math.max(Date.now(),soloRevision+1)};
+ const record={state:JSON.parse(JSON.stringify({at:soloAt,answers:soloAnswers,done:[...soloDone],totals:soloTotals,status,review:review||null,analytics:{id:soloAnalyticsId,startedAt:soloAnalyticsStartedAt,activeMs:Math.round(soloActiveMs)}})),revision:soloRevision=Math.max(Date.now(),soloRevision+1)};
  try{localStorage.setItem(soloKey(),JSON.stringify(record));}catch{}
  soloPending=record;clearTimeout(soloTimer);
  if(immediate)soloFlush();else soloTimer=setTimeout(()=>soloFlush(),300);
@@ -56,6 +90,12 @@ async function soloOpen(){
   stopSoloPlayback();soloSavedReview=null;soloStarted=true;
   if(choice==="resume"){const a=saved.state;soloAt=a.at;soloAnswers=a.answers||{};soloDone=new Set((a.done||[]).filter(r=>[0,1,2].includes(r)));soloTotals=a.totals||{};soloSavedReview=a.review||null;for(const r of Object.keys(soloTotals))if([0,1,2].includes(Number(r)))soloTotals[r]=soloRoundTotal(Number(r));}
   else{soloAt=0;soloAnswers={};soloDone=new Set();soloTotals={};}
+  const analytics=choice==="resume"?saved.state.analytics:null;
+  const savedStart=Date.parse(analytics?.startedAt||"");
+  soloAnalyticsId=/^[0-9a-f-]{36}$/i.test(analytics?.id||"")?analytics.id:crypto.randomUUID();
+  soloAnalyticsStartedAt=Number.isFinite(savedStart)&&savedStart<=Date.now()?new Date(savedStart).toISOString():new Date().toISOString();
+  soloActiveMs=Math.max(0,Math.min(Number(analytics?.activeMs)||0,Date.now()-Date.parse(soloAnalyticsStartedAt)));
+  soloLastActive=null;
   endPairing();if(channel){channel.close();channel=null;}showView("solo");
   if(soloSavedReview&&SLIDES[soloAt]?.kind==="score"&&SLIDES[soloAt].r===soloSavedReview.round)startSoloPlayback(soloSavedReview.round,soloSavedReview.cursor,true);
   soloSave("active",true);
