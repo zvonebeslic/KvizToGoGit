@@ -1,3 +1,4 @@
+const KTG_GAME_SCRIPT = document.currentScript?.src || new URL("kviz-assets/igra.js", document.baseURI).href;
 const SUPABASE_URL = "https://hssfjguysejbosvholqu.supabase.co";
 const SUPABASE_KEY = "sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy";
 
@@ -1058,21 +1059,127 @@ if (!supabaseClient) {
     }
   }
 
+  let specialPanel = {owner:undefined, stats:null, status:"loading", rooms:[], historyStatus:"idle"};
+  let specialAssets;
+  const specialPanelOwner = () => playerIdentity.isGuest ? "guest" : playerIdentity.userId;
+  function currentSpecialPanel() {
+    const owner = specialPanelOwner();
+    if (specialPanel.owner !== owner) specialPanel = {owner, stats:null, status:"loading", rooms:[], historyStatus:"idle"};
+    return specialPanel;
+  }
+  function loadPanelScript(path) {
+    return new Promise((resolve,reject) => {
+      const script = document.createElement("script");
+      script.src = new URL(path, KTG_GAME_SCRIPT).href;
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); reject(new Error("Profile asset is unavailable")); };
+      document.head.append(script);
+    });
+  }
+  function ensureSpecialPanelAssets() {
+    if (!specialAssets) specialAssets = Promise.all([
+      window.KvizSpecialTracking || loadPanelScript("posebni-tracking.js?v=1"),
+      window.KTGProfileSpecial || loadPanelScript("profil-special.js?v=2"),
+      window.KTGGroupHistory || loadPanelScript("../kompletni-kvizovi/moji-grupni-kvizovi.js?v=2")
+    ]).catch(error => { specialAssets = null; throw error; });
+    return specialAssets;
+  }
+  async function loadSpecialPanelStats() {
+    const panel = currentSpecialPanel();
+    if (panel.busy) return;
+    panel.busy = true;
+    try {
+      await ensureSpecialPanelAssets();
+      let values;
+      if (panel.owner === "guest") {
+        const runs = window.KvizSpecialTracking.read();
+        values = {stats:window.KTGProfileSpecial.combine([],[],runs),status:runs.length?"local":"ready"};
+      } else {
+        const {data,error} = await supabaseClient.auth.getSession();
+        if (error || data?.session?.user?.id !== panel.owner) return;
+        values = await window.KTGProfileSpecial.read(supabaseClient,panel.owner);
+        const current = await supabaseClient.auth.getSession();
+        if (current.data?.session?.user?.id !== panel.owner) return;
+      }
+      if (currentSpecialPanel() !== panel) return;
+      panel.stats = values.stats;
+      panel.status = values.status;
+    } catch (_) {
+      if (currentSpecialPanel() !== panel) return;
+      panel.status = "error";
+    } finally {
+      panel.busy = false;
+      if (currentSpecialPanel() === panel) {
+        updatePlayerStatsUI();
+        if (!document.getElementById("player-achievements-details")?.classList.contains("open")) renderCrownAchievements();
+      }
+    }
+  }
+  function renderSpecialPanelHistory() {
+    const panel = currentSpecialPanel();
+    const root = document.getElementById("floating-group-history");
+    if (!root) return;
+    const summary = document.getElementById("floating-group-history-title");
+    const status = document.getElementById("floating-group-history-status");
+    const list = document.getElementById("floating-group-history-list");
+    root.hidden = panel.owner === "guest";
+    if (root.hidden) { root.open = false; list.replaceChildren(); return; }
+    summary.textContent = achievementLanguage("Povijest grupnih kvizova","Group quiz history");
+    status.textContent = panel.historyStatus === "loading" ? achievementLanguage("Učitavam povijest…","Loading history…") :
+      panel.historyStatus === "error" ? achievementLanguage("Povijest trenutačno nije dostupna.","History is currently unavailable.") :
+      panel.historyStatus === "ready" && !panel.rooms.length ? achievementLanguage("Još nemaš završenih grupnih kvizova.","You don't have any finished group quizzes yet.") : "";
+    root.setAttribute("aria-busy",String(panel.historyStatus === "loading"));
+    list.replaceChildren();
+    for (const room of panel.rooms) {
+      if (!/^[A-HJ-NP-Z2-9]{12}$/.test(room.code) || ![1,2].includes(room.volume) || !Number.isFinite(room.start)) continue;
+      const item = document.createElement("li"), link = document.createElement("a");
+      const url = new URL("../kompletni-kvizovi/grupni-kviz.html",KTG_GAME_SCRIPT);
+      url.searchParams.set("code",room.code);
+      link.href = url.href;
+      const date = new Date(room.start).toLocaleString(currentLang === "en" ? "en-GB" : "hr-HR",{dateStyle:"medium",timeStyle:"short"});
+      link.textContent = achievementLanguage("Kviz općeg znanja","General Knowledge Quiz") + " Vol. " + room.volume + " · " + date;
+      item.append(link);
+      list.append(item);
+    }
+  }
+  async function loadSpecialPanelHistory() {
+    const panel = currentSpecialPanel();
+    if (panel.owner === "guest" || panel.historyStatus === "loading" || !supabaseClient) return;
+    panel.historyStatus = "loading";
+    panel.rooms = [];
+    renderSpecialPanelHistory();
+    try {
+      await ensureSpecialPanelAssets();
+      const {data,error} = await supabaseClient.auth.getSession();
+      if (error || data?.session?.user?.id !== panel.owner || !data.session.access_token) throw new Error("History unavailable");
+      const rooms = await window.KTGGroupHistory.listFinished(data.session.access_token);
+      const current = await supabaseClient.auth.getSession();
+      if (currentSpecialPanel() !== panel || current.data?.session?.user?.id !== panel.owner) return;
+      panel.rooms = rooms;
+      panel.historyStatus = "ready";
+    } catch (_) {
+      if (currentSpecialPanel() !== panel) return;
+      panel.historyStatus = "error";
+    }
+    if (currentSpecialPanel() === panel) renderSpecialPanelHistory();
+  }
+  function renderSpecialPanel() {
+    const panel = currentSpecialPanel();
+    const mount = document.getElementById("floating-special-stats");
+    if (mount && window.KTGProfileSpecial) window.KTGProfileSpecial.renderStats(mount,panel.stats,panel.status,achievementLanguage);
+    else if (mount) mount.textContent = panel.status === "error" ? achievementLanguage("Statistika trenutačno nije dostupna.","Statistics are currently unavailable.") : "";
+    renderSpecialPanelHistory();
+  }
   function getCombinedKnowledgeStats() {
-    const baseDiscovered = Array.isArray(localStats.discoveredQuestionIds) ? localStats.discoveredQuestionIds : [];
-    const mpDiscovered = Array.isArray(multiplayerProfileStats.discoveredQuestionIds) ? multiplayerProfileStats.discoveredQuestionIds : [];
+    const sources = [localStats,multiplayerProfileStats,...Object.values(currentSpecialPanel().stats || {})];
+    const amount = (stat, field) => Math.max(0,Number(stat[field]) || 0);
+    const sum = field => sources.reduce((total,stat) => total+amount(stat,field),0);
     return {
-      totalCorrect: Math.max(0, Number(localStats.totalCorrect) || 0) + Math.max(0, Number(multiplayerProfileStats.totalCorrect) || 0),
-      totalWrong: Math.max(0, Number(localStats.totalWrong) || 0) + Math.max(0, Number(multiplayerProfileStats.totalWrong) || 0),
-      gamesPlayed: Math.max(0, Number(localStats.gamesPlayed) || 0) + Math.max(0, Number(multiplayerProfileStats.gamesPlayed) || 0),
-      longestStreak: Math.max(
-        Math.max(0, Number(localStats.longestStreak) || 0),
-        Math.max(0, Number(multiplayerProfileStats.longestStreak) || 0)
-      ),
-      discoveredQuestionIds: [...new Set([...baseDiscovered, ...mpDiscovered].map(String))].slice(-10000)
+      totalCorrect:sum("totalCorrect"), totalWrong:sum("totalWrong"), gamesPlayed:sum("gamesPlayed"),
+      longestStreak:Math.max(...sources.map(stat=>amount(stat,"longestStreak"))),
+      discoveredQuestionIds:[...new Set(sources.flatMap(stat=>Array.isArray(stat.discoveredQuestionIds)?stat.discoveredQuestionIds:[]).map(String))]
     };
   }
-
 
   /* ------------------ TRAJNI PROFIL U SUPABASEU ------------------ */
   const ACCOUNT_PROGRESS_TABLE = "player_progress";
@@ -1853,7 +1960,7 @@ if (!supabaseClient) {
   function renderCrownAchievements() {
     const container = document.getElementById("achievement-groups");
     if (!container) return;
-    const groups = buildAchievementGroups();
+    const groups = [...buildAchievementGroups(),...(window.KTGProfileSpecial?.achievementGroups(currentSpecialPanel().stats,achievementLanguage,makeAchievement) || [])];
     const allItems = groups.flatMap(group => group.items);
     const unlockedCount = allItems.filter(item => item.unlocked).length;
 
@@ -1883,7 +1990,7 @@ if (!supabaseClient) {
       group.items.forEach(item => {
         const card = document.createElement("article");
         card.className = `achievement-crown-card ${item.unlocked ? "unlocked" : "locked"}`;
-        const progressText = item.unlocked
+        const progressText = item.pending ? "—" : item.unlocked
           ? achievementLanguage("Otključano", "Unlocked")
           : `${Math.min(item.current, item.target).toLocaleString(currentLang === "en" ? "en-GB" : "hr-HR")}/${item.target.toLocaleString(currentLang === "en" ? "en-GB" : "hr-HR")}`;
         card.innerHTML = `
@@ -2219,7 +2326,7 @@ if (!supabaseClient) {
     const combined = getCombinedKnowledgeStats();
     const totalAnswered = combined.totalCorrect + combined.totalWrong;
     const average = totalAnswered ? Math.round((combined.totalCorrect / totalAnswered) * 100) : 0;
-    const totalQuestions = getTotalQuestionCount();
+    const totalQuestions = getTotalQuestionCount() + 70 + 70 + 600 + 600;
     const discovered = combined.discoveredQuestionIds.length;
     const knowledgePercent = totalQuestions ? Math.min(100, Math.round((discovered / totalQuestions) * 100)) : 0;
     const blitz = localStats.modeStats.blitz60;
@@ -2293,6 +2400,7 @@ if (!supabaseClient) {
     });
     setText("player-rare-total", `${rareCollectedTotal}/${rareAvailableTotal}`);
 
+    if (document.getElementById("player-panel")?.classList.contains("open")) renderSpecialPanel();
     renderAchievementsUI();
     updateBlitzPercentileNote();
   }
@@ -2571,6 +2679,13 @@ if (!supabaseClient) {
     backdrop.classList.add("open");
     panel.setAttribute("aria-hidden", "false");
     document.body.classList.add("player-panel-open");
+    const history = document.getElementById("floating-group-history");
+    if (history && !history.dataset.historyReady) {
+      history.dataset.historyReady = "true";
+      history.addEventListener("toggle", () => { if (history.open) void loadSpecialPanelHistory(); });
+    }
+    renderSpecialPanel();
+    void loadSpecialPanelStats();
     void loadBlitzPercentile();
   }
 

@@ -126,5 +126,64 @@
     return {stats:combine(plays, answers, localRuns), status:localRuns.length && !plays.length ? "local" : "ready"};
   }
 
-  window.KTGProfileSpecial = Object.freeze({modes, empty, aggregate, combine, read});
+    const SPECIAL_PROFILE_MODES = Object.freeze([
+      {id:"pub_quiz", title:["Kompletni pub kvizovi","Full pub quizzes"], badge:"PUB", copy:["Tvoji odgovori iz samostalne i grupne igre.","Your answers from solo and group play."]},
+      {id:"procjena", title:["Procjena","Estimation"], badge:"±5%", copy:["Tvoji odgovori na pitanja s brojčanom procjenom.","Your answers to numerical estimation questions."]},
+      {id:"izbaci_uljeza", title:["Izbaci uljeza","Odd One Out"], badge:"1 / 5", copy:["Tvoji odgovori iz igre prepoznavanja uljeza.","Your answers from Odd One Out."]}
+    ]);
+    function achievementGroups(profileSpecialStats, playerProgressText, makeAchievement) {
+      const specs = {
+        pub_quiz: [
+          ["Prvi pub kviz","First Pub Quiz","Završi prvi kompletni pub kviz.","Finish your first full pub quiz.","finishedGames",1],
+          ["Povratak za stol","Back at the Table","Završi 3 kompletna pub kviza.","Finish 3 full pub quizzes.","finishedGames",3],
+          ["Pet večeri znanja","Five Quiz Nights","Završi 5 kompletnih pub kvizova.","Finish 5 full pub quizzes.","finishedGames",5],
+          ["Pub znalac","Pub Expert","Skupi 50 točnih odgovora u pub kvizovima.","Collect 50 correct answers in pub quizzes.","totalCorrect",50],
+          ["Stotka za stolom","A Hundred at the Table","Skupi 100 točnih odgovora u pub kvizovima.","Collect 100 correct answers in pub quizzes.","totalCorrect",100]
+        ],
+        procjena: [
+          ["Prava mjera","Right on the Mark","Pogodi prvu procjenu.","Get your first estimate right.","totalCorrect",1],
+          ["Dobro oko","Good Eye","Pogodi 10 procjena.","Get 10 estimates right.","totalCorrect",10],
+          ["Osjećaj za brojke","A Feel for Numbers","Pokušaj odgovoriti na 25 pitanja u Procjeni.","Attempt 25 Estimation questions.","attempts",25],
+          ["Pedeset pravih mjera","Fifty on the Mark","Pogodi 50 procjena.","Get 50 estimates right.","totalCorrect",50],
+          ["Majstor procjene","Estimation Master","Pogodi 100 procjena.","Get 100 estimates right.","totalCorrect",100]
+        ],
+        izbaci_uljeza: [
+          ["Prvi uljez","First Odd One Out","Ispravno pronađi prvog uljeza.","Find your first odd one out.","totalCorrect",1],
+          ["Oko za uljeze","Spot the Outsider","Ispravno pronađi 10 uljeza.","Find 10 odd ones out.","totalCorrect",10],
+          ["Pažljiv promatrač","Keen Observer","Pokušaj odgovoriti na 25 pitanja u Izbaci uljeza.","Attempt 25 Odd One Out questions.","attempts",25],
+          ["Pedeset otkrića","Fifty Discoveries","Ispravno pronađi 50 uljeza.","Find 50 odd ones out.","totalCorrect",50],
+          ["Detektiv za uljeze","Odd One Out Detective","Ispravno pronađi 100 uljeza.","Find 100 odd ones out.","totalCorrect",100]
+        ]
+      };
+      return SPECIAL_PROFILE_MODES.map(({id,title}) => {
+        const stats = profileSpecialStats?.[id];
+        const attempts = (stats?.totalCorrect || 0) + (stats?.totalWrong || 0);
+        return {title:playerProgressText(...title), items:specs[id].map(
+          ([hr,en,conditionHr,conditionEn,field,target],i) => ({
+            ...makeAchievement(`${id}-${i+1}`,hr,en,conditionHr,conditionEn,(field === "attempts" ? attempts : stats?.[field]) || 0,target),
+            pending: !stats
+          })
+        )};
+      });
+    }
+
+    function renderStats(target, profileSpecialStats, profileSpecialStatus, playerProgressText) {
+      if (!target) return;
+      target.setAttribute("aria-busy", String(profileSpecialStatus === "loading"));
+      const stat = (label, value, sub = "") => `<div class="player-mode-stat"><div class="player-mode-stat-label">${label}</div><div class="player-mode-stat-value">${value}</div>${sub ? `<div class="player-stat-sub">${sub}</div>` : ""}</div>`;
+      const localNotice = profileSpecialStatus === "local" ? `<p class="player-section-copy">${playerProgressText("Prikazujem statistiku spremljenu na ovom uređaju.","Showing statistics saved on this device.")}</p>` : "";
+      target.innerHTML = localNotice + SPECIAL_PROFILE_MODES.map(({id,title,badge,copy}) => {
+        const data = profileSpecialStats?.[id];
+        const accuracy = n => playerProgressText(`${n}% uspješnosti`,`${n}% accuracy`);
+        const counters = data ? [
+          stat(playerProgressText("Ukupni rezultat","Total score"), `${data.totalCorrect}/${data.totalCorrect + data.totalWrong}`, accuracy(data.totalCorrect + data.totalWrong ? Math.round(100 * data.totalCorrect / (data.totalCorrect + data.totalWrong)) : 0)),
+          stat(playerProgressText("Najbolja partija","Best game"), `${data.bestScore}/${data.bestTotal}`, accuracy(data.bestPercent)),
+          stat(id === "pub_quiz" ? playerProgressText("Završeno kvizova","Quizzes finished") : playerProgressText("Odigrano partija","Games played"),id === "pub_quiz" ? data.finishedGames : data.gamesPlayed),
+          stat(playerProgressText("Najduži niz točnih","Longest correct streak"),data.longestStreak ?? "—")
+        ].join("") : `<p class="player-section-copy" role="status">${profileSpecialStatus === "loading" ? playerProgressText("Učitavam statistiku…","Loading statistics…") : playerProgressText("Statistika trenutačno nije dostupna.","Statistics are currently unavailable.")}</p>`;
+        return `<section class="player-mode-section" aria-labelledby="special-${id}-title"><div class="player-section-heading"><div><div class="player-section-title" id="special-${id}-title">${playerProgressText(...title)}</div><div class="player-section-copy">${playerProgressText(...copy)}</div></div><span class="player-section-chip">${badge}</span></div><div class="player-mode-stats">${counters}</div></section>`;
+      }).join("");
+    }
+
+  window.KTGProfileSpecial = Object.freeze({modes, empty, aggregate, combine, read, achievementGroups, renderStats});
 })();

@@ -301,6 +301,12 @@ document.currentScript.insertAdjacentHTML("beforebegin", String.raw`
           </div>
         </section>
 
+      <div id="floating-special-stats"></div>
+      <details id="floating-group-history" class="player-mode-section" hidden>
+        <summary id="floating-group-history-title" class="player-section-title">Povijest grupnih kvizova</summary>
+        <p id="floating-group-history-status" class="player-section-copy" role="status"></p>
+        <ul id="floating-group-history-list"></ul>
+      </details>
       <section class="player-upcoming-card player-upcoming-card--collections">
         <div class="player-section-heading">
           <div>
