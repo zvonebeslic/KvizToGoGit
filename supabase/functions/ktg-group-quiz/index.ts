@@ -55,11 +55,22 @@ function soloTypoMatch(value,expected){
  }
  return prev[y.length]<=limit;
 }
-function soloMatches(value,expected,ignoreParenthesis=false,accepted?:string[]){
+
+function soloLiteralMatch(value,expected){
+ const norm=x=>{
+  const s=String(x??"").trim().toLowerCase();
+  if(!/\d/.test(s))return soloNorm(s);
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\s*\.\s*(?=\d)/g,".").replace(/\.(?=\s|$)/g,"").replace(/\s+/g," ");
+ };
+ const input=norm(value);
+ return !!input&&input===norm(expected);
+}
+function soloMatches(value,expected,ignoreParenthesis=false,accepted?:string[],strict=false){
  const v=soloNorm(value);if(!v)return false;
  const e=String(expected??""),base=e.replace(/\s*\([^)]*\)/g,"").trim();
  const parens=ignoreParenthesis?[]:[...e.matchAll(/\(([^)]+)\)/g)].map(m=>m[1]);
  if(!Array.isArray(accepted))return [e,base,...parens].some(a=>soloNorm(a)===v);
+ if(strict)return [e,base,...parens,...accepted].some(a=>soloLiteralMatch(value,a));
  const exact=soloNumber(base);
  if(Number.isFinite(exact)){
   const raw=String(value??"").trim();
@@ -79,7 +90,7 @@ function soloAutoGrade(r,s,i,q,a:{values?:string[],risk?:boolean}={}){
  let points=0;
  if(code==="abc")points=v[0]===q.correct?max:0;
  else if(code==="vjerovali")points=soloMatches(v[0],q.truth)?max:0;
- else if(code==="pjevaj")points=Number(soloMatches(v[0],q.answer,false,accepted))+Number(soloMatches(v[1],q.answer2,false,accepted));
+ else if(code==="pjevaj")points=Number(soloMatches(v[0],q.answer,false,accepted))+Number(soloMatches(v[1],q.answer2,false,Array.isArray(accepted)?q.acceptedAnswers2||[]:undefined));
  else if(code==="nabroji"){
   const remaining=(q.five||[]).filter(Boolean).slice();
   const seen=new Set();
@@ -98,7 +109,7 @@ function soloAutoGrade(r,s,i,q,a:{values?:string[],risk?:boolean}={}){
   points=(written||Number.isFinite(n)&&((Number.isFinite(min)&&Number.isFinite(maxN))?(n>=min&&n<=maxN):n===exact))?max:0;
  }else if(code==="kocka"){
   if(String(v[0]||"").trim())points=soloMatches(v[0],q.answer,false,accepted)?(a.risk?2:1):(a.risk?-1:0);
- }else points=soloMatches(v[0],q.answer,code==="povezano",accepted)?max:0;
+ }else points=soloMatches(v[0],q.answer,code==="povezano",accepted,q.strictAnswer===true)?max:0;
  return points;
 }
 
