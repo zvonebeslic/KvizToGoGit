@@ -36,29 +36,69 @@ const pointsFor=(r,s,i)=>{
 };
 
 const soloNorm=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/đ/g,"dj").replace(/ı/g,"i").replace(/[^\p{L}\p{N}]+/gu," ").trim();
-function soloMatches(value,expected,ignoreParenthesis=false){
+function soloWordsMatch(value,expected){
+ const input=soloNorm(value).replace(/\s+/g,"");
+ return !!input&&input===soloNorm(expected).replace(/\s+/g,"");
+}
+function soloTypoMatch(value,expected){
+ const input=soloNorm(value),target=soloNorm(expected);
+ if(!input||!target||/\d/.test(input+target)||input.split(/\s+/).length>target.split(/\s+/).length+1)return false;
+ const x=input.replace(/\s+/g,""),y=target.replace(/\s+/g,"");
+ // Same Levenshtein limits as the online quiz (numbers are never fuzzy).
+ const len=Math.max(x.length,y.length),limit=len<=4?0:len<=7?1:len<=11?2:3;
+ if(!limit||Math.abs(x.length-y.length)>limit)return false;
+ let prev=Array.from({length:y.length+1},(_,i)=>i);
+ for(let i=1;i<=x.length;i++){
+  const row=[i];
+  for(let j=1;j<=y.length;j++)row[j]=Math.min(row[j-1]+1,prev[j]+1,prev[j-1]+Number(x[i-1]!==y[j-1]));
+  prev=row;
+ }
+ return prev[y.length]<=limit;
+}
+function soloMatches(value,expected,ignoreParenthesis=false,accepted?:string[]){
  const v=soloNorm(value);if(!v)return false;
- const e=String(expected??"");const base=e.replace(/\s*\([^)]*\)/g,"").trim();
- const aliases=[e,base,...(!ignoreParenthesis?[...e.matchAll(/\(([^)]+)\)/g)].map(m=>m[1]):[])];
- return aliases.some(a=>soloNorm(a)===v&&soloNorm(a)!=="");
+ const e=String(expected??""),base=e.replace(/\s*\([^)]*\)/g,"").trim();
+ const parens=ignoreParenthesis?[]:[...e.matchAll(/\(([^)]+)\)/g)].map(m=>m[1]);
+ if(!Array.isArray(accepted))return [e,base,...parens].some(a=>soloNorm(a)===v);
+ const exact=soloNumber(base);
+ if(Number.isFinite(exact)){
+  const raw=String(value??"").trim();
+  const n=/^[+-]?\d+(?:[.,]\d+)?$/.test(raw)?Number(raw.replace(",",".")):NaN;
+  return Number.isFinite(n)?n===exact:!/[0-9]/.test(String(value))&&accepted.some(a=>soloWordsMatch(value,a));
+ }
+ const targets=[base,...parens,...accepted];
+ return [e,...targets].some(a=>soloWordsMatch(value,a))||targets.some(a=>soloTypoMatch(value,a));
+}
+function soloListMatch(value,remaining,accepted?:string[]){
+ const exact=remaining.findIndex(x=>soloMatches(value,x));
+ return exact>=0||!Array.isArray(accepted)?exact:remaining.findIndex(x=>soloMatches(value,x,false,[]));
 }
 function soloNumber(v){const s=String(v??"").trim().replace(/\s/g,"").replace(/\.(?=\d{3}(?:\D|$))/g,"").replace(",",".");return /^-?\d+(?:\.\d+)?$/.test(s)?Number(s):NaN;}
-function soloAutoGrade(r,s,i,q,a={}){
- const code=ROUNDS[r].sections[s].code,max=pointsFor(r,s,i),v=a.values||[];
+function soloAutoGrade(r,s,i,q,a:{values?:string[],risk?:boolean}={}){
+ const code=ROUNDS[r].sections[s].code,max=pointsFor(r,s,i),v=a.values||[],accepted=q.acceptedAnswers;
  let points=0;
  if(code==="abc")points=v[0]===q.correct?max:0;
  else if(code==="vjerovali")points=soloMatches(v[0],q.truth)?max:0;
- else if(code==="pjevaj")points=Number(soloMatches(v[0],q.answer))+Number(soloMatches(v[1],q.answer2));
+ else if(code==="pjevaj")points=Number(soloMatches(v[0],q.answer,false,accepted))+Number(soloMatches(v[1],q.answer2,false,accepted));
  else if(code==="nabroji"){
   const remaining=(q.five||[]).filter(Boolean).slice();
-  for(const input of v){const idx=remaining.findIndex(x=>soloMatches(input,x));if(idx>=0){points++;remaining.splice(idx,1);}}
+  const seen=new Set();
+  for(const input of v){
+   const key=soloNorm(input).replace(/\s+/g,"");
+   if(Array.isArray(accepted)&&seen.has(key))continue;
+   seen.add(key);
+   const idx=soloListMatch(input,remaining,accepted);
+   if(idx>=0){points++;remaining.splice(idx,1);}
+  }
  }else if(code==="procjena"){
-  const n=soloNumber(v[0]),min=soloNumber(q.min),maxN=soloNumber(q.max);
+  const input=Array.isArray(accepted)?String(v[0]??"").replace(/\s+godin[aeu]\s*$/i,""):v[0];
+  const n=soloNumber(input),min=soloNumber(q.min),maxN=soloNumber(q.max);
+  const written=Array.isArray(accepted)&&!/[0-9]/.test(String(v[0]??""))&&accepted.some(a=>soloWordsMatch(v[0],a));
   const exact=soloNumber(String(q.answer||"").replace(/\s+godina$/i,""));
-  points=Number.isFinite(n)&&((Number.isFinite(min)&&Number.isFinite(maxN))?(n>=min&&n<=maxN):n===exact)?max:0;
+  points=(written||Number.isFinite(n)&&((Number.isFinite(min)&&Number.isFinite(maxN))?(n>=min&&n<=maxN):n===exact))?max:0;
  }else if(code==="kocka"){
-  if(String(v[0]||"").trim())points=soloMatches(v[0],q.answer)?(a.risk?2:1):(a.risk?-1:0);
- }else points=soloMatches(v[0],q.answer,code==="povezano")?max:0;
+  if(String(v[0]||"").trim())points=soloMatches(v[0],q.answer,false,accepted)?(a.risk?2:1):(a.risk?-1:0);
+ }else points=soloMatches(v[0],q.answer,code==="povezano",accepted)?max:0;
  return points;
 }
 
