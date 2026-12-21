@@ -2,6 +2,24 @@
 <html lang="hr">
 <head>
 <meta charset="UTF-8">
+  <!-- Keep existing www browser data during the canonical-host transition. -->
+  <script id="ktg-www-guest-redirect">
+    (() => {
+      if (location.protocol !== "https:" || location.hostname !== "www.kviztogo.com" || window.top !== window.self) return;
+      try {
+        // Any existing origin storage may contain a guest profile, progress or an auth session.
+        if (localStorage.length > 0 || sessionStorage.length > 0) return;
+        const destination = new URL(location.href);
+        const isAuthParam = key => /^(?:code|state|error(?:_code|_description)?|token(?:_hash|_type)?|access_token|refresh_token)$/i.test(key);
+        if ([...destination.searchParams.keys(), ...new URLSearchParams(destination.hash.slice(1)).keys()].some(isAuthParam)) return;
+        destination.hostname = "kviztogo.com";
+        destination.port = "";
+        location.replace(destination.href);
+      } catch (_) {
+        // If storage is inaccessible, keep the current address instead of risking progress.
+      }
+    })();
+  </script>
 <base href="../">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,interactive-widget=resizes-content">
 <title>Online kvizovi znanja i kviz pitanja | KvizToGo</title>
