@@ -1205,7 +1205,7 @@ async function openMpStats(matchKey){
       if(existing?.id){
         mpQuizPlayId=existing.id;
         mpQuizActiveMs=Math.max(0,Number(existing.duration_seconds)||0)*1000;
-        mpQuizCompleted=Boolean(existing.completed);
+        mpQuizCompleted=Boolean(existing.completed)||mpPendingResults.has(existing.id);
         if(isMpInviteEntry(matchKey)&&existing.multiplayer_invite_entry!==true){
           const inviteUpdate=await supabaseClient.from('quiz_plays').update({multiplayer_invite_entry:true}).eq('id',existing.id);
           if(inviteUpdate.error)throw inviteUpdate.error
@@ -1271,6 +1271,29 @@ async function saveMultiplayerTrackedAnswer(item,index){
     mpQuizSavedAnswers.add(dedupeKey);persistMpTrackingState()
   }catch(e){console.warn('Multiplayer answer was not saved:',e)}
 }
+// A rematch may start during a network outage. Retry only the original play's final update.
+const mpPendingResults=new Map();
+async function submitMpResult(job){
+  if(mpPendingResults.get(job.id)!==job||job.sending)return;
+  job.sending=true;
+  clearTimeout(job.timer);
+  try{
+    const {error,status}=await supabaseClient.from('quiz_plays').update(job.patch).eq('id',job.id).eq('session_id',job.session);
+    if(error)throw Object.assign(new Error(error.message||'Final statistics update failed'),{status});
+    mpPendingResults.delete(job.id)
+  }catch(error){
+    const wait=[1000,3000,10000,30000,60000][job.tries++];
+    if(wait===undefined||[400,401,403,404,422].includes(error?.status)){
+      mpPendingResults.delete(job.id);
+      console.warn('Final multiplayer statistics could not be saved:',error);
+      return
+    }
+    job.timer=setTimeout(()=>void submitMpResult(job),wait)
+  }finally{job.sending=false}
+}
+window.addEventListener('online',()=>{
+  for(const job of mpPendingResults.values())void submitMpResult(job)
+});
 async function writeMpStats(snapshot,saveAnswers,completed=null){
   if(!snapshot||snapshot.key!==mpQuizMatchKey||!mpQuizPlayId||!supabaseClient)return;
   const finishing=completed!==null;
@@ -1292,6 +1315,14 @@ async function writeMpStats(snapshot,saveAnswers,completed=null){
   if(finishing){
     patch.finished_at=new Date().toISOString();
     patch.completed=completed
+  }
+  if(completed===true){
+    const job={id:mpQuizPlayId,session:mpQuizSessionId,patch,tries:0,sending:false,timer:null};
+    mpPendingResults.set(job.id,job);
+    clearInterval(mpQuizUpdateTimer);mpQuizUpdateTimer=null;mpQuizCompleted=true;
+    persistMpTrackingState();
+    await submitMpResult(job);
+    return
   }
   const {error}=await supabaseClient.from('quiz_plays').update(patch).eq('id',mpQuizPlayId);
   if(error){console.warn('Multiplayer statistics were not saved:',error);return}
