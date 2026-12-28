@@ -907,8 +907,8 @@ function savePendingBotForfeit(){
     history:botHistory,
     questions:botQuestions,
     knowledge:getMultiplayerKnowledgeContribution(),
-    playId:mpQuizPlayId||null,
-    durationSeconds:getMultiplayerQuizDurationSeconds(),
+    playId:mpQuizMatchKey===String(botSessionId)?mpQuizPlayId:null,
+    durationSeconds:mpQuizMatchKey===String(botSessionId)?getMultiplayerQuizDurationSeconds():0,
     correctAnswers:counts.correct,
     wrongAnswers:counts.wrong,
     viewedQuestions:getMultiplayerViewedCount()
@@ -1063,7 +1063,7 @@ async function deferInviteForLater(){
 }
 
 let state=null,pollTimer=null,tickTimer=null,botMode=false,bot=null,botQuestions=[],botPos=0,botMe=0,botScore=0,botSeriesMe=0,botSeriesOpp=0,botHistory=[],botRoundTimer=null,botAnswerTimer=null,botStart=0,botQuestionSeconds=6,botMyAnswerSeconds=null,botOppAnswerSeconds=null,botMyChoice=null,botChoice=null,botMeAnswered=false,botOppAnswered=false,friendCode=null,friendInviteShareFlow=false,botPreparing=false,botSessionId=null,turnState=null,turnQuestionStartedAt=null,historyRenderSignature='',lastEndProcessedMatchKey=null;const questionVotes=new Map();
-let mpQuizPlayId=null,mpQuizSessionId=null,mpQuizMatchKey=null,mpQuizUserId=null,mpQuizActiveMs=0,mpQuizLastTickAt=null,mpQuizPageVisible=document.visibilityState==='visible',mpQuizUpdateTimer=null,mpQuizStartPromise=null,mpQuizCompleted=false,mpQuizSavedAnswers=new Set();
+let mpQuizPlayId=null,mpQuizSessionId=null,mpQuizMatchKey=null,mpQuizUserId=null,mpQuizActiveMs=0,mpQuizLastTickAt=null,mpQuizPageVisible=document.visibilityState==='visible',mpQuizUpdateTimer=null,mpQuizCompleted=false,mpQuizSavedAnswers=new Set();
 const MP_INVITE_MATCH_KEY='kviztogo_mp_invite_match_v1';
 
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -1119,7 +1119,7 @@ function loadMpSavedAnswers(sessionId){
 }
 function syncMultiplayerActiveTime(now=Date.now()){
   if(!mpQuizPlayId||mpQuizCompleted||!mpQuizLastTickAt)return;
-  if(mpQuizPageVisible&&now>mpQuizLastTickAt)mpQuizActiveMs+=now-mpQuizLastTickAt;
+  if(mpQuizPageVisible&&String(botMode?botSessionId:state?.match_id)===mpQuizMatchKey&&now>mpQuizLastTickAt)mpQuizActiveMs+=now-mpQuizLastTickAt;
   mpQuizLastTickAt=now
 }
 function getMultiplayerQuizDurationSeconds(){syncMultiplayerActiveTime(Date.now());return Math.max(0,Math.round(mpQuizActiveMs/1000))}
@@ -1155,15 +1155,43 @@ async function registerMultiplayerQuestionShare(){
     if(error)throw error
   }catch(e){console.warn('Multiplayer share click was not saved:',e)}
 }
-async function ensureMultiplayerQuizTracking(matchKey,isBot=false){
+// Serialize only statistics writes. Capture history before awaiting any network call.
+let mpTrackingQueue=Promise.resolve(),mpLastStats=null;
+function queueMpStats(task){
+  mpTrackingQueue=mpTrackingQueue.then(task).catch(error=>{
+    console.warn('Multiplayer statistics update failed:',error)
+  });
+  return mpTrackingQueue
+}
+function captureMpStats(){
+  const key=botMode?botSessionId:state?.match_id;
+  if(!key)return null;
+  return {key:String(key),items:currentHistoryEntries(),counts:getMultiplayerQuizCounts(),viewed:getMultiplayerViewedCount()}
+}
+function ensureMultiplayerQuizTracking(matchKey,isBot=false){
+  return queueMpStats(()=>openMpStats(matchKey))
+}
+function syncMultiplayerTrackedAnswers(){
+  const snapshot=captureMpStats();
+  return queueMpStats(()=>writeMpStats(snapshot,true))
+}
+function updateMultiplayerQuizTracking(){
+  const snapshot=captureMpStats();
+  return queueMpStats(()=>writeMpStats(snapshot,false))
+}
+function finishMultiplayerQuizTracking(completed){
+  const snapshot=captureMpStats();
+  return queueMpStats(()=>writeMpStats(snapshot,true,Boolean(completed)))
+}
+async function openMpStats(matchKey){
   if(!supabaseClient||!matchKey)return null;
   const sessionId=makeMpQuizSessionId(matchKey);
   if(mpQuizSessionId===sessionId&&mpQuizPlayId)return mpQuizPlayId;
-  if(mpQuizStartPromise&&mpQuizSessionId===sessionId)return mpQuizStartPromise;
-  if(mpQuizPlayId&&!mpQuizCompleted&&mpQuizSessionId!==sessionId)await finishMultiplayerQuizTracking(false);
+  if(mpQuizPlayId&&!mpQuizCompleted&&mpQuizSessionId!==sessionId)await writeMpStats(mpLastStats,true,false);
+  clearInterval(mpQuizUpdateTimer);
+  mpLastStats=null;mpQuizPlayId=null;mpQuizLastTickAt=null;mpQuizActiveMs=0;
 
   mpQuizSessionId=sessionId;mpQuizMatchKey=String(matchKey);mpQuizCompleted=false;mpQuizSavedAnswers=loadMpSavedAnswers(sessionId);
-  mpQuizStartPromise=(async()=>{
     try{
       const {data:authData}=await supabaseClient.auth.getSession();
       mpQuizUserId=authData?.session?.user?.id||null;
@@ -1204,17 +1232,15 @@ async function ensureMultiplayerQuizTracking(matchKey,isBot=false){
     }catch(e){
       console.warn('Multiplayer quiz tracking could not start:',e);
       mpQuizPlayId=null;return null
-    }finally{mpQuizStartPromise=null}
-  })();
-  return mpQuizStartPromise
+    }
 }
 async function saveMultiplayerTrackedAnswer(item,index){
   if(!item?.q||!mpQuizSessionId)return;
-  if(mpQuizStartPromise)await mpQuizStartPromise;
   if(!mpQuizPlayId)return;
   const q=item.q,id=String(q.id??q.question??'').trim();
   const answerKey=String(item.mine||'');
-  const dedupeKey=String(index)+':'+id;
+  const dedupeKey=id?'q:'+id:String(index)+':'+id;
+  if(mpQuizSavedAnswers.has(String(index)+':'+id))return;
   if(mpQuizSavedAnswers.has(dedupeKey))return;
   const skipped=!answerKey;
   const correct=Boolean(answerKey)&&answerKey===q.correctKey;
@@ -1245,46 +1271,34 @@ async function saveMultiplayerTrackedAnswer(item,index){
     mpQuizSavedAnswers.add(dedupeKey);persistMpTrackingState()
   }catch(e){console.warn('Multiplayer answer was not saved:',e)}
 }
-async function syncMultiplayerTrackedAnswers(){
-  if(mpQuizStartPromise)await mpQuizStartPromise;
-  if(!mpQuizPlayId)return;
-  const items=currentHistoryEntries();
-  for(let i=0;i<items.length;i++)await saveMultiplayerTrackedAnswer(items[i],i);
-  await updateMultiplayerQuizTracking()
-}
-async function updateMultiplayerQuizTracking(){
-  if(mpQuizStartPromise)await mpQuizStartPromise;
-  if(!supabaseClient||!mpQuizPlayId||mpQuizCompleted)return;
-  const counts=getMultiplayerQuizCounts(),duration=getMultiplayerQuizDurationSeconds();
-  try{
-    const {error}=await supabaseClient.from('quiz_plays').update({
-      duration_seconds:duration,
-      correct_answers:counts.correct,
-      wrong_answers:counts.wrong,
-      viewed_questions:getMultiplayerViewedCount()
-    }).eq('id',mpQuizPlayId);
-    if(error)throw error;
-    persistMpTrackingState()
-  }catch(e){console.warn('Multiplayer quiz tracking update failed:',e)}
-}
-async function finishMultiplayerQuizTracking(completed){
-  if(mpQuizStartPromise)await mpQuizStartPromise;
-  if(!supabaseClient||!mpQuizPlayId||mpQuizCompleted)return;
-  await syncMultiplayerTrackedAnswers();
-  const playId=mpQuizPlayId,counts=getMultiplayerQuizCounts(),duration=getMultiplayerQuizDurationSeconds();
-  clearInterval(mpQuizUpdateTimer);mpQuizUpdateTimer=null;mpQuizCompleted=true;
-  try{
-    const {error}=await supabaseClient.from('quiz_plays').update({
-      finished_at:new Date().toISOString(),
-      duration_seconds:duration,
-      correct_answers:counts.correct,
-      wrong_answers:counts.wrong,
-      viewed_questions:getMultiplayerViewedCount(),
-      completed:Boolean(completed)
-    }).eq('id',playId);
-    if(error)throw error;
-    persistMpTrackingState()
-  }catch(e){console.warn('Multiplayer quiz tracking finish failed:',e)}
+async function writeMpStats(snapshot,saveAnswers,completed=null){
+  if(!snapshot||snapshot.key!==mpQuizMatchKey||!mpQuizPlayId||!supabaseClient)return;
+  const finishing=completed!==null;
+  if(mpLastStats&&snapshot.items.length<mpLastStats.items.length)snapshot=mpLastStats;
+  mpLastStats=snapshot;
+  const {items,counts,viewed}=snapshot;
+  const stillHere=String(botMode?botSessionId:state?.match_id)===snapshot.key;
+  const duration=stillHere?getMultiplayerQuizDurationSeconds():Math.round(mpQuizActiveMs/1000);
+  if(saveAnswers){
+    for(let i=0;i<items.length;i++)await saveMultiplayerTrackedAnswer(items[i],i)
+  }
+  if(mpQuizCompleted)return;
+  const patch={
+    duration_seconds:duration,
+    correct_answers:counts.correct,
+    wrong_answers:counts.wrong,
+    viewed_questions:viewed
+  };
+  if(finishing){
+    patch.finished_at=new Date().toISOString();
+    patch.completed=completed
+  }
+  const {error}=await supabaseClient.from('quiz_plays').update(patch).eq('id',mpQuizPlayId);
+  if(error){console.warn('Multiplayer statistics were not saved:',error);return}
+  if(finishing){
+    clearInterval(mpQuizUpdateTimer);mpQuizUpdateTimer=null;mpQuizCompleted=true
+  }
+  persistMpTrackingState()
 }
 document.addEventListener('visibilitychange',()=>{
   syncMultiplayerActiveTime(Date.now());
@@ -1513,7 +1527,7 @@ function renderReal(s){
   renderSeriesScore(s?.me_series_wins||0,s?.opponent_series_wins||0,Boolean(s?.series_active));
   $('status')?.classList.remove('next-question-countdown');
   if(s?.invite_entry&&s?.match_id)rememberMpInviteMatch(s.match_id);
-  if(s?.match_id&&['countdown','playing','reveal','finished','cancelled'].includes(s.status))void ensureMultiplayerQuizTracking(s.match_id,false).then(()=>syncMultiplayerTrackedAnswers());
+  if(s?.match_id&&['countdown','playing','reveal','finished','cancelled'].includes(s.status)){void ensureMultiplayerQuizTracking(s.match_id,false);void syncMultiplayerTrackedAnswers()}
   $('meScore').textContent=s.me_score||0;$('oppScore').textContent=s.opponent_score||0;$('round').textContent=mpRoundLabel(s.round,s.question_limit,s.win_target);renderServerHistory(s);
   if(s.status==='finished'&&s.reason==='disconnect_forfeit'){
     stopPoll();clearInterval(tickTimer);$('timer').textContent='0';showEnd(s.me_score||0,s.opponent_score||0,s.departed!==s.slot?'win':'loss');return
@@ -1579,7 +1593,7 @@ function updateClock(s){
 }
 async function realAnswer(k,b){if(state?.status!=='playing'||state.my_choice)return;b.disabled=true;try{state=await api('answer',{match_id:state.match_id,round:String(state.round),choice:k});handle(state)}catch{b.disabled=false}}
 function answerText(q,k){return(q.answers||[]).find(a=>a.key===k)?.text||''}
-function renderServerHistory(s){let h=Array.isArray(s.history)?s.history:[],slot=s.slot,sig=JSON.stringify(h.map(x=>[x.q?.id,x.choice1,x.choice2]));if(sig!==historyRenderSignature){historyRenderSignature=sig;$('history').innerHTML=h.length?'':'<div class="meta" style="margin-top:.7rem">'+esc(t('historyEmpty'))+'</div>';h.slice().reverse().forEach((x,ri)=>{let q=x.q||{},mine=slot===1?x.choice1:x.choice2,theirs=slot===1?x.choice2:x.choice1;addHist(q,mine,theirs,h.length-ri,s.opponent_name)});remember(h.map(x=>x.q?.id).filter(Boolean));h.forEach(x=>rememberThemeQuestion(x.q?.topic,x.q?.id));void syncMultiplayerTrackedAnswers()}updateHistoryActionButtons()}
+function renderServerHistory(s){let h=Array.isArray(s.history)?s.history:[],slot=s.slot,sig=JSON.stringify(h.map(x=>[x.q?.id,x.choice1,x.choice2]));if(sig!==historyRenderSignature){historyRenderSignature=sig;$('history').innerHTML=h.length?'':'<div class="meta" style="margin-top:.7rem">'+esc(t('historyEmpty'))+'</div>';h.slice().reverse().forEach((x,ri)=>{let q=x.q||{},mine=slot===1?x.choice1:x.choice2,theirs=slot===1?x.choice2:x.choice1;addHist(q,mine,theirs,h.length-ri,s.opponent_name)});remember(h.map(x=>x.q?.id).filter(Boolean));h.forEach(x=>rememberThemeQuestion(x.q?.topic,x.q?.id))}updateHistoryActionButtons()}
 function cls(ch,correct){return!ch?'miss':ch===correct?'ok':'badc'}
 function label(ch,q){return ch?ch+' • '+answerText(q,ch):t('noAnswer')}
 function addHist(q,mine,theirs,n,opp,prepend=false){let d=document.createElement('div');d.className='hist';let aa=(q.answers||[]).map(a=>'<div class="hista '+(a.key===q.correctKey?'correct':'')+'"><b>'+esc(a.key)+'.</b> '+esc(a.text)+(a.key===q.correctKey?'<span class="correct-tag">'+esc(t('correctTag'))+'</span>':'')+'</div>').join('');d.innerHTML='<div class="histq">'+n+'. '+esc(q.question)+'</div>'+aa+'<div class="who"><div class="'+cls(mine,q.correctKey)+'"><b>'+esc(myName())+':</b> '+esc(label(mine,q))+'</div><div class="'+cls(theirs,q.correctKey)+'"><b>'+esc(opp)+':</b> '+esc(label(theirs,q))+'</div></div>';d.appendChild(buildQuestionActions(q));prepend?$('history').prepend(d):$('history').appendChild(d)}
