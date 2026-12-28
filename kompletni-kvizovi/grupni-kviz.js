@@ -6,7 +6,7 @@ function notice(s="",bad=false){$("notice").textContent=s;$("notice").className=
 function err(e){notice(e?.message||String(e),true);}
 const GUEST_KEY="ktg-private-pub-guest-v1";let guestToken="";
 function guest(){if(guestToken)return guestToken;try{guestToken=localStorage.getItem(GUEST_KEY)||"";}catch{}if(!/^[0-9a-f]{64}$/.test(guestToken)){guestToken=Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,"0")).join("");try{localStorage.setItem(GUEST_KEY,guestToken);}catch{}}return guestToken;}
-async function call(action,payload={}){const headers={"Content-Type":"application/json","apikey":"sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy"};let identity={guest:guest()};if(user){const {data}=await db.auth.getSession();const token=data?.session?.access_token;if(!token)throw Error("Sesija je istekla. Osvježi stranicu.");headers.Authorization="Bearer "+token;identity={};}const res=await fetch(endpoint,{method:"POST",headers,body:JSON.stringify({action,...payload,...identity})});const result=await res.json();if(!res.ok||result.error)throw Error(result.error||"Poslužitelj nije dostupan.");return result;}
+async function call(action,payload={}){const headers={"Content-Type":"application/json","apikey":"sb_publishable_1wlZVov1csReXuZEgcuInA_7F7_gzIy"};let identity={guest:guest()};if(user){const {data}=await db.auth.getSession();const token=data?.session?.access_token;if(!token)throw Error("Sesija je istekla. Osvježi stranicu.");headers.Authorization="Bearer "+token;identity={};}const controller=action==="answer"?new AbortController():null;const timeout=controller?setTimeout(()=>controller.abort(),10000):null;try{const res=await fetch(endpoint,{method:"POST",headers,signal:controller?.signal,body:JSON.stringify({action,...payload,...identity})});const result=await res.json();if(!res.ok||result.error)throw Object.assign(Error(result.error||"Poslužitelj nije dostupan."),{status:res.status});return result;}finally{if(timeout!==null)clearTimeout(timeout);}}
 function localDate(d){return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16);}
 function fmt(d){return new Date(d).toLocaleString("hr-HR",{dateStyle:"medium",timeStyle:"short"});}
 function url(c,tv=false){const u=new URL("grupni-kviz.html",location.href);u.searchParams.set("code",c);if(tv)u.searchParams.set("tv","1");return u.href;}
@@ -27,37 +27,94 @@ return '<div id="rankRows">'+list.map((x,i)=>{const rank=(rows||[]).indexOf(x)+1
 function reviewMarkup(list){return list.map(x=>'<div class="review"><strong>'+esc(x.question)+'</strong><p>Točno: '+esc(x.expected)+'</p>'+(localViewer||state.viewer?"":'<p>Tvoj odgovor: '+esc(x.given.filter(Boolean).join(" · ")||"Bez odgovora")+' · <b>'+x.points+' bod.</b></p>')+'</div>').join("");}
 let analyticsStarted=false,analyticsLastTry=0,analyticsVisibleBefore=false;
 document.addEventListener("visibilitychange",()=>{if(document.hidden)analyticsVisibleBefore=false;});
-const pendingAnswers=new Map(),latestAnswers=new Map(),answerTimers=new Map();
+const pendingAnswers=new Map(),latestAnswers=new Map();
 let savingRound=false,roundLoading=false;
 const roundOpen=()=>!!state&&!state.viewer&&!localViewer&&Number.isFinite(state.roundLockAt)&&Date.now()+offset<state.roundLockAt&&["question","section"].includes(state.kind);
 function answerSnapshot(root=$("soloAnswer")){const a=[];root.querySelectorAll(".ans").forEach(x=>a[Number(x.dataset.part)]=x.value);return {values:a,risk:!!root.querySelector(".ans-risk")?.checked};}
 function writeInputs(root,a){if(!root||!a)return;root.querySelectorAll(".ans").forEach(el=>{if(document.activeElement!==el)el.value=a.values?.[Number(el.dataset.part)]||"";});const risk=root.querySelector(".ans-risk");if(risk)risk.checked=!!a.risk;}
 function saveStatus(msg){$("groupSaveStatus").textContent=msg;const el=$("saved");if(el)el.textContent=msg;const status=$("roundAnswerStatus");if(status)status.textContent=msg;}
-function queueAnswer(step,a){
- if(!roundOpen())return;
- latestAnswers.set(step,a);pendingAnswers.set(step,{a,lockAt:state.roundLockAt});
- saveStatus("Spremanje…");clearTimeout(answerTimers.get(step));answerTimers.set(step,setTimeout(()=>flushAnswers(),150));
+// Keep only the newest edit per question. One timer handles typing and retries.
+const retryDelays=[1000,2500,5000,10000,20000];
+const rejectedAnswers=new Map();
+let answerTimer=null;
+function validStep(step){
+ return Number.isSafeInteger(step)&&step>=0&&Number.isSafeInteger(state?.index)&&step<=state.index;
 }
-async function flushAnswers(){
- if(savingRound)return;savingRound=true;
- try{for(const [step,entry] of [...pendingAnswers]){
-  if(Date.now()+offset>=entry.lockAt){pendingAnswers.delete(step);saveStatus("Krug je zaključan; nepotvrđeni odgovor nije spremljen.");continue;}
-  try{await call("answer",{code,step,...entry.a});if(pendingAnswers.get(step)===entry)pendingAnswers.delete(step);if(!pendingAnswers.size)saveStatus("✓ Automatski spremljeno");}
-  catch(e){if(Date.now()+offset>=entry.lockAt){pendingAnswers.delete(step);saveStatus("Krug je zaključan; zadnja izmjena nije potvrđena.");}else{saveStatus("Spremanje nije potvrđeno. Ponovni pokušaj…");setTimeout(flushAnswers,700);break;}}
- }}finally{savingRound=false;}
- if(pendingAnswers.size&&[...pendingAnswers.values()].some(e=>Date.now()+offset<e.lockAt))setTimeout(flushAnswers,200);
+function scheduleAnswers(){
+ clearTimeout(answerTimer);
+ const now=Date.now()+offset;
+ let next=Infinity;
+ for(const entry of pendingAnswers.values())next=Math.min(next,entry.due,entry.lockAt);
+ if(Number.isFinite(next))answerTimer=setTimeout(()=>void flushAnswers(false),Math.max(0,next-now));
+}
+function queueAnswer(step,a){
+ if(!roundOpen()||!validStep(step))return;
+ const now=Date.now()+offset;
+ latestAnswers.set(step,a);
+ rejectedAnswers.delete(step);
+ pendingAnswers.set(step,{a,lockAt:state.roundLockAt,round:state.round,tries:0,due:Math.min(now+150,state.roundLockAt-500)});
+ saveStatus("Spremanje…");scheduleAnswers();
+}
+function permanentAnswerError(e){
+ // The group endpoint also returns 400 for internal failures. Retry unknown failures.
+ return /Neispravno pitanje|zaključani ili pitanje još nije otvoreno|Nisi natjecatelj|Soba nije pronađena|Sesija je istekla|Ekran publike nema odgovore/i.test(e?.message||"")
+  ||[401,403,404,413,422].includes(e?.status);
+}
+function showAnswerStatus(){
+ const failed=[...rejectedAnswers].filter(([,entry])=>entry.round===state?.round);
+ if(failed.length){saveStatus(failed[0][1].message);return;}
+ const active=[...pendingAnswers.values()].filter(entry=>entry.round===state?.round);
+ if(active.some(entry=>entry.due===Infinity))saveStatus("Odgovor nije potvrđen. Pokušaj ponovno izmjenom odgovora ili povratkom veze.");
+ else if(active.length)saveStatus(active.some(entry=>entry.tries)?"Čekam vezu za ponovno spremanje…":"Spremanje…");
+ else saveStatus("✓ Automatski spremljeno");
+}
+async function flushAnswers(immediate=true){
+ if(savingRound||!pendingAnswers.size)return;
+ savingRound=true;
+ try{
+  for(const [step,entry] of [...pendingAnswers]){
+   if(pendingAnswers.get(step)!==entry)continue;
+   const now=Date.now()+offset;
+   if(now>=entry.lockAt||entry.round!==state?.round){
+    pendingAnswers.delete(step);
+    rejectedAnswers.set(step,{round:entry.round,message:"Krug je zaključan. Zadnja izmjena nije potvrđena."});
+    continue;
+   }
+   if(entry.due>now&&(!immediate||entry.tries>0))continue;
+   try{
+    await call("answer",{code,step,...entry.a});
+    if(pendingAnswers.get(step)===entry)pendingAnswers.delete(step);
+   }catch(e){
+    if(pendingAnswers.get(step)!==entry)continue;
+    if(permanentAnswerError(e)){
+     pendingAnswers.delete(step);
+     rejectedAnswers.set(step,{round:entry.round,message:"Odgovor nije spremljen. "+e.message});
+     continue;
+    }
+    const delay=retryDelays[entry.tries++];
+    entry.due=delay===undefined?Infinity:Date.now()+offset+delay;
+   }
+  }
+ }finally{
+  savingRound=false;scheduleAnswers();
+  if(roundOpen()||[...rejectedAnswers.values()].some(e=>e.round===state?.round))showAnswerStatus();
+ }
+}
+function retryAfterReconnect(){
+ for(const entry of pendingAnswers.values()){entry.tries=0;entry.due=0;}
+ void flushAnswers();
 }
 function sendAnswer(){if(dirty&&activeStep>=0){dirty=false;queueAnswer(activeStep,answerSnapshot());}void flushAnswers();}
 function updateRoundButton(){const btn=$("openRoundAnswers");if(btn)btn.hidden=!roundOpen();const dialog=$("roundAnswersDialog");if(dialog?.open&&!roundOpen()){dialog.close();} }
 async function loadRoundAnswers(){
  if(!roundOpen()||roundLoading)return;const r=state.round,dialog=$("roundAnswersDialog"),list=$("roundAnswerList");roundLoading=true;
  try{const data=await call("roundAnswers",{code,round:r});if(!dialog.open||!roundOpen()||state.round!==r)return;
-  for(const q of data.questions){if(list.querySelector('[data-step="'+q.step+'"]'))continue;
+  for(const q of data.questions){if(!validStep(q.step)||list.querySelector('[data-step="'+q.step+'"]'))continue;
    const el=document.createElement("section");el.className="round-answer-item";el.dataset.step=String(q.step);el.innerHTML='<small class="muted">'+esc(q.rubric)+' · '+q.index+'</small><strong>'+esc(q.question)+'</strong>'+answerInputs(q,latestAnswers.get(q.step)||q.answer);
-   const change=()=>{const answer=answerSnapshot(el);queueAnswer(q.step,answer);if(activeStep===q.step)writeInputs($("soloAnswer"),answer);};
+   const change=()=>{if(state?.round!==r||!list.contains(el))return;const answer=answerSnapshot(el);queueAnswer(q.step,answer);if(activeStep===q.step)writeInputs($("soloAnswer"),answer);};
    el.addEventListener("input",change);el.addEventListener("change",change);list.appendChild(el);
   }
-  $("roundAnswerStatus").textContent=pendingAnswers.size?"Spremanje…":"Odgovori se automatski spremaju.";
+  if(pendingAnswers.size||[...rejectedAnswers.values()].some(e=>e.round===r))showAnswerStatus();else $("roundAnswerStatus").textContent="Odgovori se automatski spremaju.";
  }catch(e){$("roundAnswerStatus").textContent=e.message;}finally{roundLoading=false;}
 }
 function openRoundAnswers(){
@@ -65,7 +122,7 @@ function openRoundAnswers(){
 }
 $("openRoundAnswers").addEventListener("click",openRoundAnswers);
 $("closeRoundAnswers").addEventListener("click",()=>{$("roundAnswersDialog").close();void flushAnswers();});
-window.addEventListener("online",()=>void flushAnswers());document.addEventListener("visibilitychange",()=>{if(document.hidden)void flushAnswers();});
+window.addEventListener("online",retryAfterReconnect);document.addEventListener("visibilitychange",()=>{if(document.hidden)void flushAnswers();});
 let mediaPhase="",mediaAttempted=false,mediaBlocked=false;
 function slideData(s,q,revealed=false){
  const images=(q.images||[]).map(m=>m?.url||"");
@@ -106,7 +163,7 @@ function render(s){
   if(!s.viewer&&!localViewer){
    $("soloAnswerSlot").hidden=false;$("soloAnswer").hidden=false;
    $("soloAnswer").innerHTML=answerInputs(q,latestAnswers.get(s.index)||s.answer)+'<span id="saved" class="muted" style="font-size:.75rem">'+(s.answer?"✓ Odgovor spremljen":"Automatsko spremanje")+'</span>';activeStep=s.index;
-   $("soloAnswer").querySelectorAll("input,select").forEach(el=>{const on=()=>{queueAnswer(activeStep,answerSnapshot());const other=$("roundAnswerList").querySelector('[data-step="'+activeStep+'"]');if(other)writeInputs(other,latestAnswers.get(activeStep));};el.addEventListener("input",on);el.addEventListener("change",on);});
+   $("soloAnswer").querySelectorAll("input,select").forEach(el=>{const on=()=>{if(activeStep!==s.index||state?.index!==s.index||state.kind!=="question"||!$("soloAnswer").contains(el))return;queueAnswer(s.index,answerSnapshot());const other=$("roundAnswerList").querySelector('[data-step="'+activeStep+'"]');if(other)writeInputs(other,latestAnswers.get(activeStep));};el.addEventListener("input",on);el.addEventListener("change",on);});
   }
   const player=$("content").querySelector(".group-sync-media");if(player){
    player.addEventListener("loadedmetadata",()=>{if(phaseKey===key)playMedia(s);});
