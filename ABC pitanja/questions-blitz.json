@@ -1731,7 +1731,7 @@
   {
     "type": "blitz",
     "difficulty": 2,
-    "topic": "Politika",
+    "topic": "Povijest",
     "question": "Koje je godine Hrvatska postala članica Europske unije?",
     "answers": {
       "A": "2009",
@@ -2212,7 +2212,7 @@
   {
     "type": "blitz",
     "difficulty": 4,
-    "topic": "Politika",
+    "topic": "Povijest",
     "question": "Kako se zove poznati francuski general i državnik koji je vodio Francusku u Drugom svjetskom ratu te bio 1. predsjednik  pete republike?",
     "answers": {
       "A": "Philippe Pétain",
