@@ -268,6 +268,10 @@ function soloMatches(value,expected,ignoreParenthesis=false,accepted=undefined,s
  const targets=[base,...parens,...accepted];
  return [e,...targets].some(a=>soloWordsMatch(value,a))||targets.some(a=>soloTypoMatch(value,a));
 }
+function soloListInput(value,q){
+ const aliasKey=soloNorm(value);
+ return Array.isArray(q.fiveAliases)?((q.five||[]).find((city,j)=>(q.fiveAliases[j]||[]).some(alias=>soloNorm(alias)===aliasKey))||value):value;
+}
 function soloListMatch(value,remaining,accepted=undefined){
  const exact=remaining.findIndex(x=>soloMatches(value,x));
  return exact>=0||!Array.isArray(accepted)?exact:remaining.findIndex(x=>soloMatches(value,x,false,[]));
@@ -282,7 +286,8 @@ function soloAutoGrade(r,s,i,q,a={}){
  else if(code==="nabroji"){
   const remaining=(q.five||[]).filter(Boolean).slice();
   const seen=new Set();
-  for(const input of v){
+  for(const rawInput of v){
+   const input=soloListInput(rawInput,q);
    const key=soloNorm(input).replace(/\s+/g,"");
    if(Array.isArray(accepted)&&seen.has(key))continue;
    seen.add(key);
@@ -308,8 +313,9 @@ function soloManualChoices(r,s,i,q,a={}){
  if(code==="nabroji"){
   const remaining=(q.five||[]).filter(Boolean).slice(),used=new Set(),choices=[];
   for(let j=0;j<5;j++){
-   const norm=Array.isArray(q.acceptedAnswers)?soloNorm(v[j]).replace(/\s+/g,""):soloNorm(v[j]);if(!norm||used.has(norm))continue;used.add(norm);
-   const idx=soloListMatch(v[j],remaining,q.acceptedAnswers);
+   const input=soloListInput(v[j],q);
+   const norm=Array.isArray(q.acceptedAnswers)?soloNorm(input).replace(/\s+/g,""):soloNorm(input);if(!norm||used.has(norm))continue;used.add(norm);
+   const idx=soloListMatch(input,remaining,q.acceptedAnswers);
    if(idx>=0)remaining.splice(idx,1);else choices.push(j);
   }
   return choices;
