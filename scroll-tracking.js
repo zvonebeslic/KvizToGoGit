@@ -266,5 +266,5 @@
   if (params.get('q') || params.get('shared')) start('Podijeljeno pitanje', true);
   else if (page.scrollMode === '50') start('Nasumičnih 50');
   else if (page.scrollMode === 'all') start('Beskrajni niz');
-  else if (page.scrollMode === 'topic') start(page.scrollSource.replace(/\.json$/i, ''));
+  else if (page.scrollMode === 'topic') start(page.scrollTopic || page.scrollSource.replace(/\.json$/i, ''));
 })();
