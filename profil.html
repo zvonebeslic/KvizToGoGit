@@ -2691,11 +2691,11 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
     const PLAYER_ATOMIC_BASE_KEY = "kviztogo_atomic_jokers_v1";
     const PLAYER_MIGRATION_BASE_KEY = "kviztogo_progress_migrated_v1";
     const PLAYER_DIRTY_BASE_KEY = "kviztogo_progress_dirty_v1";
-    const DEFAULT_QUESTION_TOTAL = 4038;
+    const DEFAULT_QUESTION_TOTAL = 17017;
     const RARITY_TOTALS = Object.freeze({ silver: 64, golden: 37, platinum: 20, legendary: 10 });
     const RARITY_ORDER = Object.freeze(["silver", "golden", "platinum", "legendary"]);
     // Krune se prikazuju samo za tematske kvizove koji su trenutačno aktivni u online-kviz.html.
-    const THEME_KEYS = Object.freeze(["AntickiRim","AmerickiPredsjednici","Zemljopis","Nogomet","FloraFauna","Film","Znanost","Glazba","Knjizevnost","Gaming","Moreplovci","Brendovi","Showbiz"]);
+    const THEME_KEYS = Object.freeze(["AntickiRim","AmerickiPredsjednici","Zemljopis","Nogomet","FloraFauna","Film","Znanost","Glazba","Knjizevnost","Umjetnost","Gaming","Moreplovci","Brendovi","Showbiz"]);
     const KNOWLEDGE_LEVELS = Object.freeze([
       { min: 0, max: 19, hr: "Početnik", en: "Beginner" },
       { min: 20, max: 99, hr: "Radoznalac", en: "Curious Mind" },
@@ -2802,7 +2802,7 @@ const SESSION_TIME_KEY = "kviztogo_login_time";
     function playerAtomicHasData(value) { const s=normalizePlayerAtomic(value); return Boolean(s.uses.letter||s.uses.anagram||s.uses.reveal||s.cooldownUntil.letter||s.cooldownUntil.anagram||s.cooldownUntil.reveal); }
 
     function playerProgressText(hr,en){return currentLang==="en"?en:hr;}
-    function prettyThemeName(key){const hr={HarryPotter:"Harry Potter",LOTR:"L.O.T.R.",PiratiSKariba:"Pirati s Kariba",VolimHrvatsku:"Volim Hrvatsku",VolimBiH:"Volim BiH",VolimSrbiju:"Volim Srbiju",AntickaGrcka:"Antička Grčka",AntickiEgipat:"Antički Egipat",AntickiRim:"Antički Rim",AmerickiPredsjednici:"Američki predsjednici",Zemljopis:"Zemljopis",Nogomet:"Nogomet",FloraFauna:"FloraFauna",Film:"Film",Znanost:"Znanost",Glazba:"Glazba",Knjizevnost:"Književnost",Gaming:"Svijet Gaminga",Moreplovci:"Moreplovci",Brendovi:"Brendovi",Showbiz:"Showbiz"},en={HarryPotter:"Harry Potter",LOTR:"L.O.T.R.",PiratiSKariba:"Pirates of the Caribbean",VolimHrvatsku:"I Love Croatia",VolimBiH:"I Love BiH",VolimSrbiju:"I Love Serbia",AntickaGrcka:"Ancient Greece",AntickiEgipat:"Ancient Egypt",AntickiRim:"Ancient Rome",AmerickiPredsjednici:"U.S. Presidents",Zemljopis:"Geography",Nogomet:"Football",FloraFauna:"Flora & Fauna",Film:"Film",Znanost:"Science",Glazba:"Music",Knjizevnost:"Literature",Gaming:"World of Gaming",Moreplovci:"Moreplovci",Brendovi:"Brands",Showbiz:"Showbiz"};return (currentLang==="en"?en:hr)[key]||key;}
+    function prettyThemeName(key){const hr={HarryPotter:"Harry Potter",LOTR:"L.O.T.R.",PiratiSKariba:"Pirati s Kariba",VolimHrvatsku:"Volim Hrvatsku",VolimBiH:"Volim BiH",VolimSrbiju:"Volim Srbiju",AntickaGrcka:"Antička Grčka",AntickiEgipat:"Antički Egipat",AntickiRim:"Antički Rim",AmerickiPredsjednici:"Američki predsjednici",Zemljopis:"Zemljopis",Nogomet:"Nogomet",FloraFauna:"FloraFauna",Film:"Film",Znanost:"Znanost",Glazba:"Glazba",Knjizevnost:"Književnost",Umjetnost:"Umjetnost",Gaming:"Svijet Gaminga",Moreplovci:"Moreplovci",Brendovi:"Brendovi",Showbiz:"Showbiz"},en={HarryPotter:"Harry Potter",LOTR:"L.O.T.R.",PiratiSKariba:"Pirates of the Caribbean",VolimHrvatsku:"I Love Croatia",VolimBiH:"I Love BiH",VolimSrbiju:"I Love Serbia",AntickaGrcka:"Ancient Greece",AntickiEgipat:"Ancient Egypt",AntickiRim:"Ancient Rome",AmerickiPredsjednici:"U.S. Presidents",Zemljopis:"Geography",Nogomet:"Football",FloraFauna:"Flora & Fauna",Film:"Film",Znanost:"Science",Glazba:"Music",Knjizevnost:"Literature",Umjetnost:"Art",Gaming:"World of Gaming",Moreplovci:"Moreplovci",Brendovi:"Brands",Showbiz:"Showbiz"};return (currentLang==="en"?en:hr)[key]||key;}
     function setProgressText(id,value){const el=document.getElementById(id);if(el)el.textContent=value;}
     function getModeAccuracy(s){const total=(s?.totalCorrect||0)+(s?.totalWrong||0);return total?Math.round((s.totalCorrect/total)*100):0;}
 

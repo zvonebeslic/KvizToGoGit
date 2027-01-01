@@ -574,6 +574,7 @@ const MP_GAME_MODES=[
   {id:'t-znanost',kind:'theme',questionLimit:10,winTarget:null,topic:'Znanost',hr:'Znanost',en:'Science'},
   {id:'t-glazba',kind:'theme',questionLimit:10,winTarget:null,topic:'Glazba',hr:'Glazba',en:'Music'},
   {id:'t-knjizevnost',kind:'theme',questionLimit:10,winTarget:null,topic:'Književnost',hr:'Književnost',en:'Literature'},
+  {id:'t-umjetnost',kind:'theme',questionLimit:10,winTarget:null,topic:'Umjetnost',hr:'Umjetnost',en:'Art'},
   {id:'t-povijest',kind:'theme',questionLimit:10,winTarget:null,topic:'Povijest',hr:'Povijest',en:'History'},
   {id:'t-gaming',kind:'theme',questionLimit:10,winTarget:null,topic:'Gaming',hr:'Svijet Gaminga',en:'Gaming'},
   {id:'t-moreplovci',kind:'theme',questionLimit:10,winTarget:null,topic:'Moreplovci',hr:'Moreplovci',en:'Seafarers'},
@@ -1688,7 +1689,7 @@ async function prepareBot(){
   $('find').textContent=t('startQuiz');$('find').disabled=false;$('find').onclick=beginBotMatch;setFoundActionsVisible(true)
 }
 async function loadBotQuestions(){
-  const files=['AmerickiPredsjednici','AntickiRim','Film','FloraFauna','Gaming','Glazba','Knjizevnost','Moreplovci','Nogomet','Sport','Svastara','Zemljopis','Znanost','povijest','questions-blitz','Brendovi','Showbiz'];
+  const files=['AmerickiPredsjednici','AntickiRim','Film','FloraFauna','Gaming','Glazba','Knjizevnost','Umjetnost','Moreplovci','Nogomet','Sport','Svastara','Zemljopis','Znanost','povijest','questions-blitz','Brendovi','Showbiz'];
   const all=[],seenIds=new Set();
   for(let f of files){
     try{

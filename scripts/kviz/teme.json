@@ -71,10 +71,21 @@
     "scroll_en": "Literature",
     "order": 6
   },
+  "Umjetnost": {
+    "slug": "umjetnost",
+    "name": "Umjetnost kviz",
+    "en": "Art quiz",
+    "scroll": "Umjetnost",
+    "scroll_en": "Art",
+    "order": 9.5
+  },
   "Povijest": {
     "slug": "povijest",
     "name": "Povijest kviz",
-    "en": "History quiz"
+    "en": "History quiz",
+    "scroll": "Povijest",
+    "scroll_en": "History",
+    "order": 14
   },
   "Gaming": {
     "slug": "gaming",

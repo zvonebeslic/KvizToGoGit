@@ -57,7 +57,7 @@ if (!supabaseClient) {
       abcRelaxLabel: "Bezvremenski",
       abcThemesLabel: "Tematike",
       abcMenuHint: "",
-      scrollModeLabel: "Scrollanjem do Znanja", scrollAll: "Beskrajni niz", scroll50: "Nasumičnih 50", scrollUsPresidents: "Američki predsjednici", scrollRome: "Antički Rim", scrollFilm: "Film", scrollFlora: "Flora i fauna", scrollGaming: "Gaming", scrollMusic: "Glazba", scrollLiterature: "Književnost", scrollSeafarers: "Moreplovci", scrollFootball: "Nogomet", scrollSport: "Sport", scrollGeography: "Zemljopis", scrollScience: "Znanost", scrollBrands: "Brendovi", scrollShowbiz: "Showbiz",
+      scrollModeLabel: "Scrollanjem do Znanja", scrollAll: "Beskrajni niz", scroll50: "Nasumičnih 50", scrollUsPresidents: "Američki predsjednici", scrollRome: "Antički Rim", scrollFilm: "Film", scrollFlora: "Flora i fauna", scrollGaming: "Gaming", scrollMusic: "Glazba", scrollLiterature: "Književnost", scrollArt: "Umjetnost", scrollSeafarers: "Moreplovci", scrollFootball: "Nogomet", scrollSport: "Sport", scrollGeography: "Zemljopis", scrollScience: "Znanost", scrollBrands: "Brendovi", scrollShowbiz: "Showbiz",
       themedBtn: "Tematski kvizovi",
       themePrefix: "Tema:",
       themedHint: "U tematskom kvizu dobivaš <strong>samo pitanja odabrane teme</strong>. U ostalim vrstama sve teme se i dalje mogu pojavljivati normalno.",
@@ -136,7 +136,7 @@ if (!supabaseClient) {
       feedbackMessage: "Moja poruka:",
       resetMessage: "Kviz je resetiran. Odaberi način igre i klikni <strong>„Kreni s kvizom”</strong>.",
       themeSvastara: "Svaštara kviz",
-      themeHarry: "Harry Potter kviz", themeLotr: "L.O.T.R. kviz", themePirates: "Pirati s Kariba kviz", themeCroatia: "Volim Hrvatsku kviz", themeBih: "Volim BiH kviz", themeSerbia: "Volim Srbiju kviz", themeGreece: "Antička Grčka kviz", themeEgypt: "Antički Egipat kviz", themeRome: "Antički Rim kviz", themeUsPresidents: "Američki predsjednici kviz", themeGeography: "Zemljopis kviz", themeFootball: "Nogomet kviz", themeFloraFauna: "FloraFauna kviz", themeFilm: "Film kviz", themeScience: "Znanost kviz", themeMusic: "Glazba kviz", themeLiterature: "Književnost kviz", themeHistory: "Povijest kviz", themeGaming: "Svijet Gaminga", themeMoreplovci: "Moreplovci", themeSport: "Sport kviz", themeBrendovi: "Brendovi kviz", themeShowbiz: "Showbiz kviz",
+      themeHarry: "Harry Potter kviz", themeLotr: "L.O.T.R. kviz", themePirates: "Pirati s Kariba kviz", themeCroatia: "Volim Hrvatsku kviz", themeBih: "Volim BiH kviz", themeSerbia: "Volim Srbiju kviz", themeGreece: "Antička Grčka kviz", themeEgypt: "Antički Egipat kviz", themeRome: "Antički Rim kviz", themeUsPresidents: "Američki predsjednici kviz", themeGeography: "Zemljopis kviz", themeFootball: "Nogomet kviz", themeFloraFauna: "FloraFauna kviz", themeFilm: "Film kviz", themeScience: "Znanost kviz", themeMusic: "Glazba kviz", themeLiterature: "Književnost kviz", themeArt: "Umjetnost kviz", themeHistory: "Povijest kviz", themeGaming: "Svijet Gaminga", themeMoreplovci: "Moreplovci", themeSport: "Sport kviz", themeBrendovi: "Brendovi kviz", themeShowbiz: "Showbiz kviz",
       freePubKicker: "KVIZTOGO SPECIAL", freePubTitle: "Kompletni pub kvizovi", freePubDesc: "Vol. 1 i Vol. 2 · Igraj sam ili na velikom ekranu s ekipom", collectionsBtn: "Kviz kolekcije", previewLabel: "Pregled", multiplayerBtn: "Multiplayer", multiplayerDesc: "Igraj protiv prijatelja ili drugih kvizaša", playNow: "IGRAJ", comingSoon: "Uskoro", collectionsKicker: "Kolekcionar znanja", collectionsFeatureTitle: "Kviz kolekcije", collectionsFeatureText: "Posebni kvizovi od 20 pitanja o jednoj konkretnoj temi. Svima dolaze ista pitanja istim redoslijedom, a završeni kvizovi ostaju u tvojoj kolekciji.", viewCollection: "Pogledaj kolekciju"
     },
     en: {
@@ -164,7 +164,7 @@ if (!supabaseClient) {
       abcRelaxLabel: "Timeless",
       abcThemesLabel: "Topics",
       abcMenuHint: "Choose answer A, B or C. Mixed modes also include extra questions that are not separate topics.",
-      scrollModeLabel: "Scroll to Knowledge", scrollAll: "Endless stream", scroll50: "Random 50", scrollUsPresidents: "U.S. Presidents", scrollRome: "Ancient Rome", scrollFilm: "Film", scrollFlora: "Flora & Fauna", scrollGaming: "Gaming", scrollMusic: "Music", scrollLiterature: "Literature", scrollSeafarers: "Seafarers", scrollFootball: "Football", scrollSport: "Sport", scrollGeography: "Geography", scrollScience: "Science", scrollBrands: "Brands", scrollShowbiz: "Showbiz",
+      scrollModeLabel: "Scroll to Knowledge", scrollAll: "Endless stream", scroll50: "Random 50", scrollUsPresidents: "U.S. Presidents", scrollRome: "Ancient Rome", scrollFilm: "Film", scrollFlora: "Flora & Fauna", scrollGaming: "Gaming", scrollMusic: "Music", scrollLiterature: "Literature", scrollArt: "Art", scrollSeafarers: "Seafarers", scrollFootball: "Football", scrollSport: "Sport", scrollGeography: "Geography", scrollScience: "Science", scrollBrands: "Brands", scrollShowbiz: "Showbiz",
       themedBtn: "Themed quizzes",
       themePrefix: "Theme:",
       themedHint: "In a themed quiz you get <strong>only questions from the selected theme</strong>. In other modes, all themes can still appear normally.",
@@ -243,7 +243,7 @@ if (!supabaseClient) {
       feedbackMessage: "My message:",
       resetMessage: "The quiz has been reset. Choose a game mode and click <strong>“Start quiz”</strong>.",
       themeSvastara: "Miscellaneous quiz",
-      themeHarry: "Harry Potter quiz", themeLotr: "L.O.T.R. quiz", themePirates: "Pirates of the Caribbean quiz", themeCroatia: "I Love Croatia quiz", themeBih: "I Love BiH quiz", themeSerbia: "I Love Serbia quiz", themeGreece: "Ancient Greece quiz", themeEgypt: "Ancient Egypt quiz", themeRome: "Ancient Rome quiz", themeUsPresidents: "U.S. Presidents quiz", themeGeography: "Geography quiz", themeFootball: "Football quiz", themeFloraFauna: "Flora & Fauna quiz", themeFilm: "Film quiz", themeScience: "Science quiz", themeMusic: "Music quiz", themeLiterature: "Literature quiz", themeHistory: "History quiz", themeGaming: "World of Gaming", themeMoreplovci: "Seafarers", themeSport: "Sport quiz", themeBrendovi: "Brands quiz", themeShowbiz: "Showbiz quiz",
+      themeHarry: "Harry Potter quiz", themeLotr: "L.O.T.R. quiz", themePirates: "Pirates of the Caribbean quiz", themeCroatia: "I Love Croatia quiz", themeBih: "I Love BiH quiz", themeSerbia: "I Love Serbia quiz", themeGreece: "Ancient Greece quiz", themeEgypt: "Ancient Egypt quiz", themeRome: "Ancient Rome quiz", themeUsPresidents: "U.S. Presidents quiz", themeGeography: "Geography quiz", themeFootball: "Football quiz", themeFloraFauna: "Flora & Fauna quiz", themeFilm: "Film quiz", themeScience: "Science quiz", themeMusic: "Music quiz", themeLiterature: "Literature quiz", themeArt: "Art quiz", themeHistory: "History quiz", themeGaming: "World of Gaming", themeMoreplovci: "Seafarers", themeSport: "Sport quiz", themeBrendovi: "Brands quiz", themeShowbiz: "Showbiz quiz",
       freePubKicker: "KVIZTOGO SPECIAL", freePubTitle: "Complete pub quizzes", freePubDesc: "Vol. 1 and Vol. 2 · Play solo or on the big screen with friends", collectionsBtn: "Quiz Collections", previewLabel: "Preview", multiplayerBtn: "Multiplayer", multiplayerDesc: "Play against friends or other quiz players", playNow: "PLAY", comingSoon: "Coming soon", collectionsKicker: "Knowledge collector", collectionsFeatureTitle: "Quiz Collections", collectionsFeatureText: "Special 20-question quizzes about one specific subject. Everyone gets the same questions in the same order, and completed quizzes stay in your collection.", viewCollection: "View collection"
     }
   };
@@ -410,6 +410,7 @@ if (!supabaseClient) {
     { key: "znanost", url: "ABC pitanja/Znanost.json", topic: "Znanost" },
     { key: "glazba", url: "ABC pitanja/Glazba.json", topic: "Glazba" },
     { key: "knjizevnost", url: "ABC pitanja/Knjizevnost.json", topic: "Knjizevnost" },
+    { key: "umjetnost", url: "ABC pitanja/Umjetnost.json", topic: "Umjetnost" },
     { key: "povijest", url: "ABC pitanja/povijest.json", topic: "Povijest" },
     { key: "gaming", url: "ABC pitanja/Gaming.json", topic: "Gaming" },
     { key: "moreplovci", url: "ABC pitanja/Moreplovci.json", topic: "Moreplovci" },
@@ -3870,7 +3871,7 @@ if (!supabaseClient) {
     ["AntickiRim", "antickiRim", "AntickiRim"],
     ["AmerickiPredsjednici", "americkiPredsjednici", "AmerickiPredsjednici"],
     ["Zemljopis", "zemljopis", "Zemljopis"], ["Nogomet", "nogomet", "Nogomet"],
-    ["Znanost", "znanost", "Znanost"], ["Knjizevnost", "knjizevnost", "Knjizevnost"],
+    ["Znanost", "znanost", "Znanost"], ["Knjizevnost", "knjizevnost", "Knjizevnost"], ["Umjetnost", "umjetnost", "Umjetnost"],
     ["povijest", "povijest", "Povijest"], ["Gaming", "gaming", "Gaming"],
     ["Moreplovci", "moreplovci", "Moreplovci"], ["Sport", "sport", "Sport"],
     ["Svastara", "svastara", "svastara"], ["Brendovi", "brendovi", "Brendovi"],
@@ -3995,10 +3996,10 @@ if (!supabaseClient) {
   function prettyThemeName(topicKey) {
     const maps = {
       hr: {
-        "HarryPotter": "Harry Potter", "LOTR": "L.O.T.R.", "PiratiSKariba": "Pirati s Kariba", "VolimHrvatsku": "Volim Hrvatsku", "VolimBiH": "Volim BiH", "VolimSrbiju": "Volim Srbiju", "AntickaGrcka": "Antička Grčka", "AntickiEgipat": "Antički Egipat", "AntickiRim": "Antički Rim", "AmerickiPredsjednici": "Američki predsjednici", "Zemljopis": "Zemljopis", "Nogomet": "Nogomet", "FloraFauna": "FloraFauna", "Film": "Film", "Znanost": "Znanost", "Glazba": "Glazba", "Knjizevnost": "Književnost", "Povijest": "Povijest", "Gaming": "Svijet Gaminga", "Moreplovci": "Moreplovci", "Sport": "Sport", "Brendovi": "Brendovi", "Showbiz": "Showbiz"
+        "HarryPotter": "Harry Potter", "LOTR": "L.O.T.R.", "PiratiSKariba": "Pirati s Kariba", "VolimHrvatsku": "Volim Hrvatsku", "VolimBiH": "Volim BiH", "VolimSrbiju": "Volim Srbiju", "AntickaGrcka": "Antička Grčka", "AntickiEgipat": "Antički Egipat", "AntickiRim": "Antički Rim", "AmerickiPredsjednici": "Američki predsjednici", "Zemljopis": "Zemljopis", "Nogomet": "Nogomet", "FloraFauna": "FloraFauna", "Film": "Film", "Znanost": "Znanost", "Glazba": "Glazba", "Knjizevnost": "Književnost", "Umjetnost": "Umjetnost", "Povijest": "Povijest", "Gaming": "Svijet Gaminga", "Moreplovci": "Moreplovci", "Sport": "Sport", "Brendovi": "Brendovi", "Showbiz": "Showbiz"
       },
       en: {
-        "HarryPotter": "Harry Potter", "LOTR": "L.O.T.R.", "PiratiSKariba": "Pirates of the Caribbean", "VolimHrvatsku": "I Love Croatia", "VolimBiH": "I Love BiH", "VolimSrbiju": "I Love Serbia", "AntickaGrcka": "Ancient Greece", "AntickiEgipat": "Ancient Egypt", "AntickiRim": "Ancient Rome", "AmerickiPredsjednici": "U.S. Presidents", "Zemljopis": "Geography", "Nogomet": "Football", "FloraFauna": "Flora & Fauna", "Film": "Film", "Znanost": "Science", "Glazba": "Music", "Knjizevnost": "Literature", "Povijest": "History", "Gaming": "World of Gaming", "Moreplovci": "Seafarers", "Sport": "Sport", "Brendovi": "Brands", "Showbiz": "Showbiz"
+        "HarryPotter": "Harry Potter", "LOTR": "L.O.T.R.", "PiratiSKariba": "Pirates of the Caribbean", "VolimHrvatsku": "I Love Croatia", "VolimBiH": "I Love BiH", "VolimSrbiju": "I Love Serbia", "AntickaGrcka": "Ancient Greece", "AntickiEgipat": "Ancient Egypt", "AntickiRim": "Ancient Rome", "AmerickiPredsjednici": "U.S. Presidents", "Zemljopis": "Geography", "Nogomet": "Football", "FloraFauna": "Flora & Fauna", "Film": "Film", "Znanost": "Science", "Glazba": "Music", "Knjizevnost": "Literature", "Umjetnost": "Art", "Povijest": "History", "Gaming": "World of Gaming", "Moreplovci": "Seafarers", "Sport": "Sport", "Brendovi": "Brands", "Showbiz": "Showbiz"
       }
     };
     return (maps[currentLang] && maps[currentLang][topicKey]) || maps.hr[topicKey] || topicKey;

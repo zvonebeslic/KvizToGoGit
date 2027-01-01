@@ -70,7 +70,7 @@ for group in groups:
         mode={'abc':'abc_themed','kviz':'themed','scroll':'topic'}[group]
         param='abc_topic=' if group=='abc' else 'topic='
         if group=='scroll':
-            entries[slug]=(group,mode,key,t['scroll'],t['scroll_en'],param+key+'.json')
+            entries[slug]=(group,mode,key,t['scroll'],t['scroll_en'],param+('povijest' if key=='Povijest' else key)+'.json')
         else:
             entries[slug]=(group,mode,key,t['name'],t['en'],param+key)
 assert set(pages)==set(indexes)|set(entries),set(pages)^(set(indexes)|set(entries))
@@ -99,6 +99,7 @@ symbols={
 'Film':'M3 10h18v11H3zm0 0L2 6l18-4 1 4-18 4zm5-1L5 6m9 2-3-3m9 1-3-3',
 'Znanost':'M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10',
 'Glazba':'M9 18V6l11-3v12M9 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0m11-3a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+'Umjetnost':'M3 4h18v16H3zM6 16l4-5 3 3 3-4 3 6M8 8h.01',
 'Knjizevnost':'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
 'Povijest':'M5 3h14M5 21h14M7 3v4l5 5-5 5v4m10-18v4l-5 5 5 5v4',
 'Gaming':'M7 6h10c4 0 4 6 5 11q-1 5-6-1H8q-5 6-6 1C3 12 3 6 7 6zM6 11h4m-2-2v4m7-1h.2M18 10h.2',
@@ -245,7 +246,7 @@ def page(slug):
     scroll=group=='scroll' or slug=='scroll-znanje'
     name,heading_html=heading(slug)
     back='./' if main else quiz_path('online-kviz')+(('#'+slug) if not hub else '')
-    source=f' data-scroll-source="{key}.json"' if mode=='topic' else ''
+    source=f' data-scroll-source="{("povijest" if key=="Povijest" else key)}.json"'+(' data-scroll-topic="Povijest"' if key=='Povijest' else '') if mode=='topic' else ''
     attrs=f'data-scroll-mode="{mode}"{source}' if scroll else f'data-quiz-mode="{mode}" data-quiz-topic="{key}" data-question-total="{TOTAL}"'
     head=metadata(slug,scroll)
     if main:head=head.replace('</head>',f'<link rel="stylesheet" href="{asset('kviz-assets/posebni.css')}">\n<link rel="stylesheet" href="{asset('kompletni-kvizovi/moji-grupni-kvizovi.css')}">\n</head>')
