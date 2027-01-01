@@ -12,6 +12,175 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "CHCl₃ ili triklormetan ili...",
+    "answers": {
+      "A": "Kloroform",
+      "B": "Formaldehid",
+      "C": "Aceton"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Ovca koja je 1996. godine postala prvi sisavac kloniran iz stanice odrasle jedinke dobila je ime u čast koje američke pjevačice?",
+    "answers": {
+      "A": "Tina Turner",
+      "B": "Dolly Parton",
+      "C": "Diana Ross"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Dok se točka Mjesečeve putanje u kojoj je Mjesec najudaljeniji od Zemlje naziva apogej, kako se naziva ona u kojoj joj je najbliži?",
+    "answers": {
+      "A": "Perihel",
+      "B": "Perigej",
+      "C": "Afel"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Koja od navedenih temperaturnih ljestvica pri označavanju temperature ne koristi znak za stupanj?",
+    "answers": {
+      "A": "Fahrenheitova",
+      "B": "Kelvinova",
+      "C": "Celzijeva"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Što će se zalediti na Celzijevih 0, Fahrenheitovih 32, odnosno Kelvinovih 273,15?",
+    "answers": {
+      "A": "Živa",
+      "B": "Alkohol",
+      "C": "Čista voda"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Celzijevih 0 ekvivalentno je Kelvinovih...",
+    "answers": {
+      "A": "173,15",
+      "B": "273,15",
+      "C": "373,15"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Celzijevih 0 ekvivalentno je Fahrenheitovih...",
+    "answers": {
+      "A": "16",
+      "B": "32",
+      "C": "64"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Apsolutna nula, najniža moguća termodinamička temperatura, na Celzijevoj ljestvici iznosi...",
+    "answers": {
+      "A": "−173,15 °C",
+      "B": "−273,15 °C",
+      "C": "−373,15 °C"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Kako se naziva najniža teorijski moguća temperatura, koja odgovara Celzijevih −273,15, odnosno Kelvinovih 0?",
+    "answers": {
+      "A": "Kritična točka",
+      "B": "Apsolutna nula",
+      "C": "Trojna točka"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Kako se naziva posebno stanje tvari u kojem tekućina može teći bez unutarnjeg trenja, a u koje helij-4 prelazi pri temperaturi nižoj od približno −271 °C?",
+    "answers": {
+      "A": "Supertekućina",
+      "B": "Superkrutina",
+      "C": "Plazma"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Kako se naziva tanki sloj supertekućeg helija koji se može penjati uz stijenke posude, prijeći preko njezina ruba i tako postupno isprazniti posudu?",
+    "answers": {
+      "A": "Kelvinov film",
+      "B": "Rollinov film",
+      "C": "Newtonov film"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Četiri velike pukotine na površini Saturnova prirodnog satelita nose imena Aleksandrija, Kairo, Bagdad i Damask, a zbog svojeg su izgleda dobile zajednički nadimak 'tigrove pruge'. O kojem je satelitu, na kojem se i nalaze riječ?",
+    "answers": {
+      "A": "Enkeladu",
+      "B": "Titanu",
+      "C": "Mimasu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Znanost",
+    "question": "Dok unutarnjim rashladnim krugovima Međunarodne svemirske postaje cirkulira voda, što cirkulira njezinim vanjskim rashladnim krugovima?",
+    "answers": {
+      "A": "Tekući dušik",
+      "B": "Tekući helij",
+      "C": "Tekući amonijak"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
   {
     "type": "blitz",
     "difficulty": 3,

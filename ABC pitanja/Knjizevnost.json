@@ -12,6 +12,695 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Prvi kazališni izvođač kojem je dodijeljena Nobelova nagrada za književnost bio je...",
+    "answers": {
+      "A": "Talijan",
+      "B": "Francuz",
+      "C": "Nijemac"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Slučajna smrt jednog anarhista' kultna je politička farsa talijanskog nobelovca...",
+    "answers": {
+      "A": "Umberta Eca",
+      "B": "Darija Foa",
+      "C": "Luigija Pirandella"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Književnost koje države u knjižnicama nosi oznaku 821.163.42 prema Univerzalnoj decimalnoj klasifikaciji (UDK)?",
+    "answers": {
+      "A": "Hrvatske",
+      "B": "Slovenije",
+      "C": "Poljske"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koji se pravopisni znak radi lakšeg čitanja brojčanih oznaka u glavnim tablicama Univerzalne decimalne klasifikacije (UDK) stavlja nakon svake treće znamenke?",
+    "answers": {
+      "A": "Zarez",
+      "B": "Točka",
+      "C": "Spojnica"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Nakon koliko se znamenki u brojčanim oznakama Univerzalne decimalne klasifikacije (UDK), koja se koristi za razvrstavanje knjižnične građe, radi lakšeg čitanja stavlja točka?",
+    "answers": {
+      "A": "2",
+      "B": "3",
+      "C": "4"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "U kojem se sustavu razvrstavanja knjižnične građe radi lakšeg čitanja brojčanih oznaka stavlja točka nakon svake treće znamenke?",
+    "answers": {
+      "A": "Međunarodni standardni knjižni broj (ISBN)",
+      "B": "Univerzalna decimalna klasifikacija (UDK)",
+      "C": "Međunarodni standardni broj serijske publikacije (ISSN)"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Kojom se kraticom označava sustav razvrstavanja knjižnične građe prema područjima ljudskog znanja?",
+    "answers": {
+      "A": "UDK",
+      "B": "ISBN",
+      "C": "ISSN"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Univerzalnu decimalnu klasifikaciju (UDK), sustav koji se i danas koristi za razvrstavanje knjižnične građe, krajem 19. stoljeća razvila su dvojica pravnika, Paul Otlet i Henri La Fontaine, iz koje europske države?",
+    "answers": {
+      "A": "Francuske",
+      "B": "Belgije",
+      "C": "Švicarske"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koja književnost u Univerzalnoj decimalnoj klasifikaciji (UDK) nosi brojčanu oznaku 821.111?",
+    "answers": {
+      "A": "Engleska",
+      "B": "Njemačka",
+      "C": "Francuska"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Izreku 'Jedan za sve, svi za jednog!' u književnosti je proslavio Alexandre Dumas kojim svojim romanom?",
+    "answers": {
+      "A": "Grof Monte Cristo",
+      "B": "Tri mušketira",
+      "C": "Kraljica Margot"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Iako je najpoznatiji junak romana Tri mušketira, koji se lik ne ubraja među naslovnu trojicu mušketira?",
+    "answers": {
+      "A": "Athos",
+      "B": "Aramis",
+      "C": "D'Artagnan"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Iz koje francuske pokrajine potječe D'Artagnan, mladi plemić koji odlazi u Pariz sa željom da postane kraljevski mušketir?",
+    "answers": {
+      "A": "Gaskonje",
+      "B": "Bretanje",
+      "C": "Normandije"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Tijekom vladavine kojeg se francuskog kralja odvija radnja Dumasova romana Tri mušketira?",
+    "answers": {
+      "A": "Luja XII.",
+      "B": "Luja XIII.",
+      "C": "Luja XIV."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Izreka koju povezujemo s trima mušketirima, 'Jedan za sve, svi za jednog!', ujedno je neslužbeno nacionalno geslo koje europske države?",
+    "answers": {
+      "A": "Belgije",
+      "B": "Francuske",
+      "C": "Švicarske"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Po kojem su vatrenom oružju mušketiri dobili svoje ime, iako ih u filmskim ekranizacijama najčešće viđamo s mačevima?",
+    "answers": {
+      "A": "Mušketi",
+      "B": "Arkebuzi",
+      "C": "Pištolju"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koji se moćni francuski kardinal pojavljuje kao jedan od glavnih protivnika mušketira u istoimenom Dumasovu romanu?",
+    "answers": {
+      "A": "Mazarin",
+      "B": "Richelieu",
+      "C": "Fleury"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Pod kojim imenom poznajemo tajanstvenu i opasnu špijunku koja u romanu Tri mušketira djeluje u službi kardinala Richelieua?",
+    "answers": {
+      "A": "Madame Bovary",
+      "B": "Madame de Pompadour",
+      "C": "Milady de Winter"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koliko je godina prošlo između događaja opisanih u romanu Tri mušketira i početka radnje njegova prvog nastavka, što otkriva i sam naslov nastavka?",
+    "answers": {
+      "A": "Deset",
+      "B": "Dvadeset",
+      "C": "Trideset"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Gotovo 250 godina prije nego što su Dumasovi mušketiri proslavili izreku 'Jedan za sve, svi za jednog!', njezinu je vrlo sličnu inačicu u poemi Silovanje Lukrecije upotrijebio koji književnik?",
+    "answers": {
+      "A": "William Shakespeare",
+      "B": "Miguel de Cervantes",
+      "C": "Dante Alighieri"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Athos, Porthos i Aramis ili...",
+    "answers": {
+      "A": "Tri mušketira",
+      "B": "Bremenski svirači",
+      "C": "Vitezovi Okruglog stola"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Radnja kojeg je romana Alexandrea Dumasa nastavljena u djelu 'Dvadeset godina poslije'?",
+    "answers": {
+      "A": "Tri mušketira",
+      "B": "Grof Monte Cristo",
+      "C": "Kraljica Margot"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Tri mušketira, Grof Monte Cristo i Kraljica Margot djela su kojeg francuskog književnika?",
+    "answers": {
+      "A": "Victora Hugoa",
+      "B": "Julesa Vernea",
+      "C": "Alexandrea Dumasa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Kako se naziva novinska vrsta poznata i kao podlistak, čiji naziv potječe od francuske riječi za list papira?",
+    "answers": {
+      "A": "Pamflet",
+      "B": "Reportaža",
+      "C": "Feljton"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koja je od navedenih pjesama Antuna Gustava Matoša objavljena posthumno?",
+    "answers": {
+      "A": "Jesenje veče",
+      "B": "Notturno",
+      "C": "Utjeha kose"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Napast', 'Prkos' i 'Notturno', posthumno objavljeni 1914. godine pod zajedničkim naslovom 'Posljednja tri soneta', djela su kojeg hrvatskog književnika?",
+    "answers": {
+      "A": "Vladimira Vidrića",
+      "B": "Silvija Strahimira Kranjčevića",
+      "C": "Antuna Gustava Matoša"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "U kojem romanu Jane Austen dolazak bogatog neženje na obližnje imanje Netherfield budi u gospođi Bennet nadu da će udati jednu od svojih pet kćeri?",
+    "answers": {
+      "A": "Razum i osjećaji",
+      "B": "Ponos i predrasude",
+      "C": "Emma"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koja je engleska književnica u romanu 'Ponos i predrasude' opisala ljubavnu priču Elizabeth Bennet i gospodina Darcyja?",
+    "answers": {
+      "A": "Charlotte Brontë",
+      "B": "Emily Brontë",
+      "C": "Jane Austen"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Radnja kojeg se romana odvija u Engleskoj početkom 19. stoljeća i prati obitelj Bennet koja ima pet kćeri: Jane, Elizabeth, Mary, Kitty i Lydiju?",
+    "answers": {
+      "A": "Ponos i Predrasude",
+      "B": "Gospođa Bovary",
+      "C": "Tom Sawyer"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koji je roman Jane Austen poslužio britanskoj književnici Helen Fielding kao inspiracija za pisanje romana 'Dnevnik Bridget Jones'?",
+    "answers": {
+      "A": "Razum i osjećaji",
+      "B": "Emma",
+      "C": "Ponos i predrasude"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Radnja Londonova romana 'Bijeli očnjak' smještena je u vrijeme...",
+    "answers": {
+      "A": "Osamdesetogodišnjeg rata",
+      "B": "Zlatne groznice",
+      "C": "Prvog svjetskog rata"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Koji je književnik u romanu 'Bijeli očnjak' opisao put križanca vuka i psa iz divljine prema pitomosti, a u romanu 'Zov divljine' upravo suprotan put pitomog psa Bucka?",
+    "answers": {
+      "A": "Rudyard Kipling",
+      "B": "Jack London",
+      "C": "Mark Twain"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "U kojem poluautobiografskom romanu Jacka Londona pratimo mladog mornara koji se samostalnim obrazovanjem pokušava afirmirati kao književnik?",
+    "answers": {
+      "A": "Martin Eden",
+      "B": "Morski vuk",
+      "C": "Željezna peta"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Iz kojeg jezika potječe riječ 'grafiti', kojom su se izvorno označavali crteži i natpisi urezani u različite površine?",
+    "answers": {
+      "A": "Grčkog",
+      "B": "Talijanskog",
+      "C": "Francuskog"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Kojim se izrazom u američkom engleskom jeziku najčešće označava poslovno i trgovačko središte grada?",
+    "answers": {
+      "A": "Uptown",
+      "B": "Midtown",
+      "C": "Downtown"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Poznata dječja priča 'Djed i repa', u kojoj čak i maleni miš pomaže iščupati golemu repu, pripada kojoj narodnoj književnosti?",
+    "answers": {
+      "A": "Češkoj",
+      "B": "Poljskoj",
+      "C": "Ruskoj"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Kako se naziva stilska figura koja se temelji na povezivanju riječi sličnih po zvuku, ali različitih po značenju?",
+    "answers": {
+      "A": "Paronomazija",
+      "B": "Personifikacija",
+      "C": "Gradacija"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Ponavljanje istih ili sličnih suglasnika radi postizanja zvučnog učinka u književnom djelu naziva se...",
+    "answers": {
+      "A": "Asonanca",
+      "B": "Aliteracija",
+      "C": "Anafora"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Stilska figura koja se temelji na ponavljanju istih samoglasnika u riječima ili stihovima nosi naziv...",
+    "answers": {
+      "A": "Aliteracija",
+      "B": "Onomatopeja",
+      "C": "Asonanca"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Što je od navedenog primjer šatrovačkog govora?",
+    "answers": {
+      "A": "Vozdra, tebra",
+      "B": "Zdravo, buraz",
+      "C": "Ćao, amigo"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Kako se u jezikoslovlju naziva pojava pri kojoj glasovi ili slogovi unutar riječi međusobno zamjenjuju mjesta?",
+    "answers": {
+      "A": "Epenteza",
+      "B": "Metateza",
+      "C": "Sinkopa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Umetanje dodatnog glasa unutar riječi u jezikoslovlju se naziva...",
+    "answers": {
+      "A": "Epenteza",
+      "B": "Metateza",
+      "C": "Apokopa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Djevojka bijaše blijeda kao snijeg. Samo oko očiju vidjeli se crveni tragovi suza, a lijepe crne oči, inače žive i sjajne, ukočile se bile bez sjaja...' Ovako je August Šenoa opisao koji svoj književni lik?",
+    "answers": {
+      "A": "Klaru Grubarovu",
+      "B": "Doru Krupićevu",
+      "C": "Magdu Paprenjarku"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Suhonjast trčuljak. Glava mu debela, obla kao glava od kupusa, obrve guste nad nosom svedene, oči male, crne, bodljive kad ih nije vinska magla zastirala...' Koji je svoj književni lik ovako opisao August Šenoa?",
+    "answers": {
+      "A": "Pavla Gregorijanca",
+      "B": "Petra Krupića",
+      "C": "Grgu Čokolina"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Bijaše to žena visoka, ponosita stasa, crne kose i crnih očiju, lijepa, ali ohola i osvetljiva.' Na koji se Šenoin književni lik odnosi ovaj opis?",
+    "answers": {
+      "A": "Klaru Grubarovu",
+      "B": "Doru Krupićevu",
+      "C": "Magdu Paprenjarku"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'...blijed, neispavan, umoran, prosjed, s dubokim podočnjacima i gorućom cigaretom na usni, uzrujan, ispijen, ustreperen...' Koji je svoj književni lik ovako opisao Miroslav Krleža?",
+    "answers": {
+      "A": "Leonea Glembaya",
+      "B": "Filipa Latinovicza",
+      "C": "Gabrijela Kavrana"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "'Bivša prostitutka koja se udajom za bogatog bankara uzdigla u visoko društvo, iza čije se otmjene vanjštine kriju proračunatost, pohlepa i moralna iskvarenost.' Na koji se književni lik Miroslava Krleže odnosi ovaj opis?",
+    "answers": {
+      "A": "Bobočku",
+      "B": "Angeliku Glembay",
+      "C": "Barunicu Castelli"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "U zagrebačkoj Kamenitoj ulici, na kućnom broju 5, živjela je koja Šenoina književna junakinja?",
+    "answers": {
+      "A": "Klara Grubarova",
+      "B": "Dora Krupićeva",
+      "C": "Branka Kunović"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Brončani kip Šenoine književne junakinje Dore Krupićeve, djelo kipara Ive Kerdića iz 1929. godine, nalazi se uz koju zagrebačku znamenitost?",
+    "answers": {
+      "A": "Lotrščak",
+      "B": "Kamenita vrata",
+      "C": "Kulu Popov toranj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Razdoblje hrvatske književnosti od 1865. do 1881. godine, koje predstavlja prijelaz iz romantizma u realizam, poznato je kao...",
+    "answers": {
+      "A": "Šenoino doba",
+      "B": "Matoševo doba",
+      "C": "Krležino doba"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Tko u pariškoj operi za sebe rezervira ložu broj 5 te se koristi tajnim podzemnim prolazima kako bi se neprimjetno kretao zgradom i izazivao strah među njezinim zaposlenicima?",
+    "answers": {
+      "A": "Fantom iz opere",
+      "B": "Zvonar crkve Notre-Dame",
+      "C": "Grof Monte Cristo"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Gaston Leroux je u pariškoj operi opisao život...",
+    "answers": {
+      "A": "Zvonara crkve Notre-Dame",
+      "B": "Fantoma iz opere",
+      "C": "Grofa Monte Crista"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Tko je napisao roman 'Fantom iz opere', čija se radnja odvija u pariškoj operi?",
+    "answers": {
+      "A": "Alexandre Dumas",
+      "B": "Victor Hugo",
+      "C": "Gaston Leroux"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Književnost",
+    "question": "Po kojem je svojem književnom junaku škotski književnik James Matthew Barrie nazvao pehar koji je darovao pobjedniku tradicionalne božićne plivačke utrke u londonskom Hyde Parku?",
+    "answers": {
+      "A": "Petru Panu",
+      "B": "Oliveru Twistu",
+      "C": "Tomu Sawyeru"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
   {
     "type": "blitz",
     "difficulty": 5,
@@ -2622,7 +3311,7 @@
     "type": "blitz",
     "difficulty": 5,
     "topic": "Književnost",
-    "question": "Tko je napisao fantastični roman o malenoj djevojčici Momo i misterioznim osobama u sivom koji se hrane vremenom ljudskim vremenom?",
+    "question": "Tko je napisao fantastični roman o malenoj djevojčici Momo i misterioznim osobama u sivom koji se hrane ljudskim vremenom?",
     "answers": {
       "A": "Otfried Preußler",
       "B": "Cornelia Funke",

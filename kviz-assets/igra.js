@@ -4656,7 +4656,8 @@ if (!supabaseClient) {
         ? currentAbcTopic
         : null;
 
-    if (queueMode !== currentMode || queueTheme !== themeKey || questionQueue.length === 0) {
+    const newContext = queueMode !== currentMode || queueTheme !== themeKey;
+    if (newContext || questionQueue.length === 0) {
       const pool = getQuestionPoolForCurrentMode();
       if (!pool.length) {
         questionQueue = [];
@@ -4678,59 +4679,57 @@ if (!supabaseClient) {
       usedQuestionIds.clear();
       lastDifficulty = null;
       sameDifficultyStreak = 0;
-      recentTopics = [];
+      // I pri obnovi praznog reda izbjegavamo zadnje teme iste runde.
+      if (newContext) recentTopics = [];
     }
   }
 
+  // Normalizacija služi samo odabiru teme; prikaz, ID i statistika ostaju izvorni.
   function getTopicSafe(q) {
-    const t = (q && q.topic && String(q.topic).trim()) ? String(q.topic).trim() : "Ostalo";
-    return t;
+    const topic = String(q?.topic || "").trim() || "Ostalo";
+    return topic.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s_-]+/g, "");
   }
 
-  // ✅ topic cooldown pick (NE koristi se u tematskom modu)
+  // Biramo prvo pitanje iz nasumičnog reda koje ne ponavlja zadnjih 5 tema.
+  // Ako takvog nema, popuštamo od najstarije teme prema najnovijoj.
   function pickFromQueueRespectTopicCooldown() {
     if (questionQueue.length === 0) return null;
 
-    if (isAbcMode()) {
-      const blockedKey = recentAbcCorrectKeys.length >= 2 &&
-        recentAbcCorrectKeys[recentAbcCorrectKeys.length - 1] === recentAbcCorrectKeys[recentAbcCorrectKeys.length - 2]
-          ? recentAbcCorrectKeys[recentAbcCorrectKeys.length - 1]
-          : null;
-      let idx = questionQueue.length - 1;
-      if (blockedKey) {
-        const found = questionQueue.findLastIndex(q => String(q?.correctAnswerKey || "").toUpperCase() !== blockedKey);
-        if (found >= 0) idx = found;
-      }
-      const chosen = questionQueue.splice(idx, 1)[0] || null;
-      if (chosen) {
-        recentAbcCorrectKeys.push(String(chosen.correctAnswerKey || "").toUpperCase());
-        if (recentAbcCorrectKeys.length > 2) recentAbcCorrectKeys.shift();
-      }
-      return chosen;
-    }
+    // Dnevnih 30 mora zadržati isti redoslijed za svakoga.
+    if (currentMode === "daily30") return questionQueue.pop();
 
-    // Dnevnih 30 mora zadržati isti redoslijed za svakoga; u tematskom je ionako sve isti topic.
-    if (currentMode === "daily30" || currentMode === "themed" || currentMode === "abc_themed") return questionQueue.pop();
+    const abc = isAbcMode();
+    const thematic = currentMode === "themed" || currentMode === "abc_themed";
+    const blockedKey = abc && recentAbcCorrectKeys.length >= 2 &&
+      recentAbcCorrectKeys[recentAbcCorrectKeys.length - 1] === recentAbcCorrectKeys[recentAbcCorrectKeys.length - 2]
+        ? recentAbcCorrectKeys[recentAbcCorrectKeys.length - 1]
+        : null;
 
-    const peek = questionQueue[questionQueue.length - 1];
-    const peekTopic = getTopicSafe(peek);
+    // U ABC-u zadržavamo postojeći prioritet izbjegavanja trećeg istog
+    // slova zaredom. Tek među odgovarajućim pitanjima biramo temu.
+    const keyAllowed = q => !blockedKey ||
+      String(q?.correctAnswerKey || "").toUpperCase() !== blockedKey;
+    const enforceKey = Boolean(blockedKey) && questionQueue.some(keyAllowed);
+    let idx = -1;
+    let bestRank = Infinity;
 
-    if (!recentTopics.includes(peekTopic)) return questionQueue.pop();
-
-    const scan = Math.min(18, questionQueue.length);
-    for (let i = 1; i <= scan; i++) {
-      const idx = questionQueue.length - i;
-      const q = questionQueue[idx];
-      if (!q) continue;
-
-      const t = getTopicSafe(q);
-      if (!recentTopics.includes(t)) {
-        questionQueue.splice(idx, 1);
-        return q;
+    for (let i = questionQueue.length - 1; i >= 0; i--) {
+      const q = questionQueue[i];
+      if (enforceKey && !keyAllowed(q)) continue;
+      const rank = thematic ? -1 : recentTopics.lastIndexOf(getTopicSafe(q));
+      if (rank < bestRank) {
+        idx = i;
+        bestRank = rank;
+        if (rank === -1) break;
       }
     }
 
-    return questionQueue.pop();
+    const chosen = idx >= 0 ? questionQueue.splice(idx, 1)[0] : null;
+    if (abc && chosen) {
+      recentAbcCorrectKeys.push(String(chosen.correctAnswerKey || "").toUpperCase());
+      if (recentAbcCorrectKeys.length > 2) recentAbcCorrectKeys.shift();
+    }
+    return chosen;
   }
 
   function loadNextQuestion() {

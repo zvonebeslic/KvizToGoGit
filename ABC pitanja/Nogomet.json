@@ -13,6 +13,357 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je mostarski nogometaš karijeru započeo u Veležu, završio u Zrinjskom, a s reprezentacijom SFRJ osvojio zlato na Mediteranskim igrama u Splitu 1979. godine?",
+    "answers": {
+      "A": "Vahid Halilhodžić",
+      "B": "Blaž Slišković",
+      "C": "Duško Bajević"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Ako ste se ikada zapitali koja se slova kriju u nazivu stadiona Stade de l’Ill, riječ je o malom slovu L, apostrofu, velikom slovu I i dvama malim slovima L, a ime potječe od rijeke Ill. Koji francuski nogometni klub, koji je posljednji put nastupao u prvoj ligi u sezoni 1989./90., igra na tom stadionu?",
+    "answers": {
+      "A": "FC Rouen",
+      "B": "FC Mulhouse",
+      "C": "AS Cannes"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Francuski nogometni klub Red Star, osnovan 1897. godine, čak je 48 godina stariji od kojeg poznatog balkanskog nogometnog kluba?",
+    "answers": {
+      "A": "Željezničar",
+      "B": "Crvena zvezda",
+      "C": "Hajduk"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Prema pravilu koje je uveo Jules Rimet, reprezentacija koja tri puta osvoji Svjetsko nogometno prvenstvo trajno zadržava pobjednički trofej. Kojoj je reprezentaciji to prvoj uspjelo 1970. godine?",
+    "answers": {
+      "A": "Italiji",
+      "B": "Urugvaju",
+      "C": "Brazilu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Po kojem je nogometnom dužnosniku 1946. godine nazvan trofej namijenjen pobjedniku Svjetskog nogometnog prvenstva?",
+    "answers": {
+      "A": "Julesu Rimetu",
+      "B": "Henriju Delaunayu",
+      "C": "Robertu Guérinu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Tko je najdugovječniji predsjednik FIFA-e, koji je tu dužnost obnašao od 1921. do 1954. godine?",
+    "answers": {
+      "A": "João Havelange",
+      "B": "Jules Rimet",
+      "C": "Sepp Blatter"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Originalni trofej kojeg je sportskog natjecanja ukraden 1983. godine te više nikada nije pronađen?",
+    "answers": {
+      "A": "SP-a u nogometu",
+      "B": "SP-a u košarci",
+      "C": "SP-a u ragbiju"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Samo nekoliko mjeseci prije početka Svjetskog nogometnog prvenstva 1966. godine u Londonu je ukraden trofej Julesa Rimeta. Tko ga je pronašao sedam dana nakon krađe?",
+    "answers": {
+      "A": "Poštar",
+      "B": "Vrtlar",
+      "C": "Pas"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koja je božica iz grčke mitologije bila prikazana na originalnom trofeju Svjetskog nogometnog prvenstva, kasnije nazvanom po Julesu Rimetu?",
+    "answers": {
+      "A": "Atena",
+      "B": "Nika",
+      "C": "Artemida"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Kako se izvorno zvao trofej Svjetskog nogometnog prvenstva prije nego što je 1946. godine dobio ime Julesa Rimeta?",
+    "answers": {
+      "A": "Pobjeda",
+      "B": "Slava",
+      "C": "Vječnost"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Kako bi ga zaštitio tijekom Drugog svjetskog rata, talijanski nogometni dužnosnik Ottorino Barassi sakrio je originalni trofej Svjetskog prvenstva u što?",
+    "answers": {
+      "A": "U bačvu za vino",
+      "B": "U kutiju za cipele",
+      "C": "U kućište radijskog prijamnika"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Kojoj je reprezentaciji Jules Rimet 1954. godine posljednji put osobno uručio trofej Svjetskog nogometnog prvenstva koji nosi ime baš po njemu?",
+    "answers": {
+      "A": "Mađarskoj",
+      "B": "Brazilu",
+      "C": "Zapadnoj Njemačkoj"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koja je reprezentacija 1974. godine prva podignula novi trofej Svjetskog nogometnog prvenstva, izrađen nakon što je Brazil po treći put osvojio to natjecanje i tako trajno zadržao prvi trofej?",
+    "answers": {
+      "A": "Zapadna Njemačka",
+      "B": "Argentina",
+      "C": "Italija"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koje je nacionalnosti bio Jules Rimet, čovjek koji se smatra glavnim pokretačem Svjetskog nogometnog prvenstva?",
+    "answers": {
+      "A": "Belgijske",
+      "B": "Francuske",
+      "C": "Švicarske"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koliko je različitih nogometnih klubova iz Münchena osvajalo naslov prvaka njemačke Bundeslige?",
+    "answers": {
+      "A": "1",
+      "B": "2",
+      "C": "3"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Iako je njemački nogometni klub RB Leipzig osnovan 2009. godine na inicijativu proizvođača energetskog pića Red Bull, što službeno označava kratica RB u njegovu imenu?",
+    "answers": {
+      "A": "Roten Bullen",
+      "B": "RasenBallsport",
+      "C": "RundBallverein"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je austrijski nogometni klub tijekom Drugog svjetskog rata osvojio naslov prvaka Njemačke?",
+    "answers": {
+      "A": "Austria Beč",
+      "B": "Sturm Graz",
+      "C": "Rapid Beč"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je nogometni klub osvojio posljednje prvenstvo Istočne Njemačke, 1991. godine, kada Istočna Njemačka kao država više nije postojala?",
+    "answers": {
+      "A": "Dynamo Dresden",
+      "B": "Hansa Rostock",
+      "C": "Lokomotive Leipzig"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je nogometni klub s područja nekadašnje Istočne Njemačke jedini osvojio trofej u nekom od četiriju velikih UEFA-inih klupskih natjecanja?",
+    "answers": {
+      "A": "Dynamo Dresden",
+      "B": "Magdeburg",
+      "C": "Lokomotive Leipzig"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je berlinski nogometni klub osvojio deset uzastopnih naslova državnog prvaka, a nikada nije nastupao u najvišem rangu njemačkog nogometa otkada je osnovana Bundesliga?",
+    "answers": {
+      "A": "Hertha BSC",
+      "B": "Union Berlin",
+      "C": "BFC Dynamo"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koja je reprezentacija pobijedila Zapadnu Njemačku na Svjetskom prvenstvu 1974., na kojem su Zapadni Nijemci postali svjetski prvaci?",
+    "answers": {
+      "A": "Istočna Njemačka",
+      "B": "Poljska",
+      "C": "Nizozemska"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je njemački nogometni klub osvojio prvi naslov prvaka Njemačke u povijesti, 1903. godine, a kasnije postao poznat pod imenom Lokomotive?",
+    "answers": {
+      "A": "Dresden",
+      "B": "Leipzig",
+      "C": "Stendal"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Južnokorejski nogometaš Park Ji-Sung najviše je nastupa zabilježio u kojem europskom klubu?",
+    "answers": {
+      "A": "Manchester Unitedu",
+      "B": "Bayern Munchenu",
+      "C": "Sevilli"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Prvi azijski nogometaš koji je osvojio UEFA-inu Ligu prvaka, a potom i prvi koji je nastupio u njezinu finalu, bio je...",
+    "answers": {
+      "A": "Hidetoshi Nakata",
+      "B": "Park Ji-sung",
+      "C": "Ali Daei"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Ovaj je nogometaš prvi put osvojio UEFA-inu Ligu prvaka 2008. godine, a da u finalu nije bio ni među pričuvnim igračima, dok je tek godinu dana kasnije prvi put nastupio u njezinu finalu. Koji je to igrač imao ovakav neobičan redoslijed uspjeha u svojoj karijeri?",
+    "answers": {
+      "A": "John O'Shea",
+      "B": "Park Ji-sung",
+      "C": "Nani"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Koji je hrvatski nogometaš tijekom kalendarske 2026. godine u španjolskoj La Ligi postigao 21 pogodak, jednako kao i Lamine Yamal, dok su više pogodaka postigli samo Raphinha i Kylian Mbappé?",
+    "answers": {
+      "A": "Andrej Kramarić",
+      "B": "Petar Musa",
+      "C": "Ante Budimir"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Nogomet",
+    "question": "Na Boxing Day u sezoni 1963/64 Ipswich Town izgubio je utakmicu rezultatom 10:1, a samo dva dana poslije svladao istog protivnika rezultatom 4:2. Protiv koga je odigrao obje te utakmice?",
+    "answers": {
+      "A": "Chelseaja",
+      "B": "Arsenala",
+      "C": "Fulhama"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
   {
     "type": "blitz",
     "difficulty": 3,

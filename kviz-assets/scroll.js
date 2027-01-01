@@ -1,6 +1,17 @@
 const I18N={hr:{title:'Scrollanjem do Znanja | KvizToGo',description:'Scrollaj kroz KvizToGo pitanja, odgovaraj bez vremenskog ograničenja i uči usput.',back:'← Natrag na kvizove',heading:'Scrollanjem do Znanja',copy:'Odaberi način i samo skrolaj. Bez numeriranja, bez ponavljanja pitanja.',all:'Beskrajni niz',fifty:'Nasumičnih 50',topics:'Teme ▾',know:'Znaš ovo?',placeholder:'Upiši svoj odgovor...',confirm:'Potvrdi odgovor',more:'Saznaj više',share:'Pošalji prijatelju',correct:'✓ Točno!',wrong:'✕ Netočno. Točan odgovor: ',loading:'Učitavam pitanja…',none:'Nisam pronašao pitanja za ovaj odabir.',end:'Došao si do kraja. Nema više pitanja u ovom nizu.',copied:'Pitanje i link su kopirani.',shareTitle:'KvizToGo – znaš ovo?',shareText:'Znaš ovo? 🤔',shareTail:'Provjeri znaš li odgovor na KvizToGo.',yourAnswer:'Tvoj odgovor:',acceptedShort:'Prihvaćeno',correctShort:'Točno',incorrectShort:'Netočno',perfectAnswer:'100% točno:',feedbackBtn:'Pohvale/primjedbe',feedbackTitle:'Pronašli ste grešku ili možete poboljšati pitanje? Pišite nam ovdje.',feedbackPlaceholder:'Napiši primjedbu, ispravak ili prijedlog...',feedbackSend:'Pošalji',feedbackNote:'Poruka će biti poslana izravno KvizToGo timu.'},en:{title:'Scroll to Knowledge | KvizToGo',description:'Scroll through KvizToGo questions, answer without a time limit and learn as you go.',back:'← Back to quizzes',heading:'Scroll to Knowledge',copy:'Choose a mode and keep scrolling. No numbering and no repeated questions.',all:'Endless stream',fifty:'Random 50',topics:'Topics ▾',know:'Know this one?',placeholder:'Type your answer...',confirm:'Submit answer',more:'Learn more',share:'Send to a friend',correct:'✓ Correct!',wrong:'✕ Incorrect. Correct answer: ',loading:'Loading questions…',none:'No questions found for this selection.',end:'You reached the end. There are no more questions in this stream.',copied:'Question and link copied.',shareTitle:'KvizToGo – know this one?',shareText:'Know this one? 🤔',shareTail:'See if you know the answer on KvizToGo.',yourAnswer:'Your answer:',acceptedShort:'Accepted',correctShort:'Correct',incorrectShort:'Incorrect',perfectAnswer:'100% correct:',feedbackBtn:'Praise/feedback',feedbackTitle:'Found an error or know how to improve the question? Write to us here.',feedbackPlaceholder:'Write a comment, correction, or suggestion...',feedbackSend:'Send',feedbackNote:'Your message will be sent directly to the KvizToGo team.'}};
 const TOPIC_SOURCES=[['AmerickiPredsjednici.json','Američki predsjednici','U.S. Presidents'],['AntickiRim.json','Antički Rim','Ancient Rome'],['Film.json','Film','Film'],['FloraFauna.json','Flora i fauna','Flora & Fauna'],['Gaming.json','Gaming','Gaming'],['Glazba.json','Glazba','Music'],['Knjizevnost.json','Književnost','Literature'],['Moreplovci.json','Moreplovci','Seafarers'],['Nogomet.json','Nogomet','Football'],['Sport.json','Sport','Sport'],['Zemljopis.json','Zemljopis','Geography'],['Znanost.json','Znanost','Science'],['Brendovi.json','Brendovi','Brands'],['Showbiz.json','Showbiz','Showbiz']];
-const ALL_SOURCES=[...TOPIC_SOURCES.map(x=>x[0]),'Svastara.json'];
+// Opći Scroll koristi svih 17 običnih baza; postojeći tematski izbori ostaju isti.
+const ALL_SOURCES=[...TOPIC_SOURCES.map(x=>x[0]),'Svastara.json','povijest.json','questions-blitz.json'];
+const SCROLL_TOPIC_COOLDOWN=5;
+const scrollMixTopicKeys=new WeakMap();
+function getScrollTopicKey(q,file){
+  // Iste oznake tema kao u Bez vremena, samo za odabir sljedećeg pitanja.
+  const source=String(file||'').replace(/\.json$/i,'');
+  const topic=['questions-blitz','Film','Glazba','FloraFauna'].includes(source)
+    ? String(q?.topic||'').trim()||(source==='questions-blitz'?'Ostalo':source)||'Ostalo'
+    : source||String(q?.topic||'').trim()||'Ostalo';
+  return topic.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s_-]+/g,'');
+}
 const $=s=>document.querySelector(s),feed=$('#feed');let queue=[],pos=0,busy=false,endShown=false,currentLang=localStorage.getItem('kviztogo_lang')==='en'?'en':'hr';
 const tx=k=>I18N[currentLang][k]||I18N.hr[k]||k;
 const scrollTitle = document.title;
@@ -24,8 +35,53 @@ function getMatchInfo(input,answers){const x=norm(input);let best=null;for(const
 function shareKey(text){let h=2166136261;const v=norm(text);for(let i=0;i<v.length;i++){h^=v.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)}
 function wrapLines(ctx,text,maxWidth){const words=String(text||'').split(/\s+/);const lines=[];let line='';for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);return lines}
 async function questionImageFile(question){const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1350;const c=canvas.getContext('2d');c.fillStyle='#0b1220';c.fillRect(0,0,1080,1350);const g=c.createLinearGradient(0,0,1080,1350);g.addColorStop(0,'#162235');g.addColorStop(1,'#101b2d');c.fillStyle=g;c.roundRect(55,55,970,1240,38);c.fill();c.fillStyle='#fff';c.font='900 76px system-ui, sans-serif';c.fillText('Kviz',90,155);c.fillStyle='#2f80ff';c.fillText('To',250,155);c.fillStyle='#22c55e';c.fillText('Go',335,155);c.fillStyle='#86b7ff';c.font='800 34px system-ui, sans-serif';c.fillText(currentLang==='en'?'KNOW THIS ONE?':'ZNAŠ OVO?',90,255);c.fillStyle='#f5f7fb';let size=58;c.font='800 '+size+'px system-ui, sans-serif';let lines=wrapLines(c,question,880);while(lines.length>9&&size>42){size-=4;c.font='800 '+size+'px system-ui, sans-serif';lines=wrapLines(c,question,880)}const lh=Math.round(size*1.28);let y=360;for(const line of lines.slice(0,10)){c.fillText(line,90,y);y+=lh}c.fillStyle='#a8b3c7';c.font='700 31px system-ui, sans-serif';c.fillText(currentLang==='en'?'Answer on kviztogo.com':'Odgovori na kviztogo.com',90,1210);const blob=await new Promise(r=>canvas.toBlob(r,'image/png',0.96));return new File([blob],'kviztogo-pitanje.png',{type:'image/png'})}
-async function load(files){feed.innerHTML='<div class="loading">'+tx('loading')+'</div>';const sets=await Promise.all(files.map(async f=>{try{const r=await fetch('pitanja/'+f+'?v='+Date.now());return r.ok?await r.json():[]}catch{return []}}));const seen=new Set(),all=[];sets.flat().forEach(q=>{if(!q||!q.question||!Array.isArray(q.answers)||!q.answers.length)return;const k=norm(q.question);if(seen.has(k))return;seen.add(k);all.push(q)});return all}
-async function start(mode,file,shared,sharedKey){feed.innerHTML='';pos=0;queue=[];endShown=false;let all=await load(file?[file]:ALL_SOURCES);if(sharedKey){const hit=all.find(q=>shareKey(q.question)===sharedKey);queue=hit?[hit]:[]}else if(shared){const n=norm(shared),hit=all.find(q=>norm(q.question)===n);queue=hit?[hit]:[]}else{queue=shuffle(all);if(mode==='50')queue=queue.slice(0,50)}feed.innerHTML='';render(12);if(!queue.length)feed.innerHTML='<div class="end">'+tx('none')+'</div>'}
+async function load(files){
+  feed.innerHTML='<div class="loading">'+tx('loading')+'</div>';
+  const sets=await Promise.all(files.map(async f=>{try{const r=await fetch('pitanja/'+f+'?v='+Date.now());return r.ok?await r.json():[]}catch{return []}}));
+  const seen=new Set(),all=[];
+  sets.forEach((rows,i)=>{
+    if(!Array.isArray(rows))return;
+    rows.forEach(q=>{
+      if(!q||!q.question||!Array.isArray(q.answers)||!q.answers.length)return;
+      const k=norm(q.question);if(seen.has(k))return;
+      seen.add(k);
+      scrollMixTopicKeys.set(q,getScrollTopicKey(q,files[i]));
+      all.push(q);
+    });
+  });
+  return all;
+}
+function mixScrollTopics(all,limit=all.length){
+  const pending=shuffle(all),result=[],recent=[];
+  const target=Math.min(limit,pending.length);
+  while(result.length<target){
+    let idx=-1,bestRank=Infinity;
+    for(let i=pending.length-1;i>=0;i--){
+      const key=scrollMixTopicKeys.get(pending[i])||getScrollTopicKey(pending[i]);
+      const rank=recent.lastIndexOf(key);
+      if(rank<bestRank){idx=i;bestRank=rank;if(rank===-1)break}
+    }
+    const chosen=pending.splice(idx,1)[0];
+    result.push(chosen);
+    recent.push(scrollMixTopicKeys.get(chosen)||getScrollTopicKey(chosen));
+    if(recent.length>SCROLL_TOPIC_COOLDOWN)recent.shift();
+  }
+  return result;
+}
+async function start(mode,file,shared,sharedKey){
+  feed.innerHTML='';pos=0;queue=[];endShown=false;
+  const all=await load(file?[file]:ALL_SOURCES);
+  if(sharedKey){
+    const hit=all.find(q=>shareKey(q.question)===sharedKey);queue=hit?[hit]:[];
+  }else if(shared){
+    const n=norm(shared),hit=all.find(q=>norm(q.question)===n);queue=hit?[hit]:[];
+  }else if(!file&&(mode==='all'||mode==='50')){
+    queue=mixScrollTopics(all,mode==='50'?50:all.length);
+  }else{
+    queue=shuffle(all);if(mode==='50')queue=queue.slice(0,50);
+  }
+  feed.innerHTML='';render(12);if(!queue.length)feed.innerHTML='<div class="end">'+tx('none')+'</div>';
+}
 function render(n) {
   if (busy || !queue.length) return;
   busy = true;

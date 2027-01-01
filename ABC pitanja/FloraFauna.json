@@ -13,6 +13,175 @@
     "correct_answer": "A",
     "image": null
   },
+    {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "FloraFauna",
+    "question": "Koja pasmina pasa svoje ime dijeli s velikim poluotokom na istoku Kanade, a zbog svoje inteligencije i poslušnosti često se koristi kao vodič slijepih i slabovidnih osoba?",
+    "answers": {
+      "A": "Dalmatiner",
+      "B": "Labrador",
+      "C": "Retriver"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "FloraFauna",
+    "question": "Koja je jedina savezna država SAD-a u čijoj divljini žive sve tri sjevernoameričke vrste medvjeda (polarni, mrki/grizli i crni medvjed)?",
+    "answers": {
+      "A": "Montana",
+      "B": "Aljaska",
+      "C": "Vašington"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "FloraFauna",
+    "question": "Kako se naziva najveći rezervat divljih životinja u Sjedinjenim Američkim Državama, koji se prostire na gotovo 80.000 km² sjeveroistočne Aljaske, a unutar njegovih granica nema izgrađenih cesta?",
+    "answers": {
+      "A": "Arctic National Wildlife Refuge",
+      "B": "Yukon Delta National Wildlife Refuge",
+      "C": "Alaska Peninsula National Wildlife Refuge"
+    },
+    "correct_answer": "A",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "FloraFauna",
+    "question": "Kako se naziva najveći rezervat namijenjen zaštiti divljih životinja i njihovih prirodnih staništa u Sjedinjenim Američkim Državama?",
+    "answers": {
+      "A": "Kenai National Wildlife Refuge",
+      "B": "Arctic National Wildlife Refuge",
+      "C": "Okefenokee National Wildlife Refuge"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "FloraFauna",
+    "question": "Uz obale kojeg se mora mogu promatrati polarni medvjedi u svojem prirodnom staništu?",
+    "answers": {
+      "A": "Bismarckova mora",
+      "B": "Beaufortova mora",
+      "C": "Tasmanova mora"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "FloraFauna",
+    "question": "Na području kojeg Zemljina pola polarni medvjedi žive u svojem prirodnom staništu?",
+    "answers": {
+      "A": "Sjevernog pola",
+      "B": "Južnog pola",
+      "C": "Obaju polova"
+    },
+    "correct_answer": "A",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "FloraFauna",
+    "question": "Na području kojeg Zemljina pola carski pingvini žive u svojem prirodnom staništu?",
+    "answers": {
+      "A": "Sjevernog pola",
+      "B": "Južnog pola",
+      "C": "Obaju polova"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "FloraFauna",
+    "question": "Za koje je dvije životinje, zbog geografske rasprostranjenosti njihovih prirodnih staništa, nemoguće da se susretnu u divljini?",
+    "answers": {
+      "A": "Polarnog medvjeda i morža",
+      "B": "Pingvina i morskog leoparda",
+      "C": "Polarnog medvjeda i pingvina"
+    },
+    "correct_answer": "C",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "FloraFauna",
+    "question": "Koja dva primata u svojim prirodnim staništima nastanjuju različite kontinente?",
+    "answers": {
+      "A": "Gorila i orangutan",
+      "B": "Mandril i čimpanza",
+      "C": "Bonobo i kolobus"
+    },
+    "correct_answer": "A",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "FloraFauna",
+    "question": "Finn Dorset, čiji naziv dijelom nosi ime jedne engleske grofovije, pasmina je koje domaće životinje?",
+    "answers": {
+      "A": "Koze",
+      "B": "Ovce",
+      "C": "Krave"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "FloraFauna",
+    "question": "Pod kojim se hrvatskim nazivom krije rod zeljastih biljaka latinskog naziva 'Polygonum', kojem pripada i troskot?",
+    "answers": {
+      "A": "Rozga",
+      "B": "Dvornik",
+      "C": "Grašo"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "FloraFauna",
+    "question": "Koja biljka, ispod koje se prema božićnoj tradiciji zaljubljeni parovi ljube, ima genom koji sadrži više od 30 puta više DNK od ljudskog genoma?",
+    "answers": {
+      "A": "Božikovina",
+      "B": "Imela",
+      "C": "Božićna zvijezda"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "FloraFauna",
+    "question": "Kada se na jakom svjetlu suze, zjenice koale oblikom najviše nalikuju zjenicama koje od navedenih domaćih životinja?",
+    "answers": {
+      "A": "Koze",
+      "B": "Mačke",
+      "C": "Psa"
+    },
+    "correct_answer": "B",
+    "image": null
+  },
   {
     "type": "blitz",
     "difficulty": 4,

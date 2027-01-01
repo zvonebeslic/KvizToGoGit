@@ -3077,7 +3077,7 @@
     "type": "blitz",
     "difficulty": 5,
     "topic": "Književnost",
-    "question": "Tko je napisao fantastični roman o malenoj djevojčici Momo i misterioznim osobama u sivom koji se hrane vremenom ljudskim vremenom?",
+    "question": "Tko je napisao fantastični roman o malenoj djevojčici Momo i misterioznim osobama u sivom koji se hrane ljudskim vremenom?",
     "answers": [
       "Michael Ende",
       "Majkl Ende",
@@ -4147,8 +4147,12 @@
     "type": "blitz",
     "difficulty": 5,
     "topic": "Književnost",
-    "question": "Koji se naziv koristi za tradicionalnu zastavu europskih i američkih pirata tijekom 18. stoljeća a danas se prikazuje općenito kao crna zastava s bijelom lubanjom i prekriženim kostima? Isto to ime je dano jednom fiktivnom gusarskom brodu dok se u One Pieceu takvo ime koristi za općenite nazive piratskih zastava.  Jolly Roger Džoli Rodžer Joli Roger ",
-    "answers": [],
+    "question": "Koji se naziv koristi za tradicionalnu zastavu europskih i američkih pirata tijekom 18. stoljeća a danas se prikazuje općenito kao crna zastava s bijelom lubanjom i prekriženim kostima? Isto to ime je dano jednom fiktivnom gusarskom brodu dok se u One Pieceu takvo ime koristi za općenite nazive piratskih zastava.",
+    "answers": [
+       "Jolly Roger",
+       "Džoli Rodžer",
+       "Joli Roger"
+    ],
     "image": null
   },
   {

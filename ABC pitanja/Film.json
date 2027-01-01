@@ -12,6 +12,955 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "U čemu umiru Davidov Marat, Hitchcockova Marion Crane, Coppolin Frank Pentangeli i Boyleov Salim Malik?",
+    "answers": {
+      "A": "U automobilu",
+      "B": "U kadi",
+      "C": "U krevetu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Film",
+    "question": "Veliki obožavatelj britanskog kantautora Nicka Drakea, koji je 2007. godine sam režirao, snimio i montirao kratki film uz njegovu pjesmu 'Black Eyed Dog', bio je koji australski glumac?",
+    "answers": {
+      "A": "Hugh Jackman",
+      "B": "Heath Ledger",
+      "C": "Eric Bana"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Plava parna lokomotiva s brojem 1, koju je osmislio britanski pisac Wilbert Awdry, u hrvatskoj je sinkronizaciji poznata pod imenom...",
+    "answers": {
+      "A": "Jurica",
+      "B": "Tomica",
+      "C": "Gordan"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Sir Topham Hatt, upravitelj željeznice u animiranoj seriji 'Tomica i prijatelji', u hrvatskoj je sinkronizaciji poznat kao...",
+    "answers": {
+      "A": "Debeljkić",
+      "B": "Brkić",
+      "C": "Šeširić"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Izmišljeni otok na kojem se odvijaju pustolovine Tomice i njegovih prijatelja nosi ime...",
+    "answers": {
+      "A": "Sodor",
+      "B": "Man",
+      "C": "Avalon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Zadužena za vuču ekspresnog putničkog vlaka, velika plava lokomotiva s brojem 4 iz animirane serije 'Tomica i prijatelji' nosi ime...",
+    "answers": {
+      "A": "Hrvoje",
+      "B": "Gordan",
+      "C": "Edo"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Pripovjedač u prvim dvjema sezonama britanske animirane serije 'Thomas & Friends', kod nas poznate kao 'Tomica i prijatelji', bio je koji član Beatlesa?",
+    "answers": {
+      "A": "Paul McCartney",
+      "B": "George Harrison",
+      "C": "Ringo Starr"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Film",
+    "question": "U uvodnoj pjesmi animirane serije 'Tomica i prijatelji' stih 'Zna vagona broj' odnosi se na koju lokomotivu?",
+    "answers": {
+      "A": "Emu",
+      "B": "Peru",
+      "C": "Juricu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koju od navedenih pjesama Michaela Jacksona Maverick i njegova ekipa iz prvog filma 'Top Gun' nikako nisu mogli slušati?",
+    "answers": {
+      "A": "Billie Jean",
+      "B": "Black or White",
+      "C": "Beat It"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Kako se zove trgovina igračaka koju Kevin McCallister posjećuje u filmu 'Sam u kući 2: Izgubljen u New Yorku', a koja je inspirirana stvarnom njujorškom trgovinom FAO Schwarz?",
+    "answers": {
+      "A": "Duncan's Toy Chest",
+      "B": "Uncle Sam's Toy Store",
+      "C": "Mr. Wilson's Toy Shop"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Kako se zove pizzerija iz koje Kevin McCallister naručuje pizzu sa sirom u filmu 'Sam u kući' iz 1990. godine, čiji je naziv inspiriran američkim lancem pizzerija Little Caesars?",
+    "answers": {
+      "A": "Little Augustus' Pizza",
+      "B": "Little Nero's Pizza",
+      "C": "Little Tiberius' Pizza"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "U prvoj epizodi Netflixove serije Lupin, Assane Diop pokušava se domoći dijamantne ogrlice Marije Antoanete u kojem pariškom muzeju?",
+    "answers": {
+      "A": "Musée d'Orsay",
+      "B": "Louvre",
+      "C": "Musée de l'Orangerie"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Kojeg je francuskog književnika, tvorca džentlmena lopova Arsènea Lupina, Assane Diop čitao još kao dječak?",
+    "answers": {
+      "A": "Mauricea Leblanca",
+      "B": "Victora Hugoa",
+      "C": "Alexandrea Dumasa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koji francuski glumac, poznat i po ulozi Drissa u filmu Nedodirljivi iz 2011. godine, tumači glavnog junaka serije Lupin?",
+    "answers": {
+      "A": "Vincent Cassel",
+      "B": "Jean Dujardin",
+      "C": "Omar Sy"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "U kojoj Netflixovoj seriji Omar Sy glumi Assanea Diopa, vještog lopova nadahnutog književnim junakom Mauricea Leblanca, čija priča započinje krađom ogrlice Marije Antoanete iz pariškog Louvrea?",
+    "answers": {
+      "A": "Lupin",
+      "B": "Berlin",
+      "C": "Kaleidoscope"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Kako se zove profesionalni plaćeni ubojica kojeg Jason Statham glumi u filmovima 'The Mechanic' i 'Mechanic: Resurrection'?",
+    "answers": {
+      "A": "Arthur Bishop",
+      "B": "Frank Martin",
+      "C": "Chev Chelios"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koji glumac utjelovljuje profesionalnog plaćenog ubojicu Arthura Bishopa u filmovima The Mechanic i Mechanic: Resurrection?",
+    "answers": {
+      "A": "Jason Statham",
+      "B": "Gerard Butler",
+      "C": "Vin Diesel"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "U prva dva nastavka filmskog serijala 'Sam u kući' glavni je junak Kevin, u trećem Alex, a u četvrtom ponovno Kevin. Kako se zove glavni junak petog nastavka?",
+    "answers": {
+      "A": "Finn",
+      "B": "Sam",
+      "C": "Max"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koja američka glumica, poznata po ulozi Nevidljive žene u filmovima o Fantastičnoj četvorci, glumi uz Jasona Stathama u filmu 'Mechanic: Resurrection'?",
+    "answers": {
+      "A": "Megan Fox",
+      "B": "Jessica Alba",
+      "C": "Eva Mendes"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Joaquin Phoenix u filmu Joker, Paul Anderson u seriji Peaky Blinders, Jason Momoa u filmu Aquaman i Mark Williams u filmskom serijalu Harry Potter?",
+    "answers": {
+      "A": "Edward",
+      "B": "Arthur",
+      "C": "Henry"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Sylvester Stallone u filmu 'Rambo: Prva krv' (First Blood), Bruce Willis u filmu 'Umri muški' (Die Hard), Arnold Schwarzenegger u filmu 'Komandos' (Commando) i Tom Cruise u filmu 'Specijalni izvještaj' (Minority Report)?",
+    "answers": {
+      "A": "John",
+      "B": "Robert",
+      "C": "William"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Johnny Depp u filmskom serijalu 'Pirati s Kariba' (Pirates of the Caribbean), Leonardo DiCaprio u filmu 'Titanic', Harrison Ford u filmu 'Patriotske igre' (Patriot Games) i Kiefer Sutherland u seriji '24'?",
+    "answers": {
+      "A": "James",
+      "B": "Jack",
+      "C": "Thomas"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Al Pacino u filmu 'Kum' (The Godfather), Dustin Hoffman u filmu 'Tootsie', Steve Carell u seriji 'U uredu' (The Office) i Wentworth Miller u seriji 'Zakon braće' (Prison Break)?",
+    "answers": {
+      "A": "David",
+      "B": "Paul",
+      "C": "Michael"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Daniel Craig u filmu 'Casino Royale', Chris Pine u filmu 'Zvjezdane staze' (Star Trek), Tom Hanks u filmu 'Most špijuna' (Bridge of Spies) i Alex Lawther u seriji 'The End of the F***ing World'?",
+    "answers": {
+      "A": "James",
+      "B": "Edward",
+      "C": "Charles"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Clint Eastwood u filmu 'Klopka za inspektora Callahana' (Magnum Force), Arnold Schwarzenegger u filmu 'Istinite laži' (True Lies), Ralph Fiennes u filmu 'Kriminalci na godišnjem' (In Bruges) i Colin Firth u filmu 'Kingsman: Tajna služba' (Kingsman: The Secret Service)?",
+    "answers": {
+      "A": "George",
+      "B": "Harry",
+      "C": "Frank"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Linda Hamilton u filmu 'Terminator', Jennifer Connelly u filmu 'Labirint', Jodie Foster u filmu 'Optužena' (The Accused) i Madelyn Cline u seriji 'Outer Banks'?",
+    "answers": {
+      "A": "Laura",
+      "B": "Helen",
+      "C": "Sarah"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Keira Knightley u filmskom serijalu 'Pirati s Kariba', Noomi Rapace u filmu 'Prometej', Cameron Diaz u filmu 'Zločesta učiteljica' (Bad Teacher) i Jennifer Ehle u seriji 'Ponos i predrasude' (Pride and Prejudice) iz 1995. godine?",
+    "answers": {
+      "A": "Elizabeth",
+      "B": "Catherine",
+      "C": "Victoria"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Jennifer Aniston u seriji 'Prijatelji' (Friends), Katie Holmes u filmu 'Batman: Početak', Emily Blunt u filmu 'Djevojka u vlaku' (The Girl on the Train) i Naomi Watts u filmu 'Krug' (The Ring)?",
+    "answers": {
+      "A": "Rebecca",
+      "B": "Rachel",
+      "C": "Jessica"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Milla Jovovich u filmu 'Resident Evil', Nicole Kidman u filmu 'Oči širom zatvorene' (Eyes Wide Shut), Dakota Johnson u filmu 'Kako biti solo' (How to Be Single) i Ashley Greene u filmskom serijalu 'Sumrak' (Twilight)?",
+    "answers": {
+      "A": "Emily",
+      "B": "Grace",
+      "C": "Alice"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koje ime dijele likovi koje tumače Natalie Portman u filmu 'Bez obaveza' (No Strings Attached), Anne Hathaway u filmu 'Jedan dan' (One Day), January Jones u filmu 'X-Men: Prva generacija' i Jennifer Morrison u seriji 'Jednom davno' (Once Upon a Time)?",
+    "answers": {
+      "A": "Emma",
+      "B": "Anna",
+      "C": "Olivia"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Elmo, jedan od najpoznatijih likova dječje emisije 'Ulica Sezam' (Sesame Street), je koje boje?",
+    "answers": {
+      "A": "Žute",
+      "B": "Crvene",
+      "C": "Plave"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "U kojoj su dječjoj televizijskoj emisiji nastale pjesme 'Rubber Duckie', 'C Is for Cookie' i 'Bein’ Green'?",
+    "answers": {
+      "A": "Ulica Sezam",
+      "B": "Muppet Show",
+      "C": "Teletubbies"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Koje je godine prvi put emitirana američka dječja televizijska emisija 'Ulica Sezam'?",
+    "answers": {
+      "A": "1959.",
+      "B": "1969.",
+      "C": "1979."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koji je američki lutkar, redatelj i producent stvorio Muppete, a sudjelovao je i u nastanku emisije 'Ulica Sezam'?",
+    "answers": {
+      "A": "Jim Henson",
+      "B": "George Lucas",
+      "C": "Ted Turner"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koji se poznati lutkarski lik pojavljivao i u 'Ulici Sezam' i u emisiji 'The Muppet Show'?",
+    "answers": {
+      "A": "Gonzo",
+      "B": "Elmo",
+      "C": "Kermit"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "U čemu živi Oscar the Grouch, jedan od najpoznatijih likova dječje televizijske emisije 'Ulica Sezam'?",
+    "answers": {
+      "A": "Poštanskom sandučiću",
+      "B": "Kanti za smeće",
+      "C": "Starom hladnjaku"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Big Bird, divovska ptica iz dječje televizijske emisije 'Ulica Sezam', ima perje koje boje?",
+    "answers": {
+      "A": "Žute",
+      "B": "Plave",
+      "C": "Zelene"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koju životinju Elmo iz 'Ulice Sezam' ima kao kućnog ljubimca po imenu Dorothy?",
+    "answers": {
+      "A": "Hrčka",
+      "B": "Papigu",
+      "C": "Zlatnu ribicu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koji je lik iz 'Ulice Sezam' poznat po svojoj gumenoj patkici kojoj je posvetio pjesmu 'Rubber Duckie'?",
+    "answers": {
+      "A": "Bert",
+      "B": "Ernie",
+      "C": "Grover"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Koji lik iz 'Ulice Sezam' izvodi pjesmu 'C Is for Cookie'?",
+    "answers": {
+      "A": "Cookie Monster",
+      "B": "Big Bird",
+      "C": "Oscar the Grouch"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 5,
+    "topic": "Film",
+    "question": "Koja je američka televizijska producentica jedna od tvoraca edukativne dječje emisije 'Ulica Sezam'?",
+    "answers": {
+      "A": "Lucille Ball",
+      "B": "Oprah Winfrey",
+      "C": "Joan Ganz Cooney"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Koje je godine s emitiranjem započela popularna televizijska emisija 'The Muppet Show'?",
+    "answers": {
+      "A": "1966.",
+      "B": "1976.",
+      "C": "1986."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koja je američka kompanija 2004. godine od tvrtke Jima Hensona otkupila prava na Muppete?",
+    "answers": {
+      "A": "Disney",
+      "B": "Paramount",
+      "C": "Warner Bros."
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Kako se zove medvjed iz emisije 'The Muppet Show' poznat po svojim komičarskim nastupima?",
+    "answers": {
+      "A": "Gonzo",
+      "B": "Animal",
+      "C": "Fozzie"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "U kojoj je kategoriji film 'Muppeti' iz 2011. godine osvojio Oscara?",
+    "answers": {
+      "A": "Najbolja originalna pjesma",
+      "B": "Najbolja šminka",
+      "C": "Najbolja scenografija"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Kako se zove kriminalac koji gotovo identično izgleda kao žabac Kermit u filmu 'Muppeti u bijegu' iz 2014. godine?",
+    "answers": {
+      "A": "Vladimir",
+      "B": "Constantine",
+      "C": "Dimitri"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Koji je fantastični film iz 1986. godine, u kojem jednu od glavnih uloga ima David Bowie, režirao tvorac Muppeta Jim Henson?",
+    "answers": {
+      "A": "Beskrajna priča",
+      "B": "Legenda",
+      "C": "Labirint"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Ozbiljan i uredan lik žutog lica, izdužene glave i spojenih obrva. Voli golubove, skuplja spajalice i često gubi strpljenje zbog nestašluka svojeg cimera Ernieja. Koji stanovnik adrese 123 Sesame Street odgovara ovom opisu?",
+    "answers": {
+      "A": "Bert",
+      "B": "Grover",
+      "C": "Oscar"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Count von Count, lik iz dječje televizijske emisije 'Ulica Sezam' koji djecu uči brojanju, inspiriran je književnim likom čije je ime povezano s vlaškim knezom Vladom III. Tepešom. Kao kakvo je biće prikazan?",
+    "answers": {
+      "A": "Vampir",
+      "B": "Vitez",
+      "C": "Čarobnjak"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Mr. Snuffleupagus, poznat i kao Snuffy, najbolji je prijatelj Big Birda iz 'Ulice Sezam'. Svojim izgledom, dugom surlom i smeđim krznom podsjeća na koju izumrlu životinju?",
+    "answers": {
+      "A": "Mastodonta",
+      "B": "Mamuta",
+      "C": "Sabljastog tigra"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Radnja popularne televizijske emisije 'The Muppet Show' najvećim se dijelom odvija u...",
+    "answers": {
+      "A": "Cirkusu",
+      "B": "Teatru",
+      "C": "Kabareu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Statler i Waldorf dvojica su starijih gospodina koji sjedeći u kazališnoj loži neprestano ismijavaju nastupe...",
+    "answers": {
+      "A": "Muppeta",
+      "B": "Opernih pjevača",
+      "C": "Balerina"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Plavog je lica, velikog zakrivljenog nosa, obožava izvoditi neobične akrobacije i zaljubljen je u kokoš Camillu. O kojem je liku iz 'The Muppet Showa' riječ?",
+    "answers": {
+      "A": "Fozzie",
+      "B": "Gonzo",
+      "C": "Scooter"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Plavokosa je, obožava luksuz, nosi bisernu ogrlicu i duge rukavice, a posebno je slaba na jednog zelenog žapca. O kojem je liku iz 'The Muppet Showa' riječ?",
+    "answers": {
+      "A": "Janice",
+      "B": "Annie Sue",
+      "C": "Miss Piggy"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Kojom pjesmom škotske pjevačice KT Tunstall počinje film 'The Devil Wears Prada' (Vrag nosi Pradu) iz 2006. godine?",
+    "answers": {
+      "A": "Black Horse and the Cherry Tree",
+      "B": "Suddenly I See",
+      "C": "Other Side of the World"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "U filmu 'Vrag nosi Pradu' vrag iz naslova je...",
+    "answers": {
+      "A": "Anne Hathaway",
+      "B": "Meryl Streep",
+      "C": "Emily Blunt"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Kako se zove vjerni batler Brucea Waynea kojeg je u sva tri nastavka trilogije o Batmanu redatelja Christophera Nolana utjelovio Michael Caine?",
+    "answers": {
+      "A": "Alfred",
+      "B": "Gerald",
+      "C": "Simon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Koji je glumac nakon dugogodišnjeg utjelovljenja Iron Mana u Marvelovu filmskom svemiru preuzeo ulogu negativca Doktora Dooma u filmu 'Avengers: Doomsday' (Osvetnici: Uspon doktora Dooma)?",
+    "answers": {
+      "A": "Chris Evans",
+      "B": "Mark Ruffalo",
+      "C": "Robert Downey Jr."
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "U koži kojeg se glumca nakon burnog noćnog izlaska probudio Ryan Reynolds u komediji 'The Change-Up' (U tuđoj koži) iz 2011. godine?",
+    "answers": {
+      "A": "Paula Rudda",
+      "B": "Jasona Batemana",
+      "C": "Bradleyja Coopera"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Arheologinju Laru Croft, plaćenu ubojicu Jane Smith i agenticu CIA-e Evelyn Salt na velikom je platnu utjelovila...",
+    "answers": {
+      "A": "Charlize Theron",
+      "B": "Angelina Jolie",
+      "C": "Scarlett Johansson"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "Film",
+    "question": "Koji je glumac utjelovio Kevina McCallistera u prva dva nastavka filma 'Sam u kući'?",
+    "answers": {
+      "A": "Macaulay Culkin",
+      "B": "Elijah Wood",
+      "C": "Haley Joel Osment"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Ulogu Kate McCallister, Kevinove majke u prva dva nastavka filma 'Sam u kući', utjelovila je koja glumica?",
+    "answers": {
+      "A": "Susan Sarandon",
+      "B": "Catherine O'Hara",
+      "C": "Jamie Lee Curtis"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Naslovnu ulogu u popularnoj humorističnoj seriji 'Malcolm in the Middle' (Malcolm u sredini) utjelovio je koji glumac?",
+    "answers": {
+      "A": "Frankie Muniz",
+      "B": "Josh Peck",
+      "C": "Shia LaBeouf"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "Macaulay Culkin u filmu 'Sam u kući' utjelovio je Kevina, a Catherine O'Hara njegovu zaboravljivu majku. Kako se ona zove?",
+    "answers": {
+      "A": "Susan",
+      "B": "Kate",
+      "C": "Mary"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Izmišljeni crno-bijeli gangsterski filmovi 'Angels with Filthy Souls' i 'Angels with Even Filthier Souls' snimljeni su posebno za potrebe prva dva nastavka kojeg filmskog serijala?",
+    "answers": {
+      "A": "Policijska akademija",
+      "B": "Sam u kući",
+      "C": "Goli pištolj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Nakon što je u filmu 'Nosferatu' oživio legendu o vampiru, koji je redatelj svojom palicom u filmu 'Werwulf' (Vukodlak) oživio još jedno mitsko čudovište?",
+    "answers": {
+      "A": "Ari Aster",
+      "B": "Robert Eggers",
+      "C": "Guillermo del Toro"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Od kojeg je predmeta iz prvog 'Jumanjija' izrađen privjesak koji Dwayne Johnson u znak počasti Robinu Williamsu nosi u filmu 'Jumanji: Open World' (Jumanji: Otvoreni svijet)?",
+    "answers": {
+      "A": "Figurice nosoroga",
+      "B": "Igraće kockice",
+      "C": "Drvene igraće ploče"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Premijerom kojeg je partizanskog filmskog spektakla u režiji Veljka Bulajića 1969. godine svečano otvorena sarajevska Skenderija?",
+    "answers": {
+      "A": "Kozara",
+      "B": "Bitka na Neretvi",
+      "C": "Veliki transport"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Baby Bop, BJ i Riff prijatelji su kojeg poznatog ljubičastog dinosaura iz istoimene dječje televizijske serije?",
+    "answers": {
+      "A": "Dine",
+      "B": "Barneyja",
+      "C": "Rexa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 2,
+    "topic": "Film",
+    "question": "U popularnoj južnokorejskoj animiranoj seriji 'Bread Barbershop' glavni je junak kriška kruha koja se bavi kojim zanimanjem?",
+    "answers": {
+      "A": "Pekarskim",
+      "B": "Brijačkim",
+      "C": "Krojačkim"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Dok je glavni junak animirane serije 'Bread Barbershop' kriška kruha, njegov je pomoćnik Wilk zapravo...",
+    "answers": {
+      "A": "Paketić maslaca",
+      "B": "Staklenka džema",
+      "C": "Karton mlijeka"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Film",
+    "question": "Pomućena raspoloženja, prekratkih ruku i bez ikakve želje za avanturama, maskota njemačkog dječjeg televizijskog kanala KiKA zapravo je...",
+    "answers": {
+      "A": "Krumpir",
+      "B": "Kruh",
+      "C": "Sir"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 4,
+    "topic": "Film",
+    "question": "Kako se zove vječito mrzovoljni kruh s njemačkog dječjeg televizijskog kanala KiKA koji je 2004. godine osvojio prestižnu televizijsku nagradu Grimme-Preis?",
+    "answers": {
+      "A": "Heinz",
+      "B": "Klaus",
+      "C": "Bernd"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
   {
     "type": "blitz",
     "difficulty": 3,

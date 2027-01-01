@@ -12,6 +12,201 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koji je belgijski brend luksuzne čokolade dobio ime po engleskoj plemkinji koja je, prema legendi, gola jahala ulicama Coventryja?",
+    "answers": {
+      "A": "Matilda",
+      "B": "Godiva",
+      "C": "Isabella"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koji je proizvođač automobilskih guma poznat po svojim prepoznatljivim reklamnim cepelinima koji se često pojavljuju iznad velikih sportskih događanja?",
+    "answers": {
+      "A": "Michelin",
+      "B": "Goodyear",
+      "C": "Bridgestone"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Wingfoot, stilizirano krilato stopalo inspirirano rimskim bogom Merkurom, prepoznatljiv je zaštitni znak kojeg proizvođača automobilskih guma?",
+    "answers": {
+      "A": "Bridgestone",
+      "B": "Goodyear",
+      "C": "Continental"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Od prašaka i kistova za otkrivanje otisaka prstiju, preko zaštitnih odijela i ambalaže za dokaze, pa sve do kompletnih mobilnih kriminalističkih laboratorija, širok je asortiman forenzičke opreme koje američke tvrtke?",
+    "answers": {
+      "A": "Honeywell",
+      "B": "Sirchie",
+      "C": "Securitas"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Američka tvrtka Sirchie, osnovana 1927. godine, svojim širokim asortimanom specijalizirane opreme opskrbljuje stručnjake diljem svijeta koji se bave...",
+    "answers": {
+      "A": "Geodezijom",
+      "B": "Forenzikom",
+      "C": "Arheologijom"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koja je talijanska tvrtka, čija ponuda uključuje modele Fleet i Attiva, poznata po proizvodnji električnih vozila za golf terene, turistička naselja i hotele?",
+    "answers": {
+      "A": "Italcar",
+      "B": "Iveco",
+      "C": "Piaggio"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Club Car, E-Z-GO i Italcar poznate su marke malih motornih vozila prvenstveno namijenjenih prijevozu igrača u kojem sportu?",
+    "answers": {
+      "A": "Kriketu",
+      "B": "Golfu",
+      "C": "Polu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koji je talijanski modni brend, osnovan 1982. godine, specijaliziran za proizvodnju odjeće i modnih dodataka namijenjenih prvenstveno igračima golfa?",
+    "answers": {
+      "A": "Fila",
+      "B": "Chervò",
+      "C": "Kappa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koja popularna internetska platforma za praćenje kretanja brodova u stvarnom vremenu u svojem logotipu ima dvije stilizirane strelice, žute i crvene boje?",
+    "answers": {
+      "A": "MarineTraffic",
+      "B": "VesselFinder",
+      "C": "FleetMon"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Stilizirani radar s koncentričnim krugovima i točkicama koje predstavljaju zrakoplove nalazi se u logotipu koje popularne platforme za praćenje zračnog prometa u stvarnom vremenu?",
+    "answers": {
+      "A": "FlightAware",
+      "B": "Plane Finder",
+      "C": "Flightradar24"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Kojom su bojom na interaktivnoj karti popularne platforme Flightradar24 najčešće prikazani zrakoplovi u letu?",
+    "answers": {
+      "A": "Plavom",
+      "B": "Crvenom",
+      "C": "Žutom"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Logotip kojeg hrvatskog modnog brenda sadrži zastavicu s bijelim križem koji oblikom podsjeća na skandinavski križ?",
+    "answers": {
+      "A": "Croata",
+      "B": "Galileo",
+      "C": "Varteks"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Koji hrvatski modni brend, poznat po muškoj odjeći, u svojem logotipu ima zastavicu s bijelim križem?",
+    "answers": {
+      "A": "Varteks",
+      "B": "Galileo",
+      "C": "Croata"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "Bijela sedmokraka zvijezda na svijetloplavoj podlozi zaštitni je znak kojeg danskog brodarskog giganta, jednog od najvećih svjetskih kontejnerskih prijevoznika?",
+    "answers": {
+      "A": "Hapag-Lloyd",
+      "B": "CMA CGM",
+      "C": "Maersk"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Brendovi",
+    "question": "U kojem američkom gradu košarkaši iz NBA lige i hokejaši iz NHL lige dijele dvoranu Little Caesars Arena, nazvanu po poznatom lancu pizzerija?",
+    "answers": {
+      "A": "Chicagu",
+      "B": "Detroitu",
+      "C": "Philadelphiji"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
   {
     "type": "blitz",
     "difficulty": 3,

@@ -12,6 +12,1605 @@
     "image": null,
     "correct_answer": "B"
   },
+    {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Puno prije Stankovićeve emisije 'Nedjeljom u dva', Vojo Šiljak, Željka Fattorini i Ratko Buljan vodili su omladinsku televizijsku emisiju 'Nedjeljom u...'?",
+    "answers": {
+      "A": "Pet",
+      "B": "Sedam",
+      "C": "Devet"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Prije nego što je Aleksandar Stanković 2000. godine počeo voditi emisiju 'Nedjeljom u dva', Aleksandar Saša Zalepugin proslavio se vođenjem televizijske emisije 'Nedjeljom...'?",
+    "answers": {
+      "A": "U podne",
+      "B": "Popodne",
+      "C": "Navečer"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Nekadašnji pomorac, a kasnije jedan od najprepoznatljivijih glasova Radio Splita, Jadran Marinković punih je 35 godina uređivao i vodio koju kultnu emisiju Hrvatskoga radija, pokrenutu 1952. godine?",
+    "answers": {
+      "A": "Pomorska večer",
+      "B": "Tisuću bisera",
+      "C": "Radio Jadran"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U nazivu radijske emisije posvećene životu na hrvatskim otocima, čiji je jedan od prvih voditelja bio Jadran Marinković, otoci se simbolično uspoređuju s tisuću čega?",
+    "answers": {
+      "A": "Zvijezda",
+      "B": "Bisera",
+      "C": "Dragulja"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Subotnja emisija Drugog programa Hrvatskoga radija, koju je Jadran Marinković tri godine vodio iz splitskog studija, u svojem je nazivu sadržavala ime kojeg mora?",
+    "answers": {
+      "A": "Jadranskog",
+      "B": "Sredozemnog",
+      "C": "Jonskog"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "'Sridom u sridu', 'Četvrkom u četvrtu' i 'Tisuću bisera' emisije su koje je tijekom svoje radijske karijere vodio...",
+    "answers": {
+      "A": "Vojo Šiljak",
+      "B": "Oliver Mlakar",
+      "C": "Jadran Marinković"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Prije Stankovićeve emisije 'Nedjeljom u dva', Vojo Šiljak još je 1965. godine započeo televizijsku karijeru u emisiji 'Nedjeljom u...'?",
+    "answers": {
+      "A": "Pet",
+      "B": "Sedam",
+      "C": "Devet"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Naziv kultne radijske emisije Voje Šiljka i Zvonka Zmazeka, pokrenute 1969. godine, nastao je tijekom vožnje taksijem. U koji je drevni grad taj taksi simbolično vozio?",
+    "answers": {
+      "A": "Babilon",
+      "B": "Tokio",
+      "C": "Kairo"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Zagreb i Beograd od 1972. do 1990. godine subotom je povezivala zajednička radijska emisija nazvana 'Zeleni...'?",
+    "answers": {
+      "A": "Signal",
+      "B": "Val",
+      "C": "Megaherc"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Ime kojeg je poznatog sarajevskog glazbenog sastava nosila radijska emisija koju je Vojo Šiljak vodio još 1977. godine?",
+    "answers": {
+      "A": "Plavi orkestar",
+      "B": "Crvena jabuka",
+      "C": "Bijelo dugme"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Dvije suprotnosti i jedna naizgled nelogična kombinacija kriju se u nazivu televizijske emisije koju je Vojo Šiljak vodio od 1993. do 1995. godine. Njezin naziv je...",
+    "answers": {
+      "A": "Crno-bijelo u boji",
+      "B": "Jučer u budućnosti",
+      "C": "Glasno u tišini"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Vojo Šiljak, Dobroslav Silobrčić i Zvonko Zmazek smatraju se začetnicima televizijskog talk showa na našim prostorima zahvaljujući emisiji...",
+    "answers": {
+      "A": "Razgovori u ponoć",
+      "B": "Između četiri zida",
+      "C": "Mali noćni razgovori"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "'Dobri duh Zagreba', emisija ispunjena humorom, glazbom i razgovorima koju uređuje Vojo Šiljak, emitira se na kojem radiju?",
+    "answers": {
+      "A": "Radio Kaj",
+      "B": "Radio Sljeme",
+      "C": "Radio 101"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji dio ljudskog tijela povezuje Van Goghov autoportret iz 1889. godine, Tarantinov film 'Reservoir Dogs' i britansko-španjolski rat započet 1739. godine?",
+    "answers": {
+      "A": "Nos",
+      "B": "Oko",
+      "C": "Uho"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojom se igrom bave Bergmanov vitez Antonius Block, Netflixova Beth Harmon i velemajstor Mirko Czentovic iz pripovijetke Stefana Zweiga?",
+    "answers": {
+      "A": "Šahom",
+      "B": "Pokerom",
+      "C": "Dominom"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koju životinju pronalazimo na naslovnici albuma 'Animals' grupe Pink Floyd, među glavnim likovima Orwellove 'Životinjske farme' i u glavnoj ulozi filma 'Babe' iz 1995. godine?",
+    "answers": {
+      "A": "Ovcu",
+      "B": "Svinju",
+      "C": "Konja"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojim je predmetom začarana kraljica iz 'Snjeguljice' provjeravala svoju ljepotu, Carrollova Alisa kroz njega prolazila u drugi svijet, a Velázquez prikazao kraljevski par na slici 'Las Meninas'?",
+    "answers": {
+      "A": "Kristalnom kuglom",
+      "B": "Prozorom",
+      "C": "Zrcalom"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Što na leđima nose životinje na Dalíjevoj slici iz 1948. godine, kao i životinja koju je Bernini ovjekovječio na rimskom trgu Piazza della Minerva?",
+    "answers": {
+      "A": "Obeliske",
+      "B": "Križeve",
+      "C": "Fontane"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojim se predmetom Mary Poppins služi pri letenju, kojem je Renoir posvetio jednu svoju sliku, a Rihanna jedan od svojih najvećih glazbenih hitova?",
+    "answers": {
+      "A": "Šeširom",
+      "B": "Kišobranom",
+      "C": "Kovčegom"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koja boja povezuje jedno stvaralačko razdoblje Pabla Picassa, najpoznatiju rapsodiju Georgea Gershwina i pigment koji je proslavio francuskog umjetnika Yvesa Kleina?",
+    "answers": {
+      "A": "Zelena",
+      "B": "Crvena",
+      "C": "Plava"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojem su gradu nastali glazbeni sastav U2 i pisac 'Drakule' Bram Stoker, a u njemu se odvija i radnja Joyceova romana 'Uliks'?",
+    "answers": {
+      "A": "Dublinu",
+      "B": "Edinburghu",
+      "C": "Londonu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji broj dobivamo ako prebrojimo Kurosawine samuraje iz istoimenog filma, patuljke koji su ugostili Snjeguljicu ili pečate iz biblijske Knjige Otkrivenja?",
+    "answers": {
+      "A": "Pet",
+      "B": "Sedam",
+      "C": "Devet"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojim prijevoznim sredstvom putuju likovi romana 'Ubojstvo u Orient Expressu', preživjeli stanovnici Zemlje u filmu 'Snowpiercer' i učenici Hogwartsa na početku školske godine?",
+    "answers": {
+      "A": "Brodom",
+      "B": "Autobusom",
+      "C": "Vlakom"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Među četvoricom Beatlesa samo je jedan dobio 'svoj' krater na planetu Merkuru. Riječ je o...",
+    "answers": {
+      "A": "Paulu McCartneyju",
+      "B": "Ringu Starru",
+      "C": "Johnu Lennonu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je od navedenih istraživača dobio 'svoje' more, ali ne na Zemlji, nego na Mjesecu?",
+    "answers": {
+      "A": "Alexander von Humboldt",
+      "B": "David Livingstone",
+      "C": "James Cook"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Točka u svjetskim oceanima najudaljenija od bilo kojeg kopna svoje ime duguje kojem književnom liku?",
+    "answers": {
+      "A": "Robinsonu Crusoeu",
+      "B": "Kapetanu Nemu",
+      "C": "Lemuelu Gulliveru"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Na popisu prirodnih satelita Urana, zahvaljujući imenima svojih književnih likova, posebno se ističe...",
+    "answers": {
+      "A": "Charles Dickens",
+      "B": "Oscar Wilde",
+      "C": "William Shakespeare"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je od navedenih američkih predsjednika dobio 'svoj' glavni grad na afričkom kontinentu?",
+    "answers": {
+      "A": "James Monroe",
+      "B": "Thomas Jefferson",
+      "C": "Abraham Lincoln"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "I jedna južnoamerička država i službena valuta Venezuele svoje nazive duguju kojem revolucionaru?",
+    "answers": {
+      "A": "Joséu de San Martínu",
+      "B": "Simónu Bolívaru",
+      "C": "Antoniju Joséu de Sucreu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Osim u povijesti ratovanja, ime kojeg britanskog vojskovođe susrećemo i u svijetu obuće, u nazivu jedne vrste gumenih čizama?",
+    "answers": {
+      "A": "Lorda Nelsona",
+      "B": "Lorda Raglana",
+      "C": "Vojvode Wellingtona"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Desert od breskve i posebna vrsta tosta na jelovnicima nose ime koje operne pjevačice?",
+    "answers": {
+      "A": "Nellie Melbe",
+      "B": "Marije Callas",
+      "C": "Montserrat Caballé"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Od navedenih nordijskih bogova, svoje mjesto u periodnom sustavu kemijskih elemenata pronašao je...",
+    "answers": {
+      "A": "Odin",
+      "B": "Thor",
+      "C": "Loki"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je od navedenih slikara, osim vlastitih umjetničkih djela, svijetu ostavio i posebnu nijansu plave boje koja nosi njegovo prezime?",
+    "answers": {
+      "A": "Henri Matisse",
+      "B": "Claude Monet",
+      "C": "Yves Klein"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Čije prezime označava slovo G u G-točki?",
+    "answers": {
+      "A": "Josepha Goldbergera",
+      "B": "Davida Ginsberga",
+      "C": "Ernsta Gräfenberga"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Čiji se grob nalazi na malenom otoku usred umjetnog jezera?",
+    "answers": {
+      "A": "Marilyn Monroe",
+      "B": "Princeze Diane",
+      "C": "Marije Antoanete"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koliko pilona, odnosno visokih nosivih stupova na koje su pričvršćene čelične zatege, ima Pelješki most?",
+    "answers": {
+      "A": "6",
+      "B": "8",
+      "C": "10"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji geometrijski lik čini svaku od četiriju bočnih stranica prepoznatljive staklene piramide ispred pariškog muzeja Louvre?",
+    "answers": {
+      "A": "Trapez",
+      "B": "Trokut",
+      "C": "Romb"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako se u bibliotekarstvu naziva oznaka koja omogućuje pronalaženje određene knjige na njezinu mjestu u knjižnici?",
+    "answers": {
+      "A": "Signatura",
+      "B": "Nomenklatura",
+      "C": "Bibliografija"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako nazivamo sustav označavanja polica i pretinaca koji kombinira slova i brojeve, primjerice A1, B3 ili C5?",
+    "answers": {
+      "A": "Kronološki",
+      "B": "Alfanumerički",
+      "C": "Hijeroglifski"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Na čemu ćemo u knjižnici najčešće pronaći signaturu poput '821.133.1 LEB L'?",
+    "answers": {
+      "A": "Na knjizi",
+      "B": "Na polici",
+      "C": "Na regalu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koja je jednoznamenkasta brojčana oznaka u Univerzalnoj decimalnoj klasifikaciji, koja se koristi u knjižnicama, ostavljena slobodnom od 1963. godine?",
+    "answers": {
+      "A": "0",
+      "B": "4",
+      "C": "9"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Ako na hrptu knjige pronađemo signaturu '821.133.1 HUG z', kojoj književnosti pripada to djelo prema Univerzalnoj decimalnoj klasifikaciji?",
+    "answers": {
+      "A": "Talijanskoj",
+      "B": "Njemačkoj",
+      "C": "Francuskoj"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U knjižničnoj signaturi '821.133.1 HUG z' slova HUG upućuju na Victora Hugoa, dok malo slovo 'z' označava početno slovo čega?",
+    "answers": {
+      "A": "Naslova knjige",
+      "B": "Žanra knjige",
+      "C": "Mjesta izdavanja"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koje područje ljudskog znanja dijeli istu glavnu skupinu sa sportom u Univerzalnoj decimalnoj klasifikaciji?",
+    "answers": {
+      "A": "Medicina",
+      "B": "Umjetnost",
+      "C": "Povijest"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Ako su knjige u knjižnici razvrstane prema Univerzalnoj decimalnoj klasifikaciji, djela o kršćanstvu, islamu i budizmu pripadat će kojoj glavnoj brojčanoj skupini?",
+    "answers": {
+      "A": "2",
+      "B": "5",
+      "C": "8"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U Univerzalnoj decimalnoj klasifikaciji, kojom se knjige razvrstavaju prema područjima ljudskog znanja, glavne skupine označene su znamenkama od 0 do 9, no koju znamenku ipak nećemo pronaći kao oznaku glavne skupine jer je od 1963. godine ostavljena slobodnom?",
+    "answers": {
+      "A": "0",
+      "B": "4",
+      "C": "9"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Što ćemo pronaći pod signaturom poput '821.111-2 SHA h'?",
+    "answers": {
+      "A": "Arhivski spis",
+      "B": "Knjigu",
+      "C": "Katastarsku česticu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U međunarodnom sustavu crtičnih kodova prefiksi 978 i 979 namijenjeni su knjigama, a simbolično su dodijeljeni kojoj izmišljenoj državi?",
+    "answers": {
+      "A": "Bookland",
+      "B": "Readland",
+      "C": "Paperland"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Belgijski pravnik Henri La Fontaine, jedan od tvoraca Univerzalne decimalne klasifikacije (UDK), 1913. godine dobio je Nobelovu nagradu u kojoj kategoriji?",
+    "answers": {
+      "A": "Književnost",
+      "B": "Mir",
+      "C": "Fizika"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Međunarodni standardni knjižni broj, poznat pod kraticom ISBN, do kraja 2006. godine sastojao se od deset znamenki. Od koliko se znamenki sastoji od 2007. godine?",
+    "answers": {
+      "A": "12",
+      "B": "15",
+      "C": "13"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Ako se na posljednjem mjestu desetoznamenkastog ISBN-a umjesto znamenke nalazi slovo X, koju brojčanu vrijednost ono predstavlja?",
+    "answers": {
+      "A": "0",
+      "B": "10",
+      "C": "100"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je američki knjižničar 1876. godine objavio prvu inačicu decimalne klasifikacije knjižnične građe, sustava koji nosi njegovo prezime i koji je poslužio kao temelj za razvoj Univerzalne decimalne klasifikacije (UDK)?",
+    "answers": {
+      "A": "Charles Cutter",
+      "B": "Melvil Dewey",
+      "C": "Henry Bliss"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Što ćemo u knjižnici koja koristi Deweyjevu decimalnu klasifikaciju pronaći pod oznakom 398.2?",
+    "answers": {
+      "A": "Bajke i legende",
+      "B": "Kuharske recepte",
+      "C": "Matematičke priručnike"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "ISBN služi za međunarodnu identifikaciju knjižnih izdanja, dok koja kratica ima sličnu ulogu kod novina i časopisa?",
+    "answers": {
+      "A": "ISMN",
+      "B": "ISSN",
+      "C": "ISRC"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Dok knjižna izdanja nose oznaku ISBN, koja međunarodna standardna oznaka služi za identifikaciju tiskanih notnih izdanja?",
+    "answers": {
+      "A": "ISMN",
+      "B": "ISAN",
+      "C": "ISSN"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Međunarodni standardni kod ISRC, odnosno International Standard Recording Code, služi za identifikaciju čega?",
+    "answers": {
+      "A": "Književnih djela",
+      "B": "Fotografija",
+      "C": "Zvučnih snimki"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojom ćemo međunarodnom standardnom oznakom identificirati audiovizualna djela poput filmova i televizijskih serija?",
+    "answers": {
+      "A": "ISBN",
+      "B": "ISAN",
+      "C": "ISMN"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Dok ISRC identificira pojedinačnu zvučnu snimku, koja međunarodna oznaka identificira samo glazbeno djelo, neovisno o izvođaču i broju njegovih izvedbi?",
+    "answers": {
+      "A": "ISWC",
+      "B": "ISSN",
+      "C": "ISAN"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U knjižničnoj signaturi '821.161.1-2 ČEH t' broj 821.161.1 označava rusku književnost, oznaka -2 dramsko djelo, slova ČEH prezime Čehov, a malo slovo 't' početak je naslova kojeg njegova djela?",
+    "answers": {
+      "A": "Tri godine",
+      "B": "Tri sestre",
+      "C": "Tuga"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Što se međunarodno identificira brojčanom oznakom ISBN, koja se od 2007. godine sastoji od 13 znamenki?",
+    "answers": {
+      "A": "Knjiga",
+      "B": "Časopis",
+      "C": "Zvučna snimka"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "S koliko puta većim povećanjem od prirodne veličine draguljari standardno pregledavaju dijamante?",
+    "answers": {
+      "A": "10 puta",
+      "B": "20 puta",
+      "C": "30 puta"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Ime koje engleske grofovije nalazimo u nazivu pasmine kojoj je pripadala slavna klonirana ovca Dolly?",
+    "answers": {
+      "A": "Somerset",
+      "B": "Kent",
+      "C": "Dorset"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koja je opereta francuskog skladatelja Edmonda Audrana iz 1880. godine popularizirala izraz koji je danas neizostavan dio sportskog svijeta, osobito olimpijskih igara i svjetskih prvenstava?",
+    "answers": {
+      "A": "La Mascotte",
+      "B": "Le Trophée",
+      "C": "Le Champion"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako se naziva automatski identifikacijski sustav kojim se odašilju podaci o položaju, brzini, smjeru kretanja i identitetu brodova?",
+    "answers": {
+      "A": "AIS",
+      "B": "ADS-B",
+      "C": "APRS"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako se naziva sustav za prijenos podataka putem radijskih valova koji omogućuje praćenje vozila, planinara i balona te razmjenu meteoroloških podataka?",
+    "answers": {
+      "A": "APRS",
+      "B": "ADS-B",
+      "C": "AIS"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Sustav VMS (Vessel Monitoring System) nadležnim službama prvenstveno omogućuje nadzor kojih plovila?",
+    "answers": {
+      "A": "Ribarskih brodova",
+      "B": "Putničkih kruzera",
+      "C": "Vojnih podmornica"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Pomoću sustava APRS, koji se temelji na prijenosu podataka putem radijskih valova, osim vozila i planinara možemo pratiti i kretanje kojih objekata u atmosferi?",
+    "answers": {
+      "A": "Meteoroloških balona",
+      "B": "Putničkih zrakoplova",
+      "C": "Umjetnih satelita"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Plutače, svjetionici i obalne postaje opremljeni sustavom AIS odašilju podatke putem kojih elektromagnetskih valova?",
+    "answers": {
+      "A": "Infracrvenih valova",
+      "B": "Radijskih valova",
+      "C": "Ultraljubičastih valova"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Većina vojnih podmornica proizvedenih u socijalističkoj Jugoslaviji dobila je imena po...",
+    "answers": {
+      "A": "Osobama",
+      "B": "Rijekama",
+      "C": "Gradovima"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Nekadašnja jugoslavenska vojna podmornica Soča nakon preuređenja za potrebe Hrvatske ratne mornarice dobila je ime po kojoj hrvatskoj planini?",
+    "answers": {
+      "A": "Biokovu",
+      "B": "Velebitu",
+      "C": "Dinari"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Godine 2015. s mosta Pont des Arts uklonjeno je oko milijun ljubavnih lokota koje su zaljubljeni parovi godinama pričvršćivali na njegovu ogradu. U koju su rijeku simbolično bacali ključeve tih lokota?",
+    "answers": {
+      "A": "Loaru",
+      "B": "Senu",
+      "C": "Ronu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Dok je 'aput' djeci na Grenlandu svakodnevna pojava tijekom zime, mnoga djeca u Etiopiji, Keniji i Kongu možda nikada neće vidjeti ono što se na njihovim jezicima naziva 'beredo', 'theluji' i 'neige'. O čemu je riječ?",
+    "answers": {
+      "A": "Mrazu",
+      "B": "Snijegu",
+      "C": "Tuči"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Za razliku od svojeg zastrašujućeg filmskog prikaza, originalna lutka iz zbirke Eda i Lorraine Warren zapravo je obična krpena lutka tipa Raggedy Ann. O kojoj je lutki riječ?",
+    "answers": {
+      "A": "Annabelle",
+      "B": "Okiku",
+      "C": "Brahms"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Duša serijskog ubojice Charlesa Leeja Raya u filmskom serijalu 'Child's Play' nastanjuje tijelo koje dječje igračke?",
+    "answers": {
+      "A": "Slappy",
+      "B": "Chucky",
+      "C": "Billy"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Posjetitelji muzeja Fort East Martello na Floridi prema lokalnoj legendi trebaju zatražiti dopuštenje prije fotografiranja jedne lutke, žele li izbjeći nesreću. Koje?",
+    "answers": {
+      "A": "Brahms",
+      "B": "Annabelle",
+      "C": "Robert"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Crvene spirale na obrazima, crna odijela i vožnja na triciklu prepoznatljiva su obilježja koje lutke iz horor filmova?",
+    "answers": {
+      "A": "Billy",
+      "B": "Chucky",
+      "C": "Slappy"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Stroga pravila ponašanja koja dadilja mora poštovati prilikom čuvanja porculanske lutke temelj su radnje horora 'The Boy' iz 2016. godine. Koje ime nosi ta lutka?",
+    "answers": {
+      "A": "Robert",
+      "B": "Brahms",
+      "C": "Billy"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Model 3 Generative Android puni je naziv filmske robotske lutke koja je programirana da bude idealna dječja prijateljica i zaštitnica. Pod kojim je imenom poznajemo?",
+    "answers": {
+      "A": "Annabelle",
+      "B": "Sophia",
+      "C": "M3GAN"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U japanskom budističkom hramu Mannenji na otoku Hokkaidu čuva se lutka kojoj, prema lokalnoj legendi, kosa misteriozno raste već desetljećima. Koje ime nosi?",
+    "answers": {
+      "A": "Okiku",
+      "B": "Sakura",
+      "C": "Akiko"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Književnik R. L. Stine u svojem serijalu 'Goosebumps' popularizirao je zlokobnu trbuhozborčevu lutku koja oživljava nakon izgovaranja čarobnih riječi. Riječ je o kojoj lutki?",
+    "answers": {
+      "A": "Chucky",
+      "B": "Slappy",
+      "C": "Robert"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Napuštena tvornica igračaka kompanije Playtime Co. mjesto je radnje popularne horor videoigre u kojoj igrače progoni visoko plavo stvorenje s dugim rukama i zastrašujućim osmijehom. Koje ime nosi?",
+    "answers": {
+      "A": "CatNap",
+      "B": "Kissy Missy",
+      "C": "Huggy Wuggy"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Najmarljiviji pomoćnici Djeda Mraza, zaduženi za izradu igračaka u njegovoj radionici, su...",
+    "answers": {
+      "A": "Patuljci",
+      "B": "Goblini",
+      "C": "Vilenjaci"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Zvijezda koja se tradicionalno postavlja na vrh božićnog drvca nosi naziv prema kojem biblijskom gradu?",
+    "answers": {
+      "A": "Nazaretu",
+      "B": "Betlehemu",
+      "C": "Jeruzalemu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Camorra, ’Ndrangheta i Sacra Corona Unita sve su redom talijanske...",
+    "answers": {
+      "A": "Kriminalne organizacije",
+      "B": "Političke stranke",
+      "C": "Navijačke skupine"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Boixos Nois, Biris Norte i Riazor Blues sve su redom španjolske...",
+    "answers": {
+      "A": "Kriminalne organizacije",
+      "B": "Navijačke skupine",
+      "C": "Marke piva"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "CDU, SPD, FDP i AfD sve su redom njemačke...",
+    "answers": {
+      "A": "Televizijske postaje",
+      "B": "Osiguravajuće kuće",
+      "C": "Političke stranke"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojem se glazbenom taktu tradicionalno izvodi valcer?",
+    "answers": {
+      "A": "2/4",
+      "B": "3/4",
+      "C": "4/4"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojim se glazbenim taktovima najčešće izvodi argentinski tango?",
+    "answers": {
+      "A": "2/4 i 4/4",
+      "B": "3/4 i 6/8",
+      "C": "5/4 i 7/8"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koliko koraka čini osnovni plesni obrazac valcera tijekom dva takta?",
+    "answers": {
+      "A": "4",
+      "B": "6",
+      "C": "8"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koliko koraka čini osnovni plesni obrazac argentinskog tanga poznat kao 'salida básica'?",
+    "answers": {
+      "A": "6",
+      "B": "8",
+      "C": "10"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Povodom 50. obljetnice 'Ulice Sezam' u SAD-u je 2019. godine izdana posebna serija od 16 čega?",
+    "answers": {
+      "A": "Kovanica",
+      "B": "Novčanica",
+      "C": "Poštanskih markica"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kermit iz Muppet Showa je...",
+    "answers": {
+      "A": "Žabac",
+      "B": "Pčelica",
+      "C": "Miš"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Prva Kermitova lutka izrađena je od starog kaputa majke Jima Hensona, a oči od prepolovljene loptice za...",
+    "answers": {
+      "A": "Stolni tenis",
+      "B": "Badminton",
+      "C": "Bilijar"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koju je pticu, jedan od najpoznatijih nacionalnih simbola SAD-a, Jim Henson odabrao za lik izrazito domoljubnog Sama iz 'The Muppet Showa'?",
+    "answers": {
+      "A": "Sivog sokola",
+      "B": "Bjeloglavog orla",
+      "C": "Zlatnog orla"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Posadu kojeg je američkog svemirskog šatla NASA 1981. godine budila skečem 'Pigs in Space' iz 'The Muppet Showa'?",
+    "answers": {
+      "A": "Challengera",
+      "B": "Columbije",
+      "C": "Discoveryja"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Statler i Waldorf, dvojica poznatih kritičara iz 'The Muppet Showa', dobili su imena po dvama poznatim njujorškim...",
+    "answers": {
+      "A": "Kazalištima",
+      "B": "Hotelima",
+      "C": "Neboderima"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je popularni naziv za glavni dobitak španjolske božićne lutrije čije se izvlačenje tradicionalno održava 22. prosinca svake godine?",
+    "answers": {
+      "A": "El Grande",
+      "B": "El Gordo",
+      "C": "El Dorado"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojoj je europskoj državi tradicija da stanovnici istog mjesta na božićnoj lutriji igraju na isti broj pa se nerijetko dogodi da gotovo čitav grad slavi dobitak, a 2011. godine iz jednog je mjesta sa svega 1.600 stanovnika podijeljeno čak 700 milijuna eura?",
+    "answers": {
+      "A": "Italija",
+      "B": "Španjolska",
+      "C": "Portugal"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je slavni iluzionist rođen u Budimpešti pod imenom Erik Weisz?",
+    "answers": {
+      "A": "David Copperfield",
+      "B": "Harry Houdini",
+      "C": "David Blaine"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koji je slavni britanski pisac bio blizak prijatelj Harryja Houdinija sve dok ih različiti pogledi na mogućnost komunikacije s mrtvima nisu razdvojili?",
+    "answers": {
+      "A": "Herbert George Wells",
+      "B": "Arthur Conan Doyle",
+      "C": "Rudyard Kipling"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Harry Houdini bio je...",
+    "answers": {
+      "A": "Iluzionist",
+      "B": "Diktator",
+      "C": "Sportaš"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Na rodnom listu Harryja Houdinija, suprotno njegovim tvrdnjama, kao mjesto rođenja navedena je...",
+    "answers": {
+      "A": "Budimpešta",
+      "B": "Barcelona",
+      "C": "Moskva"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "'Ako me ne upamte po fantastičnim trikovima, bar će me povijest pamtiti kao avijatičara', rekao je na svoj uobičajeno neskroman način...",
+    "answers": {
+      "A": "David Blaine",
+      "B": "David Copperfield",
+      "C": "Harry Houdini"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojem se slavnom iluzionistu pripisuje prvi kontrolirani let avionom na motorni pogon na tlu Australije, izveden 1910. godine u francuskom dvokrilcu 'Voisin'?",
+    "answers": {
+      "A": "Harry Kellar",
+      "B": "Harry Houdini",
+      "C": "Howard Thurston"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Naziv kojeg srednjovjekovnog oružja s teškom metalnom glavom danas u prenesenom značenju koristimo za glupu osobu?",
+    "answers": {
+      "A": "Samostrel",
+      "B": "Buzdovan",
+      "C": "Hele barda"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako se zove prvi hrvatski satelit, dimenzija svega 10 × 10 × 10 centimetara, koji je 21. prosinca 2024. godine iz Kalifornije lansiran u svemir raketom Falcon 9?",
+    "answers": {
+      "A": "CroCube",
+      "B": "CroSat",
+      "C": "CroSpace"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Pod kojim je nadimkom, koji u prijevodu sa španjolskog znači 'Debeljko', poznata glavna nagrada tradicionalne španjolske božićne lutrije čije se izvlačenje održava 22. prosinca?",
+    "answers": {
+      "A": "El Gordo",
+      "B": "El Grande",
+      "C": "El Rico"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kojih je dimenzija bio CroCube, prvi hrvatski satelit, lansiran 21. prosinca 2024. godine raketom Falcon 9?",
+    "answers": {
+      "A": "10 × 10 × 10 cm",
+      "B": "30 × 30 × 30 cm",
+      "C": "50 × 50 × 50 cm"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Nadimak njujorških košarkaša Knicks skraćenica je naziva 'Knickerbockers', povezanog s karakterističnim hlačama stegnutima ispod koljena kakve su na području današnjeg New Yorka u 17. stoljeću nosili...",
+    "answers": {
+      "A": "Engleski doseljenici",
+      "B": "Nizozemski doseljenici",
+      "C": "Francuski doseljenici"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojoj je legendarnoj dvorani Muhammad Ali 1971. godine doživio prvi poraz u profesionalnoj karijeri, a Billy Joel 53 godine kasnije održao svoj jubilarni 150. koncert?",
+    "answers": {
+      "A": "Oakland Areni",
+      "B": "Madison Square Gardenu",
+      "C": "Royal Albert Hallu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Što se od navedenog nalazi neposredno iznad željezničkog kolodvora Pennsylvania Station, poznatijeg kao Penn Station?",
+    "answers": {
+      "A": "Empire State Building",
+      "B": "Madison Square Garden",
+      "C": "Rockefeller Center"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Koja od navedenih engleskih riječi označava grumen zlata?",
+    "answers": {
+      "A": "Nugget",
+      "B": "Drumstick",
+      "C": "Fry"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Mike i Marian Ilitch, osnivači lanca pizzerija 'Little Caesars', koji se ubraja među tri najveća u SAD-u, Amerikanci su kojeg podrijetla?",
+    "answers": {
+      "A": "Hrvatskog",
+      "B": "Makedonskog",
+      "C": "Grčkog"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Pod kojom se troslovnom ICAO zrakoplovnom oznakom vodi simbolični operater 'British Airways Santa', namijenjen Djedu Mrazu?",
+    "answers": {
+      "A": "XMS",
+      "B": "SNT",
+      "C": "XMA"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U poznatoj dječjoj priči 'Djed i repa', nakon djeda, bake, unuke, psića Žuće i mace, tko posljednji pomaže iščupati repu?",
+    "answers": {
+      "A": "Zec",
+      "B": "Miš",
+      "C": "Jež"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Djed, baka, unuka, psić Žućo, maca i miš zajedno pokušavaju...",
+    "answers": {
+      "A": "Iščupati repu",
+      "B": "Pročitati bajku",
+      "C": "Spasiti ovčice"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Kako se naziva duga, raskošna perika s brojnim uvojcima koja je postala popularna na europskim dvorovima za vrijeme vladavine francuskog kralja Luja XIV.?",
+    "answers": {
+      "A": "Alonž-perika",
+      "B": "Pompadour-perika",
+      "C": "Fontange-perika"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U meksičkom gradu Oaxaci dva dana prije Božića održava se neobično natjecanje u izradi skulptura od posebno uzgojenih primjeraka jedne vrste povrća, a riječ je o...",
+    "answers": {
+      "A": "Ciklama",
+      "B": "Rotkvicama",
+      "C": "Mrkvama"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojem se gradu uvijek na Badnjak tradicionalno okupljaju klape ispod neobičnog gradskog sata čiji brojčanik umjesto uobičajenih 12 prikazuje 24 sata?",
+    "answers": {
+      "A": "Šibeniku",
+      "B": "Zadru",
+      "C": "Splitu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U nekadašnjoj prijestolnici Sijama, gradu Ayutthayi, ulogu Djeda Mraza tradicionalno preuzimaju slonovi dijeleći božićne darove školarcima. U kojoj se azijskoj državi nalazi taj grad?",
+    "answers": {
+      "A": "Tajlandu",
+      "B": "Kambodži",
+      "C": "Mjanmaru"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Pronašavši na engleskoj plaži fosilizirani zub s neobičnim izbočinama nalik potplatu gumene čizme, dvanaestogodišnja Jess Davey prema procjeni znanstvenika najvjerojatnije je otkrila ostatak?",
+    "answers": {
+      "A": "Runastog nosoroga",
+      "B": "Stepskog mamuta",
+      "C": "Golemog jelena"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "U kojem je podravskom gradu pijetao glavni junak legende o obrani grada od Osmanlija, a deve jedna od glavnih turističkih atrakcija pokraj utvrde Stari grad?",
+    "answers": {
+      "A": "Đurđevcu",
+      "B": "Koprivnici",
+      "C": "Ludbregu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 1,
+    "topic": "svastara",
+    "question": "Prema šaljivom objašnjenju američko-kanadskog vojnog zapovjedništva NORAD, koju vrstu zračenja emitira Rudolphov crveni nos omogućujući njihovim satelitima da prate kretanje Djeda Mraza?",
+    "answers": {
+      "A": "Ultraljubičasto",
+      "B": "Infracrveno",
+      "C": "Mikrovalno"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
   {
     "type": "blitz",
     "difficulty": 1,

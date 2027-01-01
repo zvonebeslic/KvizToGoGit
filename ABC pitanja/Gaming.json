@@ -12,6 +12,175 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "U kojoj horor videoigri iz 2024. godine čudovišta mogu reagirati čak i na zvukove koje igrač proizvodi u stvarnom životu ako je uključen mikrofon?",
+    "answers": {
+      "A": "Silent Hill 2",
+      "B": "A Quiet Place: The Road Ahead",
+      "C": "Resident Evil Village"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Sir Daniel Fortesque, oživljeni kostur srednjovjekovnog viteza koji pokušava opravdati legendu o vlastitom herojstvu, glavni je lik koje videoigre iz 1998. godine?",
+    "answers": {
+      "A": "MediEvil",
+      "B": "Castlevania",
+      "C": "Soul Reaver"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Iako ga je povijest kraljevstva Gallowmere zapamtila kao velikog ratnog junaka, Sir Daniel Fortesque iz videoigre MediEvil poginuo je već od prve ispaljene strijele u bitci, koja ga je pogodila u...",
+    "answers": {
+      "A": "Grlo",
+      "B": "Oko",
+      "C": "Srce"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "U nedostatku oružja, Sir Daniel Fortesque iz videoigre MediEvil može odvojiti dio vlastitog kostura i njime se boriti protiv neprijatelja. Riječ je o kostima...",
+    "answers": {
+      "A": "Desne noge",
+      "B": "Prsnoga koša",
+      "C": "Lijeve ruke"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Stotinu godina nakon svoje smrti, iz groba se vraća srednjovjekovni vitez koji dobiva novu priliku dokazati svoje herojstvo. Pod kojim je imenom poznat taj neobični junak serijala videoigara MediEvil?",
+    "answers": {
+      "A": "Sir Arthur Pendragon",
+      "B": "Sir Daniel Fortesque",
+      "C": "Sir Gabriel Belmont"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "U potrazi za malenim krznenim stvorenjima zvanim Gobbosi koje je zarobio zli barun Dante u svojoj se prvoj videoigri 1997. godine našao koji zeleni krokodil s ruksakom na leđima?",
+    "answers": {
+      "A": "Gex",
+      "B": "Croc",
+      "C": "Kao"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Zbog krađe djedove zlatne narukvice u borbu protiv zlih svinja u istoimenoj se videoigri za PlayStation upustio koji dječak ružičaste kose?",
+    "answers": {
+      "A": "Tomba",
+      "B": "Klonoa",
+      "C": "Rayman"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Zahvaljujući svemirskom odijelu koje je igrom slučaja palo s neba, obična je glista 1994. godine postala superjunak iz svijeta videoigara poznat pod kojim imenom?",
+    "answers": {
+      "A": "Super Worm Willy",
+      "B": "Spaceworm Jack",
+      "C": "Earthworm Jim"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Pogodbu sa samom Smrću kako bi se vratio među žive i povratio svoje kraljevstvo sklopio je koji vitez iz Capcomove videoigre s podnaslovom 'Ghosts to Glory'?",
+    "answers": {
+      "A": "Maximo",
+      "B": "Dante",
+      "C": "Alucard"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "U kultnoj arkadnoj videoigri 'Ghosts 'n Goblins' već nakon prvog neprijateljskog udarca bez oklopa ostaje i spašavanje otete princeze u gaćama nastavlja vitez imena...",
+    "answers": {
+      "A": "Roland",
+      "B": "Arthur",
+      "C": "Lancelot"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Pad u bazen tamne energije pretvorio je kojeg junaka iz svijeta videoigara u narančastog križanca vidre i lasice koji većinu vremena provodi na ramenu svojeg najboljeg prijatelja Jaka?",
+    "answers": {
+      "A": "Clanka",
+      "B": "Rippera",
+      "C": "Daxtera"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "U društvu vretenca Sparxa svoje je prve pustolovine na PlayStationu 1998. godine započeo koji maleni ljubičasti zmaj iz svijeta videoigara?",
+    "answers": {
+      "A": "Spyro",
+      "B": "Draco",
+      "C": "Sparky"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Gaming",
+    "question": "Neuspjelim eksperimentom doktora Nea Cortexa u videoigri iz 1996. godine nastao je koji narančasti tobolčar u plavim hlačama koji će postati jedna od najprepoznatljivijih neslužbenih maskota PlayStationa?",
+    "answers": {
+      "A": "Banjo",
+      "B": "Crash Bandicoot",
+      "C": "Conker"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
   {
     "type": "blitz",
     "difficulty": 3,

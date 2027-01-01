@@ -13,6 +13,1434 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Ćamila Mičijević, Andrea Penezić i Katarina Ježić sve su se profesionalno bavile kojim sportom?",
+    "answers": {
+      "A": "Odbojkom",
+      "B": "Košarkom",
+      "C": "Rukometom"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je hrvatski sportaš nastupao za reprezentaciju Jugoslavije i u rukometu i u vaterpolu, osvojivši u vaterpolu olimpijsko srebro u Tokiju 1964. godine?",
+    "answers": {
+      "A": "Zlatko Šimenc",
+      "B": "Zdravko Ježić",
+      "C": "Marijan Žužej"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Imate 33% šanse da na ovo pitanje odgovorite točno! Hrvatski sportaš Zlatko Šimenc u svojoj je bogatoj sportskoj karijeri za reprezentaciju Jugoslavije odigrao 101 susret u vaterpolu te 25 u rukometu. U kojem je od ta dva sporta osvojio srebrnu olimpijsku medalju?",
+    "answers": {
+      "A": "Vaterpolu",
+      "B": "Rukometu",
+      "C": "Oboje"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojem je još sportu, osim vaterpola, hrvatski sportaš Zlatko Šimenc tijekom svoje bogate sportske karijere nastupao za reprezentaciju Jugoslavije?",
+    "answers": {
+      "A": "Košarci",
+      "B": "Rukometu",
+      "C": "Nogometu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Jedan trg u Zagrebu, sportska dvorana u Zadru i hrvatski košarkaški kup nose ime istog sportaša. O kome je riječ?",
+    "answers": {
+      "A": "Draženu Petroviću",
+      "B": "Krešimiru Ćosiću",
+      "C": "Petru Skansiju"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Iako nikada nije zaigrao u NBA ligi, 1996. godine posthumno je primljen u prestižnu košarkašku Kuću slavnih u Springfieldu. Riječ je o kojem hrvatskom košarkašu?",
+    "answers": {
+      "A": "Krešimiru Ćosiću",
+      "B": "Nikoli Plećašu",
+      "C": "Damiru Šolmanu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Broj 11 na košarkaškom dresu američkog Sveučilišta Brigham Young umirovljen je 2006. godine u čast kojeg hrvatskog sportaša?",
+    "answers": {
+      "A": "Tonija Kukoča",
+      "B": "Dina Rađe",
+      "C": "Krešimira Ćosića"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Iz SAD-a se nije vratio samo s košarkaškim iskustvom nego i s novom vjerom, a zaslužan je i za osnivanje mormonske zajednice u Hrvatskoj. O kome je riječ?",
+    "answers": {
+      "A": "Krešimiru Ćosiću",
+      "B": "Mirku Novoselu",
+      "C": "Stojku Vrankoviću"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Ciudad de México i Montreal donijeli su mu olimpijska srebra, a Moskva olimpijsko zlato. Iza tih triju medalja krije se ime kojeg hrvatskog košarkaša?",
+    "answers": {
+      "A": "Nikole Plećaša",
+      "B": "Krešimira Ćosića",
+      "C": "Petra Skansija"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Košarkaški parket nakon završetka sportske karijere zamijenio je i diplomatskom službom, postavši 1992. godine zamjenik hrvatskog veleposlanika u SAD-u. O kojem je sportašu riječ?",
+    "answers": {
+      "A": "Franji Arapoviću",
+      "B": "Mihovilu Nakiću",
+      "C": "Krešimiru Ćosiću"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Zadar, Provo, Ljubljana, Bologna i Zagreb gradovi su u kojima je tijekom svoje igračke karijere nastupao koji hrvatski košarkaški velikan?",
+    "answers": {
+      "A": "Krešimir Ćosić",
+      "B": "Dražen Petrović",
+      "C": "Toni Kukoč"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Grb kojeg hrvatskog košarkaškog kluba svojim izgledom podsjeća na Pac-Mana, legendarnog lika iz istoimene videoigre?",
+    "answers": {
+      "A": "Zadar",
+      "B": "Cibona",
+      "C": "Split"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Kako se naziva zrakoplovni sport u kojem pilot polijeće trčeći niz padinu, a za održavanje u zraku koristi fleksibilno krilo i uzlazne zračne struje?",
+    "answers": {
+      "A": "Skydiving",
+      "B": "Paragliding",
+      "C": "Wingsuit flying"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Na Velikoj nagradi Abu Dhabija 2009. godine posljednji je put u povijesti Formule 1 doliveno gorivo u bolid tijekom utrke. Koji je vozač bio za njegovim upravljačem?",
+    "answers": {
+      "A": "Giancarlo Fisichella",
+      "B": "Jarno Trulli",
+      "C": "Rubens Barrichello"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Jarno Trulli na Velikoj nagradi Abu Dhabija postao je posljednji vozač u povijesti Formule 1 kojem je tijekom utrke doliveno gorivo u bolid. Koje se godine to dogodilo?",
+    "answers": {
+      "A": "2009.",
+      "B": "2010.",
+      "C": "2011."
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Jarno Trulli je na Velikoj nagradi Abu Dhabija 2009. godine postao posljednji vozač u povijesti Formule 1 koji je tijekom utrke...",
+    "answers": {
+      "A": "Zamijenio bolid",
+      "B": "Dolio gorivo",
+      "C": "Startao iz boxa i pobijedio"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Na Velikoj nagradi Velike Britanije 1998. godine jedan je vozač Formule 1 pobijedio prošavši ciljnu liniju kroz boks, u koji je u posljednjem krugu ušao radi odsluživanja kazne. O kojem je vozaču riječ?",
+    "answers": {
+      "A": "Mika Häkkinen",
+      "B": "Michael Schumacher",
+      "C": "David Coulthard"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koliko je ukupno krugova za podbacivanje paka označeno na igralištu za hokej na ledu?",
+    "answers": {
+      "A": "3",
+      "B": "5",
+      "C": "7"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Na igralištu za hokej na ledu označeno je pet krugova za podbacivanje paka, a koliko je ukupno označeno točaka za njegovo podbacivanje?",
+    "answers": {
+      "A": "6",
+      "B": "7",
+      "C": "9"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Europsko prvenstvo u rukometu za muškarce 2026. godine organizirale su Danska, Norveška i Švedska, a godinu dana ranije Svjetsko prvenstvo Danska, Norveška i...",
+    "answers": {
+      "A": "Hrvatska",
+      "B": "Švedska",
+      "C": "Njemačka"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih rukometaša nikada nije osvojio zlatnu medalju s hrvatskom seniorskom reprezentacijom na Olimpijskim igrama, svjetskim ili europskim prvenstvima?",
+    "answers": {
+      "A": "Igor Vori",
+      "B": "Domagoj Duvnjak",
+      "C": "Drago Vuković"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojoj se londonskoj palači, među ljubiteljima ovog sporta poznatoj pod nadimkom 'Ally Pally', tradicionalno održava PDC-ovo Svjetsko prvenstvo u pikadu?",
+    "answers": {
+      "A": "Crystal Palace",
+      "B": "Alexandra Palace",
+      "C": "Kensington Palace"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojem je sportu Zakira Pušina, proglašena najboljom sportašicom Bosne i Hercegovine za 2026. godinu u izboru Nezavisnih novina i BHRT-a, osvojila zlatnu medalju na Mediteranskim igrama u Tarantu iste godine?",
+    "answers": {
+      "A": "Streličarstvu",
+      "B": "Mačevanju",
+      "C": "Streljaštvu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Bullsi, Cubsi, Blackhawksi i Bearsi predstavljaju koji američki grad?",
+    "answers": {
+      "A": "Boston",
+      "B": "Chicago",
+      "C": "Denver"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Pistonsi, Tigersi, Red Wingsi i Lionsi predstavljaju koji američki grad?",
+    "answers": {
+      "A": "Detroit",
+      "B": "Dallas",
+      "C": "Cleveland"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Sixersi, Philliesi, Flyersi i Eaglesi svoje domaće utakmice igraju u kojem američkom gradu?",
+    "answers": {
+      "A": "Pittsburghu",
+      "B": "Washingtonu",
+      "C": "Philadelphiji"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Knicksi, Yankeesi, Rangersi i Giantsi u svojim službenim nazivima nose ime kojeg američkog grada?",
+    "answers": {
+      "A": "New Yorka",
+      "B": "Miamija",
+      "C": "Bostona"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Lakersi, Dodgersi, Kingsi i Ramsi samo su neke od sportskih momčadi koje predstavljaju jedan kalifornijski grad, a riječ je o...",
+    "answers": {
+      "A": "San Franciscu",
+      "B": "Los Angelesu",
+      "C": "San Diegu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Irski vilenjak imena Lucky koji na prstu vrti košarkašku loptu nalazi se na grbu koje NBA momčadi?",
+    "answers": {
+      "A": "Milwaukee Bucksa",
+      "B": "Boston Celticsa",
+      "C": "Utah Jazza"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Popularnost Spielbergova filma 'Jurassic Park' (Jurski park) utjecala je na odabir imena koje NBA momčadi?",
+    "answers": {
+      "A": "Toronto Raptorsa",
+      "B": "Charlotte Hornetsa",
+      "C": "Memphis Grizzliesa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Zlatna groznica koja je u 19. stoljeću zahvatila područje američke savezne države Colorado poslužila je kao inspiracija za ime...",
+    "answers": {
+      "A": "Phoenix Sunsa",
+      "B": "Golden State Warriorsa",
+      "C": "Denver Nuggetsa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Iz kanadskog Vancouvera 2001. godine u američku saveznu državu Tennessee preselili su se...",
+    "answers": {
+      "A": "Minnesota Timberwolvesi",
+      "B": "Memphis Grizzliesi",
+      "C": "Oklahoma City Thunder"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Shaquillea O'Neala 1992. godine, a dvanaest godina kasnije i Dwighta Howarda, kao prvi izbor NBA drafta odabrala je ista momčad, i to...",
+    "answers": {
+      "A": "Orlando Magic",
+      "B": "Houston Rockets",
+      "C": "Miami Heat"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "'Green Monster' (Zeleno čudovište) naziv je za visoki zeleni zid na stadionu Fenway Park, domu koje bejzbolske momčadi?",
+    "answers": {
+      "A": "Cincinnati Redsa",
+      "B": "Oakland Athleticsa",
+      "C": "Boston Red Soxa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Navijači koje bejzbolske momčadi u kajacima u uvali McCovey Cove čekaju da neka od udarenih loptica završi u moru?",
+    "answers": {
+      "A": "San Francisco Giantsa",
+      "B": "San Diego Padresa",
+      "C": "Seattle Marinersa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Bejzbolska loptica preko koje se proteže pomorska ruža vjetrova prepoznatljiv je simbol...",
+    "answers": {
+      "A": "Pittsburgh Piratesa",
+      "B": "Seattle Marinersa",
+      "C": "Miami Marlinsa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Prva momčad izvan SAD-a koja je osvojila World Series u bejzbolu, a potom već sljedeće godine i obranila naslov, bili su...",
+    "answers": {
+      "A": "Montreal Exposi",
+      "B": "Vancouver Canucksi",
+      "C": "Toronto Blue Jaysi"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Zahvaljujući važnoj ulozi svoga grada u američkom svemirskom programu, bejzbolska momčad koja se nekoć zvala 'Colt .45s' danas nosi ime...",
+    "answers": {
+      "A": "Houston Astros",
+      "B": "Washington Nationals",
+      "C": "Texas Rangers"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Legendarni Mario Lemieux, Stanleyjev je kup osvajao i kao igrač i kao suvlasnik iste hokejaške momčadi, a riječ je o...",
+    "answers": {
+      "A": "Edmonton Oilersima",
+      "B": "Pittsburgh Penguinsima",
+      "C": "Montreal Canadiensima"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Nakon preseljenja iz kanadskog Québeca 1995. godine, dotadašnji Nordiquesi već su u prvoj sezoni pod novim imenom osvojili Stanleyjev kup kao...",
+    "answers": {
+      "A": "Carolina Hurricanes",
+      "B": "Tampa Bay Lightning",
+      "C": "Colorado Avalanche"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Disneyjev film iz 1992. godine o dječjoj hokejaškoj momčadi poslužio je kao inspiracija za izvorno ime kojeg NHL kluba?",
+    "answers": {
+      "A": "Anaheim Ducksa",
+      "B": "San Jose Sharksa",
+      "C": "Arizona Coyotesa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Već u šestoj sezoni nastupanja u NHL-u, pobjedom nad Florida Panthersima u finalu 2023. godine, do svog prvog Stanleyjeva kupa stigli su...",
+    "answers": {
+      "A": "Seattle Krakeni",
+      "B": "Vegas Golden Knightsi",
+      "C": "Nashville Predatorsi"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Čak 31 vrh i 17 žila ima javorov list koji se nalazi na grbu koje kanadske hokejaške momčadi?",
+    "answers": {
+      "A": "Vancouver Canucksa",
+      "B": "Ottawa Senatorsa",
+      "C": "Toronto Maple Leafsa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Prepoznatljiva žuta pokrivala za glavu u obliku komada sira zaštitni su znak navijača...",
+    "answers": {
+      "A": "Green Bay Packersa",
+      "B": "Buffalo Billsa",
+      "C": "Pittsburgh Steelersa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Srebrne kacige s velikom plavom zvijezdom tradicionalno nose igrači koje momčadi američkog nogometa?",
+    "answers": {
+      "A": "Houston Texansa",
+      "B": "Dallas Cowboysa",
+      "C": "Tennessee Titansa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Sedamnaest utakmica, sedamnaest pobjeda i osvojen Super Bowl obilježili su savršenu sezonu 1972. godine koju su odigrali...",
+    "answers": {
+      "A": "San Francisco 49ersi",
+      "B": "New England Patriotsi",
+      "C": "Miami Dolphinsi"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Jedna od najpoznatijih pjesama Edgara Allana Poea zaslužna je za ime koje momčadi američkog nogometa?",
+    "answers": {
+      "A": "Baltimore Ravensa",
+      "B": "Atlanta Falconsa",
+      "C": "Seattle Seahawksa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Pod vodstvom trenera Andyja Reida i quarterbacka Patricka Mahomesa do tri naslova pobjednika Super Bowla u razdoblju od 2020. do 2024. godine stigli su...",
+    "answers": {
+      "A": "Denver Broncosi",
+      "B": "Kansas City Chiefsi",
+      "C": "New England Patriotsi"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih američkih gradova nema nijednu momčad u NBA, NHL, MLB ili NFL ligi?",
+    "answers": {
+      "A": "Sacramento",
+      "B": "Austin",
+      "C": "Oklahoma City"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojem od navedenih gradova nećete pronaći nijednu momčad koja se natječe u jednoj od četiri najveće američke sportske lige?",
+    "answers": {
+      "A": "Hartfordu",
+      "B": "Buffalu",
+      "C": "Columbusu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Bez svog predstavnika u NBA, NHL, MLB i NFL ligi ostaje koji od navedenih američkih gradova?",
+    "answers": {
+      "A": "Jacksonville",
+      "B": "San Antonio",
+      "C": "Omaha"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Cavaliersi iz NBA lige, Guardiansi iz MLB lige i Brownsi iz NFL lige svoje domaće utakmice igraju u...",
+    "answers": {
+      "A": "Clevelandu",
+      "B": "Cincinnatiju",
+      "C": "Milwaukeeju"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Timberwolvesi iz NBA lige, Twinsi iz MLB lige i Vikingsi iz NFL lige svoje domaće utakmice igraju u...",
+    "answers": {
+      "A": "Milwaukeeju",
+      "B": "Minneapolisu",
+      "C": "Saint Paulu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Wizardsi iz NBA lige, Capitalsi iz NHL lige i Nationalsi iz MLB lige svoje domaće utakmice igraju u...",
+    "answers": {
+      "A": "Baltimoreu",
+      "B": "Pittsburghu",
+      "C": "Washingtonu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Iako u svom nazivu nose ime savezne države Indiane, košarkaši Pacersa svoje protivnike dočekuju u dvorani Gainbridge Fieldhouse smještenoj u...",
+    "answers": {
+      "A": "Fort Wayneu",
+      "B": "Indianapolisu",
+      "C": "Bloomingtonu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Za gledanje domaće utakmice hokejaša New Jersey Devilsa potrebno je posjetiti dvoranu Prudential Center u kojem američkom gradu?",
+    "answers": {
+      "A": "Newarku",
+      "B": "Jersey Cityju",
+      "C": "Trentonu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Košarkaši Utah Jazza i hokejaši Utah Mammotha dijele dvoranu Delta Center smještenu u...",
+    "answers": {
+      "A": "Provu",
+      "B": "Park Cityju",
+      "C": "Salt Lake Cityju"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Prije nego što su 1997. godine postali Carolina Hurricanesi, hokejaši poznati pod imenom Whalersi predstavljali su koji američki grad?",
+    "answers": {
+      "A": "Providence",
+      "B": "Hartford",
+      "C": "Portland"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Današnji Sacramento Kingsi između 1972. i 1975. godine svoje su domaće utakmice igrali u dvama gradovima koja su se tada nalazila i u njihovu službenom nazivu, a uz Kansas City to je bila...",
+    "answers": {
+      "A": "Tulsa",
+      "B": "Wichita",
+      "C": "Omaha"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Ramsi su se 1995. godine iz Los Angelesa preselili u ovaj grad, a 2016. vratili su se u Los Angeles. Dok su predstavljali taj grad, osvojili su svoj prvi Super Bowl. O kojem je gradu riječ?",
+    "answers": {
+      "A": "St. Louisu",
+      "B": "San Diegu",
+      "C": "Oaklandu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je od navedenih kanadskih gradova od 1995. do 2001. godine uz Toronto imao svoju momčad u NBA ligi?",
+    "answers": {
+      "A": "Vancouver",
+      "B": "Ottawa",
+      "C": "Montreal"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Košarkaši Philadelphije u NBA ligi nastupaju pod kojim brojčanim nadimkom?",
+    "answers": {
+      "A": "56ers",
+      "B": "66ers",
+      "C": "76ers"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koja od navedenih velikih američkih profesionalnih sportskih liga nije podijeljena na Istočnu i Zapadnu konferenciju?",
+    "answers": {
+      "A": "NHL",
+      "B": "NFL",
+      "C": "NBA"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koja je od navedenih velikih američkih profesionalnih sportskih liga podijeljena na Američku i Nacionalnu ligu?",
+    "answers": {
+      "A": "MLB",
+      "B": "NHL",
+      "C": "NBA"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih nadimaka ne nosi nijedna momčad u NBA ligi?",
+    "answers": {
+      "A": "Hawks",
+      "B": "Eagles",
+      "C": "Pelicans"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih nadimaka ne nosi nijedna momčad u MLB ligi?",
+    "answers": {
+      "A": "Falcons",
+      "B": "Cardinals",
+      "C": "Blue Jays"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih nadimaka ne nosi nijedna momčad u NHL ligi?",
+    "answers": {
+      "A": "Penguins",
+      "B": "Ducks",
+      "C": "Ravens"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji od navedenih nadimaka ne nosi nijedna momčad u NFL ligi?",
+    "answers": {
+      "A": "Lions",
+      "B": "Tigers",
+      "C": "Panthers"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Portland Timbersi, Colorado Rapidsi i Seattle Soundersi natječu se u kojoj sjevernoameričkoj profesionalnoj sportskoj ligi?",
+    "answers": {
+      "A": "NHL-u",
+      "B": "MLB-u",
+      "C": "MLS-u"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Sve četiri svoje NBA sezone Dino Rađa je proveo u...",
+    "answers": {
+      "A": "Boston Celticsima",
+      "B": "Brookyln Netsima",
+      "C": "New York Knicksima"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Bejzbolski Metsi, NFL-ovi Jetsi i košarkaški Netsi svoje domaće utakmice igraju u...",
+    "answers": {
+      "A": "New Yorku",
+      "B": "Los Angelesu",
+      "C": "Las Vegasu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Na grbu koje NBA momčadi broj 76 simbolizira godinu usvajanja američke Deklaracije o neovisnosti, a 13 zvjezdica iznad sedmice predstavlja 13 izvornih američkih kolonija?",
+    "answers": {
+      "A": "Bostona",
+      "B": "Philadelphije",
+      "C": "Washingtona"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Izvorni grb koje je NBA ekipe prikazivao crvenog dinosaura odjevenog u košarkaški dres, a današnji prikazuje košarkašku loptu preko koje su ostali tragovi njegovih kandži?",
+    "answers": {
+      "A": "Toronto Raptorsa",
+      "B": "Chicago Bullsa",
+      "C": "Detroit Pistonsa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Toni Kukoč je 1996.g. proglašen najboljim 'kojim' igračem NBA lige?",
+    "answers": {
+      "A": "2.",
+      "B": "4.",
+      "C": "6."
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Kad bismo nadimak košarkaša Clevelanda preveli na njemački jezik, dobili bismo izraz 'Reiter', a u izvornom obliku njihov nadimak glasi...",
+    "answers": {
+      "A": "Crusaders",
+      "B": "Cavaliers",
+      "C": "Rangers"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Kojom je bojom prikazana silueta košarkaša na službenom logotipu NBA lige?",
+    "answers": {
+      "A": "Crvenom",
+      "B": "Crnom",
+      "C": "Bijelom"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koje dvije boje čine pozadinu bijele siluete košarkaša na službenom logotipu NBA lige?",
+    "answers": {
+      "A": "Crvena i crna",
+      "B": "Crvena i plava",
+      "C": "Plava i crna"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je NBA klub ime dobio po dijelovima automobilskih motora koje je u svojoj tvornici proizvodio njegov osnivač Fred Zollner?",
+    "answers": {
+      "A": "Indiana Pacers",
+      "B": "Houston Rockets",
+      "C": "Detroit Pistons"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Na grbu kojeg se NBA kluba nalazi glava jelena?",
+    "answers": {
+      "A": "Minnesota Timberwolvesa",
+      "B": "Milwaukee Bucksa",
+      "C": "Memphis Grizzliesa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Točno 50 godina nakon prvog NBA naslova, do drugog ih je s 50 postignutih poena u odlučujućoj utakmici finala 2021. godine predvodio Giannis Antetokounmpo. Koji američki grad predstavlja ova momčad?",
+    "answers": {
+      "A": "Cleveland",
+      "B": "Milwaukee",
+      "C": "Philadelphia"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Samo četiri NBA momčadi nose nadimak koji ne završava slovom S. Tri su Orlando Magic, Utah Jazz i Oklahoma City Thunder, a četvrta predstavlja...",
+    "answers": {
+      "A": "Phoenix",
+      "B": "Miami",
+      "C": "Denver"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojem je NBA klubu Magic Johnson proveo cijelu svoju NBA igračku karijeru?",
+    "answers": {
+      "A": "Magicsima",
+      "B": "Wizardsima",
+      "C": "Lakersima"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji NBA klub na svojem grbu ima stilizirani Washingtonov spomenik (Washington Monument)?",
+    "answers": {
+      "A": "Wizardsi",
+      "B": "Cavaliersi",
+      "C": "Pacersi"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je most stilizirano prikazan na grbu NBA kluba Golden State Warriors?",
+    "answers": {
+      "A": "Golden Gate Bridge",
+      "B": "Bay Bridge",
+      "C": "Brooklyn Bridge"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U kojem su američkom gradu Lakersi nastupali prije preseljenja u Los Angeles 1960. godine?",
+    "answers": {
+      "A": "Milwaukeeju",
+      "B": "Minneapolisu",
+      "C": "Indianapolisu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je NBA klub do 1960. godine nastupao u Minneapolisu, a ime je dobio po brojnim jezerima Minnesote?",
+    "answers": {
+      "A": "Clippersi",
+      "B": "Lakersi",
+      "C": "Kingsi"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji NBA klub na svojem grbu ima ostrugu, metalni dodatak na jahaćoj čizmi kojim se potiče konj na kretanje?",
+    "answers": {
+      "A": "Mavericksi",
+      "B": "Pacersi",
+      "C": "Spursi"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je srpski košarkaš tijekom NBA karijere nastupao za Los Angeles Lakerse, Charlotte Hornetse i Sacramento Kingse, a kasnije obnašao dužnost generalnog menadžera Kingsa?",
+    "answers": {
+      "A": "Predrag Stojaković",
+      "B": "Vlade Divac",
+      "C": "Žarko Paspalj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je kanadski košarkaš kao član Phoenix Sunsa dvije godine zaredom, 2005. i 2006., proglašen najkorisnijim igračem (MVP) NBA lige?",
+    "answers": {
+      "A": "Steve Nash",
+      "B": "Vince Carter",
+      "C": "Jason Kidd"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koja su španjolska braća tijekom svojih NBA karijera nastupala za Memphis Grizzliese, a obojica su osvojila i NBA naslov?",
+    "answers": {
+      "A": "Braća Hernangómez",
+      "B": "Braća Rubio",
+      "C": "Braća Gasol"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koji je NBA klub ime dobio još u San Diegu, gradu s razvijenom raketnom industrijom, a zadržao ga nakon preseljenja u Houston, grad poznat po NASA-inu svemirskom centru?",
+    "answers": {
+      "A": "Rocketsi",
+      "B": "Jetsi",
+      "C": "Thunderi"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Punih 21 sezonu u NBA ligi, od 1998. do 2019. godine, proveo je u dresu Dallas Mavericksa koji europski košarkaš?",
+    "answers": {
+      "A": "Tony Parker",
+      "B": "Dirk Nowitzki",
+      "C": "Pau Gasol"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Deset neovisnih država i pet teritorija, među kojima su Jamajka, Barbados, Gvajana te Trinidad i Tobago, nastupaju pod zajedničkim nazivom 'West Indies' u kojem sportu?",
+    "answers": {
+      "A": "Ragbiju",
+      "B": "Kriketu",
+      "C": "Bejzbolu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Pod kojim zajedničkim nazivom deset neovisnih država i pet teritorija, među kojima su Jamajka, Barbados, Gvajana te Trinidad i Tobago, nastupaju kao jedna reprezentacija na međunarodnim natjecanjima u kriketu?",
+    "answers": {
+      "A": "Zapadna Indija",
+      "B": "Srednja Amerika",
+      "C": "Veliki Antili"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Samo deset mjeseci nakon teškog prijeloma noge, ova je talijanska skijašica na Zimskim olimpijskim igrama Milano Cortina 2026. osvojila dvije zlatne medalje, u veleslalomu i superveleslalomu. O kojoj je skijašici riječ?",
+    "answers": {
+      "A": "Federici Brignone",
+      "B": "Sofiji Goggiji",
+      "C": "Marti Bassino"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "U dresu koje je momčadi LeBron James na Božić 2026. godine prvi put u NBA karijeri zaigrao protiv svojeg sina Bronnyja?",
+    "answers": {
+      "A": "Miami Heata",
+      "B": "Cleveland Cavaliersa",
+      "C": "Philadelphia 76ersa"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Pod kojom je kraticom poznata Međunarodna šahovska federacija, osnovana 1924. godine u Parizu?",
+    "answers": {
+      "A": "FISA",
+      "B": "FIDE",
+      "C": "FIBA"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Koja se šahovska figura nalazi na službenom logotipu Međunarodne šahovske federacije (FIDE)?",
+    "answers": {
+      "A": "Kralj",
+      "B": "Top",
+      "C": "Skakač"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Rekordnih 2882 Elo boda na službenoj FIDE-inoj ljestvici u klasičnom šahu 2014. godine ostvario je, a pet godina kasnije i ponovio, koji šahist?",
+    "answers": {
+      "A": "Magnus Carlsen",
+      "B": "Fabiano Caruana",
+      "C": "Hikaru Nakamura"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Prvi šahist u povijesti koji je na službenoj FIDE-inoj ljestvici probio granicu od 2800 Elo bodova bio je 1990. godine...",
+    "answers": {
+      "A": "Anatolij Karpov",
+      "B": "Vladimir Kramnik",
+      "C": "Gari Kasparov"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Kada je 1971. godine objavljena prva službena FIDE-ina rejting-ljestvica, na njezinu se vrhu s 2760 Elo bodova i čak 70 bodova prednosti pred drugoplasiranim Borisom Spaskim nalazio...",
+    "answers": {
+      "A": "Mihail Tal",
+      "B": "Bobby Fischer",
+      "C": "Tigran Petrosjan"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Sport",
+    "question": "Kako se nazivaju bodovi kojima se izražava jakost šahista, a ime su dobili po američkom fizičaru mađarskog podrijetla koji je osmislio taj sustav rangiranja?",
+    "answers": {
+      "A": "ELO",
+      "B": "ALO",
+      "C": "OLO"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
   {
     "type": "blitz",
     "rarity": null,

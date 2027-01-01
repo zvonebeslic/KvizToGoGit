@@ -13,6 +13,1532 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Jedno od sedam čuda antičkog svijeta bila je monumentalna grobnica u Halikarnasu, podignuta u čast kojeg vladara Karije?",
+    "answers": {
+      "A": "Kreza",
+      "B": "Mida",
+      "C": "Mauzola"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Riječ 'mauzolej', koja danas označava monumentalnu grobnicu, nastala je po imenu Mauzola, koji je u 4. stoljeću prije Krista bio vladar koje maloazijske oblasti?",
+    "answers": {
+      "A": "Lidije",
+      "B": "Karije",
+      "C": "Frigije"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Vladimir Iljič Lenjin u Moskvi, Mao Zedong u Pekingu i Ho Ši Min u Hanoiju danas počivaju u monumentalnim građevinama za koje je uvriježen zajednički naziv...",
+    "answers": {
+      "A": "Mauzolej",
+      "B": "Kenotaf",
+      "C": "Panteon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Lenjin u Moskvi, Mao Zedong u Pekingu i Ho Ši Min u Hanoiju počivaju u zdanjima čiji naziv dugujemo vladaru...",
+    "answers": {
+      "A": "Aleksandru",
+      "B": "Mauzolu",
+      "C": "Kiru"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Tko je na Silvestrovo 1999. godine podnio ostavku na mjesto ruskog predsjednika i predao vlast Vladimiru Putinu?",
+    "answers": {
+      "A": "Mihail Gorbačov",
+      "B": "Boris Jeljcin",
+      "C": "Dmitrij Medvedev"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je američki predsjednik 1974. godine zbog afere Watergate podnio ostavku i prepustio vlast Geraldu Fordu?",
+    "answers": {
+      "A": "Richard Nixon",
+      "B": "Jimmy Carter",
+      "C": "Lyndon Johnson"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Tko je 1990. godine naslijedio Margaret Thatcher na čelu britanske vlade?",
+    "answers": {
+      "A": "Tony Blair",
+      "B": "Gordon Brown",
+      "C": "John Major"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Na Božić 1991. godine ostavku na mjesto predsjednika Sovjetskog Saveza podnio je...",
+    "answers": {
+      "A": "Leonid Brežnjev",
+      "B": "Mihail Gorbačov",
+      "C": "Nikita Hruščov"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Tko je s Nelsonom Mandelom 1993. godine podijelio Nobelovu nagradu za mir, a godinu dana poslije mu prepustio predsjedničku dužnost?",
+    "answers": {
+      "A": "Frederik Willem de Klerk",
+      "B": "Pieter Willem Botha",
+      "C": "Thabo Mbeki"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nakon smrti Franje Tuđmana, tko je 2000. godine u drugom krugu predsjedničkih izbora pobijedio Dražena Budišu?",
+    "answers": {
+      "A": "Mate Granić",
+      "B": "Ivo Josipović",
+      "C": "Stjepan Mesić"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je egipatski predsjednik nakon gotovo 30 godina na vlasti podnio ostavku 2011. godine uslijed prosvjeda tijekom Arapskog proljeća?",
+    "answers": {
+      "A": "Anvar Sadat",
+      "B": "Hosni Mubarak",
+      "C": "Mohamed Mursi"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nakon čijeg je odreknuća od papinske službe 2013. godine za poglavara Katoličke crkve izabran papa Franjo?",
+    "answers": {
+      "A": "Benedikta XVI.",
+      "B": "Ivana Pavla II.",
+      "C": "Pavla VI."
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je španjolski kralj 2014. godine abdicirao u korist svojega sina Felipea VI.?",
+    "answers": {
+      "A": "Alfonso XIII.",
+      "B": "Juan Carlos I.",
+      "C": "Carlos IV."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Tko je 2017. godine predao ključeve Elizejske palače Emmanuelu Macronu?",
+    "answers": {
+      "A": "Nicolas Sarkozy",
+      "B": "Jacques Chirac",
+      "C": "François Hollande"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nakon 16 godina provedenih na čelu njemačke vlade, kome je Angela Merkel 2021. godine prepustila kancelarsku dužnost?",
+    "answers": {
+      "A": "Olafu Scholzu",
+      "B": "Gerhardu Schröderu",
+      "C": "Friedrichu Merzu"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Što je 1915. godine, tijekom Prvog svjetskog rata, potopilo britanski prekooceanski putnički brod Lusitania u Keltskom moru, nedaleko od južne obale Irske?",
+    "answers": {
+      "A": "Morska mina",
+      "B": "Podmornica",
+      "C": "Borbeni avion"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Američki izumitelj David Bushnell, poznat po konstrukciji podmornice Turtle, 1776. godine razvio je i ranu inačicu kojeg pomorskog oružja?",
+    "answers": {
+      "A": "Morske mine",
+      "B": "Dubinske bombe",
+      "C": "Samohodnog torpeda"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Ugled koje je francuske kraljice ozbiljno narušila afera iz 1785. godine, kada su se prevaranti, služeći se krivotvorenim pismima u njezino ime, domogli raskošne ogrlice sa 647 dijamanata?",
+    "answers": {
+      "A": "Marije Terezije",
+      "B": "Marije Antoanete",
+      "C": "Marije Medici"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Hitler je 'Bijelim planom' pokrenuo invaziju na Poljsku, a 'Žutim planom' započeo napad na...",
+    "answers": {
+      "A": "Rusiju",
+      "B": "Francusku i zemlje Beneluksa",
+      "C": "Jugoslaviju i Grčku"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Invazija Trećeg Reicha na Sovjetski Savez 1941. godine nosila je kodno ime...",
+    "answers": {
+      "A": "Barbarossa",
+      "B": "Zitadelle",
+      "C": "Seelöwe"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Njemačka operacija 'Seelöwe' (Morski lav) iz 1940. godine bila je planirana, ali nikada provedena invazija na...",
+    "answers": {
+      "A": "Sovjetski Savez",
+      "B": "Švedsku",
+      "C": "Veliku Britaniju"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Njemačka operacija 'Rösselsprung' (Konjićev skok) iz 1942. godine bila je usmjerena protiv savezničkog pomorskog konvoja na Arktiku, a dvije godine kasnije isti je kodni naziv nosila operacija čiji je cilj bio zarobljavanje...",
+    "answers": {
+      "A": "Josipa Broza Tita",
+      "B": "Winstona Churchilla",
+      "C": "Josifa Staljina"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Njemačkom operacijom 'Zitadelle' (Citadela) 1943. godine započela je jedna od najvećih tenkovskih bitaka u povijesti. Kod kojeg se grada vodila?",
+    "answers": {
+      "A": "Harkiva",
+      "B": "Kurska",
+      "C": "Staljingrada"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Njemačka operacija 'Taifun', pokrenuta 1941. godine, imala je za cilj zauzimanje kojeg grada?",
+    "answers": {
+      "A": "Moskve",
+      "B": "Tokija",
+      "C": "Lisabona"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koje je kodno ime nosila njemačka invazija na grčki otok Kretu 1941. godine?",
+    "answers": {
+      "A": "Merkur",
+      "B": "Venera",
+      "C": "Mars"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kako nazivamo sustavni progon i genocid nad Židovima koji je nacistički režim provodio tijekom Drugog svjetskog rata?",
+    "answers": {
+      "A": "Apartheid",
+      "B": "Holokaust",
+      "C": "Holodomor"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kako se zvao najveći nacistički kompleks koncentracijskih logora i logora smrti, smješten na području okupirane Poljske?",
+    "answers": {
+      "A": "Dachau",
+      "B": "Buchenwald",
+      "C": "Auschwitz"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koja je vojska 27. siječnja 1945. godine oslobodila nacistički logor Auschwitz?",
+    "answers": {
+      "A": "Sovjetska",
+      "B": "Američka",
+      "C": "Britanska"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Fall Gelb je bila prva, a Fall Rot druga faza invazije Trećeg Reicha na koju državu?",
+    "answers": {
+      "A": "Poljsku",
+      "B": "Francusku",
+      "C": "Norvešku"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Operacija Tannenberg, koju je nacistička Njemačka provodila 1939. godine, bila je usmjerena na sustavno uklanjanje intelektualne i političke elite koje države?",
+    "answers": {
+      "A": "Poljske",
+      "B": "Austrije",
+      "C": "Danske"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Protiv ratnog zrakoplovstva koje države bila je usmjerena njemačka operacija Paula u lipnju 1940. godine?",
+    "answers": {
+      "A": "Norveške",
+      "B": "Francuske",
+      "C": "Grčke"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Felix je bio kodni naziv nikada provedene njemačke operacije čiji je cilj bio zauzimanje kojeg britanskog teritorija?",
+    "answers": {
+      "A": "Malte",
+      "B": "Cipra",
+      "C": "Gibraltara"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Pod kodnim nazivom Fall Grün nacistička je Njemačka 1940. godine razradila plan invazije na koju otočnu državu?",
+    "answers": {
+      "A": "Island",
+      "B": "Irsku",
+      "C": "Novi Zeland"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Tannenbaum, što na njemačkom znači jelka, bio je kodni naziv planirane, ali nikada provedene invazije Trećeg Reicha na koju europsku državu?",
+    "answers": {
+      "A": "Portugal",
+      "B": "Švedsku",
+      "C": "Švicarsku"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koje je žensko ime poslužilo kao kodni naziv njemačke invazije na Grčku u travnju 1941. godine?",
+    "answers": {
+      "A": "Marita",
+      "B": "Helga",
+      "C": "Erika"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Njemačka operacija Eiche, što u prijevodu znači hrast, izvedena je u rujnu 1943. godine s ciljem oslobađanja kojeg svrgnutog diktatora iz zatočeništva?",
+    "answers": {
+      "A": "Francisca Franca",
+      "B": "Benita Mussolinija",
+      "C": "Antónija Salazara"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koga su talijanski partizani 28. travnja 1945. godine u blizini jezera Como pogubili zajedno s njegovom ljubavnicom Clarom Petacci?",
+    "answers": {
+      "A": "Benita Mussolinija",
+      "B": "Heinricha Himmlera",
+      "C": "Josepha Goebbelsa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kako se zvala marionetska država na sjeveru Italije na čije je čelo 1943. godine, nakon oslobađanja iz zatočeništva, postavljen Benito Mussolini?",
+    "answers": {
+      "A": "Republika Salò",
+      "B": "Republika Genova",
+      "C": "Republika Verona"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Država koja je predstavljala drugu i ujedno posljednju fazu fašističke vladavine u Italiji bila je Republika...",
+    "answers": {
+      "A": "Salò",
+      "B": "Malò",
+      "C": "Balò"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "OZAV (Operationszone Alpenvorland) i OZAK (Operationszone Adriatisches Küstenland) bile su njemačke operativne zone uspostavljene 1943. godine na području kojih današnjih država?",
+    "answers": {
+      "A": "ITA, HRV i SLO",
+      "B": "ITA, AUT i FRA",
+      "C": "ITA, SUI i ESP"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Čije je tijelo 29. travnja 1945. godine bilo obješeno naglavačke na milanskom trgu Piazzale Loreto?",
+    "answers": {
+      "A": "Benita Mussolinija",
+      "B": "Heinricha Himmlera",
+      "C": "Hermanna Göringa"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "U kojem su talijanskom gradu fašisti 1944. godine javno izložili tijela pogubljenih pripadnika pokreta otpora, da bi godinu dana kasnije na istom trgu bilo obješeno naglavačke tijelo Benita Mussolinija?",
+    "answers": {
+      "A": "Torinu",
+      "B": "Milanu",
+      "C": "Rimu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kako bi spriječili Japance da se koriste tamošnjim pomorskim bazama, Britanci su 1942. godine operacijom Ironclad započeli invaziju na koji afrički otok?",
+    "answers": {
+      "A": "Zanzibar",
+      "B": "Madagaskar",
+      "C": "Mauricijus"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "U kojoj se od navedenih današnjih država nisu odvijale kopnene bitke Drugog svjetskog rata?",
+    "answers": {
+      "A": "Madagaskar",
+      "B": "Brazil",
+      "C": "Papua Nova Gvineja"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je otok u Solomonovu otočju bio glavni cilj operacije Watchtower, prve velike savezničke kopnene ofenzive protiv Japana u Drugom svjetskom ratu, pokrenute u kolovozu 1942. godine?",
+    "answers": {
+      "A": "Iwo Jima",
+      "B": "Guadalcanal",
+      "C": "Okinawa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Na koji su se sredozemni otok Saveznici iskrcali u srpnju 1943. godine u sklopu operacije Husky?",
+    "answers": {
+      "A": "Sardiniju",
+      "B": "Korziku",
+      "C": "Siciliju"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je njemački grad bio meta savezničkog bombardiranja u srpnju 1943. godine pod kodnim nazivom operacija Gomora?",
+    "answers": {
+      "A": "Hamburg",
+      "B": "Dresden",
+      "C": "Köln"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Pod kojim je nadimkom poznata operacija Argument, niz savezničkih zračnih napada na njemačku zrakoplovnu industriju u veljači 1944. godine?",
+    "answers": {
+      "A": "Dugi tjedan",
+      "B": "Crni tjedan",
+      "C": "Veliki tjedan"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je kodni naziv nosila saveznička operacija oslobađanja zapadne Europe koja je započela iskrcavanjem u Normandiji 6. lipnja 1944. godine?",
+    "answers": {
+      "A": "Overlord",
+      "B": "Market Garden",
+      "C": "Dragoon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je japanski otok bio cilj savezničke operacije Iceberg, pokrenute u travnju 1945. godine?",
+    "answers": {
+      "A": "Hokkaido",
+      "B": "Okinawa",
+      "C": "Kyushu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Protiv koje je države 1945. godine, na zahtjev Winstona Churchilla, izrađen britanski plan vojne operacije pod kodnim nazivom Unthinkable, koji nikada nije proveden?",
+    "answers": {
+      "A": "Japana",
+      "B": "Kine",
+      "C": "Sovjetskog Saveza"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je kodni naziv nosila britanska operacija tijekom koje je deset njemačkih znanstvenika, među kojima su bili Werner Heisenberg i Otto Hahn, držano u kući Farm Hall, gdje su njihovi razgovori tajno snimani?",
+    "answers": {
+      "A": "Epsilon",
+      "B": "Omega",
+      "C": "Delta"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je kodni naziv nosila saveznička operacija čiji je cilj bio prikupiti informacije o njemačkom nuklearnom programu i utvrditi koliko je Njemačka bila blizu izradi atomske bombe?",
+    "answers": {
+      "A": "Lusty",
+      "B": "Surgeon",
+      "C": "Alsos"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je kodni naziv nosila američka operacija u sklopu koje su nakon Drugog svjetskog rata u SAD dovedeni njemački znanstvenici i inženjeri, među kojima je bio i Wernher von Braun?",
+    "answers": {
+      "A": "Crossroads",
+      "B": "Paperclip",
+      "C": "Overcast"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je kodni naziv nosila sovjetska operacija u sklopu koje su u listopadu 1946. godine tisuće njemačkih znanstvenika, inženjera i tehničkih stručnjaka prisilno premještene u Sovjetski Savez?",
+    "answers": {
+      "A": "Osoaviakhim",
+      "B": "Bagration",
+      "C": "Uran"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nakon kojeg je povijesnog događaja u 'Ulici Sezam' prikazana epizoda u kojoj Elmo uz pomoć njujorških vatrogasaca pokušava prevladati strah od požara?",
+    "answers": {
+      "A": "Uragana Katrina",
+      "B": "Nesreće u Černobilu",
+      "C": "Terorističkih napada 2001."
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Za vrijeme mandata kojeg su američkog predsjednika likovi 'Ulice Sezam' 1970. godine pozvani na dječju božićnu zabavu u Bijeloj kući?",
+    "answers": {
+      "A": "Lyndona Johnsona",
+      "B": "Richarda Nixona",
+      "C": "Geralda Forda"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Prvi kontrolirani let avionom na motorni pogon izvela su 1903. godine braća Wright, a prvi avionski let iz Engleske u Australiju 1919. godine, izvela su braća...",
+    "answers": {
+      "A": "Brown",
+      "B": "Smith",
+      "C": "Wilson"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Ugovorom iz Nankinga 1842. godine Kina je ustupila otok Hong Kong Velikoj Britaniji. Koji je rat okončan potpisivanjem tog ugovora?",
+    "answers": {
+      "A": "Prvi kinesko-japanski rat",
+      "B": "Prvi opijumski rat",
+      "C": "Kinesko-francuski rat"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Iako je od 1997. godine ponovno pod kineskim suverenitetom, Hong Kong je zadržao vlastitu valutu. Koju?",
+    "answers": {
+      "A": "Hongkonški juan",
+      "B": "Hongkonšku funtu",
+      "C": "Hongkonški dolar"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Sin kojeg je egipatskog faraona bio princ Khaemwaset, kojeg zbog njegova zanimanja za povijest i obnavljanja tada već drevnih egipatskih spomenika mnogi smatraju prvim egiptologom u povijesti?",
+    "answers": {
+      "A": "Tutmozisa III.",
+      "B": "Ramzesa II.",
+      "C": "Amenhotepa III."
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kula Minčeta sastavni je dio obrambenih zidina kojeg hrvatskog grada?",
+    "answers": {
+      "A": "Šibenika",
+      "B": "Zadra",
+      "C": "Dubrovnika"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koji je ruski pravoslavni samostan iz 15. stoljeća, smješten na otočju u Bijelom moru i okružen masivnim obrambenim zidinama, tijekom sovjetskog razdoblja pretvoren u logor za prisilni rad?",
+    "answers": {
+      "A": "Solovecki samostan",
+      "B": "Valaamski samostan",
+      "C": "Novodevičji samostan"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Rođen kao rob, kasnije je postao jedan od najpoznatijih čuvara zakona na američkom Divljem zapadu, a tijekom svoje karijere navodno je uhitio više od 3000 kriminalaca. O kojem je američkom zamjeniku saveznog maršala riječ?",
+    "answers": {
+      "A": "Wyatt Earp",
+      "B": "Bass Reeves",
+      "C": "Pat Garrett"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Britansko-zanzibarski rat u povijesti je ostao upamćen kao...",
+    "answers": {
+      "A": "Najkraći ikad",
+      "B": "Najkrvaviji ikad",
+      "C": "Najrazorniji ikad"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Osporavanje prava Marije Terezije na nasljeđivanje habsburških zemalja nakon smrti njezina oca Karla VI. dovelo je do...",
+    "answers": {
+      "A": "Rata za španjolsku baštinu",
+      "B": "Rata za austrijsku baštinu",
+      "C": "Rata za poljsku baštinu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Od Vestfalskog mira, kojim su završeni Tridesetogodišnji i Osamdesetogodišnji rat, do mira u Aachenu, kojim su završeni Rat za Jenkinsovo uho i Rat za austrijsku baštinu, prošlo je točno...",
+    "answers": {
+      "A": "100 godina",
+      "B": "200 godina",
+      "C": "300 godina"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Odsijecanje uha jednom britanskom kapetanu poslužilo je kao povod za izbijanje rata između Velike Britanije i Španjolske 1739. godine. Pod kojim je nazivom taj rat ostao upamćen u povijesti?",
+    "answers": {
+      "A": "Rat za Vernonovo uho",
+      "B": "Rat za Jenkinsovo uho",
+      "C": "Rat za Morganovo uho"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Po kojem je dijelu tijela britanskog kapetana Roberta Jenkinsa, koji mu je španjolska obalna straža navodno odsjekla, nazvan rat između Velike Britanije i Španjolske započet 1739. godine?",
+    "answers": {
+      "A": "Nosu",
+      "B": "Prstu",
+      "C": "Uhu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Rat za čiju je baštinu, uz Rat za Jenkinsovo uho, završen mirom u Aachenu 1748. godine?",
+    "answers": {
+      "A": "Španjolsku",
+      "B": "Poljsku",
+      "C": "Austrijsku"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nakon smrti cara Karla VI., Pruska, Francuska i Bavarska osporile su pravo njegove kćeri Marije Terezije na nasljeđivanje habsburških zemalja, pozivajući se, između ostalog, na njezin spol. Rat za čiju je baštinu time započeo?",
+    "answers": {
+      "A": "Poljsku",
+      "B": "Austrijsku",
+      "C": "Španjolsku"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Pruska, Francuska i Bavarska nakon smrti Karla VI. osporile su pravo njegove kćeri na nasljeđivanje habsburških zemalja, a o kojoj je vladarici riječ ako znamo da je to dovelo do izbijanja Rata za austrijsku baštinu?",
+    "answers": {
+      "A": "Katarini Velikoj",
+      "B": "Mariji Tereziji",
+      "C": "Ani Austrijskoj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Rođena kao njemačka princeza Sofija Frederika Augusta, nakon svrgavanja svojeg supruga Petra III preuzela je rusko prijestolje i vladala Ruskim Carstvom pune 34 godine, a pod kojim je imenom ostala upamćena u povijesti?",
+    "answers": {
+      "A": "Elizabeta Petrovna",
+      "B": "Katarina Velika",
+      "C": "Ana Ivanovna"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Koja je ruska carica, kći Petra Velikog, tijekom Sedmogodišnjeg rata bila saveznica Marije Terezije u borbi protiv pruskog kralja Fridrika Velikog?",
+    "answers": {
+      "A": "Ana Ivanovna",
+      "B": "Katarina Velika",
+      "C": "Elizabeta Petrovna"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Kada je 1762. godine umjesto preminule Elizabete Petrovne na rusko prijestolje došao Petar III., povukao je Rusiju iz Sedmogodišnjeg rata i vratio Pruskoj osvojene teritorije, spasivši je tako od gotovo sigurnog poraza. Pod kojim je nazivom poznat taj povijesni preokret?",
+    "answers": {
+      "A": "Čudo Habsburške kuće",
+      "B": "Čudo Brandenburške kuće",
+      "C": "Čudo Hanoverske kuće"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nekadašnji pruski grad Königsberg, u kojem se Vilim I. 1861. godine okrunio za pruskog kralja, danas nosi koji naziv?",
+    "answers": {
+      "A": "Berlin",
+      "B": "Kalinjingrad",
+      "C": "Kopenhagen"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Stogodišnji rat protiv Engleske započeo je za vladavine francuskog kralja Filipa VI., a završio za vladavine Karla VII., kojem je u borbi protiv Engleza pomagala Ivana Orleanska. Obojica su pripadala kojoj dinastiji?",
+    "answers": {
+      "A": "Bourbon",
+      "B": "Valois",
+      "C": "Orléans"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Francuski kralj Henrik III., kojeg je 1589. godine smrtno ranio dominikanski redovnik Jacques Clément, bio je posljednji francuski vladar iz koje dinastije?",
+    "answers": {
+      "A": "Valois",
+      "B": "Capet",
+      "C": "Bourbon"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Francuski kralj Luj XIV., poznat kao 'Kralj Sunce', i Luj XVI., koji je tijekom Francuske revolucije završio na giljotini, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Valois",
+      "B": "Orléans",
+      "C": "Bourbon"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Rat za španjolsku baštinu, koji je između ostalog rezultirao britanskim stjecanjem Gibraltara, učvrstio je na španjolskom prijestolju vlast koje dinastije?",
+    "answers": {
+      "A": "Bourbon",
+      "B": "Habsburg",
+      "C": "Trastámara"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Smrću španjolskog kralja Karla II. 1700. godine i svetog rimskog cara Karla VI. 1740. godine izumrle su izravne muške linije dviju glavnih vladarskih grana koje dinastije?",
+    "answers": {
+      "A": "Hohenzollern",
+      "B": "Habsburg",
+      "C": "Wittelsbach"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Izreka 'Neka drugi ratuju, a ti se, sretna Austrijo, ženi' opisuje politiku širenja teritorija sklapanjem dinastičkih brakova karakterističnu za koju vladarsku kuću?",
+    "answers": {
+      "A": "Bourbon",
+      "B": "Hohenzollern",
+      "C": "Habsburg"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Bavarski kralj Ludvig II., čiji je dvorac Neuschwanstein poslužio kao jedna od inspiracija za Disneyjev dvorac Trnoružice, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Wittelsbach",
+      "B": "Hohenzollern",
+      "C": "Habsburg"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Izborom Karla VII. za svetog rimskog cara tijekom Rata za austrijsku baštinu 1742. godine višestoljetnu dominaciju Habsburgovaca nakratko je prekinuo pripadnik koje bavarske dinastije?",
+    "answers": {
+      "A": "Hohenstaufen",
+      "B": "Wittelsbach",
+      "C": "Luksemburg"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Povijesni preokret iz 1762. godine poznat kao 'Čudo Brandenburške kuće', kojim je Pruska spašena od gotovo sigurnog poraza u Sedmogodišnjem ratu, odnosi se na spas države pod vlašću koje dinastije?",
+    "answers": {
+      "A": "Habsburg",
+      "B": "Hannover",
+      "C": "Hohenzollern"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Proglašenjem Vilima I. njemačkim carem 1871. godine u Dvorani zrcala francuskog dvorca Versailles započela je carska vladavina koje dinastije u ujedinjenoj Njemačkoj?",
+    "answers": {
+      "A": "Hohenzollern",
+      "B": "Wittelsbach",
+      "C": "Habsburg"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Rikard Lavljeg Srca, poznat po sudjelovanju u Trećem križarskom ratu, i njegov brat Ivan Bez Zemlje, koji je 1215. godine prihvatio Veliku povelju sloboda, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Tudor",
+      "B": "Plantagenet",
+      "C": "Stuart"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Eduard III., čiji su potomci iz suparničkih kuća Lancaster i York međusobno ratovali za englesko prijestolje, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Stuart",
+      "B": "Hannover",
+      "C": "Plantagenet"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Crvena i bijela ruža sjedinjene su u dinastički simbol nakon što se engleski kralj Henrik VII. oženio Elizabetom od Yorka, a taj je simbol postao obilježje koje vladarske kuće?",
+    "answers": {
+      "A": "Tudor",
+      "B": "Stuart",
+      "C": "Hannover"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Henrik VIII., poznat po svojih šest supruga i raskidu s papinskom vlašću, te njegova kći Elizabeta I., za čije je vladavine poražena Španjolska armada, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Plantagenet",
+      "B": "Tudor",
+      "C": "Stuart"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Barutna urota iz 1605. godine, čiji je najpoznatiji sudionik bio Guy Fawkes, bila je usmjerena protiv engleskog parlamenta i kralja Jakova I., pripadnika koje dinastije?",
+    "answers": {
+      "A": "Hannover",
+      "B": "Tudor",
+      "C": "Stuart"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Karlo I., pogubljen 1649. godine nakon građanskog rata, i njegov sin Karlo II., koji je 1660. godine obnovio englesku monarhiju, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Stuart",
+      "B": "Tudor",
+      "C": "Plantagenet"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Britanski kralj Juraj I., koji je prije dolaska na britansko prijestolje 1714. godine vladao istoimenom njemačkom izbornom kneževinom, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Hohenzollern",
+      "B": "Hannover",
+      "C": "Wittelsbach"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Juraj III., za čije su vladavine američke kolonije izborile neovisnost, i kraljica Viktorija, po kojoj je nazvano čitavo jedno povijesno razdoblje, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Stuart",
+      "B": "Windsor",
+      "C": "Hannover"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Britanski kralj Eduard VII., sin kraljice Viktorije i njemačkog princa Alberta, bio je prvi britanski vladar iz koje dinastije, čije je ime u Velikoj Britaniji promijenjeno tijekom Prvog svjetskog rata?",
+    "answers": {
+      "A": "Saxe-Coburg-Gotha",
+      "B": "Hohenzollern",
+      "C": "Hannover"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Prvi belgijski kralj Leopold I., bugarski car Ferdinand I. i britanski kralj Eduard VII. pripadali su različitim granama koje dinastije njemačkog podrijetla?",
+    "answers": {
+      "A": "Wittelsbach",
+      "B": "Saxe-Coburg-Gotha",
+      "C": "Hohenstaufen"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Zbog protunjemačkog raspoloženja tijekom Prvog svjetskog rata britanski je kralj Juraj V. 1917. godine svojoj dinastiji nadjenuo novo ime prema kojem kraljevskom dvorcu?",
+    "answers": {
+      "A": "Balmoral",
+      "B": "Sandringham",
+      "C": "Windsor"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Britanski kralj Eduard VIII., koji se 1936. godine odrekao prijestolja kako bi se mogao oženiti Amerikankom Wallis Simpson, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Windsor",
+      "B": "Stuart",
+      "C": "Hannover"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Ruski car Petar Veliki, koji je osnovao Sankt Peterburg, i njegova kći Elizabeta Petrovna, za čije je vladavine Rusija ušla u Sedmogodišnji rat, pripadali su kojoj dinastiji?",
+    "answers": {
+      "A": "Rjurikoviči",
+      "B": "Romanov",
+      "C": "Godunov"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Ruska carska obitelj čija je najmlađa kći Anastazija desetljećima bila predmet glasina i teorija o preživljavanju pogubljenja u Jekaterinburgu 1918. godine pripadala je kojoj dinastičkoj kući?",
+    "answers": {
+      "A": "Rjurikoviči",
+      "B": "Jagelovići",
+      "C": "Romanov"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Praški Karlov most i Karlovo sveučilište nose ime svetog rimskog cara Karla IV., koji je 1356. godine Zlatnom bulom uredio postupak izbora rimsko-njemačkih kraljeva. Pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Luksemburg",
+      "B": "Habsburg",
+      "C": "Hohenstaufen"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Hrvatsko-ugarski kralj Sigismund, koji je 1408. godine osnovao viteški Red zmaja, čiji je član kasnije postao i otac čuvenog Vlada Tepeša, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Anžuvinci",
+      "B": "Luksemburg",
+      "C": "Jagelovići"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Bijela ruža, koja je i danas tradicionalni simbol engleskog Yorkshirea, tijekom Ratova ruža predstavljala je koju vladarsku kuću?",
+    "answers": {
+      "A": "Tudor",
+      "B": "Lancaster",
+      "C": "York"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Rikard III., čiji su posmrtni ostaci više od pet stoljeća nakon njegove pogibije pronađeni ispod parkirališta u Leicesteru, bio je posljednji engleski vladar iz koje dinastije?",
+    "answers": {
+      "A": "York",
+      "B": "Lancaster",
+      "C": "Stuart"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Crvena ruža, koja je i danas tradicionalni simbol engleskog Lancashirea, tijekom Ratova ruža predstavljala je koju vladarsku kuću?",
+    "answers": {
+      "A": "York",
+      "B": "Lancaster",
+      "C": "Hannover"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Engleski kralj Henrik V., čija je pobjeda nad brojčano nadmoćnijom francuskom vojskom kod Agincourta 1415. godine ovjekovječena i u Shakespeareovoj drami, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Tudor",
+      "B": "York",
+      "C": "Lancaster"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Sveti rimski car Fridrik I., zbog boje svoje brade prozvan Barbarossa, koji se tijekom Trećeg križarskog rata utopio u rijeci na području današnje Turske, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Hohenstaufen",
+      "B": "Hohenzollern",
+      "C": "Wittelsbach"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Sveti rimski car Fridrik II., poznat pod nadimkom 'Stupor mundi' (Čudo svijeta), koji je tijekom Šestog križarskog rata diplomatskim pregovorima uspio vratiti Jeruzalem pod kršćansku vlast, pripadao je kojoj dinastiji?",
+    "answers": {
+      "A": "Habsburg",
+      "B": "Hohenstaufen",
+      "C": "Luksemburg"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "rarity": null,
+    "difficulty": 3,
+    "topic": "Povijest",
+    "question": "Nekadašnja Kalajeva promenada u Sarajevu nakon Prvog svjetskog rata dobila je ime po kojem američkom predsjedniku, poznatom po mirovnom programu 'Četrnaest točaka'?",
+    "answers": {
+      "A": "Theodoreu Rooseveltu",
+      "B": "Williamu Howardu Taftu",
+      "C": "Woodrowu Wilsonu"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
   {
     "type": "blitz",
     "rarity": null,

@@ -13,6 +13,1150 @@
     "image": null,
     "correct_answer": "A"
   },
+    {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje su more Rimljani nazivali Mare nostrum, odnosno 'naše more'?",
+    "answers": {
+      "A": "Sredozemno more",
+      "B": "Baltičko more",
+      "C": "Crno more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Isplovite li s Krfa i kroz Otrantska vrata nastavite prema Dubrovniku, u koje ćete more uploviti?",
+    "answers": {
+      "A": "Jadransko more",
+      "B": "Jonsko more",
+      "C": "Tirensko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Odisej se nakon dugog lutanja vratio kući na Itaku. U kojem se moru nalazi taj grčki otok?",
+    "answers": {
+      "A": "Tirensko more",
+      "B": "Egejsko more",
+      "C": "Jonsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se moru nalazi grčki otok na koji se Odisej vratio nakon deset godina lutanja?",
+    "answers": {
+      "A": "Egejskom moru",
+      "B": "Jonskom moru",
+      "C": "Tirenskom moru"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more zapljuskuje zapadnu obalu Apeninskog poluotoka, sjevernu obalu Sicilije i istočnu obalu Sardinije?",
+    "answers": {
+      "A": "Jonsko more",
+      "B": "Tirensko more",
+      "C": "Ligursko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Genova, Savona i La Spezia talijanske su luke na obali kojeg mora?",
+    "answers": {
+      "A": "Jadransko more",
+      "B": "Tirensko more",
+      "C": "Ligursko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Plovite li iz Atlantika kroz Gibraltarska vrata prema istoku, u koji dio Sredozemlja prvo ulazite?",
+    "answers": {
+      "A": "Ligursko more",
+      "B": "Alboransko more",
+      "C": "Balearsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove more između španjolskog kopna i otočja kojem pripadaju Mallorca, Menorca i Ibiza?",
+    "answers": {
+      "A": "Sardinijsko more",
+      "B": "Balearsko more",
+      "C": "Alboransko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje se more nalazi između Menorce i zapadne obale drugoga najvećeg otoka u Sredozemlju?",
+    "answers": {
+      "A": "Sardinijsko more",
+      "B": "Tirensko more",
+      "C": "Ligursko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se moru između sjeveroistočne obale Tunisa i najvećega sredozemnog otoka nalazi vulkanska Pantelleria?",
+    "answers": {
+      "A": "Sicilijsko more",
+      "B": "Jonsko more",
+      "C": "Tirensko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U koje se more preko Solunskog zaljeva ulijeva rijeka koja kroz Skoplje teče kao Vardar, a kroz Grčku kao Aksios?",
+    "answers": {
+      "A": "Mramorno more",
+      "B": "Jonsko more",
+      "C": "Egejsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se naziva sjeverni dio Egejskog mora u kojem se nalazi otok Samotraka, poznat po otkriću slavnog kipa božice Nike?",
+    "answers": {
+      "A": "Kretsko more",
+      "B": "Mirtilovo more",
+      "C": "Tračko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more u blizini Samosa nosi ime Dedalova sina koji je, prema mitu, letio preblizu Suncu?",
+    "answers": {
+      "A": "Ikarsko more",
+      "B": "Libijsko more",
+      "C": "Tračko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove dio Egejskog mora između istočne obale Peloponeza i otočne skupine Ciklada?",
+    "answers": {
+      "A": "Ikarsko more",
+      "B": "Mirtilovo more",
+      "C": "Tračko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more između Krete i Rodosa ime duguje drugom po veličini otoku Dodekaneza?",
+    "answers": {
+      "A": "Mirtilovo more",
+      "B": "Tračko more",
+      "C": "Karpatsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Na obali kojeg mora leže Heraklion i Hania, dva grada na sjeveru najvećeg grčkog otoka?",
+    "answers": {
+      "A": "Libijsko more",
+      "B": "Kretsko more",
+      "C": "Jonsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Na koje more gleda plaža u Matali na jugu Krete, poznata po špiljama u kojima su se šezdesetih godina prošlog stoljeća okupljali hipiji?",
+    "answers": {
+      "A": "Kretsko more",
+      "B": "Libijsko more",
+      "C": "Tračko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove krajnji istočni dio Sredozemlja uz obale Libanona, Sirije i Izraela?",
+    "answers": {
+      "A": "Levantsko more",
+      "B": "Libijsko more",
+      "C": "Kretsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kojim morem plovi brod iz Odese prema Ateni nakon što prođe Bospor, a prije nego što uđe u Dardanele?",
+    "answers": {
+      "A": "Egejsko more",
+      "B": "Mramorno more",
+      "C": "Azovsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Dunav, Dnjepar i Dnjestar dijele početno slovo, ali i more u koje se ulijevaju. Koje?",
+    "answers": {
+      "A": "Baltičko more",
+      "B": "Azovsko more",
+      "C": "Crno more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U koje se more, najpliće na svijetu, ulijevaju rijeke Don i Kuban?",
+    "answers": {
+      "A": "Mramorno more",
+      "B": "Azovsko more",
+      "C": "Kaspijsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Nakon što prođe kroz Obrovac, Zrmanja se ulijeva u zaljev koji je Novskim ždrilom povezan s Velebitskim kanalom. Kako se zove taj zaljev?",
+    "answers": {
+      "A": "Virsko more",
+      "B": "Karinsko more",
+      "C": "Novigradsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji je zaljev sjeverne Dalmacije uskim ždrilom povezan s Novigradskim morem, a u njega se ulijevaju Karišnica i Bijela?",
+    "answers": {
+      "A": "Karinsko more",
+      "B": "Virsko more",
+      "C": "Murtersko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji se dio Jadrana nalazi jugoistočno od Silbe i Oliba, između Paga na istoku te Ista i Molata na jugozapadu?",
+    "answers": {
+      "A": "Murtersko more",
+      "B": "Virsko more",
+      "C": "Karinsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove dio Jadrana južno od Vrgade koji nosi ime otoka na kojem se nalaze Betina i Jezera?",
+    "answers": {
+      "A": "Murtersko more",
+      "B": "Novigradsko more",
+      "C": "Virsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove akvatorij u koji se prema sjeverozapadu nastavlja Malostonski kanal između Kleka i Pelješca?",
+    "answers": {
+      "A": "Virsko more",
+      "B": "Malo more",
+      "C": "Karinsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje je more dobilo ime po plutajućim smeđim algama, a sve mu granice određuju oceanske struje?",
+    "answers": {
+      "A": "Karipsko more",
+      "B": "Sargaško more",
+      "C": "Labradorsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se moru nalaze otoci poznati pod zajedničkim nazivom ABC?",
+    "answers": {
+      "A": "Sargaškom moru",
+      "B": "Karipskom moru",
+      "C": "Koraljnom moru"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Patagonijski poluotok Valdés poznat je po kitovima. Koje more zapljuskuje njegove obale na atlantskoj strani Južne Amerike?",
+    "answers": {
+      "A": "Argentinsko more",
+      "B": "Grauovo more",
+      "C": "Čileansko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more zapljuskuje obale patagonijskog poluotoka Valdés, poznatog kao jedno od najboljih mjesta za promatranje kitova u Južnoj Americi?",
+    "answers": {
+      "A": "Argentinsko more",
+      "B": "Grauovo more",
+      "C": "Čileansko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji je poluotok u argentinskoj Patagoniji, uvršten 1999. godine na UNESCO-ov popis svjetske baštine, poznat po sezonskim okupljanjima južnih pravih kitova, kolonijama Magellanovih pingvina i orkama koje se namjerno nasukavaju na obalu kako bi ulovile mladunce morskih lavova?",
+    "answers": {
+      "A": "Valdés",
+      "B": "Yucatán",
+      "C": "Paraguaná"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojoj se južnoameričkoj državi nalazi poluotok Valdés, uvršten 1999. godine na UNESCO-ov popis svjetske baštine, poznat po sezonskim okupljanjima južnih pravih kitova, kolonijama Magellanovih pingvina i orkama koje se namjerno nasukavaju na obalu kako bi ulovile mladunce morskih lavova?",
+    "answers": {
+      "A": "Čile",
+      "B": "Argentina",
+      "C": "Urugvaj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje se more pruža između kanadskog otoka Newfoundlanda i južnog kraja Grenlanda?",
+    "answers": {
+      "A": "Irmingerovo more",
+      "B": "Beaufortovo more",
+      "C": "Labradorsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove more južno od Danskog prolaza, između jugoistočne obale Grenlanda i podmorskog hrpta Reykjanes?",
+    "answers": {
+      "A": "Irmingerovo more",
+      "B": "Norveško more",
+      "C": "Labradorsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Podmorska uzvisina Dogger Bank ostatak je nekadašnjeg kopna koje je Veliku Britaniju povezivalo s kontinentalnom Europom. U kojem se moru danas nalazi?",
+    "answers": {
+      "A": "Sjeverno more",
+      "B": "Keltsko more",
+      "C": "Baltičko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje je plitko more uz obale Nizozemske, Njemačke i Danske zbog prostranih plimnih ravnica uvršteno na UNESCO-ov Popis svjetske baštine?",
+    "answers": {
+      "A": "Irsko more",
+      "B": "Waddensko more",
+      "C": "Keltsko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje se more proteže od Shetlandskih otoka prema Lofotima, a sa zapadne strane ga omeđuju Island i Jan Mayen?",
+    "answers": {
+      "A": "Sjeverno more",
+      "B": "Norveško more",
+      "C": "Baltičko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Iako većina norveških internetskih stranica koristi nacionalnu domenu '.no', dvama norveškim teritorijima u polarnim krajevima dodijeljena je zajednička internetska domena '.sj', koja nikada nije zaživjela u praksi. Jedan od njih je otočje Svalbard, a drugi koji vulkanski otok?",
+    "answers": {
+      "A": "Jutland",
+      "B": "Jan Mayen",
+      "C": "Jersey"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more na sjeveroistoku omeđuje Jan Mayen, a s juga otok na kojem se nalazi Reykjavík?",
+    "answers": {
+      "A": "Islandsko more",
+      "B": "Irmingerovo more",
+      "C": "Labradorsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Otok Man, poznat po jednoj od najpoznatijih i najopasnijih motociklističkih utrka na svijetu, Isle of Man TT, smjestio se u kojem europskom moru?",
+    "answers": {
+      "A": "Keltsko more",
+      "B": "Irsko more",
+      "C": "Sjeverno more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Britanski prekooceanski putnički brod Lusitania potonuo je 1915. godine tijekom Prvog svjetskog rata, nedaleko od južne obale Irske. Na dnu kojeg mora danas leži njegova olupina?",
+    "answers": {
+      "A": "Irsko more",
+      "B": "Sjeverno more",
+      "C": "Keltsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove more između škotskih otoka Skye na istoku i South Uist na zapadu?",
+    "answers": {
+      "A": "Keltsko more",
+      "B": "Irsko more",
+      "C": "Hebridsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Francuski otok Sein i otočje Molène omeđuju koji dio Atlantika uz zapadni kraj Bretanje?",
+    "answers": {
+      "A": "Kantabrijsko more",
+      "B": "Hebridsko more",
+      "C": "More Iroise"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Stanovnike kojeg područja nazivamo Bretoncima?",
+    "answers": {
+      "A": "Britanije",
+      "B": "Bretanje",
+      "C": "Brabanta"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kojoj državi pripada otok Norfolk, poznat po istoimenoj vrsti araukarije koja krasi i njegovu zastavu?",
+    "answers": {
+      "A": "Norveškoj",
+      "B": "Kanadi",
+      "C": "Australiji"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojoj se otočnoj državi u Tihom oceanu na istom atolu nalaze lokaliteti neobičnih naziva London, Paris, Poland i Banana?",
+    "answers": {
+      "A": "Tuvalu",
+      "B": "Kiribati",
+      "C": "Vanuatu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koja otočna država u Tihom oceanu obuhvaća 32 atola i jedan koraljni otok, a unatoč maloj kopnenoj površini ima više od 100 jezera, većinom slanih?",
+    "answers": {
+      "A": "Maldivi",
+      "B": "Kiribati",
+      "C": "Tuvalu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koja je otočna država jedina na svijetu koja se prostire na sve četiri Zemljine polutke?",
+    "answers": {
+      "A": "Indonezija",
+      "B": "Kiribati",
+      "C": "Mikronezija"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Povodom 50. obljetnice popularne dječje televizijske emisije 'Ulica Sezam', raskrižje Broadwaya i Zapadne 63. ulice 2019. godine službeno je dobilo naziv Sesame Street. U kojem se gradu nalazi?",
+    "answers": {
+      "A": "Chicago",
+      "B": "New York",
+      "C": "San Francisco"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se gradu od 2019. godine može prošetati pravom Ulicom Sezam?",
+    "answers": {
+      "A": "Chicago",
+      "B": "Los Angeles",
+      "C": "New York"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Papua Nova Gvineja svoj najveći otok dijeli s...",
+    "answers": {
+      "A": "Indonezijom",
+      "B": "Filipinima",
+      "C": "Malezijom"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji je od navedenih otoka između dviju država podijeljen gotovo 'fifty-fifty'?",
+    "answers": {
+      "A": "Hispaniola",
+      "B": "Nova Gvineja",
+      "C": "Irska"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "S terase koja povezuje vrhove triju tornjeva hotelskog kompleksa 'Marina Bay Sands' možete uživati u pogledu na...",
+    "answers": {
+      "A": "Hong Kong",
+      "B": "Singapur",
+      "C": "Kuala Lumpur"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "S mosta koji povezuje dva tornja kompleksa 'Petronas Twin Towers' možete uživati u pogledu na...",
+    "answers": {
+      "A": "Kuala Lumpur",
+      "B": "Bangkok",
+      "C": "Singapur"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Britanski Honduras je do 1973. godine bio službeni naziv koje današnje srednjoameričke države?",
+    "answers": {
+      "A": "Nikaragve",
+      "B": "Belizea",
+      "C": "Gvatemale"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zastava koje se današnje monarhije nalazila u gornjem lijevom kutu zastave Hong Konga koja je bila u uporabi od 1959. do 1997. godine?",
+    "answers": {
+      "A": "Portugala",
+      "B": "Ujedinjenog Kraljevstva",
+      "C": "Kine"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Na poluotoku Kowloon nalazi se dio...",
+    "answers": {
+      "A": "Singapura",
+      "B": "Hong Konga",
+      "C": "Seula"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Hong Kong čine poluotok Kowloon, otok Hong Kong i područje zanimljivog naziva...",
+    "answers": {
+      "A": "Sjeverni teritoriji",
+      "B": "Prekomorski teritoriji",
+      "C": "Novi teritoriji"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se od navedenih azijskih gradova vozi desnom stranom ceste?",
+    "answers": {
+      "A": "Singapuru",
+      "B": "Hong Kongu",
+      "C": "Dubaiju"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se od navedenih azijskih gradova vozi lijevom stranom ceste?",
+    "answers": {
+      "A": "Seulu",
+      "B": "Hong Kongu",
+      "C": "Pekingu"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Znate li za Kanalske otoke? I ne, nije greška, nisu Kanarski, već Kanalski! Njihov najveći otok udaljen je svega 22 km od francuske obale. Nisu dio Europske unije, a nisu ni u sastavu države čijoj kruni pripadaju. O kojoj je kruni, koja ih posjeduje, riječ?",
+    "answers": {
+      "A": "Danskoj",
+      "B": "Britanskoj",
+      "C": "Nizozemskoj"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Njihov najveći otok udaljen je svega 22 km od francuske, a čak 137 km od engleske obale. Pripadaju britanskoj kruni, iako nisu dio Ujedinjenog Kraljevstva. O kojim je otocima riječ?",
+    "answers": {
+      "A": "Kanarskim otocima",
+      "B": "Kanalskim otocima",
+      "C": "Kajmanskim otocima"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Ako u blizini francuskog Calaisa vlakom uđete u tunel ispod La Manchea, nakon otprilike 50 kilometara izaći ćete u blizini kojeg britanskog grada?",
+    "answers": {
+      "A": "Portsmoutha",
+      "B": "Folkestonea",
+      "C": "Brightona"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Vojvoda od Normandije, kojem stanovnici Kanalskih otoka tradicionalno nazdravljaju na službenim svečanostima, zapravo je...",
+    "answers": {
+      "A": "Francuski predsjednik",
+      "B": "Britanski monarh",
+      "C": "Monegaški knez"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji američki grad nosi nadimak 'Mile High City' jer se nalazi na približno jednoj milji nadmorske visine?",
+    "answers": {
+      "A": "Seattle",
+      "B": "Denver",
+      "C": "Phoenix"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koja se znamenka nalazi na drugom mjestu iza decimalnog zareza kada jednu kopnenu milju preračunamo u kilometre?",
+    "answers": {
+      "A": "0",
+      "B": "6",
+      "C": "9"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zagreb je od Sjevernog pola udaljen gotovo jednako kao i koji od navedenih sjevernoameričkih gradova?",
+    "answers": {
+      "A": "Montréal",
+      "B": "Washington",
+      "C": "Dallas"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Istanbul je od Sjevernog pola udaljen gotovo jednako kao i koji od navedenih sjevernoameričkih gradova?",
+    "answers": {
+      "A": "Miami",
+      "B": "New York",
+      "C": "Vancouver"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Rim je od Sjevernog pola udaljen gotovo jednako kao i koji od navedenih sjevernoameričkih gradova?",
+    "answers": {
+      "A": "Houston",
+      "B": "Seattle",
+      "C": "Chicago"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Helsinki je od Sjevernog pola udaljen gotovo jednako kao i koji od navedenih sjevernoameričkih gradova?",
+    "answers": {
+      "A": "Anchorage",
+      "B": "Boston",
+      "C": "San Francisco"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako Španjolci nazivaju dio Atlantika koji zapljuskuje sjevernu obalu Španjolske uz Gijón i Santander?",
+    "answers": {
+      "A": "Balearsko more",
+      "B": "Kantabrijsko more",
+      "C": "Alboransko more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se moru nalaze švedski otok Gotland i danski otok Bornholm?",
+    "answers": {
+      "A": "Sjevernom moru",
+      "B": "Baltičkom moru",
+      "C": "Norveškom moru"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Finci ga zovu Selkämeri, a Šveđani Bottenhavet. Kako se zove more između Švedske i Finske, južno od tjesnaca Kvarken?",
+    "answers": {
+      "A": "Botnijsko more",
+      "B": "Waddensko more",
+      "C": "Ålandsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje more odvaja švedsku obalu Roslagen od finskog otočja s glavnim gradom Mariehamnom?",
+    "answers": {
+      "A": "Ålandsko more",
+      "B": "Arhipelaško more",
+      "C": "Botnijsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Od finskoga grada Turkua do otočja Åland plovi se među tisućama otoka i hridi. Kako se zove taj dio Baltika?",
+    "answers": {
+      "A": "Waddensko more",
+      "B": "Ålandsko more",
+      "C": "Arhipelaško more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koje se plitko more smjestilo između estonskog kopna i otoka Saaremaa, Hiiumaa, Muhu i Vormsi?",
+    "answers": {
+      "A": "Bælthavet",
+      "B": "Saaristomeri",
+      "C": "Väinameri"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji danski naziv za vode oko otoka Fyna obuhvaća i tjesnace Veliki Belt i Mali Belt?",
+    "answers": {
+      "A": "Bælthavet",
+      "B": "Väinameri",
+      "C": "Saaristomeri"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem je moru u kolovozu 2000. potonula ruska nuklearna podmornica Kursk?",
+    "answers": {
+      "A": "Barentsovo more",
+      "B": "Bijelo more",
+      "C": "Karsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U kojem se moru nalaze Solovecki otoci, poznati po utvrđenom samostanu na sjeverozapadu Rusije?",
+    "answers": {
+      "A": "Žuto more",
+      "B": "Bijelo more",
+      "C": "Crno more"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove jugoistočni dio Barentsova mora između otoka Kolgujeva i Vajgača?",
+    "answers": {
+      "A": "Bijelo more",
+      "B": "Laptevsko more",
+      "C": "Pečorsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Ob i Jenisej dvije su goleme sibirske rijeke. U koje se more obje ulijevaju?",
+    "answers": {
+      "A": "Karsko more",
+      "B": "Istočnosibirsko more",
+      "C": "Laptevsko more"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "U koje se more, između Sjeverne zemlje i Novosibirskih otoka, golemom deltom ulijeva rijeka Lena?",
+    "answers": {
+      "A": "Karsko more",
+      "B": "Čukotsko more",
+      "C": "Laptevsko more"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zbog neobičnog biljnog svijeta i visokog stupnja endemičnosti, pri čemu se oko 37 % biljnih vrsta ne može pronaći nigdje drugdje na svijetu, ovaj se jemenski otok često naziva 'Galapagosom Indijskog oceana'. Drvo zmajeve krvi, prepoznatljivo po krošnji u obliku kišobrana, njegov je najpoznatiji prirodni simbol. O kojem je otoku riječ?",
+    "answers": {
+      "A": "Zanzibar",
+      "B": "Masira",
+      "C": "Sokotra"
+    },
+    "image": null,
+    "correct_answer": "C"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Koji se od navedenih gradova ne nalazi na otoku?",
+    "answers": {
+      "A": "Bangkok",
+      "B": "Sirakuza",
+      "C": "Zanzibar"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zbog povijesnih sporova oko ropstva i povlačenja granica, jedna je američka savezna država dobila neobičan izduženi zapadni dio poznat kao 'drška tave'. O kojoj je državi riječ?",
+    "answers": {
+      "A": "Kansas",
+      "B": "Oklahoma",
+      "C": "Nebraska"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zapadni dio koje američke savezne države zbog svojeg neobičnog izduženog oblika nosi nadimak 'Panhandle', odnosno 'drška tave'?",
+    "answers": {
+      "A": "Nebraske",
+      "B": "Oklahome",
+      "C": "Kansasa"
+    },
+    "image": null,
+    "correct_answer": "B"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Zbog svojeg neobičnog izduženog oblika, zapadni dio američke savezne države Oklahome dobio je nadimak koji u prijevodu znači...",
+    "answers": {
+      "A": "Drška tave",
+      "B": "Rep guštera",
+      "C": "Vrat boce"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
+  {
+    "type": "blitz",
+    "difficulty": 3,
+    "topic": "Zemljopis",
+    "question": "Kako se zove morski prolaz koji razdvaja australsko kopno od Tasmanije, a koji sudionici tradicionalne jedriličarske regate od Sydneya do Hobarta moraju prijeći na putu do cilja?",
+    "answers": {
+      "A": "Bassov prolaz",
+      "B": "Torresov prolaz",
+      "C": "Cookov prolaz"
+    },
+    "image": null,
+    "correct_answer": "A"
+  },
   {
     "type": "blitz",
     "difficulty": 3,
