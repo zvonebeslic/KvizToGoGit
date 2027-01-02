@@ -1,0 +1,1383 @@
+{
+  "status": "10 visually checked League of Ireland 2027 entries, official AJAX club list and fixtures, accurate stadium coordinates; Derry region is Northern Ireland",
+  "clubs": [
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Bohemian FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/5616/9945/1767/Bohemian_FC.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/13",
+      "crestSha256": "88db2b94c0eff000e29074223a1fae2833188e0c3598bdd1b3bb58cc88efe1da",
+      "id": "ie-2027-1",
+      "officialName": "Bohemian FC",
+      "answers": [
+        "Bohemian FC",
+        "Bohemians",
+        "Bohemian",
+        "Bohemians Dublin",
+        "Bohemian Dublin",
+        "Bohs",
+        "An Cumann Peile Boithéamach"
+      ],
+      "stadium": "Dalymount Park",
+      "coord": [
+        -6.27493,
+        53.36199
+      ],
+      "coordSource": "https://mapcarta.com/27636498",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.576023,
+              0.144444,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.611111,
+              0.161111,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.646199,
+              0.177778,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.681287,
+              0.2,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.716374,
+              0.233333,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.739766,
+              0.266667,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.763158,
+              0.3,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.792398,
+              0.338889,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.809942,
+              0.377778,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.815789,
+              0.416667,
+              0.040936,
+              0.055556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.821637,
+              0.461111,
+              0.040936,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1890",
+            "box": [
+              0.549708,
+              0.872222,
+              0.239766,
+              0.105556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumNote": "Dalymount Park remains scheduled regular home venue; select 2027 fixtures may move to RDS while ongoing redevelopment. Official league fixture announcement states these will be announced individually."
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Cork City FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/6316/9945/3587/Cork_City.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/12",
+      "crestSha256": "3176f50daf5d49802be88f1780fddf2557f982559935e0c32f5890b04ec95850",
+      "id": "ie-2027-2",
+      "officialName": "Cork City FC",
+      "answers": [
+        "Cork City FC",
+        "Cork City",
+        "Cork"
+      ],
+      "stadium": "Munster FA Turners Cross Stadium",
+      "coord": [
+        -8.46817,
+        51.88555
+      ],
+      "coordSource": "https://mapcarta.com/W31326890",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.183333,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.253704,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.324074,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.394444,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.535185,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.605556,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.675926,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.746296,
+              0.472222,
+              0.07037,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1984",
+            "box": [
+              0.372222,
+              0.705556,
+              0.25,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "GB",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Derry City FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/1316/9945/4192/Derry_City_FC.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/19",
+      "crestSha256": "b0e91e65229e7635dcb64e061d0eb0d1bbdf1c801048c0534f8af5f6fb63ab1e",
+      "id": "ie-2027-3",
+      "officialName": "Derry City FC",
+      "answers": [
+        "Derry City FC",
+        "Derry City",
+        "Derry",
+        "Londonderry City"
+      ],
+      "stadium": "The Ryan McBride Brandywell Stadium",
+      "coord": [
+        -7.33604,
+        54.99052
+      ],
+      "coordSource": "https://mapcarta.com/W428489640",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.161111,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.228889,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.296667,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.364444,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.432222,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.567778,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.635556,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.703333,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.771111,
+              0.322222,
+              0.067778,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1928",
+            "box": [
+              0.416667,
+              0.844444,
+              0.177778,
+              0.072222
+            ]
+          }
+        ],
+        "protectedText": [
+          {
+            "char": "FOOTBALL CLUB",
+            "box": [
+              0.283333,
+              0.405556,
+              0.433333,
+              0.05
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "region": "Northern Ireland"
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Dundalk FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/4716/9945/4972/Dundalk.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/14",
+      "crestSha256": "47025d81b5b3b3f999181fdb7c6847ff464a7c0a6ab99300d538a7ee7b7455d7",
+      "id": "ie-2027-4",
+      "officialName": "Dundalk FC",
+      "answers": [
+        "Dundalk FC",
+        "Dundalk"
+      ],
+      "stadium": "Oriel Park",
+      "coord": [
+        -6.41667,
+        53.99827
+      ],
+      "coordSource": "https://mapcarta.com/27637714",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.166667,
+              0.794444,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.235849,
+              0.777778,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.305031,
+              0.766667,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.380503,
+              0.761111,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.462264,
+              0.755556,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.544025,
+              0.766667,
+              0.081761,
+              0.077778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.625786,
+              0.777778,
+              0.081761,
+              0.077778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Galway United FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/4016/9945/5264/Galway_United_FC.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/187",
+      "crestSha256": "c8fd0d8ae8a5340978f6ffafdd2e0bca8523afdcf39e9ed35a485fb513dec319",
+      "id": "ie-2027-5",
+      "officialName": "Galway United FC",
+      "answers": [
+        "Galway United FC",
+        "Galway United",
+        "Galway"
+      ],
+      "stadium": "Eamonn Deacy Park",
+      "coord": [
+        -9.05606,
+        53.28459
+      ],
+      "coordSource": "https://mapcarta.com/27637740",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.133333,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.190171,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.247009,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.303846,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.360684,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.417521,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.531197,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.588034,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.644872,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.701709,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.758547,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.815385,
+              0.633333,
+              0.056838,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Shamrock Rovers FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/9116/9945/6557/Shamrock_Rovers.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/21",
+      "crestSha256": "76dbd499312f096af562f41cdddd2e28b0f9137eb3f4140a4bfed2883d6c3eaa",
+      "id": "ie-2027-6",
+      "officialName": "Shamrock Rovers FC",
+      "answers": [
+        "Shamrock Rovers FC",
+        "Shamrock Rovers",
+        "Shamrock"
+      ],
+      "stadium": "Tallaght Stadium",
+      "coord": [
+        -6.37354,
+        53.28332
+      ],
+      "coordSource": "https://mapcarta.com/27637846",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.094444,
+              0.672222,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.127778,
+              0.716667,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.161111,
+              0.755556,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.205556,
+              0.805556,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.261111,
+              0.844444,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.327778,
+              0.872222,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.383333,
+              0.888889,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.427778,
+              0.9,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.505556,
+              0.9,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.566667,
+              0.888889,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.627778,
+              0.872222,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.672222,
+              0.85,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.722222,
+              0.822222,
+              0.055556,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.766667,
+              0.788889,
+              0.055556,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Shelbourne FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/6317/6591/8278/Shelbourne_copy.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/16",
+      "crestSha256": "514b4ecfad8b643835469887db81ce7d5a8fa5cd27f07f187c26d978e4787d57",
+      "id": "ie-2027-7",
+      "officialName": "Shelbourne FC",
+      "answers": [
+        "Shelbourne FC",
+        "Shelbourne",
+        "Shelburn",
+        "Šelburn",
+        "Shels"
+      ],
+      "stadium": "Tolka Park",
+      "coord": [
+        -6.25192,
+        53.36752
+      ],
+      "coordSource": "https://mapcarta.com/W140574813",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.077703,
+              0.702778,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.050676,
+              0.641667,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.043919,
+              0.580556,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.043919,
+              0.513889,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.057432,
+              0.447222,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.091216,
+              0.386111,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.131757,
+              0.325,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.192568,
+              0.280556,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.266892,
+              0.247222,
+              0.074324,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.35473,
+              0.219444,
+              0.074324,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1895",
+            "box": [
+              0.358108,
+              0.883333,
+              0.290541,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "St Patrick’s Athletic FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/5416/9945/7910/St_Patricks_Athletic.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/18",
+      "crestSha256": "eface9a29d5b25034f52f1247b8fb1c7b48bc998c4ed4c8ef514cfa1db14c548",
+      "id": "ie-2027-8",
+      "officialName": "St Patrick’s Athletic FC",
+      "answers": [
+        "St Patrick’s Athletic FC",
+        "St Patrick’s Athletic",
+        "St Patricks Athletic",
+        "Saint Patricks Athletic",
+        "St Patricks",
+        "St Pat’s",
+        "St Pats",
+        "St Patrick",
+        "Saint Patrick",
+        "Pats"
+      ],
+      "stadium": "Richmond Park",
+      "coord": [
+        -6.31672,
+        53.34085
+      ],
+      "coordSource": "https://mapcarta.com/27637864",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.152778,
+              0.705556,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.108333,
+              0.655556,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.080556,
+              0.583333,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.069444,
+              0.5,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.063889,
+              0.45,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.069444,
+              0.383333,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.086111,
+              0.333333,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.108333,
+              0.283333,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.130556,
+              0.227778,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.180556,
+              0.166667,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.252778,
+              0.105556,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.308333,
+              0.072222,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.369444,
+              0.055556,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.419444,
+              0.044444,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.469444,
+              0.044444,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.525,
+              0.044444,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.569444,
+              0.055556,
+              0.061111,
+              0.088889
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.613889,
+              0.077778,
+              0.061111,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1929",
+            "box": [
+              0.544444,
+              0.8,
+              0.205556,
+              0.122222
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "University College Dublin AFC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/8416/9945/8212/UCD.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/15",
+      "crestSha256": "b57392b6fa2b8adb2e1c416affc6749a86beb537e1f5572609ce7cfbd329e9f4",
+      "id": "ie-2027-9",
+      "officialName": "University College Dublin AFC",
+      "answers": [
+        "University College Dublin AFC",
+        "UCD",
+        "UCD AFC",
+        "University College Dublin",
+        "UCD Dublin"
+      ],
+      "stadium": "UCD Bowl",
+      "coord": [
+        -6.22811,
+        53.31045
+      ],
+      "coordSource": "https://mapcarta.com/W40585926",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.233333,
+              0.288889,
+              0.17963,
+              0.177778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.412963,
+              0.288889,
+              0.17963,
+              0.177778
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.592593,
+              0.288889,
+              0.17963,
+              0.177778
+            ]
+          }
+        ],
+        "digits": [],
+        "protectedText": [
+          {
+            "char": "DUBLIN",
+            "box": [
+              0.233333,
+              0.483333,
+              0.538889,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "IE",
+      "competitionCountry": "IE",
+      "tier": 1,
+      "league": "SSE Airtricity Men's Premier Division",
+      "name": "Waterford FC",
+      "rosterSource": "https://www.leagueofireland.ie/news/2027-league-ireland-fixtures-out-now/",
+      "crestSource": "https://d33kuhj6eu7i5b.cloudfront.net/1717/6591/8067/Waterford_Football_Club_crest_four_colour.png",
+      "crestSourcePage": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/",
+      "stadiumSource": "https://www.leagueofireland.ie/mens/sse-airtricity-mens-premier-division/clubs/info/186",
+      "crestSha256": "d70c99b038f721ce9e6391d57d687d48a9a69efd2339975f44eefd4eb9178ef2",
+      "id": "ie-2027-10",
+      "officialName": "Waterford FC",
+      "answers": [
+        "Waterford FC",
+        "Waterford"
+      ],
+      "stadium": "Waterford Regional Sports Centre",
+      "coord": [
+        -7.1249,
+        52.24622
+      ],
+      "coordSource": "https://mapcarta.com/W39076878",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.086111,
+              0.313889,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.163889,
+              0.208333,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.247222,
+              0.119444,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.347222,
+              0.069444,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.458333,
+              0.063889,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.552778,
+              0.075,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.663889,
+              0.125,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.758333,
+              0.202778,
+              0.094444,
+              0.116667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.813889,
+              0.313889,
+              0.094444,
+              0.116667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.066667,
+              0.461111,
+              0.088889,
+              0.077778
+            ]
+          },
+          {
+            "char": "30",
+            "box": [
+              0.833333,
+              0.461111,
+              0.111111,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    }
+  ]
+}
