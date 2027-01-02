@@ -1,0 +1,1310 @@
+{
+  "status": "10 reviewed 2026/27 league entries, current FFM roster, FFM/UEFA and current club logos, verified venues and manually checked masks",
+  "clubs": [
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FC Struga Trim & Lum",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://img.uefa.com/imgml/TP/teams/logos/100x100/2609278.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909769",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909746",
+        "https://www.ffm.mk/izvestaj/11909758",
+        "https://www.ffm.mk/izvestaj/11909769"
+      ],
+      "crestSha256": "3732cedce2ee7cc3521f3593073f02492f56e6f94974c475ce2c04d6b1cfe4e7",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/07/struga.png",
+      "crestSourcePage": "https://www.uefa.com/uefachampionsleague/clubs/2609278--struga/",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "mk-2026-1",
+      "officialName": "ФК СТРУГА-ТРИМ-ЛУМ АД",
+      "answers": [
+        "FC Struga Trim & Lum",
+        "Struga",
+        "Struga Trim Lum",
+        "Struga Trim & Lum",
+        "FC Struga",
+        "Струга"
+      ],
+      "stadium": "Gradski stadion Struga",
+      "coord": [
+        20.6844653,
+        41.1728543
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/1308665530",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.375,
+              0.083333,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.458333,
+              0.066667,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.541667,
+              0.077778,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.625,
+              0.105556,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.697222,
+              0.155556,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.763889,
+              0.216667,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.277778,
+              0.794444,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.333333,
+              0.822222,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.388889,
+              0.844444,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.444444,
+              0.855556,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.544444,
+              0.85,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.611111,
+              0.827778,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.666667,
+              0.8,
+              0.066667,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "20",
+            "box": [
+              0.055556,
+              0.455556,
+              0.111111,
+              0.083333
+            ]
+          },
+          {
+            "char": "15",
+            "box": [
+              0.85,
+              0.455556,
+              0.094444,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FK Vardar",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://img.uefa.com/imgml/TP/teams/logos/100x100/53080.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909771",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909749",
+        "https://www.ffm.mk/izvestaj/11909760",
+        "https://www.ffm.mk/izvestaj/11909771"
+      ],
+      "crestSha256": "12b8341cab3926f6fefb5769b84149b5ff7b150288a6bb82daaf3823044de4c0",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/07/vardar.png",
+      "crestSourcePage": "https://www.uefa.com/nationalassociations/teams/53080--fk-vardar/",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "mk-2026-2",
+      "officialName": "ФК ВАРДАР АД",
+      "answers": [
+        "FK Vardar",
+        "Vardar",
+        "Vardar Skopje",
+        "Vardar Skoplje",
+        "ФК Вардар",
+        "Вардар"
+      ],
+      "stadium": "Nacionalna arena Toše Proeski",
+      "coord": [
+        21.42557,
+        42.00571
+      ],
+      "coordSource": "https://mapcarta.com/27681232",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "В",
+            "box": [
+              0.4,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.460185,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          },
+          {
+            "char": "Р",
+            "box": [
+              0.52037,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          },
+          {
+            "char": "Д",
+            "box": [
+              0.580556,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.640741,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          },
+          {
+            "char": "Р",
+            "box": [
+              0.700926,
+              0.233333,
+              0.060185,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1947",
+            "box": [
+              0.377778,
+              0.727778,
+              0.25,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "KF Shkëndija Tetovo",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://img.uefa.com/imgml/TP/teams/logos/100x100/75807.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909770",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909748",
+        "https://www.ffm.mk/izvestaj/11909759",
+        "https://www.ffm.mk/izvestaj/11909770"
+      ],
+      "crestSha256": "a1bbf4e8ded040429a240055db67ea43e50637f0dd6311979633fc55218b7ad0",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/07/skendija.png",
+      "crestSourcePage": "https://www.uefa.com/nationalassociations/teams/75807--shkendija/",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "mk-2026-3",
+      "officialName": "ФК ШКЕНДИЈА АД",
+      "answers": [
+        "KF Shkëndija Tetovo",
+        "Shkëndija Tetovo",
+        "Shkendija Tetovo",
+        "Škendija Tetovo",
+        "Shkëndija",
+        "Shkendija",
+        "Škendija",
+        "Shkendija 79",
+        "Шкендија"
+      ],
+      "stadium": "Gradski stadion Gostivar",
+      "coord": [
+        20.9013576,
+        41.7915622
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/86097594",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.344444,
+              0.225,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.394444,
+              0.186111,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.444444,
+              0.169444,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.494444,
+              0.163889,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.544444,
+              0.169444,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.6,
+              0.191667,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.644444,
+              0.230556,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.683333,
+              0.263889,
+              0.044444,
+              0.05
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.711111,
+              0.302778,
+              0.044444,
+              0.05
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumNote": "Regular temporary venue Gostivar, club confirms Kumanovo move was weather-related.",
+      "stadiumAdditionalEvidence": "https://kfshkendija.com/shkendija-arsimi-lpfmv-java-e-16-te/"
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "GFK Tikveš",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://img.uefa.com/imgml/TP/teams/logos/100x100/64397.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909755",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909744",
+        "https://www.ffm.mk/izvestaj/11909755",
+        "https://www.ffm.mk/izvestaj/11909766"
+      ],
+      "crestSha256": "1973cb51a8e881a025e68c147caa0c040c967e295504b5c188d5f526620fdde1",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/07/tikves.png",
+      "crestSourcePage": "https://www.uefa.com/uefaconferenceleague/clubs/64397--tikves/",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "mk-2026-4",
+      "officialName": "ГФК Тиквеш 1930 АД Кавадарци",
+      "answers": [
+        "GFK Tikveš",
+        "Tikveš",
+        "Tikves",
+        "Tikvesh",
+        "Tikveš Kavadarci",
+        "Тиквеш"
+      ],
+      "stadium": "Gradski stadion Kavadarci",
+      "coord": [
+        22.023361,
+        41.435111
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Gradski_Stadion_Kavadarci",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Т",
+            "box": [
+              0.422222,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          },
+          {
+            "char": "И",
+            "box": [
+              0.476852,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          },
+          {
+            "char": "К",
+            "box": [
+              0.531481,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          },
+          {
+            "char": "В",
+            "box": [
+              0.586111,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          },
+          {
+            "char": "Е",
+            "box": [
+              0.640741,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          },
+          {
+            "char": "Ш",
+            "box": [
+              0.69537,
+              0.083333,
+              0.05463,
+              0.105556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumNote": "Regular home venue Kavadarci; December 6 game temporarily moved to Bitola."
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FK Sileks",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://img.uefa.com/imgml/TP/teams/logos/100x100/59871.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909768",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909745",
+        "https://www.ffm.mk/izvestaj/11909756",
+        "https://www.ffm.mk/izvestaj/11909768"
+      ],
+      "crestSha256": "0ed6b8746197d9eb7f80be8b204c370dabb20fa89d818a78a1229084c2d1a449",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/07/sileks.png",
+      "crestSourcePage": "https://www.uefa.com/uefaconferenceleague/clubs/59871--sileks/",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "mk-2026-5",
+      "officialName": "ФК СИЛЕКС АД",
+      "answers": [
+        "FK Sileks",
+        "Sileks",
+        "Sileks Kratovo",
+        "Силекс"
+      ],
+      "stadium": "Stadion Sileks",
+      "coord": [
+        22.1641,
+        42.0808
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Gradski_Stadion_Kratovo",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.152778,
+              0.688889,
+              0.072222,
+              0.088889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.113889,
+              0.627778,
+              0.072222,
+              0.088889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.075,
+              0.555556,
+              0.072222,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.075,
+              0.483333,
+              0.072222,
+              0.088889
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.086111,
+              0.411111,
+              0.072222,
+              0.088889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.113889,
+              0.338889,
+              0.072222,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1965",
+            "box": [
+              0.377778,
+              0.805556,
+              0.255556,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "KF Shkëndija Haraçinë 77",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://www.ffm.mk/wp-content/uploads/2026/07/skendija-aracinovo-logo.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909763",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909751",
+        "https://www.ffm.mk/izvestaj/11909752",
+        "https://www.ffm.mk/izvestaj/11909763"
+      ],
+      "crestSha256": "64223539242cd15b18d69cd2a370434172921437ebb17bfab870cf5c98dbef52",
+      "id": "mk-2026-6",
+      "officialName": "ФК Шкендија Арачиново 77 АД",
+      "answers": [
+        "KF Shkëndija Haraçinë 77",
+        "Shkëndija Haraçinë",
+        "Shkendija Haracine",
+        "Škendija Aračinovo",
+        "Shkendija Aracinovo",
+        "Shkendija 77",
+        "Škendija 77",
+        "Shkëndija 77",
+        "KF Shkendija 77"
+      ],
+      "stadium": "Stadion Čair",
+      "coord": [
+        21.44451,
+        42.01548
+      ],
+      "coordSource": "https://mapcarta.com/W32689821",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.3,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.359877,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.419753,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ë",
+            "box": [
+              0.47963,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.539506,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.599383,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.659259,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.719136,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.779012,
+              0.461111,
+              0.059877,
+              0.111111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.344444,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.385417,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.426389,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.467361,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "Ç",
+            "box": [
+              0.508333,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.549306,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.590278,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          },
+          {
+            "char": "Ë",
+            "box": [
+              0.63125,
+              0.638889,
+              0.040972,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.294444,
+              0.244444,
+              0.088889,
+              0.072222
+            ]
+          },
+          {
+            "char": "77",
+            "box": [
+              0.633333,
+              0.244444,
+              0.077778,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FK Bregalnica Štip",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://www.ffm.mk/wp-content/uploads/2026/07/brfegalnica-logo.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909767",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909747",
+        "https://www.ffm.mk/izvestaj/11909757",
+        "https://www.ffm.mk/izvestaj/11909767"
+      ],
+      "crestSha256": "52c467d611d402686e698e6a2379b8d8c0803f31daa94192c36ee105ce28039b",
+      "id": "mk-2026-7",
+      "officialName": "ФК БРЕГАЛНИЦА 2008 АД",
+      "answers": [
+        "FK Bregalnica Štip",
+        "Bregalnica",
+        "Bregalnica Štip",
+        "Bregalnica Stip",
+        "Брегалница"
+      ],
+      "stadium": "Gradski stadion Štip",
+      "coord": [
+        22.19032,
+        41.74277
+      ],
+      "coordSource": "https://mapcarta.com/W439153595",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Б",
+            "box": [
+              0.333333,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Р",
+            "box": [
+              0.378889,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Е",
+            "box": [
+              0.424444,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Г",
+            "box": [
+              0.47,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.515556,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Л",
+            "box": [
+              0.561111,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Н",
+            "box": [
+              0.606667,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "И",
+            "box": [
+              0.652222,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ц",
+            "box": [
+              0.697778,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.743333,
+              0.277778,
+              0.045556,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FC Bashkimi 1947",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://macedonianfootball.com/wp-content/uploads/2009/01/Bashkimi-logo-2025.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909764",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909742",
+        "https://www.ffm.mk/izvestaj/11909753",
+        "https://www.ffm.mk/izvestaj/11909764"
+      ],
+      "crestSha256": "b3666f6ad5d39b1af512bd957284ac363d64e772d220a9aa955e53c62db0a94a",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/08/bashkimi-1947-kumanovo-copy.png",
+      "crestSourcePage": "https://macedonianfootball.com/team/bashkimi/",
+      "crestNote": "Current green-black crest corroborated by publicly published November 2025 club coach appointment graphic; association thumbnail shows older white-green crest.",
+      "crestAdditionalEvidence": "https://sportskamreza.mk/19958/",
+      "crestAdditionalEvidence2": "https://www.facebook.com/KF-Bashkimi-1947-FC-Bashkimi-1947-343206629720224/",
+      "id": "mk-2026-8",
+      "officialName": "АД ФК Башкими 1947 Куманово",
+      "answers": [
+        "FC Bashkimi 1947",
+        "Bashkimi",
+        "Baškimi",
+        "Bashkimi Kumanovo",
+        "Bashkimi Kumanove",
+        "Bashkimi 1947",
+        "Башкими"
+      ],
+      "stadium": "Stadion Bashkimi",
+      "coord": [
+        21.7099741,
+        42.1420989
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/KF_Bashkimi_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.294304,
+              0.097222,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.370253,
+              0.086111,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.433544,
+              0.086111,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.496835,
+              0.086111,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.560127,
+              0.091667,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.648734,
+              0.102778,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.718354,
+              0.119444,
+              0.06962,
+              0.072222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.800633,
+              0.136111,
+              0.06962,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1947",
+            "box": [
+              0.405063,
+              0.177778,
+              0.189873,
+              0.061111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "FK Skopje",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://www.ffm.mk/wp-content/uploads/2026/07/fk-skopje.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909762",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909750",
+        "https://www.ffm.mk/izvestaj/11909761",
+        "https://www.ffm.mk/izvestaj/11909762"
+      ],
+      "crestSha256": "485d207a64d647c6773dbcba1fe636b7d84fd06961ee89646d089753959a52d5",
+      "id": "mk-2026-9",
+      "officialName": "ФК СКОПЈЕ АД",
+      "answers": [
+        "FK Skopje",
+        "Skopje",
+        "Skoplje",
+        "FK Skoplje",
+        "ФК Скопје",
+        "Скопје"
+      ],
+      "stadium": "SRC Železarnica",
+      "coord": [
+        21.46124,
+        42.00666
+      ],
+      "coordSource": "https://mapcarta.com/W35778021",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "С",
+            "box": [
+              0.444444,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          },
+          {
+            "char": "К",
+            "box": [
+              0.505556,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          },
+          {
+            "char": "О",
+            "box": [
+              0.566667,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          },
+          {
+            "char": "П",
+            "box": [
+              0.627778,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          },
+          {
+            "char": "Ј",
+            "box": [
+              0.688889,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          },
+          {
+            "char": "Е",
+            "box": [
+              0.75,
+              0.316667,
+              0.061111,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.272222,
+              0.116667,
+              0.133333,
+              0.094444
+            ]
+          },
+          {
+            "char": "60",
+            "box": [
+              0.588889,
+              0.116667,
+              0.116667,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "MK",
+      "competitionCountry": "MK",
+      "tier": 1,
+      "league": "Prva MFL",
+      "name": "KF Arsimi 1973",
+      "rosterSource": "https://www.ffm.mk/natprevaruvanje/prva-mfl27/",
+      "crestSource": "https://www.kfarsimi.com/images/logo.png",
+      "stadiumSource": "https://www.ffm.mk/izvestaj/11909765",
+      "fixtures": [
+        "https://www.ffm.mk/izvestaj/11909743",
+        "https://www.ffm.mk/izvestaj/11909754",
+        "https://www.ffm.mk/izvestaj/11909765"
+      ],
+      "crestSha256": "5f9a624df079ac1aeeef113a4e948e5da610a31991be992f60d635763eb31bf1",
+      "crestEvidence": "https://www.ffm.mk/wp-content/uploads/2025/08/arsimi.png",
+      "crestSourcePage": "https://www.kfarsimi.com/",
+      "crestNote": "Current club branding verified on official club website; association thumbnail reflects older crest.",
+      "id": "mk-2026-10",
+      "officialName": "ФК АРЕСИМИ 1973 АД",
+      "answers": [
+        "KF Arsimi 1973",
+        "Arsimi",
+        "Aresimi",
+        "Arsimi 1973",
+        "Arsimi Cegran",
+        "Arsimi Çegran",
+        "Arsimi Čegrane",
+        "Арсими"
+      ],
+      "stadium": "Gradski stadion Gostivar",
+      "coord": [
+        20.9013576,
+        41.7915622
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/86097594",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
