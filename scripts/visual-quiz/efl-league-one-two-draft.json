@@ -1,0 +1,1493 @@
+{
+  "status": "48 current official EFL roster and crests verified; stadium name candidates (league API may be outdated) and masks need review",
+  "clubs": [
+    {
+      "id": "en-2623",
+      "name": "AFC Wimbledon",
+      "officialName": "AFC Wimbledon",
+      "shortName": "AFC Wimbledon",
+      "clubWebsite": "https://www.afcwimbledon.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t2623.png",
+      "stadium": "Cherry Red Records Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "ed086b2de11a6faa85dac59bfb5a3181ad9e65a3d68f1d5f7351d133392d94c3",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "AFC Wimbledon",
+        "espnId": "3802",
+        "venues": [
+          [
+            [
+              "The Cherry Red Records Stadium",
+              "London"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-37",
+      "name": "Barnsley",
+      "officialName": "Barnsley",
+      "shortName": "Barnsley",
+      "clubWebsite": "https://www.barnsleyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t37.png",
+      "stadium": "Oakwell Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "f9e6236023093300b2daaf136ffc78902c59b28c16e28a50f0b9590758f0ede4",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Barnsley",
+        "espnId": "397",
+        "venues": [
+          [
+            [
+              "Oakwell",
+              "Barnsley"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-92",
+      "name": "Blackpool",
+      "officialName": "Blackpool",
+      "shortName": "Blackpool",
+      "clubWebsite": "https://www.blackpoolfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t92.png",
+      "stadium": "Bloomfield Road",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "1a527f617dba5dffa5b486a89da312fbe83a7af32d5922a9f7fbb80e3b7f3353",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Blackpool",
+        "espnId": "346",
+        "venues": [
+          [
+            [
+              "Bloomfield Road",
+              "Blackpool"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-55",
+      "name": "Bradford City",
+      "officialName": "Bradford City",
+      "shortName": "Bradford",
+      "clubWebsite": "https://www.bradfordcityafc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t55.png",
+      "stadium": "University of Bradford Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "c29d5c0dfbd9e96c0b5a7211b358a90fc1fc0c0f94ad3d897cce0d7f4d7c8b8e",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Bradford City",
+        "espnId": "387",
+        "venues": [
+          [
+            [
+              "Valley Parade",
+              "Bradford"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-2050",
+      "name": "Bromley",
+      "officialName": "Bromley FC",
+      "shortName": "Bromley",
+      "clubWebsite": "https://www.bromleyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t2050.png",
+      "stadium": null,
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "2a6f42d545ce5bb799d644c792753b80fa67f17b35f9f9f8a1a72dc6570ac473",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Bromley",
+        "espnId": "3129",
+        "venues": [
+          [
+            [
+              "RELOC8 EM Community Stadium",
+              "Bromley"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-587",
+      "name": "Burton Albion",
+      "officialName": "Burton Albion",
+      "shortName": "Burton",
+      "clubWebsite": "https://www.burtonalbionfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t587.png",
+      "stadium": "Pirelli Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "269ffb5072c6210311254fa57ef3122256148a26d609a9beebe0f9a04228f4f1",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Burton Albion",
+        "espnId": "2567",
+        "venues": [
+          [
+            [
+              "Pirelli Stadium",
+              "Burton-upon-Trent, Staffordshire"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-101",
+      "name": "Cambridge United",
+      "officialName": "Cambridge United",
+      "shortName": "Cambridge U",
+      "clubWebsite": "https://www.cambridge-united.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t101.png",
+      "stadium": "Abbey Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "62d5e9acc47d3ce5ef027fd89e4484244d21b3a2152b6c9d27daa2cdbf42270c",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Cambridge United",
+        "espnId": "351",
+        "venues": [
+          [
+            [
+              "Cledara Abbey Stadium",
+              "Cambridge"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-290",
+      "name": "Doncaster Rovers",
+      "officialName": "Doncaster Rovers",
+      "shortName": "Doncaster",
+      "clubWebsite": "https://www.doncasterroversfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t290.png",
+      "stadium": "The Eco-Power Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "3030ad81ffd788383b5e04207be6071f380bc55d59ccf0f514ebd54d882e86c0",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Doncaster Rovers",
+        "espnId": "279",
+        "venues": [
+          [
+            [
+              "Eco-Power Stadium",
+              "Doncaster"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-38",
+      "name": "Huddersfield Town",
+      "officialName": "Huddersfield Town",
+      "shortName": "Huddersfield",
+      "clubWebsite": "https://www.htafc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t38.png",
+      "stadium": "The John Smith's Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "2930c13d9a5f568e2eaaa45966ddb7fc37965e60759c54022246ac555064d815",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Huddersfield Town",
+        "espnId": "335",
+        "venues": [
+          [
+            [
+              "John Smith's Stadium",
+              "Huddersfield"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-13",
+      "name": "Leicester City",
+      "officialName": "Leicester City",
+      "shortName": "Leicester",
+      "clubWebsite": "https://www.lcfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t13.png",
+      "stadium": "King Power Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "1ea5d1379f7619e5f38258a479a44c2659d9b5883fdf786218a7f597a43c253b",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Leicester City",
+        "espnId": "375",
+        "venues": [
+          [
+            [
+              "King Power Stadium",
+              "Leicester"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-85",
+      "name": "Leyton Orient",
+      "officialName": "Leyton Orient",
+      "shortName": "L Orient",
+      "clubWebsite": "https://www.leytonorient.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t85.png",
+      "stadium": "Breyer Group Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "0f70e8ae40283283bfcd41822ba9e4a95763dde2ce33cbf6e75eaa07db150b43",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Leyton Orient",
+        "espnId": "309",
+        "venues": [
+          [
+            [
+              "Gaughan Group Stadium",
+              "London"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-102",
+      "name": "Luton Town",
+      "officialName": "Luton Town",
+      "shortName": "Luton",
+      "clubWebsite": null,
+      "crestSource": "https://crests.gc.eflservices.co.uk/t102.png",
+      "stadium": null,
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "4a57c0751befc21c818619818567873fc1697b67d3b1c685c25d6eea4f42fc4f",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Luton Town",
+        "espnId": "301",
+        "venues": [
+          [
+            [
+              "Kenilworth Road",
+              "Luton"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-22",
+      "name": "MK Dons",
+      "officialName": "Milton Keynes Dons",
+      "shortName": "MK Dons",
+      "clubWebsite": "https://www.mkdons.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t22.png",
+      "stadium": "Stadium MK",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "dd28c8428dd1166a3fae90f562ea54326659a5112ff807aa291de20bc85afaf1",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Milton Keynes Dons",
+        "espnId": "390",
+        "venues": [
+          [
+            [
+              "Stadium MK",
+              "Milton Keynes"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-77",
+      "name": "Mansfield Town",
+      "officialName": "Mansfield Town",
+      "shortName": "Mansfield Town",
+      "clubWebsite": "https://www.mansfieldtown.net/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t77.png",
+      "stadium": "One Call Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "15c5730590070591a552aedad06c3c0a7c4399e0d28baaef82befe94c162c07e",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Mansfield Town",
+        "espnId": "304",
+        "venues": [
+          [
+            [
+              "One Call Stadium",
+              "Mansfield"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-104",
+      "name": "Notts County",
+      "officialName": "Notts County",
+      "shortName": "Notts C",
+      "clubWebsite": "http://www.nottscountyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t104.png",
+      "stadium": "Meadow Lane",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "8bc0ffa1048ec3f5306b5f52cc82cb093569e62e21bbb3b6646ebce2af6298f3",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Notts County",
+        "espnId": "340",
+        "venues": [
+          [
+            [
+              "Meadow Lane",
+              "Nottingham"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-106",
+      "name": "Oxford United",
+      "officialName": "Oxford United",
+      "shortName": "Oxford U",
+      "clubWebsite": "https://www.oufc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t106.png",
+      "stadium": "Kassam Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "22853859217b8ad063fb20c1b2e46e2bb5b688fda1d92f91cc9c938cf5a3765a",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Oxford United",
+        "espnId": "311",
+        "venues": [
+          [
+            [
+              "The Kassam Stadium",
+              "Oxford"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-73",
+      "name": "Peterborough United",
+      "officialName": "Peterborough United",
+      "shortName": "Peterborough",
+      "clubWebsite": "https://www.theposh.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t73.png",
+      "stadium": "Weston Homes Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "0675e069b6815c2fc5083e89ce93162d22a5d54229632c3a4a9faf88466a0866",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Peterborough United",
+        "espnId": "342",
+        "venues": [
+          [
+            [
+              "London Road Stadium",
+              "Peterborough"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-76",
+      "name": "Plymouth Argyle",
+      "officialName": "Plymouth Argyle",
+      "shortName": "Plymouth",
+      "clubWebsite": "https://www.pafc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t76.png",
+      "stadium": "Home Park",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "0860ae9f518e89222e0269bbb362ffb8a464d0da35822eef942947a5d69c76e7",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Plymouth Argyle",
+        "espnId": "307",
+        "venues": [
+          [
+            [
+              "Home Park",
+              "Plymouth"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-108",
+      "name": "Reading",
+      "officialName": "Reading",
+      "shortName": "Reading",
+      "clubWebsite": "https://www.readingfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t108.png",
+      "stadium": "The Select Car Leasing Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "922854566cffc6a74f74697a5b222a7b1063ac70501ae68264ee9472ce921c68",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Reading",
+        "espnId": "338",
+        "venues": [
+          [
+            [
+              "Madejski Stadium",
+              "Reading"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-19",
+      "name": "Sheffield Wednesday",
+      "officialName": "Sheffield Wednesday",
+      "shortName": "Sheffield Wed",
+      "clubWebsite": "https://www.swfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t19.png",
+      "stadium": "Hillsborough Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "ee1ca462792b6ec97af11e5a3f0000f927ea9b4ceb488141860e6fbc93c5c79b",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Sheffield Wednesday",
+        "espnId": "399",
+        "venues": [
+          [
+            [
+              "Hillsborough",
+              "Sheffield"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-288",
+      "name": "Stevenage",
+      "officialName": "Stevenage",
+      "shortName": "Stevenage",
+      "clubWebsite": "https://www.stevenagefc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t288.png",
+      "stadium": "The Lamex Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "14ff91b595f5e16a802b40376fee8386b33ba36b8df967a760bebf6798c64724",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Stevenage",
+        "espnId": "285",
+        "venues": [
+          [
+            [
+              "Lamex Stadium",
+              "Stevenage"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-48",
+      "name": "Stockport County",
+      "officialName": "Stockport County",
+      "shortName": null,
+      "clubWebsite": "https://www.stockportcounty.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t48.png",
+      "stadium": "Edgeley Park",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "e663922d3596f745b2e043aaffc7cc3b5a5d5b95522b105d5fc71b9e8c1bc5fe",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Stockport County",
+        "espnId": "400",
+        "venues": [
+          [
+            [
+              "Edgeley Park",
+              "Stockport"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-111",
+      "name": "Wigan Athletic",
+      "officialName": "Wigan Athletic",
+      "shortName": "Wigan",
+      "clubWebsite": "https://www.wiganathletic.com",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t111.png",
+      "stadium": "DW Stadium",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "b38e0e153b53951df1661a801ad8867e7846c70c89128c5b933999eac05d9017",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Wigan Athletic",
+        "espnId": "350",
+        "venues": [
+          [
+            [
+              "DW Stadium",
+              "Wigan"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-112",
+      "name": "Wycombe Wanderers",
+      "officialName": "Wycombe Wanderers",
+      "shortName": "Wycombe",
+      "clubWebsite": "https://www.wycombewanderers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t112.png",
+      "stadium": "Adams Park",
+      "tier": 3,
+      "league": "English Football League - League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "a07ad6aef6effe408db78425cce568bdb6fb1ca369d1e9ee6b253e679e90e49b",
+      "currentFixtureVenueCandidate": {
+        "tier": 3,
+        "name": "Wycombe Wanderers",
+        "espnId": "344",
+        "venues": [
+          [
+            [
+              "Adams Park",
+              "Wycombe"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-888",
+      "name": "Accrington Stanley",
+      "officialName": "Accrington Stanley",
+      "shortName": "Accrington",
+      "clubWebsite": "https://www.accringtonstanley.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t888.png",
+      "stadium": "Wham Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "69d16b709ccea602eef5fdd9caca77537af4e8fd7df8b99c15422c6006115323",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Accrington Stanley",
+        "espnId": "2731",
+        "venues": [
+          [
+            [
+              "Wham Stadium",
+              "Accrington"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-34",
+      "name": "Barnet",
+      "officialName": "Barnet FC",
+      "shortName": "Barnet",
+      "clubWebsite": "https://barnetfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t34.png",
+      "stadium": null,
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "cddb8401cc953cfa9f10423781946c5bea1b46ff2522e4d0fa120aa6abc81f29",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Barnet",
+        "espnId": "280",
+        "venues": [
+          [
+            [
+              "The Hive Stadium",
+              "Barnet"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-96",
+      "name": "Bristol Rovers",
+      "officialName": "Bristol Rovers",
+      "shortName": "Bristol R",
+      "clubWebsite": "https://www.bristolrovers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t96.png",
+      "stadium": "Memorial Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "9687eb976a624fed58e9f2679e5bbd4bddde687cf81647e9f307738084f4f1ab",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Bristol Rovers",
+        "espnId": "308",
+        "venues": [
+          [
+            [
+              "Memorial Stadium",
+              "Bristol"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-87",
+      "name": "Cheltenham Town",
+      "officialName": "Cheltenham Town",
+      "shortName": "Cheltenham",
+      "clubWebsite": "https://www.ctfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t87.png",
+      "stadium": "The Completely Suzuki Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "97e537a540b54029e1204b41363a5bf2ed0f8aeb7ceec7344c91311d0400ec20",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Cheltenham Town",
+        "espnId": "320",
+        "venues": [
+          [
+            [
+              "The Completely-Suzuki Stadium",
+              "Cheltenham"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-98",
+      "name": "Chesterfield",
+      "officialName": "Chesterfield FC",
+      "shortName": "Chesterfield",
+      "clubWebsite": "https://chesterfield-fc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t98.png",
+      "stadium": null,
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "7d7f61e1c326c24e2fa73a79302f01ae310021f3f853f15b67750708653266d3",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Chesterfield",
+        "espnId": "343",
+        "venues": [
+          [
+            [
+              "SMH Group Stadium",
+              "Chesterfield"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-99",
+      "name": "Colchester United",
+      "officialName": "Colchester United",
+      "shortName": "Colchester",
+      "clubWebsite": "https://www.cu-fc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t99.png",
+      "stadium": "JobServe Community Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "0c35d0cf8c7c8ac6de777ced3092abf1a6430b03b2a4977b9cc206677f1779c6",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Colchester United",
+        "espnId": "339",
+        "venues": [
+          [
+            [
+              "JobServe Community Stadium",
+              "Colchester"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-1525",
+      "name": "Crawley Town",
+      "officialName": "Crawley Town",
+      "shortName": "Crawley",
+      "clubWebsite": "https://www.crawleytownfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t1525.png",
+      "stadium": "Broadfield Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "ff3a87a23523c02e72a86f2aec918fe03deecd21ed4b2dfea992c7a0e24f482b",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Crawley Town",
+        "espnId": "2594",
+        "venues": [
+          [
+            [
+              "Broadfield Stadium",
+              "Crawley"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-51",
+      "name": "Crewe Alexandra",
+      "officialName": "Crewe Alexandra",
+      "shortName": "Crewe",
+      "clubWebsite": "https://www.crewealex.net/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t51.png",
+      "stadium": "Mornflake Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "84a7f15935e9a95e6e6d632529012e9d5333f477964b80a1accd5bd540f9878c",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Crewe Alexandra",
+        "espnId": "396",
+        "venues": [
+          [
+            [
+              "Mornflake Stadium",
+              "Crewe"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-71",
+      "name": "Exeter City",
+      "officialName": "Exeter City",
+      "shortName": "Exeter",
+      "clubWebsite": "https://www.exetercityfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t71.png",
+      "stadium": "St James' Park",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "b937fc4fec161e417a68e252157a5934d3d3dddcdf9984c954fde06f3670d28a",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Exeter City",
+        "espnId": "324",
+        "venues": [
+          [
+            [
+              "St James Park",
+              "Exeter"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-2048",
+      "name": "Fleetwood Town",
+      "officialName": "Fleetwood Town",
+      "shortName": "Fleetwood",
+      "clubWebsite": "https://www.fleetwoodtownfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t2048.png",
+      "stadium": "Highbury Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "58ca991a75b736cf52f5138259734fb1c31b5029e0fea01446b6025ba796c708",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Fleetwood Town",
+        "espnId": "3891",
+        "venues": [
+          [
+            [
+              "Highbury Stadium",
+              "Fleetwood"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-100",
+      "name": "Gillingham",
+      "officialName": "Gillingham",
+      "shortName": "Gillingham",
+      "clubWebsite": "https://www.gillinghamfootballclub.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t100.png",
+      "stadium": "MEMS Priestfield Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "897a7a67039d9e24a361f1b2d539b7d9e69b057817056505b8db7520aa08b57a",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Gillingham",
+        "espnId": "389",
+        "venues": [
+          [
+            [
+              "Priestfield Stadium",
+              "Gillingham"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-53",
+      "name": "Grimsby Town",
+      "officialName": "Grimsby Town",
+      "shortName": "Grimsby",
+      "clubWebsite": "https://www.grimsby-townfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t53.png",
+      "stadium": "Blundell Park",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "de89a746068aeb7064284868676b2f018da99d87f259b72989b4811ee1df2378",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Grimsby Town",
+        "espnId": "386",
+        "venues": [
+          [
+            [
+              "Blundell Park",
+              "Grimsby"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-437",
+      "name": "Newport County",
+      "officialName": "Newport County",
+      "shortName": "Newport C",
+      "clubWebsite": "https://www.newport-county.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t437.png",
+      "stadium": "Rodney Parade",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "4450f163ded523a4c83fc70e1091c5ea9e8f28145d4c89743ee92bc28d752976",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Newport County",
+        "espnId": "635",
+        "venues": [
+          [
+            [
+              "Rodney Parade",
+              "Newport"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-75",
+      "name": "Northampton Town",
+      "officialName": "Northampton Town",
+      "shortName": "Northampton",
+      "clubWebsite": "https://www.ntfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t75.png",
+      "stadium": "Sixfields Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "681b4e3dee2a77d74919549dddc62da66910e3eefdae52b5649bf1529fb99765",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Northampton Town",
+        "espnId": "353",
+        "venues": [
+          [
+            [
+              "Sixfields Stadium",
+              "Northampton"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-105",
+      "name": "Oldham Athletic",
+      "officialName": "Oldham Athletic",
+      "shortName": "Oldham",
+      "clubWebsite": "https://www.oldhamathletic.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t105.png",
+      "stadium": null,
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "ec8d2103e06506360218138adeb9cbcf0b36f5be56efa714e29d2e2c433da48d",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Oldham Athletic",
+        "espnId": "332",
+        "venues": [
+          [
+            [
+              "Boundary Park",
+              "Oldham"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-50",
+      "name": "Port Vale",
+      "officialName": "Port Vale",
+      "shortName": "Port Vale",
+      "clubWebsite": "https://www.port-vale.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t50.png",
+      "stadium": "Vale Park",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "15b5917f6f1ed01afffcb958367e99df0c5910866c85fc72d3620f36f06bbb2b",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Port Vale",
+        "espnId": "348",
+        "venues": [
+          [
+            [
+              "Vale Park",
+              "Stoke-on-Trent"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-82",
+      "name": "Rochdale",
+      "officialName": "Rochdale",
+      "shortName": null,
+      "clubWebsite": null,
+      "crestSource": "https://crests.gc.eflservices.co.uk/t82.png",
+      "stadium": null,
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "a13a422508056204d5b43235346fdf5acd5d77cbdb4474b1827e1a16a7cf8a69",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Rochdale",
+        "espnId": "303",
+        "venues": [
+          [
+            [
+              "Crown Oil Arena",
+              "Rochdale"
+            ],
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-72",
+      "name": "Rotherham United",
+      "officialName": "Rotherham United",
+      "shortName": "Rotherham",
+      "clubWebsite": "https://www.themillers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t72.png",
+      "stadium": "AESSEAL New York Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "0e061c5ddd06ce0bd2f34fc16933eb1f7f0b9b1ae55c81b367d7e9c0e52ea2df",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Rotherham United",
+        "espnId": "402",
+        "venues": [
+          [
+            [
+              "AESSEAL New York Stadium",
+              "Rotherham"
+            ],
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-3448",
+      "name": "Salford City",
+      "officialName": "Salford City",
+      "shortName": null,
+      "clubWebsite": "https://salfordcityfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t3448.png",
+      "stadium": "The Peninsula Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "4f443e113471f6fa7ed66675fe87d0a1342610745c3ec45ce2ebe1c52e6f8cd1",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Salford City",
+        "espnId": "4703",
+        "venues": [
+          [
+            [
+              "Peninsula Stadium",
+              "Salford"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-74",
+      "name": "Shrewsbury Town",
+      "officialName": "Shrewsbury Town",
+      "shortName": "Shrewsbury",
+      "clubWebsite": "https://www.shrewsburytown.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t74.png",
+      "stadium": "Montgomery Waters Meadow",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "b504adfb6ce19b140c48f4679b2095150eba0a339e22fc9fe9e25c2b4d782c6e",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Shrewsbury Town",
+        "espnId": "302",
+        "venues": [
+          [
+            [
+              "The Croud Meadow",
+              "Shrewsbury"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-46",
+      "name": "Swindon Town",
+      "officialName": "Swindon Town",
+      "shortName": "Swindon",
+      "clubWebsite": "https://www.swindontownfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t46.png",
+      "stadium": "The County Ground",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "da0a7e1db965db1848784ecdf0c451578b17314950f9dbdcd9f6c73ea4e21ced",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Swindon Town",
+        "espnId": "341",
+        "venues": [
+          [
+            [
+              "The County Ground",
+              "Swindon"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-44",
+      "name": "Tranmere Rovers",
+      "officialName": "Tranmere Rovers",
+      "shortName": "Tranmere",
+      "clubWebsite": "https://www.tranmererovers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t44.png",
+      "stadium": "Prenton Park",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "f262fb5d106d1ccb338b27b9aa05e6d00f839d8a9de0555f1c55d4b92712357e",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Tranmere Rovers",
+        "espnId": "345",
+        "venues": [
+          [
+            [
+              "Prenton Park",
+              "Birkenhead"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-42",
+      "name": "Walsall",
+      "officialName": "Walsall",
+      "shortName": "Walsall",
+      "clubWebsite": "https://www.saddlers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t42.png",
+      "stadium": "Poundland Bescot Stadium",
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "34bcbcf8621c986a1ce96c8f0a40b8b17bc4652bae256b5e9aa3ba8eb6b8f868",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "Walsall",
+        "espnId": "401",
+        "venues": [
+          [
+            [
+              "Bescot Stadium",
+              "Walsall"
+            ],
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-78",
+      "name": "York City",
+      "officialName": "York City FC",
+      "shortName": "York",
+      "clubWebsite": null,
+      "crestSource": "https://crests.gc.eflservices.co.uk/t78.png",
+      "stadium": null,
+      "tier": 4,
+      "league": "English Football League - League Two",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": false,
+      "maskReviewed": false,
+      "crestSha256": "203a9376654d3ed4c9674dfb885d550b1b2fbded40f29d6ae5dc6490cdd5fa89",
+      "currentFixtureVenueCandidate": {
+        "tier": 4,
+        "name": "York City",
+        "espnId": "315",
+        "venues": [
+          [
+            [
+              "LNER Community Stadium",
+              "York"
+            ],
+            12
+          ]
+        ]
+      }
+    }
+  ]
+}
