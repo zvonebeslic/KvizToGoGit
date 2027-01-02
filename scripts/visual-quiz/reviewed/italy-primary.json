@@ -1,0 +1,3510 @@
+{
+  "status": "40 reviewed primary source crest, stadium venue, coordinate and masked-image entries for 2026/27.",
+  "clubs": [
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Atalanta",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/b5846a2413804c2e8cab8b773b18370a_light.webp",
+      "stadium": "New Balance Arena",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.680833,
+        45.708889
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q780526",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-36",
+      "officialName": "Atalanta",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "20559af5cfe022e13d3f7e5d77cfaf084654eba14e7e2cbb020e51dc19084b19",
+      "answers": [
+        "Atalanta",
+        "Atalanta Bergamo",
+        "Bergamo",
+        "Atalanta BC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Bologna",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/4af71b35aab34ad5a7d06148abe66ad6_light.webp",
+      "stadium": "Renato Dall'Ara",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        11.3098,
+        44.4922
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q757182",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-37",
+      "officialName": "Bologna",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.385,
+              0.101667,
+              0.07,
+              0.143333
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.465,
+              0.075,
+              0.07,
+              0.143333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.551667,
+              0.101667,
+              0.07,
+              0.143333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1909",
+            "box": [
+              0.39,
+              0.266667,
+              0.213333,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "a6ed3f2be2d39e0dcedde74fe4d808f115d4ee6d7e7bb50e5e0dc02e4d3280c5",
+      "answers": [
+        "Bologna",
+        "Bolonja",
+        "Bolonja FC",
+        "Bologna FC",
+        "BFC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Cagliari",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/25aecd0eda3e4453aabd9a9d5e7fba0d_light.webp",
+      "stadium": "Unipol Domus",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.13735,
+        39.19953
+      ],
+      "coordSource": "https://mapcarta.com/W522940390",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-38",
+      "officialName": "Cagliari",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.22,
+              0.13,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.286667,
+              0.113333,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.363333,
+              0.103333,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.426667,
+              0.103333,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.486667,
+              0.103333,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.553333,
+              0.11,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.633333,
+              0.12,
+              0.066667,
+              0.093333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.693333,
+              0.136667,
+              0.066667,
+              0.093333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "b5b10bdc35b2b6ea5d3c8ec48125a1def1078213f94ba654abedceb45bf897b5",
+      "answers": [
+        "Cagliari",
+        "Kaljari",
+        "Kaljari Calcio",
+        "Cagliari Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Como",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/367e70bf50b346209f8a0f16429850cb_light.webp",
+      "stadium": "Giuseppe Sinigaglia",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.07222222,
+        45.81388889
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q115372",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-39",
+      "officialName": "Como",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.244444,
+              0.361111,
+              0.129167,
+              0.183333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.373611,
+              0.361111,
+              0.129167,
+              0.183333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.502778,
+              0.361111,
+              0.129167,
+              0.183333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.631944,
+              0.361111,
+              0.129167,
+              0.183333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1907",
+            "box": [
+              0.338889,
+              0.244444,
+              0.333333,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "2c5c5dc4d34ee36a0054c1d2cf317a8bf14fd80cc16477aec195054d0deb377a",
+      "answers": [
+        "Como",
+        "Komo",
+        "Como 1907",
+        "Komo 1907"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Fiorentina",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/5bce12d5bd864c2297695d970f92576d_light.webp",
+      "stadium": "Artemio Franchi",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        11.282258,
+        43.780822
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q270474",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-40",
+      "officialName": "Fiorentina",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "37ac3c56180962e5e398f847a94efb83e310f2ff3ab6beca65c3b52e90820312",
+      "answers": [
+        "Fiorentina",
+        "Fjorentina",
+        "Florentina",
+        "ACF Fiorentina",
+        "Fiorentina Firenze",
+        "Viola"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Frosinone",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/b283fcc0aeda401bb081fcd764e290db_light.webp",
+      "stadium": "Benito Stirpe",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        13.321866,
+        41.63426
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q29655396",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-41",
+      "officialName": "Frosinone",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.155556,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.201235,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.246914,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.292593,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.338272,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.383951,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.42963,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.475309,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.520988,
+              0.105556,
+              0.045679,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "f7d147517cfee04dd53116b58ba43606c6ec4cfc31549c1ecf7a483b82050348",
+      "answers": [
+        "Frosinone",
+        "Frozinone",
+        "Frosinone Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Genoa",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/8c7aa94d22f44738951748e2ccdf319a_light.webp",
+      "stadium": "Luigi Ferraris",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        8.952428,
+        44.416431
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q271568",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-42",
+      "officialName": "Genoa",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "7decbc6c78b29e4249fba49554298acfd550aeea0ed4210b8365851e526e6f9b",
+      "answers": [
+        "Genoa",
+        "Genova",
+        "Đenova",
+        "Djenova",
+        "Genoa CFC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Inter",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/b7421caff23448c49134fa4f9095ee09_light.webp",
+      "stadium": "Giuseppe Meazza",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.124,
+        45.478
+      ],
+      "coordSource": "https://mapcarta.com/25733304",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-43",
+      "officialName": "Internazionale",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "6686a0a8f78710875be2bd34be35262911f873e9dd93ad559c718423e813ec86",
+      "answers": [
+        "Internazionale",
+        "Inter",
+        "Inter Milan",
+        "Inter Milano",
+        "FC Internazionale",
+        "Internacionale",
+        "Internacional Milano"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Juventus",
+      "crestSource": "https://www.juventus.com/images/image/upload/f_png/dev/assets/logo/juventus_logo_black.png",
+      "stadium": "Allianz Stadium",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        7.641247,
+        45.109594
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q62149",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-44",
+      "officialName": "Juventus",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "871bf28f1363ce778e0579638d9b7d154be025baf7ddbe77152a9a422a792f80",
+      "answers": [
+        "Juventus",
+        "Juve",
+        "Juventus Torino",
+        "Juve Torino",
+        "Juventus FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      },
+      "crestPrimaryReference": "https://www.juventus.com/en/club/logo"
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Lazio",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/fe6490f2b16e45be9956a1cd04aaf3a2_light.webp",
+      "stadium": "Olimpico",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        12.454722222,
+        41.933888888
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q159884",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-45",
+      "officialName": "Lazio",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.422222,
+              0.444444,
+              0.043333,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.465556,
+              0.444444,
+              0.043333,
+              0.061111
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.508889,
+              0.444444,
+              0.043333,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.552222,
+              0.444444,
+              0.043333,
+              0.061111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.595556,
+              0.444444,
+              0.043333,
+              0.061111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "a22aa6332f9927288efb5945de2c60908d99002cf981bdf93e3137398cffc04b",
+      "answers": [
+        "Lazio",
+        "Lacij",
+        "Lacio",
+        "SS Lazio",
+        "Lazio Rim",
+        "Lazio Roma"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Lecce",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/ced7bf0df3a140dfa48138311122133b_light.webp",
+      "stadium": "Ettore Giardiniero - Via Del Mare",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        18.208889,
+        40.365278
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q684727",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-46",
+      "officialName": "Lecce",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.272222,
+              0.161111,
+              0.095556,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.367778,
+              0.161111,
+              0.095556,
+              0.116667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.463333,
+              0.161111,
+              0.095556,
+              0.116667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.558889,
+              0.161111,
+              0.095556,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.654444,
+              0.161111,
+              0.095556,
+              0.116667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1908",
+            "box": [
+              0.422222,
+              0.3,
+              0.166667,
+              0.055556
+            ]
+          }
+        ]
+      },
+      "crestSha256": "9a1fa12b02fe4209c0d2f4b1089bfc05304c2af57287c90d219e0d7f41810116",
+      "answers": [
+        "Lecce",
+        "Leće",
+        "Leče",
+        "Lece",
+        "US Lecce"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "AC Milan",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/d0867ddf777c41789ca282b8276002b0_light.webp",
+      "stadium": "Giuseppe Meazza",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.124,
+        45.478
+      ],
+      "coordSource": "https://mapcarta.com/25733304",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-47",
+      "officialName": "AC Milan",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.341667,
+              0.116667,
+              0.103333,
+              0.133333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.445,
+              0.076667,
+              0.103333,
+              0.133333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.545,
+              0.116667,
+              0.103333,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1899",
+            "box": [
+              0.366667,
+              0.753333,
+              0.273333,
+              0.093333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "bcc9193835c712a6e9037f9d62a49f43cd0d86a4b4d014b92f7c034e38789b0d",
+      "answers": [
+        "Milan",
+        "AC Milan",
+        "ACM",
+        "Milan AC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Monza",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/9ba470f39580450fac7654956ba574fa_light.webp",
+      "stadium": "Brianteo",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.acmonza.com/it/pagina/stadio-brianteo/",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        9.30792,
+        45.58307
+      ],
+      "coordSource": "https://mapcarta.com/32918234",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-48",
+      "officialName": "Monza",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.277778,
+              0.361111,
+              0.088889,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.366667,
+              0.361111,
+              0.088889,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.455556,
+              0.361111,
+              0.088889,
+              0.094444
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.544444,
+              0.361111,
+              0.088889,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.633333,
+              0.361111,
+              0.088889,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "89d43582c89e89f30c87bd73d29875cbd4b6c69865bff55097f15bb688ec1118",
+      "answers": [
+        "Monza",
+        "Monca",
+        "AC Monza"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Napoli",
+      "crestSource": "https://sscnapoli.it/",
+      "stadium": "Diego Armando Maradona",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        14.19289,
+        40.82797
+      ],
+      "coordSource": "https://mapcarta.com/32909142",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-49",
+      "officialName": "Napoli",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "20e3a0e7f5d2447e257fad93f3b2e8a7aec6d5b7dde8d611e001922c441808d5",
+      "answers": [
+        "Napoli",
+        "Napulj",
+        "SSC Napoli",
+        "Napoli SSC",
+        "Naples"
+      ],
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape",
+        "selector": "svg[aria-label=\"SSC Napoli\"]"
+      },
+      "crestInlineSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"40\" height=\"40\" viewBox=\"0 0 40 40\" fill=\"none\" role=\"img\" aria-label=\"SSC Napoli\"><path d=\"M19.9832 0.813354C30.5932 0.813354 39.1866 9.43002 39.1866 20C39.1866 30.57 30.5932 39.1867 19.9832 39.1867C9.37323 39.1867 0.813232 30.57 0.813232 20C0.813232 9.43002 9.40657 0.813354 19.9832 0.813354Z\" fill=\"#00A7E1\"/><path d=\"M39.1867 20C39.1867 9.42333 30.57 0.813333 19.9833 0.813333C9.39667 0.813333 0.78 9.42333 0.78 20C0.78 30.5767 9.39667 39.1867 19.9833 39.1867C30.57 39.1867 39.1867 30.5767 39.1867 20ZM19.9833 0C31.0433 0 40 8.98333 40 20C40 31.0167 31.0433 40 19.9833 40C8.92333 40 0 31.0167 0 20C0 8.98333 8.95667 0 19.9833 0Z\" fill=\"white\"/><path d=\"M5.39331 20C5.39331 11.9333 11.94 5.39001 19.9833 5.39001C28.0266 5.39001 34.6066 11.9333 34.6066 20C34.6066 28.0667 28.06 34.5767 19.9833 34.5767C11.9066 34.5767 5.39331 28.0333 5.39331 20ZM19.9833 6.00001C12.28 6.00001 6.00664 12.27 6.00664 20C6.00664 27.73 12.2833 33.9667 19.9833 33.9667C27.6833 33.9667 33.9966 27.6967 33.9966 20C33.9966 12.3033 27.72 6.00001 19.9833 6.00001Z\" fill=\"white\"/><path d=\"M23.1401 11.5267V12.2733H23.6834C24.6668 12.2733 25.4468 13.0533 25.4468 14.0033V21.6633C25.4468 21.73 25.3434 21.8 25.2768 21.73L16.7601 11.5267H11.5334V12.2733H11.7701C12.0768 12.2733 12.3801 12.41 12.5834 12.6467L12.8901 12.9867L13.6701 13.9367V25.8C13.6701 26.68 12.9901 27.36 12.1101 27.36H11.5334V28.0033H17.1301V27.36H16.6901C15.6734 27.36 14.8234 26.5467 14.8234 25.4967V15.4633C14.8234 15.3967 14.8901 15.3967 14.9268 15.43L25.8168 28.4467H26.5301V13.8367C26.5301 12.9567 27.2434 12.2767 28.0901 12.2767H28.4634V11.53H23.1368L23.1401 11.5267Z\" fill=\"white\"/></svg>"
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Parma",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/3294993c79b14d918ccdc78da0fb90c5_light.webp",
+      "stadium": "Ennio Tardini",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        10.338444444,
+        44.794916666
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q610546",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-50",
+      "officialName": "Parma",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.161111,
+              0.088889,
+              0.063333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.224444,
+              0.088889,
+              0.063333,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.287778,
+              0.088889,
+              0.063333,
+              0.1
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.351111,
+              0.088889,
+              0.063333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.414444,
+              0.088889,
+              0.063333,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "970eea68f08e7c85adaf42aa0463deaaaae8987121d87c02fe371e16e0e4051d",
+      "answers": [
+        "Parma",
+        "Parma Calcio",
+        "Parma FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Roma",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/8ddc09c1aa73448da2dff953edd95d82_light.webp",
+      "stadium": "Olimpico",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        12.454722222,
+        41.933888888
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q159884",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-51",
+      "officialName": "Roma",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.25,
+              0.566667,
+              0.125,
+              0.122222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.375,
+              0.566667,
+              0.125,
+              0.122222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.5,
+              0.566667,
+              0.125,
+              0.122222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.625,
+              0.566667,
+              0.125,
+              0.122222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1927",
+            "box": [
+              0.4,
+              0.75,
+              0.188889,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "crestSha256": "ddfc72fd6ed5c7357212f3d6a1e1f9b71383829f11a36514c3f3110558ba1c37",
+      "answers": [
+        "Roma",
+        "AS Roma",
+        "AS Rim",
+        "Roma Rim"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Sassuolo",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/b70390ba4e3c4bc2947a37617d53e8a3_light.webp",
+      "stadium": "Mapei Stadium",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        10.649722,
+        44.714722
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1887221",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-52",
+      "officialName": "Sassuolo",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.361111,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.409722,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.458333,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.506944,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.555556,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.604167,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.652778,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.701389,
+              0.438889,
+              0.048611,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "28c5a22be0b26a18c19a88c93aff150ece2bdddde88c9bc053afcba84f77d74a",
+      "answers": [
+        "Sassuolo",
+        "Sasuolo",
+        "Sasulo",
+        "US Sassuolo"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Torino",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/a55dcc2058e94976b572262fc564a74c_light.webp",
+      "stadium": "Olimpico - Grande Torino",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        7.65002,
+        45.04175
+      ],
+      "coordSource": "https://mapcarta.com/25741528",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-53",
+      "officialName": "Torino",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.183333,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.289815,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.396296,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.502778,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.609259,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.715741,
+              0.105556,
+              0.106481,
+              0.15
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1906",
+            "box": [
+              0.177778,
+              0.311111,
+              0.166667,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "crestSha256": "d11e1fefb11187b61cb1d0f65665e3ce591ea0ac8f80ad059fd8d48835017075",
+      "answers": [
+        "Torino",
+        "Torino FC",
+        "Torino Calcio",
+        "FC Torino",
+        "Turin FC"
+      ],
+      "stadiumSameName": true,
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Udinese",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/630b1e3631db42498d1b7bc94595c5e0_light.webp",
+      "stadium": "Friuli/Bluenergy stadium",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        13.200136,
+        46.081603
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q640031",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-54",
+      "officialName": "Udinese",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.226667,
+              0.398333,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.263333,
+              0.328333,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.306667,
+              0.285,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.353333,
+              0.251667,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4,
+              0.235,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.45,
+              0.228333,
+              0.06,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.486667,
+              0.228333,
+              0.06,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1896",
+            "box": [
+              0.346667,
+              0.043333,
+              0.316667,
+              0.143333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "79241c0d09af9d1c9d3f620a8af2adb44d209d2111c796392844ee4b2be18ca2",
+      "answers": [
+        "Udinese",
+        "Udineze",
+        "Udine",
+        "Udinese Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 1,
+      "league": "Serie A",
+      "name": "Venezia",
+      "crestSource": "https://media-sdp.legaseriea.it/clubLogos/a28236708d214df3a2e2e04ceb7e5c54_light.webp",
+      "stadium": "Pier Luigi Penzo",
+      "rosterSource": "https://www.legaseriea.it/team",
+      "stadiumSource": "https://www.legaseriea.it/team",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "coord": [
+        12.363731,
+        45.427761
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q588926",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-55",
+      "officialName": "Venezia",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "3d287ebad6ff466cd7fa1395ef3ee1f60ee70f058ec3255c054303daa8cac15b",
+      "answers": [
+        "Venezia",
+        "Venecija",
+        "Venecia",
+        "Venezia FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Arezzo",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/arezzo.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/arezzo",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Città di Arezzo",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/arezzo-vs-hellas-verona",
+      "coord": [
+        11.894444,
+        43.451111
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1569166",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-56",
+      "officialName": "Arezzo",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.381667,
+              0.071667,
+              0.076667,
+              0.103333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.451667,
+              0.055,
+              0.076667,
+              0.103333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.531667,
+              0.058333,
+              0.076667,
+              0.103333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.608333,
+              0.078333,
+              0.076667,
+              0.103333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.695,
+              0.118333,
+              0.076667,
+              0.103333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.758333,
+              0.185,
+              0.076667,
+              0.103333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1923",
+            "box": [
+              0.33,
+              0.85,
+              0.35,
+              0.146667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "70394672c0d6ad8ff446f34017ff45e6929c494908a2997ece998a898e58303c",
+      "answers": [
+        "Arezzo",
+        "Areco",
+        "Aretso",
+        "SS Arezzo"
+      ],
+      "stadiumSameName": true,
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Ascoli",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/ascoli_2026.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/ascoli",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Cino e Lillo Del Duca",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/ascoli-vs-catanzaro",
+      "coord": [
+        13.5939,
+        42.86113
+      ],
+      "coordSource": "https://mapcarta.com/32922756",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-57",
+      "officialName": "Ascoli",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.075,
+              0.413333,
+              0.076667,
+              0.106667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.115,
+              0.323333,
+              0.076667,
+              0.106667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.165,
+              0.26,
+              0.076667,
+              0.106667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.228333,
+              0.18,
+              0.076667,
+              0.106667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.311667,
+              0.11,
+              0.076667,
+              0.106667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.405,
+              0.073333,
+              0.076667,
+              0.106667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1898",
+            "box": [
+              0.34,
+              0.83,
+              0.32,
+              0.116667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "bcdd45b9dde79de4e32b702df3b54f6eca0fcfcc8d947addf186bd44c299a9c3",
+      "answers": [
+        "Ascoli",
+        "Askoli",
+        "Ascoli Calcio",
+        "Ascoli 1898"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Avellino",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/avellino.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/avellino",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Partenio-Adriano Lombardi",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/avellino-vs-virtus-entella",
+      "coord": [
+        14.7925,
+        40.926944
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q2298028",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-58",
+      "officialName": "Avellino",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.091667,
+              0.358333,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.131667,
+              0.301667,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.178333,
+              0.255,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.228333,
+              0.205,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.275,
+              0.161667,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.328333,
+              0.118333,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.371667,
+              0.081667,
+              0.05,
+              0.076667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.418333,
+              0.051667,
+              0.05,
+              0.076667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1912",
+            "box": [
+              0.78,
+              0.306667,
+              0.12,
+              0.14
+            ]
+          }
+        ]
+      },
+      "crestSha256": "a892340b15d051c4b39a0cf4645e1b9aae7eaaa514565c011c3064d051323926",
+      "answers": [
+        "Avellino",
+        "Avelino",
+        "US Avellino",
+        "Avellino 1912"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Benevento",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/benevento.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/benevento",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Ciro Vigorito",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/benevento-vs-arezzo",
+      "coord": [
+        14.781111,
+        41.116389
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1671970",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-59",
+      "officialName": "Benevento",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.24,
+              0.123333,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.296667,
+              0.096667,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.353333,
+              0.073333,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.413333,
+              0.066667,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.47,
+              0.06,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.53,
+              0.063333,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.59,
+              0.073333,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.65,
+              0.093333,
+              0.053333,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.713333,
+              0.123333,
+              0.053333,
+              0.073333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "ef535e4a0fd1ce5218aabd9e6c01a6c42749368f4402f541adb2e3bfd3f098db",
+      "answers": [
+        "Benevento",
+        "Benevento Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Carrarese",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/carrarese.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/carrarese",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio dei Marmi - IV Olimpionici Azzurri",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/carrarese-vs-padova",
+      "coord": [
+        10.076805,
+        44.065328
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q3967924",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-60",
+      "officialName": "Carrarese",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "9210b70ae1cb331b6d0f3421fa301ae7391171c2eee5778f5c4e817f580eac4e",
+      "answers": [
+        "Carrarese",
+        "Karareze",
+        "Carrara",
+        "Carrarese Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Catanzaro",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/catanzaro.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/catanzaro",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Nicola Ceravolo",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/catanzaro-vs-cesena",
+      "coord": [
+        16.5881,
+        38.9197
+      ],
+      "coordSource": "https://mapcarta.com/32946746",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-61",
+      "officialName": "Catanzaro",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.26,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.303704,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.347407,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.391111,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.434815,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.478519,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.522222,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.565926,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.60963,
+              0.033333,
+              0.043704,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1929",
+            "box": [
+              0.676667,
+              0.033333,
+              0.176667,
+              0.133333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "1f7fa8758623733e640029062bdff0818314602e494c36d08ef657ea80605e0c",
+      "answers": [
+        "Catanzaro",
+        "Katancaro",
+        "Catanzaro 1929",
+        "US Catanzaro"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Cesena",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/cesena-b.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/cesena",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Orogel Stadium - Dino Manuzzi",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cesena-vs-modena",
+      "coord": [
+        12.261944,
+        44.140556
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q94625",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-62",
+      "officialName": "Cesena",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.313333,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.356111,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.398889,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.441667,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.484444,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.527222,
+              0.04,
+              0.042778,
+              0.06
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "40ec08c5358c012f4880200bbf7a404dac8f0a132a2b59e2c49b37278eb773ed",
+      "answers": [
+        "Cesena",
+        "Čezena",
+        "Cezena",
+        "Cesena FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Cremonese",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/cremonese.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/cremonese",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Giovanni Zini",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/cremonese-vs-lr-vicenza",
+      "coord": [
+        10.034722,
+        45.140278
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q245799",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-63",
+      "officialName": "Cremonese",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "ba60411ad1e7a213231f2623fe641d52894a8a8028f8d16ab776414a4514dc2f",
+      "answers": [
+        "Cremonese",
+        "Kremoneze",
+        "Cremona",
+        "Kremona",
+        "US Cremonese"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Empoli",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/empoli.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/empoli",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Carlo Castellani – Computer Gross Arena",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/empoli-vs-modena",
+      "coord": [
+        10.955,
+        43.726389
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q94633",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-64",
+      "officialName": "Empoli",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.2,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.262963,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.325926,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.388889,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.451852,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.514815,
+              0.1,
+              0.062963,
+              0.116667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1920",
+            "box": [
+              0.416667,
+              0.816667,
+              0.188889,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "4ab2df798faa6f308852c6e8b17a44bb4df4d9e841d33c0621563f096baac612",
+      "answers": [
+        "Empoli",
+        "Empoli FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Hellas Verona",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/Verona.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/h-verona",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Marcantonio Bentegodi",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/hellas-verona-vs-juve-stabia",
+      "coord": [
+        10.968647,
+        45.435356
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q737093",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-65",
+      "officialName": "Hellas Verona",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.006667,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.068889,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.131111,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.193333,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.255556,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.317778,
+              0,
+              0.062222,
+              0.073333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.396667,
+              0,
+              0.074444,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.471111,
+              0,
+              0.074444,
+              0.073333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.545556,
+              0,
+              0.074444,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.62,
+              0,
+              0.074444,
+              0.073333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.694444,
+              0,
+              0.074444,
+              0.073333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.768889,
+              0,
+              0.074444,
+              0.073333
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "crestSha256": "2b1bf842fa895cf52109a791ddd26f6d17f0b9dec6fc8ef86418ea90aaf18db9",
+      "answers": [
+        "H. Verona",
+        "Hellas Verona",
+        "Verona",
+        "Hellas",
+        "Helas Verona",
+        "Helas",
+        "Hellas Verona FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Juve Stabia",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/juve_stabia_scuro.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/juve-stabia",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Comunale Romeo Menti",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/juve-stabia-vs-sampdoria",
+      "coord": [
+        14.494444,
+        40.706667
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q276784",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-66",
+      "officialName": "Juve Stabia",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.656667,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.677222,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.697778,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.718333,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.738889,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.759444,
+              0.09,
+              0.020556,
+              0.04
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.323333,
+              0.66,
+              0.038333,
+              0.07
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.361667,
+              0.66,
+              0.038333,
+              0.07
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.4,
+              0.66,
+              0.038333,
+              0.07
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.438333,
+              0.66,
+              0.038333,
+              0.07
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.486667,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.518889,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.551111,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.583333,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.615556,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.647778,
+              0.66,
+              0.032222,
+              0.07
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1907",
+            "box": [
+              0.406667,
+              0.76,
+              0.21,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "f4ece1eb874adc3856416661bbe7622888e4295821f0df22fb7daedd7d1d3b53",
+      "answers": [
+        "Juve Stabia",
+        "Juve Stabija",
+        "Stabia",
+        "Stabija",
+        "SS Juve Stabia"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "L.R. Vicenza",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/vicenza-b.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/lr-vicenza",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Romeo Menti",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/lr-vicenza-vs-virtus-entella",
+      "coord": [
+        11.555556,
+        45.544167
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q94612",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-67",
+      "officialName": "L.R. Vicenza",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.427778,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.474603,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.521429,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.568254,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.615079,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.661905,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.70873,
+              0.705556,
+              0.046825,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1902",
+            "box": [
+              0.433333,
+              0.838889,
+              0.166667,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "crestSha256": "557b62c8dc18ed9c743d30cd6a57f5b137426ac1253cce35e7368cfff0d31512",
+      "answers": [
+        "L.R. Vicenza",
+        "Vicenza",
+        "Vičenca",
+        "Vicenca",
+        "LR Vicenza",
+        "L R Vicenza",
+        "Vicenza Calcio"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Mantova",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/mantova.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/mantova",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Danilo Martelli – Pata Stadium",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/mantova-vs-carrarese",
+      "coord": [
+        10.794167,
+        45.146111
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q245720",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-68",
+      "officialName": "Mantova",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.122222,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.230952,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.339683,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.448413,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.557143,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.665873,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.774603,
+              0.094444,
+              0.10873,
+              0.15
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1911",
+            "box": [
+              0.433333,
+              0.25,
+              0.144444,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "crestSha256": "ed50faa9ad8195d78fe44824f6a6f3fe41949e48f4ead86a2fdbb82b7a95de12",
+      "answers": [
+        "Mantova",
+        "Mantua",
+        "Mantova 1911"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Modena",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/modena-notesto.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/modena",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Alberto Braglia",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/modena-vs-carrarese",
+      "coord": [
+        10.923333,
+        44.653611
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q94646",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-69",
+      "officialName": "Modena",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "41e3bc5d206200cbf7b4e76c0b02806bd70807d2034cab73fde6bd5944ef256e",
+      "answers": [
+        "Modena",
+        "Modena FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Padova",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/padova-b.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/padova",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Comunale Euganeo",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/padova-vs-cremonese",
+      "coord": [
+        11.858333,
+        45.432222
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q115585",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-70",
+      "officialName": "Padova",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "dc741201f0b28a38723649680754100887be2cebf0c0616586067ec1c2d960f0",
+      "answers": [
+        "Padova",
+        "Padua",
+        "Calcio Padova"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Palermo",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/palermo-nero.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/palermo",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Renzo Barbera",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/palermo-vs-empoli",
+      "coord": [
+        13.342275,
+        38.152767
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q28500",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-71",
+      "officialName": "Palermo",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "4245115d816c5a07bb2f9fa7882b6c6c38521b753381c24f6074fe3fc14db8cc",
+      "answers": [
+        "Palermo",
+        "Palermo FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Pisa",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/pisa.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/pisa",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Arena Garibaldi - Stadio Romeo Anconetani",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/pisa-vs-avellino",
+      "coord": [
+        10.4,
+        43.725278
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q115970",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-72",
+      "officialName": "Pisa",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.23,
+              0.153333,
+              0.113333,
+              0.14
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.346667,
+              0.15,
+              0.113333,
+              0.14
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.466667,
+              0.136667,
+              0.113333,
+              0.14
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.633333,
+              0.163333,
+              0.113333,
+              0.14
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1909",
+            "box": [
+              0.436667,
+              0.883333,
+              0.126667,
+              0.05
+            ]
+          }
+        ]
+      },
+      "crestSha256": "ef922891d9886b8f39eeb214dc5b8113227d865d2e1d89ef8d7ade6f3331926a",
+      "answers": [
+        "Pisa",
+        "Piza",
+        "Pisa Sporting Club",
+        "Pisa SC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Sampdoria",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/sampdoria.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/sampdoria",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Comunale Luigi Ferraris",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/sampdoria-vs-mantova",
+      "coord": [
+        8.952428,
+        44.416431
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q271568",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-73",
+      "officialName": "Sampdoria",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "072da8a375da6850b965b11fb0c38671e65cb1ce3dfad7cabfef810929f6691c",
+      "answers": [
+        "Sampdoria",
+        "Sampdorija",
+        "Samp",
+        "UC Sampdoria",
+        "Sampdoria Genova"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Südtirol",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/sudtirol.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/sudtirol",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Marco Druso",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/sudtirol-vs-benevento",
+      "coord": [
+        11.34605,
+        46.49208
+      ],
+      "coordSource": "https://mapcarta.com/32918396",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-74",
+      "officialName": "Südtirol",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.23,
+              0.146667,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "Ü",
+            "box": [
+              0.303333,
+              0.093333,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.406667,
+              0.07,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.503333,
+              0.076667,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.576667,
+              0.093333,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.65,
+              0.13,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.723333,
+              0.186667,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.786667,
+              0.263333,
+              0.08,
+              0.1
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.098333,
+              0.551667,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.128333,
+              0.625,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.188333,
+              0.695,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.248333,
+              0.761667,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.328333,
+              0.815,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.411667,
+              0.845,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.491667,
+              0.851667,
+              0.07,
+              0.09
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.655,
+              0.838333,
+              0.07,
+              0.096667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.715,
+              0.795,
+              0.07,
+              0.096667
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.778333,
+              0.725,
+              0.07,
+              0.096667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.825,
+              0.651667,
+              0.07,
+              0.096667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.868333,
+              0.558333,
+              0.07,
+              0.096667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "0ff2c3f23efc73499b0baf5a7dcb189188b8ba0458eaa1937275fba084a2c737",
+      "answers": [
+        "Südtirol",
+        "Sudtirol",
+        "Suedtirol",
+        "Zidtirol",
+        "Bolzano",
+        "Bozen",
+        "South Tyrol",
+        "FC Südtirol"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "IT",
+      "tier": 2,
+      "league": "Serie BKT",
+      "name": "Virtus Entella",
+      "crestSource": "https://d5rzfs5ck83rq.cloudfront.net/legab.it/img/club/loghi/virtusentella_2026.png",
+      "rosterSource": "https://www.legab.it/seriebkt/squadre",
+      "profileSource": "https://www.legab.it/seriebkt/squadra/v-entella",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadio Enrico Sannazzari",
+      "stadiumSource": "https://www.legab.it/seriebkt/partita/2026-2027/stagione-regolare/virtus-entella-vs-sampdoria",
+      "coord": [
+        9.33717,
+        44.3155
+      ],
+      "coordSource": "https://mapcarta.com/es/W58898977",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "IT",
+      "id": "it-2026-75",
+      "officialName": "Virtus Entella",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.15,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.25,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.35,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.45,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.55,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.65,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.75,
+              0.044444,
+              0.1,
+              0.122222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "92085e3868ea3fba18596e3d0135daf14c20007a677750960e35c68689b67309",
+      "answers": [
+        "V. Entella",
+        "Virtus Entella",
+        "Entella",
+        "Entela",
+        "Virtus Entela",
+        "V Entella"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    }
+  ]
+}
