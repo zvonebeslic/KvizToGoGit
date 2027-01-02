@@ -1,0 +1,1930 @@
+{
+  "status": "18 reviewed 2026/27 Ekstraklasa entries, official current league crest and stadium profiles, aliases and visual masks",
+  "clubs": [
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Korona Kielce",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-9626-714b-85ad-10beaf8355f3.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/korona-kielce/?tab=stadium",
+      "crestSha256": "da88b4b21317d4402e7fd3aceb9ef7ff4947ef12144cf1b20de11cba22e125f9",
+      "stadium": "EXBUD Arena",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=VJ6G%2BMH%20Kielce%2C%20%C5%9Aciegiennego%208%2C%2025-033%20Kielce%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-1",
+      "officialName": "Korona Kielce",
+      "answers": [
+        "Korona Kielce",
+        "Korona",
+        "Korona Kjelce"
+      ],
+      "coord": [
+        20.62479,
+        50.86149
+      ],
+      "coordSource": "https://mapcarta.com/W35911338",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.307229,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.385542,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.463855,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.542169,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.620482,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.698795,
+              0.155556,
+              0.078313,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Lech Poznań",
+      "crestSource": "https://media.cms.ekstraklasa.org/de5a136b-59d1-40ce-8b51-c043a004751b/2022_23/clubs/05_Lech_Pozna%C5%84.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/lech-poznan/?tab=stadium",
+      "crestSha256": "77524c891d595e8deb8417976a7607cd33ddd6641b1b2a8f00e82f0b643aea46",
+      "stadium": "Enea Stadion",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=9VX5%2B36%20Pozna%C5%84%2C%20Bu%C5%82garska%2017%2C%2060-320%20Pozna%C5%84%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-2",
+      "officialName": "Lech Poznań",
+      "answers": [
+        "Lech Poznań",
+        "Lech",
+        "Lech Poznan",
+        "Leh Poznanj",
+        "Leh Poznan"
+      ],
+      "coord": [
+        16.85818,
+        52.39767
+      ],
+      "coordSource": "https://mapcarta.com/W27950513",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.479675,
+              0.05,
+              0.087398,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.567073,
+              0.05,
+              0.087398,
+              0.105556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.654472,
+              0.05,
+              0.087398,
+              0.105556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.74187,
+              0.05,
+              0.087398,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1922",
+            "box": [
+              0.373984,
+              0.183333,
+              0.300813,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Pogoń Szczecin",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5b-98b2-70ba-ab1d-6d82fc1c9429.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/pogon-szczecin/?tab=stadium",
+      "crestSha256": "bb0eff1aee53cc73d7814319373f3120c69e7c7437b9c04796fb3c1b9debacd8",
+      "stadium": "Stadion Miejski im. Floriana Krygiera",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=CGP9%2BHG%20Szczecin%2C%20Kar%C5%82owicza%2028%2C%2071-102%20Szczecin%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-3",
+      "officialName": "Pogoń Szczecin",
+      "answers": [
+        "Pogoń Szczecin",
+        "Pogoń",
+        "Pogon",
+        "Pogon Szczecin",
+        "Pogon Ščećin",
+        "Pogon Scecin"
+      ],
+      "coord": [
+        14.51851,
+        53.43647
+      ],
+      "coordSource": "https://mapcarta.com/W1146120285",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.076577,
+              0.058333,
+              0.117117,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.238739,
+              0.058333,
+              0.117117,
+              0.072222
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.427928,
+              0.058333,
+              0.117117,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.617117,
+              0.058333,
+              0.117117,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ń",
+            "box": [
+              0.797297,
+              0.058333,
+              0.117117,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1948",
+            "box": [
+              0.369369,
+              0.611111,
+              0.297297,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Górnik Zabrze",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-91e7-72be-befd-886e1b85fba1.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/gornik-zabrze/?tab=stadium",
+      "crestSha256": "b3847f3d623e8768c606adbb34ba08b109716c001d9ee5c232bbc8b9eba22de4",
+      "stadium": "Arena Zabrze",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=7QW9%2BG8%20Zabrze%2C%20Roosevelta%2081%2C%2041-800%20Zabrze%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-4",
+      "officialName": "Górnik Zabrze",
+      "answers": [
+        "Górnik Zabrze",
+        "Górnik",
+        "Gornik",
+        "Gornik Zabrze",
+        "Gurnik Zabže"
+      ],
+      "coord": [
+        18.76835,
+        50.2963
+      ],
+      "coordSource": "https://mapcarta.com/W398036478",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Z",
+            "box": [
+              0.1,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.233333,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.366667,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.633333,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.766667,
+              0.172222,
+              0.133333,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Jagiellonia Białystok",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a66-d4ac-7750-8892-5548582d2157.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/jagiellonia-bialystok/?tab=stadium",
+      "crestSha256": "65947e16ce8b78f866c3c3d04e383b291cd3a2c6e85fbe3e7bf01b9a6b0c2057",
+      "stadium": "Chorten Arena",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=444X%2B9M%20Bia%C5%82ystok%2C%20S%C5%82oneczna%201%2C%2015-323%20Bia%C5%82ystok%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-5",
+      "officialName": "Jagiellonia Białystok",
+      "answers": [
+        "Jagiellonia Białystok",
+        "Jagiellonia",
+        "Jagiellonia Bialystok",
+        "Jagelonija",
+        "Jagielonija",
+        "Jagelonija Bjalistok"
+      ],
+      "coord": [
+        23.14928,
+        53.10597
+      ],
+      "coordSource": "https://mapcarta.com/W181135083",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Raków Częstochowa",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-a4b7-7267-a465-4b52ef6b44a9.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/rakow-czestochowa/?tab=stadium",
+      "crestSha256": "0ae544cf06e1d94075e98f84978f5e7d7739d5825f0c361dfecbbe7728a53c1e",
+      "stadium": "Miejski Stadion Piłkarski Raków",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=Q5G5%2BMC%20Cz%C4%99stochowa%2C%20Limanowskiego%2083%2C%2042-208%20Cz%C4%99stochowa%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-6",
+      "officialName": "Raków Częstochowa",
+      "answers": [
+        "Raków Częstochowa",
+        "Raków",
+        "Rakow",
+        "Rakov",
+        "Rakow Czestochowa",
+        "Rakov Čenstohova"
+      ],
+      "coord": [
+        19.15926,
+        50.77685
+      ],
+      "coordSource": "https://mapcarta.com/W1304710525",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.433333,
+              0.358333,
+              0.08,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.52,
+              0.330556,
+              0.08,
+              0.094444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.613333,
+              0.297222,
+              0.08,
+              0.094444
+            ]
+          },
+          {
+            "char": "Ó",
+            "box": [
+              0.7,
+              0.275,
+              0.08,
+              0.094444
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.78,
+              0.241667,
+              0.08,
+              0.094444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.176667,
+              0.569444,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.243333,
+              0.547222,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ę",
+            "box": [
+              0.31,
+              0.525,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.376667,
+              0.508333,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.443333,
+              0.491667,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.51,
+              0.469444,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.576667,
+              0.452778,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.643333,
+              0.430556,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.71,
+              0.413889,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.77,
+              0.397222,
+              0.073333,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.836667,
+              0.375,
+              0.073333,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1921",
+            "box": [
+              0.38,
+              0.727778,
+              0.24,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Cracovia",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-8a00-70ab-ba70-52fc0e60ebb0.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/cracovia/?tab=stadium",
+      "crestSha256": "48f9bf7bb9cbac7e3bb8d3a182d0225f2831b2a774dbd025522fd504413e2652",
+      "stadium": "Stadion Cracovii im. Józefa Piłsudskiego",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=3W5C%2B65%20Krak%C3%B3w%2C%20Ka%C5%82u%C5%BCy%201%2C%2030-111%20Krak%C3%B3w%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-7",
+      "officialName": "Cracovia",
+      "answers": [
+        "Cracovia",
+        "Krakovija",
+        "Krakovia",
+        "KS Cracovia"
+      ],
+      "coord": [
+        19.91972,
+        50.05806
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Józef_Piłsudski_Cracovia_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.388889,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.431944,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.475,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.518056,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.561111,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.604167,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.647222,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.690278,
+              0.427778,
+              0.043056,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1906",
+            "box": [
+              0.077778,
+              0.633333,
+              0.127778,
+              0.161111
+            ]
+          },
+          {
+            "char": "2026",
+            "box": [
+              0.788889,
+              0.633333,
+              0.122222,
+              0.161111
+            ]
+          },
+          {
+            "char": "120",
+            "box": [
+              0.35,
+              0.705556,
+              0.3,
+              0.177778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "crestNote": "Current anniversary crest displayed by official league on 2026/27 club list."
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Widzew Łódź",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-aac2-7440-bbbb-4eeba538a7e4.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/widzew-lodz/?tab=stadium",
+      "crestSha256": "6f1799061bdf5fab81afcccea915fd0f56a6021ca6ae4f9236e4b1b9661771f5",
+      "stadium": "Stadion Miejski Widzewa",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=QG86%2B2M%20%C5%81%C3%B3d%C5%BA%2C%20Al.%20Marsz.%20J%C3%B3zefa%20Pi%C5%82sudskiego%20138%2C%2092-230%20%C5%81%C3%B3d%C5%BA%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-8",
+      "officialName": "Widzew Łódź",
+      "answers": [
+        "Widzew Łódź",
+        "Widzew",
+        "Widzew Lodz",
+        "Vidzev Lodz",
+        "Vidzev Luđ"
+      ],
+      "coord": [
+        19.51173,
+        51.76507
+      ],
+      "coordSource": "https://mapcarta.com/W483116883",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.490854,
+              0.702778,
+              0.079268,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.533537,
+              0.658333,
+              0.079268,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.57622,
+              0.619444,
+              0.079268,
+              0.083333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.612805,
+              0.575,
+              0.079268,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.643293,
+              0.536111,
+              0.079268,
+              0.083333
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.679878,
+              0.486111,
+              0.079268,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1910",
+            "box": [
+              0.317073,
+              0.138889,
+              0.341463,
+              0.161111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "crestNote": "Current anniversary crest displayed by official league on 2026/27 club list."
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Radomiak Radom",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-a258-751a-84bc-001541f5e15f.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/radomiak-radom/?tab=stadium",
+      "crestSha256": "1a28508b13055b732b487bf4366974282345dd1375012507b842e14eeb14919e",
+      "stadium": "Stadion im. Braci Czachorów",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=C56C%2B2R%20Radom%2C%20Struga%2063%2C%2026-615%20Radom%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-9",
+      "officialName": "Radomiak Radom",
+      "answers": [
+        "Radomiak Radom",
+        "Radomiak",
+        "Radomjak Radom",
+        "Radomjak"
+      ],
+      "coord": [
+        21.17242,
+        51.40981
+      ],
+      "coordSource": "https://mapcarta.com/W461176163",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.161111,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.245833,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.330556,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.415278,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.5,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.584722,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.669444,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.754167,
+              0.427778,
+              0.084722,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.044444,
+              0.433333,
+              0.088889,
+              0.133333
+            ]
+          },
+          {
+            "char": "1",
+            "box": [
+              0.861111,
+              0.433333,
+              0.088889,
+              0.133333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "KGHM Zagłębie Lubin",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-bc12-7160-80cd-5b46ab763b28.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/zagebie-lubin/?tab=stadium",
+      "crestSha256": "4d74aa69e9073683591537bf76709423eb7d2b99250ec4033aa318e59e979cc7",
+      "stadium": "KGHM Zagłębie Arena",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=C57X%2BH7%20Lubin%2C%20Marii%20Sk%C5%82odowskiej%20-%20Curie%2098%2C%2059-300%20Lubin%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-10",
+      "officialName": "KGHM Zagłębie Lubin",
+      "answers": [
+        "KGHM Zagłębie Lubin",
+        "Zagłębie",
+        "Zaglebie",
+        "Zaglebie Lubin",
+        "Zagłębie Lubin",
+        "Zaglebje Lubin"
+      ],
+      "coord": [
+        16.19821,
+        51.41394
+      ],
+      "coordSource": "https://mapcarta.com/W891528803",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Z",
+            "box": [
+              0.214744,
+              0.483333,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.246795,
+              0.527778,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.285256,
+              0.566667,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ł",
+            "box": [
+              0.330128,
+              0.6,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ę",
+            "box": [
+              0.38141,
+              0.627778,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.432692,
+              0.644444,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.483974,
+              0.65,
+              0.057692,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.541667,
+              0.65,
+              0.057692,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1946",
+            "box": [
+              0.198718,
+              0.044444,
+              0.198718,
+              0.088889
+            ]
+          },
+          {
+            "char": "2026",
+            "box": [
+              0.583333,
+              0.05,
+              0.24359,
+              0.088889
+            ]
+          },
+          {
+            "char": "80",
+            "box": [
+              0.391026,
+              0.722222,
+              0.269231,
+              0.177778
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "crestNote": "Current anniversary crest displayed by official league on 2026/27 club list."
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Piast Gliwice",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-9dd7-7667-8a96-7ce9e045de21.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/piast-gliwice/?tab=stadium",
+      "crestSha256": "a90bc0b0464768081daa4fd13dee23849bcd7ced3e4cc57bd94d59d79d572faf",
+      "stadium": "Stadion Miejski w Gliwicach im. Piotra Wieczorka",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=8M4W%2BJ5%20Gliwice%2C%20Okrzei%2020%2C%2044-100%20Gliwice%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-11",
+      "officialName": "Piast Gliwice",
+      "answers": [
+        "Piast Gliwice",
+        "Piast",
+        "Piast Gljivice",
+        "Pjast Gljivice"
+      ],
+      "coord": [
+        18.69546,
+        50.30668
+      ],
+      "coordSource": "https://mapcarta.com/W224031370",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.305556,
+              0.038889,
+              0.076667,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.382222,
+              0.038889,
+              0.076667,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.458889,
+              0.038889,
+              0.076667,
+              0.105556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.535556,
+              0.038889,
+              0.076667,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.612222,
+              0.038889,
+              0.076667,
+              0.105556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Legia Warszawa",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-99e4-701a-a121-584da585c18d.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/legia-warszawa/?tab=stadium",
+      "crestSha256": "e0bf2a75a38f79c8d642f1aa20bc02a6e6c8754696dd6bed6a7656a909993cfe",
+      "stadium": "Stadion Miejski Legii Warszawa im. Marszałka J. Piłsudskiego",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=62CR%2B5H%20Warszawa%2C%20%C5%81azienkowska%203%2C%2000-449%20Warszawa%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-12",
+      "officialName": "Legia Warszawa",
+      "answers": [
+        "Legia Warszawa",
+        "Legia",
+        "Legia Varšava",
+        "Legija",
+        "Legija Varšava",
+        "Legia Warsaw"
+      ],
+      "coord": [
+        21.04076,
+        52.22046
+      ],
+      "coordSource": "https://mapcarta.com/W24543655",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Śląsk Wrocław",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-a70a-76c7-868b-37c5d080886f.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/slask-wroclaw/?tab=stadium",
+      "crestSha256": "27ba75662e2a9920fee9b99937c36e501ed105dc215533ea3188e296e17a0943",
+      "stadium": "Tarczyński Arena",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=4WRR%2B9W%20Wroc%C5%82aw%2C%20al.%20%C5%9Al%C4%85ska%201%2C%2054-118%20Wroc%C5%82aw%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-13",
+      "officialName": "Śląsk Wrocław",
+      "answers": [
+        "Śląsk Wrocław",
+        "Śląsk",
+        "Slask",
+        "Slask Wroclaw",
+        "Slask Vroclav",
+        "Šlonsk Vroclav"
+      ],
+      "coord": [
+        16.94381,
+        51.14114
+      ],
+      "coordSource": "https://mapcarta.com/29217202",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ś",
+            "box": [
+              0.275,
+              0.654545,
+              0.094444,
+              0.121212
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.336111,
+              0.733333,
+              0.094444,
+              0.121212
+            ]
+          },
+          {
+            "char": "Ą",
+            "box": [
+              0.452778,
+              0.8,
+              0.094444,
+              0.121212
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.558333,
+              0.745455,
+              0.094444,
+              0.121212
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.630556,
+              0.654545,
+              0.094444,
+              0.121212
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1947",
+            "box": [
+              0.05,
+              0.781818,
+              0.177778,
+              0.109091
+            ]
+          },
+          {
+            "char": "2027",
+            "box": [
+              0.772222,
+              0.781818,
+              0.194444,
+              0.109091
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "crestNote": "Current anniversary crest displayed by official league on 2026/27 club list."
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Wisła Płock",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-b28b-74a1-85c6-dade301e6d77.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/wisla-plock/?tab=stadium",
+      "crestSha256": "f5bb56dd112452d98a692b562420916afeabd11eebe5e04bfb6ca9c34a7285fe",
+      "stadium": "Orlen Stadion",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=HM6M%2BRM%20P%C5%82ock%2C%20%C5%81ukasiewicza%2034%2C%2009-400%20P%C5%82ock%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-14",
+      "officialName": "Wisła Płock",
+      "answers": [
+        "Wisła Płock",
+        "Wisla Plock",
+        "Visla Plock",
+        "Visla Plok"
+      ],
+      "coord": [
+        19.68424,
+        52.56198
+      ],
+      "coordSource": "https://mapcarta.com/W1205846606",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.048276,
+              0.15,
+              0.182069,
+              0.155556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.230345,
+              0.15,
+              0.182069,
+              0.155556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.412414,
+              0.15,
+              0.182069,
+              0.155556
+            ]
+          },
+          {
+            "char": "Ł",
+            "box": [
+              0.594483,
+              0.15,
+              0.182069,
+              0.155556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.776552,
+              0.15,
+              0.182069,
+              0.155556
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.193103,
+              0.35,
+              0.12,
+              0.094444
+            ]
+          },
+          {
+            "char": "Ł",
+            "box": [
+              0.313103,
+              0.35,
+              0.12,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.433103,
+              0.35,
+              0.12,
+              0.094444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.553103,
+              0.35,
+              0.12,
+              0.094444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.673103,
+              0.35,
+              0.12,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1947",
+            "box": [
+              0.372414,
+              0.588889,
+              0.275862,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Wisła Kraków",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-aeb5-76c0-875a-29c8a75a2f8b.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/wisla-krakow/?tab=stadium",
+      "crestSha256": "3e658a578e9185df05ee441e87006e3a18386793ffc47f86de9a23b0bf4d7257",
+      "stadium": "Synerise Arena - Stadion Miejski im. Henryka Reymana",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=3W76%2BFM%20Krak%C3%B3w%2C%20Reymonta%2020%2C%2030-059%20Krak%C3%B3w%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-15",
+      "officialName": "Wisła Kraków",
+      "answers": [
+        "Wisła Kraków",
+        "Wisla Krakow",
+        "Visla Krakow",
+        "Visla Krakov",
+        "Wisla",
+        "Visla"
+      ],
+      "coord": [
+        19.91084,
+        50.06346
+      ],
+      "coordSource": "https://mapcarta.com/sk/W1321900718",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.362205,
+              0.258333,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.464567,
+              0.247222,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.566929,
+              0.252778,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "Ł",
+            "box": [
+              0.669291,
+              0.275,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.724409,
+              0.297222,
+              0.110236,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1906",
+            "box": [
+              0.346457,
+              0.727778,
+              0.354331,
+              0.088889
+            ]
+          },
+          {
+            "char": "120",
+            "box": [
+              0.385827,
+              0.916667,
+              0.23622,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "crestNote": "Current anniversary crest displayed by official league on 2026/27 club list."
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "GKS Katowice",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-8fa1-7040-aaab-4989ee6f2a51.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/gks-katowice/?tab=stadium",
+      "crestSha256": "6e36fdac42e75862ba70c00298ac713d2299244e4efc714877d38a67c252e342",
+      "stadium": "Stadion Miejski im. Jana Furtoka",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=7X2F%2B96%20Katowice%2C%20ul.%20Nowa%20Bukowa%201%2C%2040-803%20Katowice%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-16",
+      "officialName": "GKS Katowice",
+      "answers": [
+        "GKS Katowice",
+        "GKS Katovice",
+        "Katowice",
+        "Katovice"
+      ],
+      "coord": [
+        18.97439,
+        50.25204
+      ],
+      "coordSource": "https://mapcarta.com/pl/R13330777",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.372222,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.405556,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.438889,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.472222,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.505556,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.538889,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.572222,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.605556,
+              0.266667,
+              0.033333,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Motor Lublin",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-9bdf-7466-ab63-6d33921d96f3.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/motor-lublin/?tab=stadium",
+      "crestSha256": "e8c584b832af7b9727cc3d3894c2aa43454af8ba062ea1ffa484428e27e4e6bb",
+      "stadium": "Motor Lublin Arena",
+      "stadiumMap": [
+        "https://www.google.com/maps?q=6HJ4%2BXX%20Lublin%2C%20ul.%20Stadionowa%201%2C%2020-405%20Lublin%2C%20Polska&output=embed"
+      ],
+      "id": "pl-2026-17",
+      "officialName": "Motor Lublin",
+      "answers": [
+        "Motor Lublin",
+        "Motor"
+      ],
+      "coord": [
+        22.55735,
+        51.23241
+      ],
+      "coordSource": "https://mapcarta.com/W198592662",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.283582,
+              0.722222,
+              0.091045,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.374627,
+              0.722222,
+              0.091045,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.465672,
+              0.722222,
+              0.091045,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.556716,
+              0.722222,
+              0.091045,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.647761,
+              0.722222,
+              0.091045,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "PL",
+      "competitionCountry": "PL",
+      "tier": 1,
+      "league": "PKO BP Ekstraklasa",
+      "name": "Wieczysta Kraków",
+      "crestSource": "https://media.cms.ekstraklasa.org/images/originals/019f0a5d-acca-760e-85ca-6d11d8f504db.png",
+      "rosterSource": "https://ekstraklasa.org/kluby/",
+      "stadiumSource": "https://ekstraklasa.org/kluby/wieczysta-krakow/?tab=stadium",
+      "crestSha256": "084dfe7d3ecfb96e37a6703cae463b142e01b1ae87fdc209ee2c5685d422b090",
+      "stadium": "Synerise Arena – Stadion Miejski im. Henryka Reymana",
+      "stadiumMap": [],
+      "id": "pl-2026-18",
+      "officialName": "Wieczysta Kraków",
+      "answers": [
+        "Wieczysta Kraków",
+        "Wieczysta",
+        "Wieczysta Krakow",
+        "Vječista Krakov",
+        "Vjecista"
+      ],
+      "coord": [
+        19.91084,
+        50.06346
+      ],
+      "coordSource": "https://mapcarta.com/sk/W1321900718",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.06129,
+              0.491667,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.170968,
+              0.452778,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.267742,
+              0.402778,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.377419,
+              0.341667,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.480645,
+              0.291667,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.583871,
+              0.241667,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.693548,
+              0.197222,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.790323,
+              0.147222,
+              0.109677,
+              0.127778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.880645,
+              0.097222,
+              0.109677,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1942",
+            "box": [
+              0.045161,
+              0.033333,
+              0.296774,
+              0.111111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumNote": "Shared venue with Wisła Kraków; current Ekstraklasa fixture listing shows regular home matches here while own stadium under development."
+    }
+  ]
+}
