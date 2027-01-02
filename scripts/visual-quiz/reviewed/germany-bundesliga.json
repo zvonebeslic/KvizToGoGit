@@ -1,0 +1,1419 @@
+{
+  "status": "18 current German Bundesliga clubs, official DFB crests, league stadium names, actual stadium coordinates",
+  "clubs": [
+    {
+      "id": "de-1-fc-koeln",
+      "name": "1. FC Köln",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/194/original_fc-koeln.jpg?1493059529",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/1-fc-koeln?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "RheinEnergieSTADION",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "9a052df45bc67be876b050856d6387558cb5769d9b82b496c24309705fbae4b8",
+      "coord": [
+        6.87512,
+        50.9335
+      ],
+      "coordSource": "https://mapcarta.com/W145246719",
+      "officialName": "1. FC Köln",
+      "coordVerified": true,
+      "answers": [
+        "1. FC Köln",
+        "FC Köln",
+        "Köln",
+        "Koln",
+        "Koeln",
+        "Keln",
+        "Cologne",
+        "FC Cologne",
+        "Köln FC",
+        "Keln FC",
+        "Geißböcke"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.2388888888888889,
+              0.825,
+              0.05555555555555555,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "Ö",
+            "box": [
+              0.28888888888888886,
+              0.8138888888888889,
+              0.05555555555555555,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3388888888888889,
+              0.8027777777777778,
+              0.05555555555555555,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3888888888888889,
+              0.7916666666666666,
+              0.05555555555555555,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.20555555555555555,
+              0.7138888888888889,
+              0.07777777777777778,
+              0.08333333333333333
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-1-fc-union-berlin",
+      "name": "1. FC Union Berlin",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/232/original_union-Berlin.jpg?1493059542",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/1-fc-union-berlin?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "An der Alten Försterei",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "ed0c695cd980a66768bdcb82bf752766bab12c91c4a094c141d73e272668337b",
+      "coord": [
+        13.56786,
+        52.45699
+      ],
+      "coordSource": "https://mapcarta.com/W43127006",
+      "officialName": "1. FC Union Berlin",
+      "coordVerified": true,
+      "answers": [
+        "1. FC Union Berlin",
+        "Union Berlin",
+        "Union",
+        "Union Berlín",
+        "Union Berlin FC",
+        "Union Berlina"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.5583333333333333,
+              0.4166666666666667,
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6402777777777777,
+              0.4166666666666667,
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.7222222222222222,
+              0.4166666666666667,
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.8041666666666667,
+              0.4166666666666667,
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.8861111111111111,
+              0.4166666666666667,
+              0.08333333333333333,
+              0.16666666666666666
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.075,
+              0.3277777777777778,
+              0.07222222222222222,
+              0.2111111111111111
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-1-fsv-mainz-05",
+      "name": "1. FSV Mainz 05",
+      "crestSource": "https://assets.dfb.de/uploads/000/200/976/original_FSV_Mainz_05_500x500.jpg?1560342690",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/1-fsv-mainz-05?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "MEWA ARENA",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "615fba1dc60412fece93f7625e43943811a0de1a3f7c3281ff01f082ac73eb13",
+      "coord": [
+        8.22443,
+        49.98395
+      ],
+      "coordSource": "https://mapcarta.com/W91231800",
+      "officialName": "1. FSV Mainz 05",
+      "coordVerified": true,
+      "answers": [
+        "1. FSV Mainz 05",
+        "Mainz 05",
+        "Mainz",
+        "Majnc",
+        "Majnc 05",
+        "FSV Mainz",
+        "Mainz FC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-bayer-leverkusen",
+      "name": "Bayer 04 Leverkusen",
+      "crestSource": "https://assets.dfb.de/uploads/000/292/198/original_Bayer_04_Leverkusen.jpg?1696941926",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/bayer-leverkusen?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "BayArena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "bace5042972f4f9adf392765515352fd7933e2908636550c208421453ed6c382",
+      "coord": [
+        7.00236,
+        51.03774
+      ],
+      "coordSource": "https://mapcarta.com/hr/R5403784",
+      "officialName": "Bayer 04 Leverkusen",
+      "coordVerified": true,
+      "answers": [
+        "Bayer 04 Leverkusen",
+        "Bayer Leverkusen",
+        "Bayer",
+        "Bajer",
+        "Bajer Leverkuzen",
+        "Leverkusen",
+        "Leverkuzen",
+        "Bayer 04",
+        "Werkself"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.3138888888888889,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3861111111111111,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.4583333333333333,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5305555555555556,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6027777777777777,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.4583333333333333,
+              0.3194444444444444,
+              0.08333333333333333,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4583333333333333,
+              0.3958333333333333,
+              0.08333333333333333,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.4583333333333333,
+              0.4722222222222222,
+              0.08333333333333333,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4583333333333333,
+              0.5486111111111112,
+              0.08333333333333333,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.4583333333333333,
+              0.625,
+              0.08333333333333333,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.17777777777777778,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.24074074074074095,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.3037037037037035,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.36666666666666664,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.42962962962962986,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.49259259259259236,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.5555555555555556,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6185185185185187,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6814814814814812,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7444444444444445,
+              0.6944444444444444,
+              0.07777777777777778,
+              0.1111111111111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1904",
+            "box": [
+              0.36944444444444446,
+              0.19166666666666668,
+              0.25,
+              0.09444444444444444
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-borussia-dortmund",
+      "name": "Borussia Dortmund",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/112/original_Borussia_Dortmund.jpg?1493059502",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/borussia-dortmund?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "SIGNAL IDUNA PARK",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "d8046a7f1b36e20fe58b578fc38ab5afcbc1e5bbcdfb96ae1d31e147e92de875",
+      "coord": [
+        7.45184,
+        51.49258
+      ],
+      "coordSource": "https://mapcarta.com/W17235929",
+      "officialName": "Borussia Dortmund",
+      "coordVerified": true,
+      "answers": [
+        "Borussia Dortmund",
+        "Dortmund",
+        "Borussia",
+        "Borusija Dortmund",
+        "Borusija",
+        "BVB",
+        "BVB 09"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-borussia-moenchengladbach",
+      "name": "Borussia Mönchengladbach",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/191/original_borussia-moenchengladbach.jpg?1493059528",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/borussia-moenchengladbach?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "ista-Borussia-Park",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "ac8615d2600a8622914fdcdf4201a887e7240641f50d67ba3d11491b7bd227eb",
+      "coord": [
+        6.38542,
+        51.17463
+      ],
+      "coordSource": "https://mapcarta.com/W41910550",
+      "officialName": "Borussia Mönchengladbach",
+      "coordVerified": true,
+      "answers": [
+        "Borussia Mönchengladbach",
+        "Gladbach",
+        "Mönchengladbach",
+        "Monchengladbach",
+        "Menhengladbah",
+        "Menhengladbach",
+        "Borussia Monchengladbach",
+        "Borusija Menhengladbah",
+        "Borussia",
+        "BMG",
+        "Die Fohlen"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "de-eintracht-frankfurt",
+      "name": "Eintracht Frankfurt",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/117/original_Eintracht_Frankfurt.jpg?1493059503",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/eintracht-frankfurt?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Deutsche Bank Park",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "ee896d91919531ca376657a35fda625087452609ec9c29f886b5e40da1957d39",
+      "coord": [
+        8.64542,
+        50.06859
+      ],
+      "coordSource": "https://mapcarta.com/W5117941/Map",
+      "officialName": "Eintracht Frankfurt",
+      "coordVerified": true,
+      "answers": [
+        "Eintracht Frankfurt",
+        "Eintracht",
+        "Frankfurt",
+        "Ajntraht Frankfurt",
+        "Ajntraht",
+        "Eintrakt Frankfurt",
+        "Eintracht F",
+        "SGE",
+        "Adler"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-fc-augsburg",
+      "name": "FC Augsburg",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/119/original_FC_Augsburg.jpg?1493059504",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/fc-augsburg?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "WWK ARENA",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "1abe5d453e2b4d3b9f8b312e0730e7f8744b531678660944d10fabbd9e385e6c",
+      "coord": [
+        10.88588,
+        48.32312
+      ],
+      "coordSource": "https://mapcarta.com/W38532924",
+      "officialName": "FC Augsburg",
+      "coordVerified": true,
+      "answers": [
+        "FC Augsburg",
+        "Augsburg",
+        "Augsburk",
+        "Augzburg",
+        "FCA",
+        "FC Augsburg 1907"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-bayern-muenchen",
+      "name": "FC Bayern München",
+      "crestSource": "https://assets.dfb.de/uploads/000/312/135/original_FC_Bayern_Muenchen_500x500x_ab_10_2024.jpg?1730901289",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/bayern-muenchen?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Allianz Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "db1f31edf4b09a357470bcc070969c7a9f22f0bb86556038e81c1e4993c427c5",
+      "coord": [
+        11.62459,
+        48.21891
+      ],
+      "coordSource": "https://mapcarta.com/25434830",
+      "officialName": "FC Bayern München",
+      "coordVerified": true,
+      "answers": [
+        "FC Bayern München",
+        "Bayern München",
+        "Bayern Munich",
+        "Bayern",
+        "Bajern",
+        "Bajer",
+        "Bajern Minhen",
+        "Bajern Minken",
+        "Bayern Minhen",
+        "Bayern Munchen",
+        "FC Bayern",
+        "FCB"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.25833333333333336,
+              0.11985763420997747,
+              0.12777777777777777,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3682679127550064,
+              0.07875477921860845,
+              0.12777777777777777,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.48559488034135667,
+              0.07568246444744173,
+              0.12777777777777746,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.59752995546295,
+              0.11097545806635796,
+              0.12777777777777777,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.691876373453743,
+              0.1807881349479121,
+              0.12777777777777777,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.758353879835253,
+              0.27751350693664023,
+              0.12777777777777777,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.10657603364211733,
+              0.5910711404160341,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "Ü",
+            "box": [
+              0.18726695500368654,
+              0.7028147796878954,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3035133015409046,
+              0.7768718699942794,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.4388888888888889,
+              0.8027777777777778,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5742644762368735,
+              0.7768718699942794,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6905108227740913,
+              0.7028147796878957,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7712017441356604,
+              0.5910711404160341,
+              0.12222222222222222,
+              0.12777777777777777
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-fc-schalke-04",
+      "name": "FC Schalke 04",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/122/original_FC_Schalke.jpg?1493059504",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/fc-schalke-04?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "VELTINS-Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "c4ef1ccb155d1c0e61ebd7338815e0bf2cda8300207c007580b3592c42a11ed2",
+      "coord": [
+        7.0676,
+        51.5546
+      ],
+      "coordSource": "https://mapcarta.com/W147192563",
+      "officialName": "FC Schalke 04",
+      "coordVerified": true,
+      "answers": [
+        "FC Schalke 04",
+        "Schalke 04",
+        "Schalke",
+        "Šalke",
+        "Šalke 04",
+        "Shalke",
+        "S04"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-hamburger-sv",
+      "name": "Hamburger SV",
+      "crestSource": "https://assets.dfb.de/uploads/000/295/395/original_Hamburger_SV_500x500.jpg?1701963206",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/hamburger-sv?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Volksparkstadion",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "05712128b3032e2b2bf6fea218c02f89115f30939f3b6bee71e3b0879fc26799",
+      "coord": [
+        9.8987,
+        53.58718
+      ],
+      "coordSource": "https://mapcarta.com/26234284",
+      "officialName": "Hamburger SV",
+      "coordVerified": true,
+      "answers": [
+        "Hamburger SV",
+        "HSV",
+        "Hamburg",
+        "Hamburger",
+        "Hamburg SV",
+        "Hamburger Sport Verein"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-rb-leipzig",
+      "name": "RB Leipzig",
+      "crestSource": "https://assets.dfb.de/uploads/000/300/937/original_RB_Leipzig_500x500_2024.jpg?1712667223",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/rb-leipzig?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Red Bull Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "c58c56260c6407e03c615a0907efa4dba5acb87cea7833dfaba1862616fe4fab",
+      "coord": [
+        12.3483,
+        51.34574
+      ],
+      "coordSource": "https://mapcarta.com/W8015060",
+      "officialName": "RB Leipzig",
+      "coordVerified": true,
+      "answers": [
+        "RB Leipzig",
+        "RB Lajpcig",
+        "Leipzig",
+        "Lajpcig",
+        "Lajpcik",
+        "RB Leipzig FC",
+        "Red Bull Leipzig",
+        "RasenBallsport Leipzig"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.3837361267153925,
+              0.6182749498936068,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.42178040652431464,
+              0.6360152889174988,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.46298638507740103,
+              0.6440249197669696,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.5049060750426381,
+              0.6418280019076579,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.5450490885297212,
+              0.6295550510384481,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.581030587417197,
+              0.6079351853433799,
+              0.05,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.610712963121158,
+              0.5782528096394189,
+              0.05,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "de-sc-freiburg",
+      "name": "SC Freiburg",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/224/original_sc-freiburg.jpg?1493059539",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/sc-freiburg?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Europa-Park Stadion",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "4b5d5b06630156cdf55792f5fb7916bf5dc44ad3309dec823fb5f5d0516acb89",
+      "coord": [
+        7.8297,
+        48.02162
+      ],
+      "coordSource": "https://mapcarta.com/W908440531",
+      "officialName": "SC Freiburg",
+      "coordVerified": true,
+      "answers": [
+        "SC Freiburg",
+        "Freiburg",
+        "Frajburg",
+        "Frajburk",
+        "SC Frajburg",
+        "Freiburg SC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-sc-paderborn-07",
+      "name": "SC Paderborn 07",
+      "crestSource": "https://assets.dfb.de/uploads/000/164/687/original_SC_Paderborn.jpg?1523044456",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/sc-paderborn-07?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Home Deluxe Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "407b536c303307a581f1de6e87064588c4a8ff757de8ea2a7a4bbc7df08342d4",
+      "coord": [
+        8.71097,
+        51.73079
+      ],
+      "coordSource": "https://mapcarta.com/W175029195",
+      "officialName": "SC Paderborn 07",
+      "coordVerified": true,
+      "answers": [
+        "SC Paderborn 07",
+        "Paderborn",
+        "Paderborn 07",
+        "SC Paderborn",
+        "Paderborn SC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.013888888888888888,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.10138888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.18888888888888888,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.2763888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.3638888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.4513888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5388888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6263888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7138888888888889,
+              0.3888888888888889,
+              0.10555555555555556,
+              0.13333333333333333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "07",
+            "box": [
+              0.3972222222222222,
+              0.625,
+              0.20555555555555555,
+              0.1388888888888889
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-sv-elversberg",
+      "name": "SV Elversberg",
+      "crestSource": "https://assets.dfb.de/uploads/000/321/766/original_SV_Elversberg.jpg?1750937583",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/sv-elversberg?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "URSAPHARM-Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "d36ce9d6a1587c4fd800c05b085f1d47281015dc8d2b1ffe58544f10638fbcf9",
+      "coord": [
+        7.12176,
+        49.31882
+      ],
+      "coordSource": "https://mapcarta.com/W1154632806",
+      "officialName": "SV Elversberg",
+      "coordVerified": true,
+      "answers": [
+        "SV Elversberg",
+        "Elversberg",
+        "Elversberk",
+        "SVE",
+        "SV Elversberg 07"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-tsg-hoffenheim",
+      "name": "TSG Hoffenheim",
+      "crestSource": "https://assets.dfb.de/uploads/000/113/632/original_1899_hoffenheim.jpg?1493132487",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/tsg-hoffenheim?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "SNP Arena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "684159c8495bff7d05e62966176822d8424736ab11a3c4619feb636a3d4dd591",
+      "coord": [
+        8.88764,
+        49.23802
+      ],
+      "coordSource": "https://mapcarta.com/W29987143",
+      "officialName": "TSG Hoffenheim",
+      "coordVerified": true,
+      "answers": [
+        "TSG Hoffenheim",
+        "Hoffenheim",
+        "Hofenheim",
+        "Hofenhajm",
+        "Hoffenhajm",
+        "Hofen hajm",
+        "TSG 1899 Hoffenheim",
+        "Hoffenheim 1899",
+        "TSG"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.35555555555555557,
+              0.6666666666666666,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3888888888888889,
+              0.6351851851851852,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.4222222222222222,
+              0.6037037037037036,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.45555555555555555,
+              0.5722222222222222,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4888888888888889,
+              0.5407407407407407,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5222222222222223,
+              0.5092592592592592,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5555555555555556,
+              0.4777777777777778,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5888888888888889,
+              0.44629629629629636,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6222222222222222,
+              0.41481481481481486,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.6555555555555556,
+              0.38333333333333336,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.4388888888888889,
+              0.39166666666666666,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "8",
+            "box": [
+              0.475,
+              0.35555555555555557,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "9",
+            "box": [
+              0.5138888888888888,
+              0.31666666666666665,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "9",
+            "box": [
+              0.5472222222222223,
+              0.2777777777777778,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          }
+        ]
+      },
+      "identity": "de-tsg-hoffenheim"
+    },
+    {
+      "id": "de-vfb-stuttgart",
+      "name": "VfB Stuttgart",
+      "crestSource": "https://assets.dfb.de/uploads/000/027/692/original_vfb.jpg?1493068594",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/vfb-stuttgart?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "MHPArena",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "9c9ade12aafcc30377499860248525ae1958034f392fa763dab3f1cf9c9e88c5",
+      "coord": [
+        9.23209,
+        48.79225
+      ],
+      "coordSource": "https://mapcarta.com/25742600",
+      "officialName": "VfB Stuttgart",
+      "coordVerified": true,
+      "answers": [
+        "VfB Stuttgart",
+        "Stuttgart",
+        "Štutgart",
+        "Stutgart",
+        "VFB",
+        "VfB Štutgart",
+        "Stuttgart VfB"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "identity": "de-vfb-stuttgart"
+    },
+    {
+      "id": "de-werder-bremen",
+      "name": "Werder Bremen",
+      "crestSource": "https://assets.dfb.de/uploads/000/336/877/original_Werder_Bremen_2026_2027_500x500.jpg?1785843336",
+      "clubProfile": "https://datencenter.dfb.de/competitions/bundesliga/seasons/2026-2027/teams/werder-bremen?datacenter_name=datencenter",
+      "tier": 1,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "Bundesliga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/12/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "stadium": "Weserstadion",
+      "stadiumSource": "https://www.bundesliga.com/en/bundesliga/clubs",
+      "stadiumNameChecked": true,
+      "crestSha256": "f1f15290b75276a0d17885750893e88f824e93743bee4ec129a2bef4a22c2c85",
+      "coord": [
+        8.83768,
+        53.06647
+      ],
+      "coordSource": "https://mapcarta.com/W4290397",
+      "officialName": "Werder Bremen",
+      "coordVerified": true,
+      "answers": [
+        "Werder Bremen",
+        "Werder",
+        "Verder",
+        "Verder Bremen",
+        "Bremen",
+        "SV Werder Bremen",
+        "Werder FC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    }
+  ]
+}
