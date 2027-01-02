@@ -1,0 +1,981 @@
+{
+  "status": "12 current-season reviewed crest/stadium/coordinate entries, official league sources and visually checked masks",
+  "clubs": [
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Basel",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_FCB_RGB-400x563.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-basel-1893",
+      "officialName": "FC Basel",
+      "stadium": "St. Jakob-Park",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-basel-1893",
+      "id": "ch-2026-13",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "2c9aeb1f4186e8a6c3e7d996d8e4605823d6c6924dc45a486ddf41e88191acac",
+      "coord": [
+        7.62012,
+        47.54164
+      ],
+      "coordSource": "https://mapcarta.com/25625258",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Basel",
+        "Basel",
+        "Bazel",
+        "FC Bazel",
+        "FC Basel 1893",
+        "FCB"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "Grasshopper Club Zürich",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_GC_RGB-400x553.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/grasshopper-club-zurich",
+      "officialName": "Grasshopper Club Zürich",
+      "stadium": "Stadion Letzigrund",
+      "stadiumSource": "https://sfl.ch/de/teams/grasshopper-club-zurich",
+      "id": "ch-2026-14",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "5279c2ded18a65ec62313752a8e996929aa8c3a5e366b937103ca5e9250a37b1",
+      "coord": [
+        8.50368,
+        47.38279
+      ],
+      "coordSource": "https://mapcarta.com/24849710",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Grasshopper Club Zürich",
+        "Grasshopper",
+        "Grasshoppers",
+        "Grashoper",
+        "Grasshopper Zürich",
+        "Grasshopper Zurich",
+        "Grasshopper Cirih",
+        "GC Zürich",
+        "GCZ"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Lausanne-Sport",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_DCL_ClubLogo_FCLausanne_WHITE_rgb-400x535.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-lausanne-sport",
+      "officialName": "FC Lausanne-Sport",
+      "stadium": "Stade de la Tuilière",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-lausanne-sport",
+      "id": "ch-2026-15",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "c10deaa32916d44e257a6aebb496a0214b40847a66b72005b86a549c94ade65b",
+      "coord": [
+        6.62196,
+        46.54359
+      ],
+      "coordSource": "https://mapcarta.com/fr/W800007680",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Lausanne-Sport",
+        "Lausanne",
+        "Lozana",
+        "Lozan",
+        "Lausanne Sport",
+        "Lausanne-Sport",
+        "Lozana Sport",
+        "LS"
+      ],
+      "crestDisplayBackground": "#173d74"
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Lugano",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/2025_cropped_FCL_Logo_Black_RGB-400x400.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-lugano",
+      "officialName": "FC Lugano",
+      "stadium": "AIL Arena",
+      "stadiumSource": "https://fclugano.com/en/faq-ail-arena",
+      "id": "ch-2026-16",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "96d27c6ee6a0b2c96a3e34f8c6c967a15b0d33bc9f0b4058457bfd823f6ce5ae",
+      "coord": [
+        8.9601204,
+        46.0230878
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q140038602",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Lugano",
+        "Lugano",
+        "Lugano FC"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Luzern",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_FCL_RGB-400x396.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-luzern",
+      "officialName": "FC Luzern",
+      "stadium": "thermoplan arena",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-luzern",
+      "id": "ch-2026-17",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.177778,
+              0.466292,
+              0.209259,
+              0.219101
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.387037,
+              0.466292,
+              0.209259,
+              0.219101
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.596296,
+              0.466292,
+              0.209259,
+              0.219101
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.644444,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.67963,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.714815,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.75,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.785185,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.82037,
+              0.719101,
+              0.035185,
+              0.05618
+            ]
+          }
+        ],
+        "digits": [],
+        "protectedText": [
+          {
+            "char": "FUSSBALL CLUB",
+            "box": [
+              0.144444,
+              0.719101,
+              0.488889,
+              0.061798
+            ]
+          }
+        ]
+      },
+      "crestSha256": "ff0c7e0279f3773012a4bf774d9cf6fa01b6a60b4fe6b26143be16f764acd92f",
+      "coord": [
+        8.30513,
+        47.03293
+      ],
+      "coordSource": "https://mapcarta.com/W41984192",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Luzern",
+        "Luzern",
+        "Lucerne",
+        "Luzern FC",
+        "Lucern",
+        "FC Lucerne",
+        "FCL"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "Servette FC",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_FCServette_RGB-400x571.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/servette-fc",
+      "officialName": "Servette FC",
+      "stadium": "Stade de Genève",
+      "stadiumSource": "https://sfl.ch/de/teams/servette-fc",
+      "id": "ch-2026-18",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.130952,
+              0.45,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.210317,
+              0.394444,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.305556,
+              0.366667,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.392857,
+              0.35,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.488095,
+              0.35,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.583333,
+              0.372222,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.670635,
+              0.394444,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.742063,
+              0.45,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.115079,
+              0.744444,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.194444,
+              0.794444,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.27381,
+              0.833333,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.361111,
+              0.855556,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.440476,
+              0.866667,
+              0.103175,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.511905,
+              0.866667,
+              0.103175,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1890",
+            "box": [
+              0.674603,
+              0.772222,
+              0.222222,
+              0.161111
+            ]
+          }
+        ]
+      },
+      "crestSha256": "5bf688c05fe742aed33b89b3ea894839bba688f2316b61f65e2f32ab70d1f250",
+      "coord": [
+        6.12741,
+        46.1778
+      ],
+      "coordSource": "https://mapcarta.com/25731746",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Servette FC",
+        "Servette",
+        "Servet",
+        "Servette Genève",
+        "Servette Geneva",
+        "Servette Ženeva",
+        "Servet Ženeva"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC St. Gallen",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_FCSG_RGB-400x405.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-stgallen-1879",
+      "officialName": "FC St. Gallen",
+      "stadium": "Berit Sitterstadion",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-stgallen-1879",
+      "id": "ch-2026-19",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.199438,
+              0.741667,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.25,
+              0.775,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.33427,
+              0.819444,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.418539,
+              0.841667,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.497191,
+              0.841667,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.575843,
+              0.825,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.660112,
+              0.791667,
+              0.061798,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.727528,
+              0.730556,
+              0.061798,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1879",
+            "box": [
+              0.146067,
+              0.555556,
+              0.297753,
+              0.133333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "47e149b6d4289a339e16d2ac22447d2744c3667394d302312ee61281f7e51c09",
+      "coord": [
+        9.30547,
+        47.40827
+      ],
+      "coordSource": "https://mapcarta.com/36356508",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC St. Gallen",
+        "St Gallen",
+        "Sankt Gallen",
+        "Saint Gall",
+        "Sankt Galen",
+        "St Galen",
+        "FC St Gallen",
+        "FCSG"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Sion",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_DCL_ClubLogo_FCSion_RGB-400x524.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-sion",
+      "officialName": "FC Sion",
+      "stadium": "Stade de Tourbillon",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-sion",
+      "id": "ch-2026-20",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.510949,
+              0.088889,
+              0.118613,
+              0.144444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.629562,
+              0.088889,
+              0.118613,
+              0.144444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.748175,
+              0.088889,
+              0.118613,
+              0.144444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.866788,
+              0.088889,
+              0.118613,
+              0.144444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "f9d769a8b8ceb282dde0aa17b97b84e510562dff148a3ad8cb567260958056c1",
+      "coord": [
+        7.37605,
+        46.23339
+      ],
+      "coordSource": "https://mapcarta.com/W690890522",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Sion",
+        "Sion",
+        "Sion FC",
+        "Sijon"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Thun",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_DCL_ClubLogo_FCThun_RGB-400x444.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-thun",
+      "officialName": "FC Thun",
+      "stadium": "VISANA STADION",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-thun",
+      "id": "ch-2026-21",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.351852,
+              0.238889,
+              0.140432,
+              0.155556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.492284,
+              0.238889,
+              0.140432,
+              0.155556
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.632716,
+              0.238889,
+              0.140432,
+              0.155556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.773148,
+              0.238889,
+              0.140432,
+              0.155556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1898",
+            "box": [
+              0.561728,
+              0.716667,
+              0.179012,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "3b8aec806218531813c434f933e89d75591533c286e2ad11a8d4834eed38385d",
+      "coord": [
+        7.60657,
+        46.74459
+      ],
+      "coordSource": "https://mapcarta.com/W211181859",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Thun",
+        "Thun",
+        "Tun",
+        "FC Tun"
+      ]
+    },
+    {
+      "country": "LI",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Vaduz",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_DCL_ClubLogo_FCVaduz_RGB-1-400x457.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-vaduz",
+      "officialName": "FC Vaduz",
+      "stadium": "Rheinpark Stadion",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-vaduz",
+      "id": "ch-2026-22",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "07f521094a8a20f7ebeb1731ff54623f98d27d540f03df4dc74b1df6615ba8ac",
+      "coord": [
+        9.51003,
+        47.1405
+      ],
+      "coordSource": "https://mapcarta.com/W1584481771",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Vaduz",
+        "Vaduz",
+        "Vaduc",
+        "Vaduz FC",
+        "FC Vaduc"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "BSC Young Boys",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_YB_RGB-400x404.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/bsc-young-boys",
+      "officialName": "BSC Young Boys",
+      "stadium": "Stadion Wankdorf",
+      "stadiumSource": "https://sfl.ch/de/teams/bsc-young-boys",
+      "id": "ch-2026-23",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Y",
+            "box": [
+              0.308989,
+              0.072222,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.370787,
+              0.05,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.432584,
+              0.038889,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.494382,
+              0.027778,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.561798,
+              0.038889,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.629213,
+              0.055556,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.691011,
+              0.088889,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.752809,
+              0.138889,
+              0.067416,
+              0.077778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.803371,
+              0.194444,
+              0.067416,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1898",
+            "box": [
+              0.398876,
+              0.888889,
+              0.207865,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "crestSha256": "e215f651424534ad1d9ff7b3251839378ab3352f25a540d5ee738e76ad709461",
+      "coord": [
+        7.46484,
+        46.96308
+      ],
+      "coordSource": "https://mapcarta.com/de/25731744",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "BSC Young Boys",
+        "Young Boys",
+        "Young Boys Bern",
+        "Jang Bojs",
+        "Jang Bojs Bern",
+        "YB"
+      ]
+    },
+    {
+      "country": "CH",
+      "competitionCountry": "CH",
+      "league": "Brack Super League",
+      "tier": 1,
+      "name": "FC Zürich",
+      "crestSource": "https://origins-sportlab-payload-s3.origins-digital.com/sfl/images/RZ_CSSL_ClubLogo_FCZ_RGB-400x500.webp",
+      "rosterSource": "https://sfl.ch/de/attendance/zuschauer-super-league",
+      "profileSource": "https://sfl.ch/de/teams/fc-zurich",
+      "officialName": "FC Zürich",
+      "stadium": "Stadion Letzigrund",
+      "stadiumSource": "https://sfl.ch/de/teams/fc-zurich",
+      "id": "ch-2026-24",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.256944,
+              0.355556,
+              0.168981,
+              0.205556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.425926,
+              0.355556,
+              0.168981,
+              0.205556
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.594907,
+              0.355556,
+              0.168981,
+              0.205556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "5d5623f7fdb70817677a3a40a0c221bb4918e010cc97742b1707ecf292b1f1ef",
+      "coord": [
+        8.50368,
+        47.38279
+      ],
+      "coordSource": "https://mapcarta.com/24849710",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "FC Zürich",
+        "Zürich",
+        "Zurich",
+        "Cirih",
+        "FC Cirih",
+        "Zirih",
+        "FCZ"
+      ]
+    }
+  ]
+}
