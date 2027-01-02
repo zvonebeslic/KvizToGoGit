@@ -1,0 +1,1715 @@
+{
+  "status": "18 current-season club crests and exact stadiums reviewed against official league; all masked renderings inspected.",
+  "clubs": [
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Cercle Brugge",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/056065e8-3441-4645-a903-3c93c396627b-657.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/cercle-brugge-3",
+      "stadium": "Jan Breydelstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-19",
+      "officialName": "Cercle Brugge",
+      "answers": [
+        "Cercle Brugge",
+        "Cercle",
+        "Cercle Bruges",
+        "Serkl Briž",
+        "Cercle Brige",
+        "Serkl Brugge"
+      ],
+      "crestSha256": "bb650ca323757185471288656127e8de37576762aaa9c9d34c4a14ba02520a13",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.566667,
+              0.688889,
+              0.166667,
+              0.211111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.316667,
+              0.694444,
+              0.166667,
+              0.211111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.15,
+              0.5,
+              0.166667,
+              0.211111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.2,
+              0.205556,
+              0.166667,
+              0.211111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.366667,
+              0.1,
+              0.166667,
+              0.211111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.611111,
+              0.077778,
+              0.166667,
+              0.211111
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        3.18064,
+        51.19335
+      ],
+      "coordSource": "https://mapcarta.com/W184958291",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Club Brugge",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/05/27/original/0b2f1512-93dd-4271-a2cd-7057b2fbc25b-226.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/club-brugge-4",
+      "stadium": "Jan Breydelstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-20",
+      "officialName": "Club Brugge",
+      "answers": [
+        "Club Brugge",
+        "Club Bruges",
+        "Club Brügge",
+        "Club Briž",
+        "Klub Briž",
+        "Club Brige",
+        "Brugge",
+        "Bruges",
+        "Briž"
+      ],
+      "crestSha256": "91d5fdff7218ce3f5691294b40b252afae32e4af6aa7428ad79247a3dbe1fd47",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.388889,
+              0.819444,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.45,
+              0.830556,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.511111,
+              0.830556,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.572222,
+              0.813889,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.633333,
+              0.786111,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.677778,
+              0.747222,
+              0.055556,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1891",
+            "box": [
+              0.422222,
+              0.383333,
+              0.155556,
+              0.05
+            ]
+          }
+        ]
+      },
+      "coord": [
+        3.18064,
+        51.19335
+      ],
+      "coordSource": "https://mapcarta.com/W184958291",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KAA Gent",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/08/07/optimized/0d2a7c80-6244-4443-afaf-bdf0f0e23e62-40.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kaa-gent-7",
+      "stadium": "Planet Group arena",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-21",
+      "officialName": "KAA Gent",
+      "answers": [
+        "KAA Gent",
+        "Gent",
+        "Gand",
+        "KAA Gand",
+        "KAA Gent FC"
+      ],
+      "crestSha256": "79516f52b2493d0eb28c9e0a00253d2d62648a0b680d1933a64c25c2c84d905d",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.451389,
+              0.722222,
+              0.130208,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.581597,
+              0.722222,
+              0.130208,
+              0.116667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.711806,
+              0.722222,
+              0.130208,
+              0.116667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.842014,
+              0.722222,
+              0.130208,
+              0.116667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "7",
+            "box": [
+              0.694444,
+              0.872222,
+              0.069444,
+              0.044444
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        3.73362,
+        51.01602
+      ],
+      "coordSource": "https://mapcarta.com/W233398633",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KRC Genk",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/07/17/original/a933c4c1-7731-4003-8402-9cfe8f9e5cc5-508.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/krc-genk-6",
+      "stadium": "Cegeka Arena",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-22",
+      "officialName": "KRC Genk",
+      "answers": [
+        "KRC Genk",
+        "Genk",
+        "KRC Genk FC"
+      ],
+      "crestSha256": "7be379684de85800a4ba8d8519c6b21ae1037a053b8a0774e14db4fa433cb5c6",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.300699,
+              0.622222,
+              0.09965,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.40035,
+              0.622222,
+              0.09965,
+              0.1
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5,
+              0.622222,
+              0.09965,
+              0.1
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.59965,
+              0.622222,
+              0.09965,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        5.53331,
+        51.00431
+      ],
+      "coordSource": "https://mapcarta.com/nl/R1368410",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KV Kortrijk",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/7d33db93-57e0-4b63-975a-145fb2f8bf25-197.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kv-kortrijk-24",
+      "stadium": "Guldensporenstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-23",
+      "officialName": "KV Kortrijk",
+      "answers": [
+        "KV Kortrijk",
+        "Kortrijk",
+        "Kortrejk",
+        "Kortrik",
+        "Courtrai",
+        "KVK"
+      ],
+      "crestSha256": "18020f94aacd8505ce40739ff3decff72009794b1ab070a66b37f5397b96619c",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.75,
+              0.669444,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.783333,
+              0.608333,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.794444,
+              0.547222,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.805556,
+              0.497222,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.8,
+              0.452778,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.794444,
+              0.402778,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.777778,
+              0.347222,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.755556,
+              0.302778,
+              0.033333,
+              0.05
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        3.24904,
+        50.83035
+      ],
+      "coordSource": "https://mapcarta.com/W271989643",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KV Mechelen",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/09/18/original/9f1986e1-deaa-48a2-8d55-7304f4106590-47.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://kvmechelen.be/ticketverkoop-start2027/",
+      "stadium": "Achter de Kazerne",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-24",
+      "officialName": "KV Mechelen",
+      "answers": [
+        "KV Mechelen",
+        "Mechelen",
+        "Mehelen",
+        "Mechelen KV",
+        "Malines",
+        "Malinwa",
+        "KVM"
+      ],
+      "crestSha256": "0fd34271297e92550763a5694d99a6e4d91f4d4ae6c18744aedc9370722bc40d",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.259542,
+              0.769444,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.343511,
+              0.786111,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.427481,
+              0.786111,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.503817,
+              0.780556,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.580153,
+              0.769444,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.656489,
+              0.758333,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.732824,
+              0.741667,
+              0.076336,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.80916,
+              0.725,
+              0.076336,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1904",
+            "box": [
+              0.351145,
+              0.666667,
+              0.290076,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "coord": [
+        4.48634,
+        51.03712
+      ],
+      "coordSource": "https://mapcarta.com/W1014038240",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KVC Westerlo",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3d32fc5b-587f-4880-8ba7-2b88316e6cbe-745.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://kvcwesterlo.be/en/t-kuipje/",
+      "stadium": "Het Kuipje",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-25",
+      "officialName": "KVC Westerlo",
+      "answers": [
+        "KVC Westerlo",
+        "Westerlo",
+        "Vesterlo",
+        "KVC Vesterlo"
+      ],
+      "crestSha256": "2a3818c9141b6143e2eb1616670996e8760b9f5f58934566b22966a8acee891f",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.355556,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.415278,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.475,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.534722,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.594444,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.654167,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.713889,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.773611,
+              0.088889,
+              0.059722,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        4.928806,
+        51.094817
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q606856",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Lommel SK",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/20/optimized/952bb151-1764-4419-a6d2-8d0678d34257-512.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/lommel-sk-29",
+      "stadium": "Soeverein Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-26",
+      "officialName": "Lommel SK",
+      "answers": [
+        "Lommel SK",
+        "Lommel",
+        "Lomel",
+        "SK Lommel"
+      ],
+      "crestSha256": "4bee55e70bb4023e88038eb7bd86bdd0e57c9e94a7cef3d0c0cd65de2aeeaf13",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.277778,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.35463,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.431481,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.508333,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.585185,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.662037,
+              0.544444,
+              0.076852,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1932",
+            "box": [
+              0.427778,
+              0.85,
+              0.172222,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "coord": [
+        5.30732,
+        51.23955
+      ],
+      "coordSource": "https://mapcarta.com/W663134990",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "OH Leuven",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/26/optimized/a9dba384-b8bf-4d57-a74a-77e527394daf-239.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/oh-leuven-9",
+      "stadium": "King Power at Den Dreef Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-27",
+      "officialName": "OH Leuven",
+      "answers": [
+        "OH Leuven",
+        "OHL",
+        "Oud Heverlee Leuven",
+        "Leuven",
+        "Löwen",
+        "Leven",
+        "Louvain",
+        "OH Leven"
+      ],
+      "crestSha256": "b6a65172423c6895bfff0d826cfbadaf099f83d7e6bffe1341be64c4ed61fd93",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.325,
+              0.75,
+              0.114583,
+              0.207143
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.439583,
+              0.75,
+              0.114583,
+              0.207143
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.554167,
+              0.75,
+              0.114583,
+              0.207143
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.66875,
+              0.75,
+              0.114583,
+              0.207143
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.783333,
+              0.75,
+              0.114583,
+              0.207143
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.897917,
+              0.75,
+              0.102083,
+              0.207143
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        4.69441,
+        50.86833
+      ],
+      "coordSource": "https://mapcarta.com/W78626091",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "RAAL La Louvière",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2025/07/02/original/3712148e-c565-422a-9dc8-fef2387b22de-872.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.raal.be/construction-easi-arena/",
+      "stadium": "Easi Arena",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-28",
+      "officialName": "RAAL La Louvière",
+      "answers": [
+        "RAAL La Louvière",
+        "RAAL",
+        "La Louviere",
+        "La Luvijer",
+        "Luvijer",
+        "RAAL La Luvijer",
+        "La Louvière"
+      ],
+      "crestSha256": "b490b785da834ed66c91cd612e65d613d3f5ed88d5a200a1f96576fcf20600fb",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.064286,
+              0.055556,
+              0.216071,
+              0.166667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.280357,
+              0.055556,
+              0.216071,
+              0.166667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.496429,
+              0.055556,
+              0.216071,
+              0.166667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.7125,
+              0.055556,
+              0.216071,
+              0.166667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.2033,
+        50.47757
+      ],
+      "coordSource": "https://mapcarta.com/W1256567898",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Royal Antwerp FC",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3b2d3230-be64-4d75-8971-d507f92b498e-599.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/royal-antwerp-fc-2",
+      "stadium": "Bosuil",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-29",
+      "officialName": "Royal Antwerp FC",
+      "answers": [
+        "Royal Antwerp FC",
+        "Antwerp",
+        "Antwerpen",
+        "Royal Antwerp",
+        "Antverpen",
+        "Antverp",
+        "FC Antwerp"
+      ],
+      "crestSha256": "3f2ffc03f13fb6873eb5f75c5543df97937633f4b206f7e835a6facb42a0f66b",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.308333,
+              0.425,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.330556,
+              0.369444,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.363889,
+              0.330556,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.402778,
+              0.302778,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.436111,
+              0.280556,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.480556,
+              0.275,
+              0.038889,
+              0.05
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.519444,
+              0.280556,
+              0.038889,
+              0.05
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1880",
+            "box": [
+              0.433333,
+              0.616667,
+              0.127778,
+              0.05
+            ]
+          },
+          {
+            "char": "1",
+            "box": [
+              0.461111,
+              0.694444,
+              0.083333,
+              0.111111
+            ]
+          }
+        ]
+      },
+      "coord": [
+        4.47192,
+        51.2324
+      ],
+      "coordSource": "https://mapcarta.com/W19881744",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Royale Union Saint-Gilloise",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/07/30/original/3b0f3f21-254a-4ff6-bde9-e4a2b823c065-37.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/royale-union-saint-gilloise-14",
+      "stadium": "Joseph Marien Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-30",
+      "officialName": "Royale Union Saint-Gilloise",
+      "answers": [
+        "Royale Union Saint-Gilloise",
+        "Union Saint Gilloise",
+        "Union SG",
+        "USG",
+        "Union",
+        "Union Sen Žil",
+        "Union Sen Žiloaz",
+        "Union Saint-Gilles"
+      ],
+      "crestSha256": "23b72a984e25de5936ce499fa1aeafd0cdead3f628ae2883442f273945602292",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.077922,
+              0.577778,
+              0.233766,
+              0.216667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.38961,
+              0.577778,
+              0.227273,
+              0.216667
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.688312,
+              0.577778,
+              0.227273,
+              0.216667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1897",
+            "box": [
+              0.428571,
+              0.316667,
+              0.149351,
+              0.05
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        4.32926,
+        50.81788
+      ],
+      "coordSource": "https://mapcarta.com/W817807086",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "RSC Anderlecht",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/07/31/optimized/972dac6a-5d23-4f3e-88f5-d8b3ee851e6f-984.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/rsc-anderlecht-1",
+      "stadium": "Lotto Park",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-31",
+      "officialName": "RSC Anderlecht",
+      "answers": [
+        "RSC Anderlecht",
+        "Anderlecht",
+        "Anderleht",
+        "Anderlečt",
+        "RSCA",
+        "RSC Anderleht"
+      ],
+      "crestSha256": "8d6743d7c18a271284eb94252af39f0752819bc53db203889ff89b784570ee31",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        4.29733,
+        50.83405
+      ],
+      "coordSource": "https://mapcarta.com/W241845074",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "SK Beveren",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/70e8afdf-d259-4748-9805-101f69a41dce-610.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sk-beveren-19",
+      "stadium": "De Freethiel",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-32",
+      "officialName": "SK Beveren",
+      "answers": [
+        "SK Beveren",
+        "Beveren",
+        "SK Beveren",
+        "Sportkring Beveren"
+      ],
+      "crestSha256": "b870a5b69ebe8ded24563297e7fe03892135a98a431f223ad325e8c80d42775e",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.369444,
+              0.694444,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.408333,
+              0.711111,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.447222,
+              0.716667,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.486111,
+              0.716667,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.525,
+              0.711111,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.563889,
+              0.7,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.602778,
+              0.677778,
+              0.038889,
+              0.055556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.24388,
+        51.21413
+      ],
+      "coordSource": "https://mapcarta.com/W10508355",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Sporting Charleroi",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/09/18/original/55b8f4cf-9d25-4165-881f-917dbd1a3600-545.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sporting-charleroi-12",
+      "stadium": "Stade du Pays de Charleroi",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-33",
+      "officialName": "Sporting Charleroi",
+      "answers": [
+        "Sporting Charleroi",
+        "Charleroi",
+        "Šarleroa",
+        "Šarlroa",
+        "RCSC",
+        "Royal Charleroi",
+        "Sporting Šarleroa"
+      ],
+      "crestSha256": "a55bfa40e216424dbd5877be26769837a42e8ef49f906e78495ce796d7f39c00",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.104167,
+              0.327778,
+              0.200521,
+              0.111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.304688,
+              0.327778,
+              0.200521,
+              0.111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.505208,
+              0.327778,
+              0.200521,
+              0.111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.705729,
+              0.327778,
+              0.200521,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.45345,
+        50.41458
+      ],
+      "coordSource": "https://mapcarta.com/W117571767",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Standard de Liège",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/08/01/original/cf44703b-48d2-4a92-b859-968d86e19340-383.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/standard-de-liege-13",
+      "stadium": "Stade Maurice Dufrasne",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-34",
+      "officialName": "Standard de Liège",
+      "answers": [
+        "Standard de Liège",
+        "Standard Liège",
+        "Standard",
+        "Standard Liege",
+        "Standard Lijež",
+        "Standard Luik",
+        "Standard Liž",
+        "Standard Lieg"
+      ],
+      "crestSha256": "1bc98ca2f8dfa8f21ffb2d1b291f601f5f4efec4a3db776fd3e76fbc6550779c",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        5.54351,
+        50.60992
+      ],
+      "coordSource": "https://mapcarta.com/fr/29606270",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "STVV",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3a41b0c9-11e4-4796-bb12-4b2bf5b07cbc-933.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/stvv-11",
+      "stadium": "Daio Wasabi Stayen Stadium",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-35",
+      "officialName": "Sint-Truidense VV",
+      "answers": [
+        "STVV",
+        "Sint Truiden",
+        "Sint-Truidense VV",
+        "Sint Truidense",
+        "Sint Trajden",
+        "Sint Truden",
+        "Saint Trond"
+      ],
+      "crestSha256": "c9155f6ad0a0831f22a2c270353e8a23f6e1da18edb28cbd4a1bb7bbc5443a4f",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.294444,
+              0.788889,
+              0.102778,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.397222,
+              0.788889,
+              0.102778,
+              0.1
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.5,
+              0.788889,
+              0.102778,
+              0.1
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.602778,
+              0.788889,
+              0.102778,
+              0.1
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        5.16612,
+        50.81353
+      ],
+      "coordSource": "https://mapcarta.com/W663152204",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "SV Zulte Waregem",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/08/10/optimized/b0108679-5ce7-49c4-96b2-2ac11137410c-102.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sv-zulte-waregem-16",
+      "stadium": "Elindus Arena",
+      "stadiumAddress": [
+        null,
+        null
+      ],
+      "id": "be-2026-36",
+      "officialName": "SV Zulte Waregem",
+      "answers": [
+        "SV Zulte Waregem",
+        "Zulte Waregem",
+        "Zulte Varegem",
+        "Zulte",
+        "Waregem",
+        "Varegem",
+        "Essevee",
+        "Zulte-Waregem"
+      ],
+      "crestSha256": "296e2437ed3563197e30e160870808ec32a55eeddcf9f207e007b58187cffef4",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Z",
+            "box": [
+              0.027778,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.105903,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.184028,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.262153,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.340278,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.418403,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.496528,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.574653,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.652778,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.730903,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.809028,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.887153,
+              0.822222,
+              0.078125,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        3.42905,
+        50.88308
+      ],
+      "coordSource": "https://mapcarta.com/W956537676",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    }
+  ]
+}
