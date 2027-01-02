@@ -248,7 +248,8 @@
         "format": "svg",
         "exportWidth": 480,
         "renderer": "inkscape"
-      }
+      },
+      "stadiumSameName": true
     },
     {
       "id": "en-91",
