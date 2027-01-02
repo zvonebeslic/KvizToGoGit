@@ -1,0 +1,491 @@
+{
+  "status": "36 primary candidate records; all official league logos and stadium names collected; masks, exact coords, aliases pending",
+  "clubs": [
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "ADO Den Haag",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/ado-den-haag/ADODenHaag_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "WerkTalent Stadion",
+      "clubWebsite": "https://adodenhaag.nl/nl/tickets/kaartverkoop"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Ajax",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/ajax/Ajax_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Johan Cruijff ArenA",
+      "clubWebsite": "https://www.ajax.nl/fans/kaartverkoop/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "AZ",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/az/AZ_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "AFAS Stadion",
+      "clubWebsite": "https://www.az.nl/wedstrijden/tickets"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Excelsior Rotterdam",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/excelsior-rotterdam/ExcelsiorRotterdam_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Stadion Woudestein",
+      "clubWebsite": "https://excelsiorrotterdam.nl/supporters/kaartverkoop/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Groningen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-groningen/fc_groningen_logo_2026.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Euroborg",
+      "clubWebsite": "https://tickets.fcgroningen.nl/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Twente",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-twente/FCTwente_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Grolsch Veste",
+      "clubWebsite": "https://kaartverkoop.fctwente.nl/dashboard"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Utrecht",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-utrecht/FCUtrecht_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Stadion Galgenwaard",
+      "clubWebsite": "https://fcutrecht.nl/teams/selectie/programma/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Feyenoord",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/feyenoord/Feyenoord_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Kuip",
+      "clubWebsite": "https://tickets.feyenoord.nl/dashboard"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Fortuna Sittard",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fortuna-sittard/FortunaSittard_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Fortuna Sittard Stadion",
+      "clubWebsite": "https://fortunasittard.nl/info/tickets"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Go Ahead Eagles",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/go-ahead-eagles/GoAheadEagles_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Adelaarshorst",
+      "clubWebsite": "https://www.ga-eagles.nl/wedstrijdbezoek/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "N.E.C. Nijmegen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/nec-nijmegen/NEC_Nijmegen_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Goffertstadion",
+      "clubWebsite": "https://www.nec-nijmegen.nl/supporters-1/wedstrijdbezoek.htm"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "PEC Zwolle",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/pec-zwolle/PECZwolle_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "MAC³PARK Stadion",
+      "clubWebsite": "https://peczwolle.nl/kaartverkoopinformatie"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "PSV",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/psv/PSV_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Philips Stadion",
+      "clubWebsite": "https://ticketshop.psv.nl/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "SC Cambuur",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sc-cambuur/SCCambuur_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Kooi Stadion",
+      "clubWebsite": "https://cambuur.nl/thuiswedstrijden/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "sc Heerenveen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sc-heerenveen/scHeerenveen_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Abe Lenstra Stadion",
+      "clubWebsite": "https://tickets.sc-heerenveen.nl/dashboard"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Sparta Rotterdam",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sparta-rotterdam/SpartaRotterdam_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Spartastadion Het Kasteel",
+      "clubWebsite": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Telstar",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/telstar/Telstar_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "BUKO Stadion",
+      "clubWebsite": "https://sctelstar.nl/tickets-informatie/tickets-prijzen"
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Willem II",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/willem-ii/WillemII_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Koning Willem II Stadion",
+      "clubWebsite": "https://www.willem-ii.nl/wedstrijdbezoek"
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Cercle Brugge",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/056065e8-3441-4645-a903-3c93c396627b-657.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/cercle-brugge-3",
+      "stadium": "Jan Breydelstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Club Brugge",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/05/27/original/0b2f1512-93dd-4271-a2cd-7057b2fbc25b-226.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/club-brugge-4",
+      "stadium": "Jan Breydelstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KAA Gent",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/08/07/optimized/0d2a7c80-6244-4443-afaf-bdf0f0e23e62-40.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kaa-gent-7",
+      "stadium": "Planet Group arena",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KRC Genk",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/07/17/original/a933c4c1-7731-4003-8402-9cfe8f9e5cc5-508.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/krc-genk-6",
+      "stadium": "Cegeka Arena",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KV Kortrijk",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/7d33db93-57e0-4b63-975a-145fb2f8bf25-197.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kv-kortrijk-24",
+      "stadium": "Guldensporenstadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KV Mechelen",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/09/18/original/9f1986e1-deaa-48a2-8d55-7304f4106590-47.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kv-mechelen-8",
+      "stadium": "Achter de Kazerne",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "KVC Westerlo",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3d32fc5b-587f-4880-8ba7-2b88316e6cbe-745.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/kvc-westerlo-15",
+      "stadium": "Het Kuipje",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Lommel SK",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/20/optimized/952bb151-1764-4419-a6d2-8d0678d34257-512.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/lommel-sk-29",
+      "stadium": "Soeverein Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "OH Leuven",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/26/optimized/a9dba384-b8bf-4d57-a74a-77e527394daf-239.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/oh-leuven-9",
+      "stadium": "Het King Power At Den Dreef Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "RAAL La Louvière",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2025/07/02/original/3712148e-c565-422a-9dc8-fef2387b22de-872.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/raal-la-louviere-10",
+      "stadium": "Stade du Tivoli",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Royal Antwerp FC",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3b2d3230-be64-4d75-8971-d507f92b498e-599.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/royal-antwerp-fc-2",
+      "stadium": "Bosuil",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Royale Union Saint-Gilloise",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2026/07/30/original/3b0f3f21-254a-4ff6-bde9-e4a2b823c065-37.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/royale-union-saint-gilloise-14",
+      "stadium": "Joseph Marien Stadion",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "RSC Anderlecht",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/07/31/optimized/972dac6a-5d23-4f3e-88f5-d8b3ee851e6f-984.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/rsc-anderlecht-1",
+      "stadium": "Lotto Park",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "SK Beveren",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/70e8afdf-d259-4748-9805-101f69a41dce-610.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sk-beveren-19",
+      "stadium": "De Freethiel",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Sporting Charleroi",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/09/18/original/55b8f4cf-9d25-4165-881f-917dbd1a3600-545.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sporting-charleroi-12",
+      "stadium": "Stade du Pays de Charleroi",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "Standard de Liège",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2024/08/01/original/cf44703b-48d2-4a92-b859-968d86e19340-383.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/standard-de-liege-13",
+      "stadium": "Stade Maurice Dufrasne",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "STVV",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/06/22/optimized/3a41b0c9-11e4-4796-bb12-4b2bf5b07cbc-933.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/stvv-11",
+      "stadium": "Daio Wasabi Stayen Stadium",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    },
+    {
+      "country": "BE",
+      "competitionCountry": "BE",
+      "tier": 1,
+      "league": "Jupiler Pro League",
+      "name": "SV Zulte Waregem",
+      "crestSource": "https://statics-maker.llt-services.com/prl/images/2023/08/10/optimized/b0108679-5ce7-49c4-96b2-2ac11137410c-102.png",
+      "rosterSource": "https://www.proleague.be/jpl-clubs",
+      "stadiumSource": "https://www.proleague.be/teams/sv-zulte-waregem-16",
+      "stadium": "Elindus Arena",
+      "stadiumAddress": [
+        null,
+        null
+      ]
+    }
+  ]
+}
