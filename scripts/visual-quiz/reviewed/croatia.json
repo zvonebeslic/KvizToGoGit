@@ -1,5 +1,5 @@
 {
-  "status": "review checkpoint: coordinate verification pending",
+  "status": "reviewed clubs: crest/roster/mask/venue/coordinate checked",
   "clubs": [
     {
       "id": "hr-dinamo",
@@ -38,12 +38,14 @@
       "stadiumCity": "Zagreb",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        16.01806,
-        45.81889
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.0179,
+        45.8188
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/W29574254",
+      "stadiumVerified": true
     },
     {
       "id": "hr-gorica",
@@ -154,12 +156,14 @@
       "stadiumCity": "Velika Gorica",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        16.0732,
-        45.724
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.07309,
+        45.72396
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/35900944",
+      "stadiumVerified": true
     },
     {
       "id": "hr-hajduk",
@@ -287,12 +291,14 @@
       "stadiumCity": "Split",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        16.431667,
-        43.519444
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.43192,
+        43.51958
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/W142675682",
+      "stadiumVerified": true
     },
     {
       "id": "hr-istra",
@@ -397,12 +403,14 @@
       "stadiumCity": "Pula",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        13.851561,
-        44.861565
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        13.85135,
+        44.86164
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/W162722050",
+      "stadiumVerified": true
     },
     {
       "id": "hr-lokomotiva",
@@ -604,12 +612,14 @@
       "stadiumCity": "Zagreb",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        16.01806,
-        45.81889
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.0179,
+        45.8188
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/W29574254",
+      "stadiumVerified": true
     },
     {
       "id": "hr-osijek",
@@ -711,12 +721,14 @@
       "stadiumCity": "Osijek",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        18.6575,
-        45.56638888888889
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        18.65783,
+        45.56652
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/W1196519747",
+      "stadiumVerified": true
     },
     {
       "id": "hr-rijeka",
@@ -823,13 +835,18 @@
         ]
       },
       "maskReviewed": true,
-      "stadium": "HNK Rijeka",
+      "stadium": "Stadion HNK Rijeka",
       "stadiumCity": "Rijeka",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": true,
-      "coordCandidate": null,
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        14.40223,
+        45.34794
+      ],
+      "coordSource": "https://mapcarta.com/W519317335",
+      "stadiumVerified": true
     },
     {
       "id": "hr-rudes",
@@ -922,12 +939,14 @@
       "stadiumCity": "Velika Gorica",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": [
-        16.0732,
-        45.724
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.07309,
+        45.72396
       ],
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordSource": "https://mapcarta.com/35900944",
+      "stadiumVerified": true
     },
     {
       "id": "hr-slaven",
@@ -1030,9 +1049,14 @@
       "stadiumCity": "Koprivnica",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": null,
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.83517,
+        46.16677
+      ],
+      "coordSource": "https://mapcarta.com/W84513959",
+      "stadiumVerified": true
     },
     {
       "id": "hr-varazdin",
@@ -1162,9 +1186,14 @@
       "stadiumCity": "Varaždin",
       "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
       "stadiumSameName": false,
-      "coordCandidate": null,
-      "coordVerified": false,
-      "stadiumNameChecked": true
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "coord": [
+        16.3444,
+        46.29341
+      ],
+      "coordSource": "https://mapcarta.com/W284255001",
+      "stadiumVerified": true
     }
   ]
 }

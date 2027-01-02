@@ -1,0 +1,3552 @@
+{
+  "status": "42 reviewed entries: official LaLiga rosters, crests/venue names; coordinate and mask checked",
+  "clubs": [
+    {
+      "id": "es-3",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Athletic Club",
+      "officialName": "Athletic Club",
+      "clubSlug": "athletic-club",
+      "clubWebsite": "https://www.athletic-club.eus",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/athletic.png",
+      "crestVerified": true,
+      "stadium": "Estadio San Mamés",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Athletic Club",
+        "Athletic Bilbao",
+        "Athletic Club Bilbao",
+        "Atletik Bilbao",
+        "Atletik",
+        "Bilbao"
+      ],
+      "coord": [
+        -2.94939,
+        43.26417
+      ],
+      "coordSource": "https://mapcarta.com/W59171758",
+      "stadiumVerified": true,
+      "crestSha256": "53517022daddead0f5eb9bf4f55ce55116a877276e9374bbead3341ad6b3c27e",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.25,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.2909090909090909,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.33181818181818185,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.37272727272727274,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.41363636363636364,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.45454545454545453,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4954545454545455,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.5363636363636364,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.5772727272727273,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6181818181818183,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.6590909090909091,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7,
+              0.18888888888888888,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.38333333333333336,
+              0.625,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.425,
+              0.6611111111111111,
+              0.027777777777777776,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.45,
+              0.7,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.48333333333333334,
+              0.7111111111111111,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.525,
+              0.6722222222222223,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5583333333333333,
+              0.625,
+              0.05,
+              0.07222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-2",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Atlético de Madrid",
+      "officialName": "Club Atlético de Madrid SAD",
+      "clubSlug": "atletico-de-madrid",
+      "clubWebsite": "http://www.atleticodemadrid.com/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2024/06/17/xlarge/cbc5c8cc8c3e8abd0e175c00ee53b723.png",
+      "crestVerified": true,
+      "stadium": "Riyadh Air Metropolitano",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Atlético de Madrid",
+        "Club Atlético de Madrid SAD",
+        "Atletico Madrid",
+        "Atlético Madrid",
+        "Atletiko Madrid",
+        "Atletico",
+        "Atletiko",
+        "Atleti",
+        "Atletico de Madrid"
+      ],
+      "coord": [
+        -3.59985,
+        40.43607
+      ],
+      "coordSource": "https://mapcarta.com/W458731140",
+      "stadiumVerified": true,
+      "crestSha256": "18c11d0a7dd5e0b7dee8761cfe12d753fabde2e45c00fd0b73a1941dec371052",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-13",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "CA Osasuna",
+      "officialName": "Club Atlético Osasuna",
+      "clubSlug": "c-a-osasuna",
+      "clubWebsite": "http://www.osasuna.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/osasuna.png",
+      "crestVerified": true,
+      "stadium": "Estadio El Sadar",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CA Osasuna",
+        "Club Atlético Osasuna",
+        "Osasuna",
+        "Ozasuna",
+        "Pamplona"
+      ],
+      "coord": [
+        -1.63713,
+        42.79666
+      ],
+      "coordSource": "https://mapcarta.com/25740892",
+      "stadiumVerified": true,
+      "crestSha256": "e6831aad5af0c23d5bae8456185b42d25cd76c37bd3da050aa93b2a7bcab9f15",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-6",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Celta",
+      "officialName": "Real Club Celta de Vigo SAD",
+      "clubSlug": "rc-celta",
+      "clubWebsite": "https://www.celta.gal",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2025/07/11/xlarge/0a796827f9e758d7d750db805adde7c5.png",
+      "crestVerified": true,
+      "stadium": "Estadio ABANCA Balaídos",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Celta",
+        "Real Club Celta de Vigo SAD",
+        "Celta Vigo",
+        "Selta Vigo",
+        "Selta",
+        "RC Celta",
+        "Real Celta Vigo"
+      ],
+      "coord": [
+        -8.73966,
+        42.21175
+      ],
+      "coordSource": "https://mapcarta.com/32908644",
+      "stadiumVerified": true,
+      "crestSha256": "c621d401461777b9fc93edfde458414404fc68727c81bb84f29cc34ad6809770",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false,
+      "identity": "es-celta"
+    },
+    {
+      "id": "es-21",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Deportivo Alavés",
+      "officialName": "Deportivo Alavés SAD",
+      "clubSlug": "d-alaves",
+      "clubWebsite": "http://www.deportivoalaves.com/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2020/09/01/xlarge/27002754a98bf535807fe49a24cc63ea.png",
+      "crestVerified": true,
+      "stadium": "Mendizorroza",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Deportivo Alavés",
+        "Deportivo Alavés SAD",
+        "Alaves",
+        "Alavés",
+        "Alavez"
+      ],
+      "coord": [
+        -2.68829,
+        42.83704
+      ],
+      "coordSource": "https://mapcarta.com/32908712",
+      "stadiumVerified": true,
+      "crestSha256": "74a951f2959d421f23e2359304b9737e23a0f41e4cd8e1f702ac35139f19dcd6",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.28161682991157466,
+              0.29639475882459515,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.321549482580738,
+              0.2625892729709181,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.3674202053389119,
+              0.23742373270964062,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.41738726156884304,
+              0.22190854934900556,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.46944444444444444,
+              0.21666666666666667,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5215016273200459,
+              0.22190854934900556,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.571468683549977,
+              0.23742373270964054,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.6173394063081509,
+              0.2625892729709181,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6572720589773142,
+              0.29639475882459515,
+              0.06111111111111111,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.33611111111111114,
+              0.7039066332103813,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.385978895913208,
+              0.7261092014770679,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.439373123480113,
+              0.7374584949017158,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.49396020985322037,
+              0.7374584949017158,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.5473544374201254,
+              0.7261092014770679,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5972222222222222,
+              0.7039066332103812,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.19444444444444445,
+              0.48333333333333334,
+              0.06666666666666667,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "21",
+            "box": [
+              0.7388888888888889,
+              0.48333333333333334,
+              0.06666666666666667,
+              0.05555555555555555
+            ]
+          }
+        ]
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-7",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Elche CF",
+      "officialName": "Elche Club de Fútbol SAD",
+      "clubSlug": "elche-c-f",
+      "clubWebsite": "http://www.elchecf.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/elche.png",
+      "crestVerified": true,
+      "stadium": "Estadio Martínez Valero",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Elche CF",
+        "Elche Club de Fútbol SAD",
+        "Elche",
+        "Elće",
+        "Elče",
+        "Elche FC"
+      ],
+      "coord": [
+        -0.66331,
+        38.26709
+      ],
+      "coordSource": "https://mapcarta.com/W79833556",
+      "stadiumVerified": true,
+      "crestSha256": "c50d7c24df44012db54a4f3d5beb89ff8a7ce8ded507ebbcefaa25d6dcc494a0",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.38055555555555554,
+              0.3638888888888889,
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.42777777777777776,
+              0.3638888888888889,
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.475,
+              0.3638888888888889,
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5222222222222223,
+              0.3638888888888889,
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5694444444444444,
+              0.3638888888888889,
+              0.05,
+              0.05
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-4",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "FC Barcelona",
+      "officialName": "Fútbol Club Barcelona",
+      "clubSlug": "fc-barcelona",
+      "clubWebsite": "http://www.fcbarcelona.es",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/barcelona.png",
+      "crestVerified": true,
+      "stadium": "Spotify Camp Nou",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "FC Barcelona",
+        "Fútbol Club Barcelona",
+        "Barcelona",
+        "Barça",
+        "Barca",
+        "Barsa",
+        "Barsa Barcelona",
+        "FCB",
+        "Barselona",
+        "Futbol Club Barcelona"
+      ],
+      "coord": [
+        2.12281,
+        41.38089
+      ],
+      "coordSource": "https://mapcarta.com/24884158",
+      "stadiumVerified": true,
+      "crestSha256": "ff52fd1f863b497a06a0f2d46cb15994651383a42866bf21e873d1ab817ccc28",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-9",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Getafe CF",
+      "officialName": "Getafe Club de Fútbol SAD",
+      "clubSlug": "getafe-cf",
+      "clubWebsite": "http://www.getafecf.com/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2023/05/12/xlarge/dc59645c96bc2c9010341c16dd6d4bfa.png",
+      "crestVerified": true,
+      "stadium": "Coliseum",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Getafe CF",
+        "Getafe Club de Fútbol SAD",
+        "Getafe",
+        "Hetafe",
+        "Getafe FC"
+      ],
+      "coord": [
+        -3.71497,
+        40.32573
+      ],
+      "coordSource": "https://mapcarta.com/33036554",
+      "stadiumVerified": true,
+      "crestSha256": "c109885524e87aae74ccb849e147a19a893e3d500d18ea1d57509585c56bb7b5",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.19166666666666668,
+              0.48055555555555557,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.21666666666666667,
+              0.5388888888888889,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.25555555555555554,
+              0.5888888888888889,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.29444444444444445,
+              0.6333333333333333,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.35,
+              0.6777777777777778,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.40555555555555556,
+              0.7111111111111111,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-11",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Levante UD",
+      "officialName": "Levante Unión Deportiva SAD",
+      "clubSlug": "levante-ud",
+      "clubWebsite": "https://www.levanteud.com/es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/levante.png",
+      "crestVerified": true,
+      "stadium": "Estadio Ciutat de València",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Levante UD",
+        "Levante Unión Deportiva SAD",
+        "Levante",
+        "Levante Valencia"
+      ],
+      "coord": [
+        -0.36385,
+        39.49468
+      ],
+      "coordSource": "https://mapcarta.com/W549557293",
+      "stadiumVerified": true,
+      "crestSha256": "25bec3f59fc89a17fe39dcef9eb67036b7c5becc89b375dc692f1579fca56dd1",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.3138888888888889,
+              0.5055555555555555,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3564814814814813,
+              0.49814814814814823,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.3990740740740743,
+              0.49074074074074064,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.44166666666666665,
+              0.48333333333333334,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.48425925925925906,
+              0.47592592592592603,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.526851851851852,
+              0.4685185185185184,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5694444444444444,
+              0.46111111111111114,
+              0.05,
+              0.06666666666666667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-12",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Málaga CF",
+      "officialName": "Málaga Club de Fútbol SAD",
+      "clubSlug": "malaga-cf",
+      "clubWebsite": "http://www.malagacf.com/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/malaga.png",
+      "crestVerified": true,
+      "stadium": "La Rosaleda",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Málaga CF",
+        "Málaga Club de Fútbol SAD",
+        "Malaga",
+        "Málaga",
+        "Malaga FC",
+        "Malaga CF"
+      ],
+      "coord": [
+        -4.42656,
+        36.73479
+      ],
+      "coordSource": "https://mapcarta.com/32907024",
+      "stadiumVerified": true,
+      "crestSha256": "e61a0a6f15efa031cdc33f6cb93bd82622953a9ebf6ec060567dd845107d97f7",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.3277777777777778,
+              0.4861111111111111,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.37222222222222223,
+              0.4516666666666667,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.4166666666666667,
+              0.4172222222222223,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.46111111111111114,
+              0.38277777777777766,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.5055555555555555,
+              0.3483333333333333,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.55,
+              0.3138888888888889,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-49",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "R. Racing Club",
+      "officialName": "Real Racing Club SAD",
+      "clubSlug": "r-racing-club",
+      "clubWebsite": "http://www.realracingclub.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/racing.png",
+      "crestVerified": true,
+      "stadium": "El Sardinero",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "R. Racing Club",
+        "Real Racing Club SAD",
+        "Racing Santander",
+        "Rasing Santander",
+        "Racing",
+        "Real Racing",
+        "Santander",
+        "Racing Club Santander"
+      ],
+      "coord": [
+        -3.7933,
+        43.47564
+      ],
+      "coordSource": "https://mapcarta.com/33036590",
+      "stadiumVerified": true,
+      "crestSha256": "9c324e573dfc278ddb8beb0177d88b081446f385fe5738004fbb3e2548b64e3d",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.24985890161055996,
+              0.5738092610776322,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.25122732439402196,
+              0.5155763755016036,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.2673204972354819,
+              0.4595946701745946,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.2970859849723831,
+              0.409525145679054,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.3385772326131417,
+              0.36864216740400196,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.38908086297690875,
+              0.33961933391888,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.4452941217246113,
+              0.3243546333194894,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5035408655195183,
+              0.32384632168714905,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5600119684746425,
+              0.338127640759873,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.6110144251768292,
+              0.3662646440432132,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6532128598528277,
+              0.4064172735252362,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.683847647853392,
+              0.45595969279989085,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7009153851010982,
+              0.5116520072487302,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.703299903454231,
+              0.5698521414036333,
+              0.04722222222222222,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.28841536768972964,
+              0.6806479660577383,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.32481567544942874,
+              0.7212524005924337,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3698239269853534,
+              0.7520413564461504,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.42086043563681613,
+              0.7712501381241318,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.475,
+              0.7777777777777778,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5291395643631839,
+              0.7712501381241318,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.5801760730146466,
+              0.7520413564461504,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6251843245505713,
+              0.7212524005924337,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6615846323102703,
+              0.6806479660577383,
+              0.05,
+              0.06666666666666667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-14",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Rayo Vallecano",
+      "officialName": "Rayo Vallecano de Madrid SAD",
+      "clubSlug": "rayo-vallecano",
+      "clubWebsite": "http://www.rayovallecano.es",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2023/04/27/xlarge/57d9950a8745ead226c04d37235c0786.png",
+      "crestVerified": true,
+      "stadium": "Estadio de Vallecas",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Rayo Vallecano",
+        "Rayo Vallecano de Madrid SAD",
+        "Rayo",
+        "Rajo Valjekano",
+        "Rajo Valekano",
+        "Rajo",
+        "Valjekano",
+        "Rayo Madrid"
+      ],
+      "coord": [
+        -3.65865,
+        40.39179
+      ],
+      "coordSource": "https://mapcarta.com/33036462",
+      "stadiumVerified": true,
+      "crestSha256": "36c45d2cf0fe782170a9431ff93001dac93e8ebb275a96939010a6c83ec160ff",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-26",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "RC Deportivo",
+      "officialName": "Real Club Deportivo de A Coruña SAD",
+      "clubSlug": "rc-deportivo",
+      "clubWebsite": "http://www.rcdeportivo.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2026/06/24/xlarge/6b88661529a2c06840c8bf6bddd90970.png",
+      "crestVerified": true,
+      "stadium": "Estadio ABANCA-RIAZOR",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "RC Deportivo",
+        "Real Club Deportivo de A Coruña SAD",
+        "Deportivo La Coruna",
+        "Deportivo La Coruña",
+        "Deportivo",
+        "La Coruna",
+        "Depor",
+        "Deportivo La Korunja",
+        "Deportivo Korunja"
+      ],
+      "coord": [
+        -8.41751,
+        43.36868
+      ],
+      "coordSource": "https://mapcarta.com/W34237293",
+      "stadiumVerified": true,
+      "crestSha256": "37b01a657b8cbb3c5143d1b44c908f3753c1c1257bf2a05e4370077b28eac087",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.2630658667174212,
+              0.43972244826705376,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.2797299132229622,
+              0.41085947305976606,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.30024873613595593,
+              0.3845965773698283,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.32422295990821576,
+              0.36144493858824417,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.35118595354428994,
+              0.3418551770292982,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3806129130430034,
+              0.32620858511871204,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.4119310761103836,
+              0.3148097059702905,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.44453087032620653,
+              0.30788040580062487,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.4777777777777778,
+              0.3055555555555556,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5110246852293491,
+              0.30788040580062487,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.543624479445172,
+              0.3148097059702905,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5749426425125522,
+              0.32620858511871204,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6043696020112659,
+              0.34185517702929824,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6313325956473401,
+              0.36144493858824417,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6553068194196,
+              0.38459657736982833,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.675825642332593,
+              0.41085947305976606,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.692489688838134,
+              0.43972244826705376,
+              0.044444444444444446,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3316058909122385,
+              0.7464546777389145,
+              0.05,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.37598005849021093,
+              0.7712206933867352,
+              0.05,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.42444560691699057,
+              0.7865018221080545,
+              0.05,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.475,
+              0.7916666666666666,
+              0.05,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.5255543930830094,
+              0.7865018221080545,
+              0.050000000000000315,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "Ñ",
+            "box": [
+              0.5740199415097891,
+              0.7712206933867352,
+              0.05,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6183941090877618,
+              0.7464546777389147,
+              0.05,
+              0.07222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-8",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "RCD Espanyol de Barcelona",
+      "officialName": "RCD Espanyol de Barcelona",
+      "clubSlug": "rcd-espanyol",
+      "clubWebsite": "http://www.rcdespanyol.com",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2025/07/02/xlarge/e9177f6edd72c6360602adbca85e442f.png",
+      "crestVerified": true,
+      "stadium": "RCDE Stadium",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "RCD Espanyol de Barcelona",
+        "Espanyol",
+        "Espanjol",
+        "Español",
+        "Espanyol Barcelona",
+        "Espanjol Barcelona",
+        "RCD Espanyol"
+      ],
+      "coord": [
+        2.07556,
+        41.34778
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/RCDE_Stadium",
+      "stadiumVerified": true,
+      "crestSha256": "71ee16c12a968be5e11500bc97f6c09349e41563798a95d184db78e97aaf0e58",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.37777777777777777,
+              0.4005272832399091,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4223365756388603,
+              0.3805216056612401,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.47015236549537465,
+              0.3728454356803043,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5182679593803944,
+              0.3779735093114567,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5637076278186707,
+              0.3955886786485124,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.6036611350882785,
+              0.42460152601259943,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6356575394503321,
+              0.46321773945427946,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6577180095972601,
+              0.5090490827432047,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.30832858041903377,
+              0.6865463468748634,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3393185216974511,
+              0.7282282131352834,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.37925097442432615,
+              0.7601328364372574,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.42549406562670306,
+              0.7801574429703433,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.475,
+              0.7869822485207101,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.524505934373297,
+              0.7801574429703432,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5707490255756739,
+              0.7601328364372574,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6106814783025489,
+              0.7282282131352834,
+              0.05,
+              0.07100591715976332
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6416714195809662,
+              0.6865463468748634,
+              0.05,
+              0.07100591715976332
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-5",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Real Betis",
+      "officialName": "Real Betis Balompié SAD",
+      "clubSlug": "real-betis",
+      "clubWebsite": "http://www.realbetisbalompie.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2022/09/15/xlarge/e4a09419d3bd115b8f3dab73d480e146.png",
+      "crestVerified": true,
+      "stadium": "Estadio La Cartuja",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Betis",
+        "Real Betis Balompié SAD",
+        "Betis",
+        "Betis Sevilla",
+        "Betis Sevilja",
+        "Real Betis Balompie"
+      ],
+      "coord": [
+        -6.0046,
+        37.418
+      ],
+      "coordSource": "https://mapcarta.com/R6138566",
+      "stadiumVerified": true,
+      "crestSha256": "5c8e85b0ab41348e478b525f4f540379599bfd1b3c62fa60d620c307344ccec8",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-15",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Real Madrid",
+      "officialName": "Real Madrid Club de Fútbol",
+      "clubSlug": "real-madrid",
+      "clubWebsite": "http://www.realmadrid.com",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/real-madrid.png",
+      "crestVerified": true,
+      "stadium": "Bernabéu",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Madrid",
+        "Real Madrid Club de Fútbol",
+        "Real",
+        "Kraljevski klub",
+        "Real iz Madrida"
+      ],
+      "coord": [
+        -3.68821,
+        40.45304
+      ],
+      "coordSource": "https://mapcarta.com/24884230",
+      "stadiumVerified": true,
+      "crestSha256": "50a6b5a013dc4d2675848e6978c6fc79339ba4fd0bdffc626673a92ecab597c9",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-16",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Real Sociedad",
+      "officialName": "Real Sociedad de Fútbol SAD",
+      "clubSlug": "real-sociedad",
+      "clubWebsite": "http://www.realsociedad.com",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/real-sociedad.png",
+      "crestVerified": true,
+      "stadium": "Anoeta",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Sociedad",
+        "Real Sociedad de Fútbol SAD",
+        "Real Sosijedad",
+        "Real Sosiedad",
+        "Sociedad",
+        "Sosijedad",
+        "Sosiedad",
+        "Real Sociedad San Sebastian",
+        "La Real"
+      ],
+      "coord": [
+        -1.97357,
+        43.30139
+      ],
+      "coordSource": "https://mapcarta.com/24995352",
+      "stadiumVerified": true,
+      "crestSha256": "4b9250ce4403dbebd9c26500a81067824d1a0924f69a4fc7d6ab384de549a57a",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false,
+      "identity": "es-sociedad"
+    },
+    {
+      "id": "es-17",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Sevilla FC",
+      "officialName": "Sevilla Fútbol Club SAD",
+      "clubSlug": "sevilla-fc",
+      "clubWebsite": "http://www.sevillafc.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/sevilla.png",
+      "crestVerified": true,
+      "stadium": "Ramón Sánchez-Pizjuán",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Sevilla FC",
+        "Sevilla Fútbol Club SAD",
+        "Sevilla",
+        "Sevilja",
+        "Sevila",
+        "FC Sevilla"
+      ],
+      "coord": [
+        -5.97063,
+        37.38404
+      ],
+      "coordSource": "https://mapcarta.com/W22742138",
+      "stadiumVerified": true,
+      "crestSha256": "35cb221018557c069371631c1690184034fa82721685fd8e7a4c407a9d44c0f3",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-18",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Valencia CF",
+      "officialName": "Valencia Club de Fútbol SAD",
+      "clubSlug": "valencia-cf",
+      "clubWebsite": "http://www.valenciacf.com",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/valencia.png",
+      "crestVerified": true,
+      "stadium": "Camp de Mestalla",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Valencia CF",
+        "Valencia Club de Fútbol SAD",
+        "Valencia",
+        "Valensija",
+        "Valencija"
+      ],
+      "coord": [
+        -0.35809,
+        39.47454
+      ],
+      "coordSource": "https://mapcarta.com/32902896",
+      "stadiumVerified": true,
+      "crestSha256": "acc1bae0f5e251180fb6f22e8bd3819c9f9e5d34ed74b45d58575dbc9dc741e2",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.25555555555555554,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3023809523809525,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3492063492063494,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3960317460317463,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.44285714285714256,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.4896825396825395,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5365079365079364,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5833333333333334,
+              0.375,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-20",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 1,
+      "league": "LaLiga EA Sports",
+      "name": "Villarreal CF",
+      "officialName": "Villarreal Club de Fútbol SAD",
+      "clubSlug": "villarreal-cf",
+      "clubWebsite": "http://www.villarrealcf.es/",
+      "rosterSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/villarreal.png",
+      "crestVerified": true,
+      "stadium": "Estadio de la Cerámica",
+      "stadiumSource": "https://www.laliga.com/en-GB/laliga-easports/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Villarreal CF",
+        "Villarreal Club de Fútbol SAD",
+        "Villarreal",
+        "Villareal",
+        "Viljareal",
+        "Vilareal",
+        "Vijareal",
+        "Žuta podmornica"
+      ],
+      "coord": [
+        -0.10343,
+        39.94418
+      ],
+      "coordSource": "https://mapcarta.com/W21875758",
+      "stadiumVerified": true,
+      "crestSha256": "689469b059b59c0021cad433bc2a0d8a07ad3ce46f67d08b794be9c2d762f265",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-851",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "AD Ceuta FC",
+      "officialName": "AD Ceuta FC",
+      "clubSlug": "ad-ceuta-fc",
+      "clubWebsite": "https://adceutafc.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/11/18/xlarge/dff48b7d706547a0c406464cb1ee9218.png",
+      "crestVerified": true,
+      "stadium": "Alfonso Murube",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "AD Ceuta FC",
+        "Ceuta",
+        "Seuta",
+        "Ceuta FC",
+        "AD Ceuta"
+      ],
+      "coord": [
+        -5.32794,
+        35.8855
+      ],
+      "coordSource": "https://mapcarta.com/32946482",
+      "stadiumVerified": true,
+      "crestSha256": "8509959673f14fa43be1297401754c325f517da460b30d4b2dce368311cdfcb7",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-47",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Albacete BP",
+      "officialName": "Albacete Balompié SAD",
+      "clubSlug": "albacete-bp",
+      "clubWebsite": "http://www.albacetebalompie.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/albacete.png",
+      "crestVerified": true,
+      "stadium": "Carlos Belmonte",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Albacete BP",
+        "Albacete Balompié SAD",
+        "Albacete",
+        "Albasete",
+        "Albacete Balompie"
+      ],
+      "coord": [
+        -1.85214,
+        38.98108
+      ],
+      "coordSource": "https://mapcarta.com/32915260",
+      "stadiumVerified": true,
+      "crestSha256": "185a90f478a547dc7ec26a1e6207c8449dacb6d028b3436f8114eabe994e6fbc",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-53",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Burgos CF",
+      "officialName": "Burgos CF",
+      "clubSlug": "burgos",
+      "clubWebsite": "http://www.burgoscf.es/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2021/06/24/xlarge/8de24d38ab1472bbae1620d36582d7bd.png",
+      "crestVerified": true,
+      "stadium": "El Plantío",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Burgos CF",
+        "Burgos"
+      ],
+      "coord": [
+        -3.68085,
+        42.34428
+      ],
+      "coordSource": "https://mapcarta.com/W35805548",
+      "stadiumVerified": true,
+      "crestSha256": "be932a4450a0448a3e0fedb47a1131e2c7779cc97bb2d823e1df90d7b161d745",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.2361111111111111,
+              0.4583333333333333,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.23055555555555557,
+              0.5138888888888888,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.24166666666666667,
+              0.5805555555555556,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.26944444444444443,
+              0.6416666666666667,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.30833333333333335,
+              0.7083333333333334,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3638888888888889,
+              0.7416666666666667,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-162",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Cádiz CF",
+      "officialName": "Cádiz Club de Fútbol SAD",
+      "clubSlug": "cadiz-cf",
+      "clubWebsite": "http://www.cadizcf.com",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/cadiz.png",
+      "crestVerified": true,
+      "stadium": "JP Financial Estadio",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Cádiz CF",
+        "Cádiz Club de Fútbol SAD",
+        "Cadiz",
+        "Cádiz",
+        "Kadiz",
+        "Kadis"
+      ],
+      "coord": [
+        -6.27301,
+        36.50255
+      ],
+      "coordSource": "https://mapcarta.com/W39361183",
+      "stadiumVerified": true,
+      "crestSha256": "71f59e122f5c65ea6d99adb4209019921cdfad9323ef53f3b78a1d58ee2770b1",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.3972222222222222,
+              0.3055555555555556,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.42777777777777776,
+              0.3055555555555556,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.4583333333333333,
+              0.3055555555555556,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4888888888888889,
+              0.3055555555555556,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.5194444444444445,
+              0.3055555555555556,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-158",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "CD Castellón",
+      "officialName": "CD Castellón",
+      "clubSlug": "cd-castellon",
+      "clubWebsite": "http://www.cdcastellon.com",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/11/18/xlarge/0cb9fb4e471b8fe16fe9f6f193188505.png",
+      "crestVerified": true,
+      "stadium": "Estadio SkyFi Castalia",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CD Castellón",
+        "Castellon",
+        "Castellón",
+        "Kasteljon",
+        "Kasteljon de la Plana"
+      ],
+      "coord": [
+        -0.03864,
+        39.99613
+      ],
+      "coordSource": "https://mapcarta.com/32927514",
+      "stadiumVerified": true,
+      "crestSha256": "49fa55ae231279af011214a72083316874bfe91643408a701b1557c2fbe09538",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.35,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3902777777777778,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4305555555555556,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4708333333333333,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5111111111111111,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5513888888888889,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5916666666666667,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "Ó",
+            "box": [
+              0.6319444444444444,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6722222222222223,
+              0.4,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-962",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "CD Eldense",
+      "officialName": "Club Deportivo Eldense",
+      "clubSlug": "eldense",
+      "clubWebsite": "https://cdeldense.es/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2023/09/28/xlarge/58b0ce20fa615378dfe4d03ab2ce063e.png",
+      "crestVerified": true,
+      "stadium": "Estadio Municipal Nuevo Pepico Amat",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CD Eldense",
+        "Club Deportivo Eldense",
+        "Eldense",
+        "Eldenze",
+        "Elda"
+      ],
+      "coord": [
+        -0.79614,
+        38.46743
+      ],
+      "coordSource": "https://mapcarta.com/W301258659",
+      "stadiumVerified": true,
+      "crestSha256": "8e705815391265205a00b39678bf92e44cb2fb188464ed08acfdb0ba88a542a1",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.2777777777777778,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.33981481481481485,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.40185185185185185,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4638888888888889,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5259259259259259,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.587962962962963,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.65,
+              0.325,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-54",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "CD Leganés",
+      "officialName": "Club Deportivo Leganés SAD",
+      "clubSlug": "cd-leganes",
+      "clubWebsite": "https://www.cdleganes.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/leganes.png",
+      "crestVerified": true,
+      "stadium": "Estadio Ontime Butarque",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CD Leganés",
+        "Club Deportivo Leganés SAD",
+        "Leganes",
+        "Leganés",
+        "Leganez"
+      ],
+      "coord": [
+        -3.76067,
+        40.34047
+      ],
+      "coordSource": "https://mapcarta.com/33029948",
+      "stadiumVerified": true,
+      "crestSha256": "afa20c3519b77a71b5d4f131e422b8411c4a13bbe2599ba1ae2dce8ca2f8f0ff",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.34444444444444444,
+              0.7138888888888889,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3888888888888889,
+              0.725,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.43333333333333335,
+              0.7361111111111112,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4722222222222222,
+              0.7416666666666667,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5166666666666667,
+              0.7416666666666667,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.5611111111111111,
+              0.725,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6055555555555555,
+              0.7138888888888889,
+              0.05555555555555555,
+              0.07222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-40",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "CD Tenerife",
+      "officialName": "Club Deportivo Tenerife SAD",
+      "clubSlug": "cd-tenerife",
+      "clubWebsite": "http://www.clubdeportivotenerife.es",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2026/07/11/xlarge/58984797cc1fe6fdb08c0338719cd0e5.png",
+      "crestVerified": true,
+      "stadium": "Estadio Heliodoro Rodríguez López",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CD Tenerife",
+        "Club Deportivo Tenerife SAD",
+        "Tenerife",
+        "Tenerife CD"
+      ],
+      "coord": [
+        -16.26055,
+        28.4633
+      ],
+      "coordSource": "https://mapcarta.com/es/32907324",
+      "stadiumVerified": true,
+      "crestSha256": "28d35859928a2c4702ec136311ba220a5e34f2a8129a9c2d7ea1ab8d3d885e42",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-38",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "CE Sabadell",
+      "officialName": "Centre d’ Esports Sabadell Fútbol Club SAD",
+      "clubSlug": "ce-sabadell",
+      "clubWebsite": "http://www.cesabadell.cat",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/sabadell.png",
+      "crestVerified": true,
+      "stadium": "Estadio Nova Creu Alta",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "CE Sabadell",
+        "Centre d’ Esports Sabadell Fútbol Club SAD",
+        "Sabadell",
+        "Sabadell FC",
+        "Sabadelj",
+        "Sabadell CE"
+      ],
+      "coord": [
+        2.09194,
+        41.55472
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Estadi_de_la_Nova_Creu_Alta",
+      "stadiumVerified": true,
+      "crestSha256": "26133e572c7d1f7584a1b43fdf5220da4d938b8920ac2c8b9d7408a79c1479af",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.5944444444444444,
+              0.19386045685269265,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6480608400827811,
+              0.23575017611002302,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.6880538560321819,
+              0.2907958402078934,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7113249690682639,
+              0.35473269780010336,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7160712122857351,
+              0.4226071380263417,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7019248628587775,
+              0.48916047947960806,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6699819319583203,
+              0.5492363950048268,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6227172495240495,
+              0.5981804064371987,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-481",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Celta Fortuna",
+      "officialName": "RC Celta Fortuna",
+      "clubSlug": "rc-celta-b",
+      "clubWebsite": "https://www.celta.gal",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2026/06/25/xlarge/5c8f2e006573714fe5c8a7ef2a37122f.png",
+      "crestVerified": true,
+      "stadium": "Estadio ABANCA Balaídos",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Celta Fortuna",
+        "RC Celta Fortuna",
+        "Celta B",
+        "Celta Vigo B",
+        "Selta Fortuna",
+        "Celta Vigo",
+        "Celta"
+      ],
+      "coord": [
+        -8.73966,
+        42.21175
+      ],
+      "coordSource": "https://mapcarta.com/32908644",
+      "stadiumVerified": true,
+      "crestSha256": "c621d401461777b9fc93edfde458414404fc68727c81bb84f29cc34ad6809770",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false,
+      "identity": "es-celta"
+    },
+    {
+      "id": "es-25",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Córdoba CF",
+      "officialName": "Córdoba Club de Fútbol",
+      "clubSlug": "cordoba-cf",
+      "clubWebsite": "http://www.cordobacf.com",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/cordoba.png",
+      "crestVerified": true,
+      "stadium": "Estadio Bahrain Victorious Nuevo Arcángel de Córdoba",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Córdoba CF",
+        "Córdoba Club de Fútbol",
+        "Cordoba",
+        "Córdoba",
+        "Kordoba",
+        "Kordova"
+      ],
+      "coord": [
+        -4.7644,
+        37.87165
+      ],
+      "coordSource": "https://mapcarta.com/R1407255",
+      "stadiumVerified": true,
+      "crestSha256": "3daee5f4c7b3835a7d03353ae8ea6779fb600f674694f81624b4f4e43e8cfe24",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "es-833",
+      "country": "AD",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "FC Andorra",
+      "officialName": "FC Andorra",
+      "clubSlug": "fc-andorra",
+      "clubWebsite": "https://www.fcandorra.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2022/06/17/xlarge/33215c0212bcad95cc5d67b2b5a33fb8.png",
+      "crestVerified": true,
+      "stadium": "Estadi d'Encamp",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "FC Andorra",
+        "Andorra",
+        "Andora",
+        "FC Andora"
+      ],
+      "coord": [
+        1.57594,
+        42.53351
+      ],
+      "coordSource": "https://mapcarta.com/W1412155488",
+      "stadiumVerified": true,
+      "crestSha256": "d65a559c5664706b5a7cea7373a0a8d075616cb45635eea77a282db1585453ef",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-28",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Girona FC",
+      "officialName": "Girona Fútbol Club SAD",
+      "clubSlug": "girona-fc",
+      "clubWebsite": "http://www.gironafc.cat",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2022/06/22/xlarge/8f43addbb29e4a72f5e90b6edfe4728f.png",
+      "crestVerified": true,
+      "stadium": "Estadio Municipal de Montilivi",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Girona FC",
+        "Girona Fútbol Club SAD",
+        "Girona",
+        "Đirona",
+        "Hirona",
+        "Gerona"
+      ],
+      "coord": [
+        2.82833,
+        41.9612
+      ],
+      "coordSource": "https://mapcarta.com/32914122",
+      "stadiumVerified": true,
+      "crestSha256": "942a6289a831a5f1fac383bc0e63024ef4360eb74d7320e83b39582c44c21fa8",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.3081215466363681,
+              0.24325121254862456,
+              0.08333333333333333,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.3642570587583603,
+              0.21239045360633577,
+              0.08333333333333333,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.42630372920023346,
+              0.19645957633074462,
+              0.08333333333333333,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.4903629374664332,
+              0.19645957633074454,
+              0.08333333333333333,
+              0.1
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5524096079083064,
+              0.21239045360633577,
+              0.08333333333333333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6085451200302986,
+              0.24325121254862456,
+              0.08333333333333333,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-10",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Granada CF",
+      "officialName": "Granada Club de Fútbol SAD",
+      "clubSlug": "granada-cf",
+      "clubWebsite": "http://www.granadacf.es",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2023/01/17/xlarge/f5db12f3a29fdfd14a0d50337016dc95.png",
+      "crestVerified": true,
+      "stadium": "Nuevo Los Cármenes",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Granada CF",
+        "Granada Club de Fútbol SAD",
+        "Granada"
+      ],
+      "coord": [
+        -3.59583,
+        37.15292
+      ],
+      "coordSource": "https://mapcarta.com/32907370",
+      "stadiumVerified": true,
+      "crestSha256": "c173a0d13db421aaadd31cdcb56c8a97f3c5c96f90788aff421f066159949d9c",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-482",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "R. Sociedad B",
+      "officialName": "R. Sociedad B",
+      "clubSlug": "r-sociedad-b",
+      "clubWebsite": "http://www.realsociedad.com",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/real-sociedad.png",
+      "crestVerified": true,
+      "stadium": "Estadio Javier Expósito",
+      "stadiumSource": "https://www.realsociedad.eus/es/noticias/detalle/estadio-javier-exposito",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "R. Sociedad B",
+        "Real Sociedad B",
+        "Sociedad B",
+        "Real Sosijedad B",
+        "Sanse",
+        "Real Sociedad",
+        "Sociedad"
+      ],
+      "coord": [
+        -2.02598,
+        43.25777
+      ],
+      "coordSource": "https://mapcarta.com/W42735948",
+      "stadiumVerified": true,
+      "crestSha256": "4b9250ce4403dbebd9c26500a81067824d1a0924f69a4fc7d6ab384de549a57a",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false,
+      "identity": "es-sociedad"
+    },
+    {
+      "id": "es-33",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "RCD Mallorca",
+      "officialName": "Real Club Deportivo Mallorca SAD",
+      "clubSlug": "rcd-mallorca",
+      "clubWebsite": "http://www.rcdmallorca.es/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2023/03/22/xlarge/013ae97735bc8e519dcf30f6826168ca.png",
+      "crestVerified": true,
+      "stadium": "Estadi Mallorca Son Moix",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "RCD Mallorca",
+        "Real Club Deportivo Mallorca SAD",
+        "Mallorca",
+        "Majorka",
+        "Maljorka"
+      ],
+      "coord": [
+        2.63011,
+        39.58994
+      ],
+      "coordSource": "https://mapcarta.com/es/32902934",
+      "stadiumVerified": true,
+      "crestSha256": "535e9582b2fdd9b1ab12201d27aeb067ca85b875beaa2ca311158be10793fc9f",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "es-157",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Real Oviedo",
+      "officialName": "Real Oviedo SAD",
+      "clubSlug": "real-oviedo",
+      "clubWebsite": "http://realoviedo.es/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/oviedo.png",
+      "crestVerified": true,
+      "stadium": "Estadio Carlos Tartiere",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Oviedo",
+        "Real Oviedo SAD",
+        "Oviedo",
+        "Ovijedo",
+        "Oviedo Real"
+      ],
+      "coord": [
+        -5.87022,
+        43.3608
+      ],
+      "coordSource": "https://mapcarta.com/32908732",
+      "stadiumVerified": true,
+      "crestSha256": "0b6da618379a5f7e9f0c95be56c882490e082d791238e90dad63c0c6bf99bb33",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-39",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Real Sporting",
+      "officialName": "Real Sporting de Gijón SAD",
+      "clubSlug": "real-sporting",
+      "clubWebsite": "http://www.realsporting.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/sporting.png",
+      "crestVerified": true,
+      "stadium": "El Molinón-Enrique Castro \"Quini\"",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Sporting",
+        "Real Sporting de Gijón SAD",
+        "Sporting Gijon",
+        "Sporting Gijón",
+        "Sporting Hihon",
+        "Hihon",
+        "Gijon",
+        "Sporting"
+      ],
+      "coord": [
+        -5.63748,
+        43.53628
+      ],
+      "coordSource": "https://mapcarta.com/25251494",
+      "stadiumVerified": true,
+      "crestSha256": "221f7ea68171bd29ed3753b2f3a679b47452be1a0d39f5ba9dc3eaea7e8d8826",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-19",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "Real Valladolid CF",
+      "officialName": "Real Valladolid Club de Fútbol SAD",
+      "clubSlug": "r-valladolid-cf",
+      "clubWebsite": "http://www.realvalladolid.es",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2024/06/17/xlarge/1467dcd5efb813a742d86f8eb39504a3.png",
+      "crestVerified": true,
+      "stadium": "Estadio Municipal José Zorrilla",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Real Valladolid CF",
+        "Real Valladolid Club de Fútbol SAD",
+        "Valladolid",
+        "Valjadolid",
+        "Valad olid",
+        "Valjadol id",
+        "Real Valjadolid",
+        "Real Valladolid"
+      ],
+      "coord": [
+        -4.76126,
+        41.64459
+      ],
+      "coordSource": "https://mapcarta.com/32908622",
+      "stadiumVerified": true,
+      "crestSha256": "7f6b300fc6e7ea9e5120f735acc64b2687587c1edf87766451950127fba07870",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-27",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "SD Eibar",
+      "officialName": "Sociedad Deportiva Eibar SAD",
+      "clubSlug": "sd-eibar",
+      "clubWebsite": "http://www.sdeibar.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/eibar.png",
+      "crestVerified": true,
+      "stadium": "Municipal de Ipurua",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "SD Eibar",
+        "Sociedad Deportiva Eibar SAD",
+        "Eibar",
+        "Ejbar"
+      ],
+      "coord": [
+        -2.47565,
+        43.18183
+      ],
+      "coordSource": "https://mapcarta.com/36334854",
+      "stadiumVerified": true,
+      "crestSha256": "c747f5e3bc06600b9a151549609dbb68f03d5f299afb2bd11cfbc09b367c01e1",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.4888888888888889,
+              0.6166666666666667,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5194444444444445,
+              0.5708333333333333,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.55,
+              0.525,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5805555555555556,
+              0.4791666666666667,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6111111111111112,
+              0.43333333333333335,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    },
+    {
+      "id": "es-1",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "UD Almería",
+      "officialName": "Unión Deportiva Almería SAD",
+      "clubSlug": "ud-almeria",
+      "clubWebsite": "http://www.udalmeriasad.com/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/almeria.png",
+      "crestVerified": true,
+      "stadium": "UD Almería Stadium",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "UD Almería",
+        "Unión Deportiva Almería SAD",
+        "Almeria",
+        "Almería",
+        "Almerija"
+      ],
+      "coord": [
+        -2.43547,
+        36.84004
+      ],
+      "coordSource": "https://mapcarta.com/32907214",
+      "stadiumVerified": true,
+      "crestSha256": "f1147533f2cba45e86358e5e9e589b84bd9177f9c1527b4d44b7a7620c7a7950",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.2722222222222222,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3370370370370371,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.40185185185185185,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4666666666666667,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5314814814814814,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "Í",
+            "box": [
+              0.5962962962962963,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6611111111111111,
+              0.4222222222222222,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "es-31",
+      "country": "ES",
+      "competitionCountry": "ES",
+      "tier": 2,
+      "league": "LaLiga HYPERMOTION",
+      "name": "UD Las Palmas",
+      "officialName": "Unión Deportiva Las Palmas SAD",
+      "clubSlug": "ud-las-palmas",
+      "clubWebsite": "http://www.udlaspalmas.es/",
+      "rosterSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "crestSource": "https://assets.laliga.com/assets/2019/06/07/xlarge/las-palmas.png",
+      "crestVerified": true,
+      "stadium": "Estadio Gran Canaria",
+      "stadiumSource": "https://www.laliga.com/en-US/laliga-hypermotion/clubs",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "UD Las Palmas",
+        "Unión Deportiva Las Palmas SAD",
+        "Las Palmas",
+        "Las palmas de gran canaria"
+      ],
+      "coord": [
+        -15.45674,
+        28.10023
+      ],
+      "coordSource": "https://mapcarta.com/32902996",
+      "stadiumVerified": true,
+      "crestSha256": "83607c57c95879de3eca70c751eb1d1989348cbd0a0728a9eec12cfd624f1ff0",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.36678443829319557,
+              0.4481143838401325,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.38897974790276824,
+              0.4233555822945865,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.41642380371735643,
+              0.404581828725247,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.44754362606580916,
+              0.39286915697038033,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.48055555555555557,
+              0.3888888888888889,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5135674850453019,
+              0.39286915697038033,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.5446873073937547,
+              0.404581828725247,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5721313632083429,
+              0.4233555822945865,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5943266728179155,
+              0.44811438384013247,
+              0.03888888888888889,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.3055555555555556,
+              0.4527777777777778,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.29444444444444445,
+              0.49166666666666664,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6444444444444445,
+              0.45555555555555555,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6666666666666666,
+              0.49444444444444446,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6611111111111111,
+              0.5277777777777778,
+              0.044444444444444446,
+              0.05555555555555555
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": false
+    }
+  ]
+}
