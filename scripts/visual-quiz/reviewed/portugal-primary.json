@@ -1,0 +1,1008 @@
+{
+  "status": "18 reviewed current-season Portuguese club crests, stadium names, exact coordinates and masked images",
+  "clubs": [
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Académico de Viseu",
+      "officialName": "Académico de Viseu Futebol Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Ac_Viseu_AF_200x200_300_849bd92d0b.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/60/academico",
+      "stadium": "Estádio Municipal do Fontelo",
+      "stadiumAddress": "https://maps.app.goo.gl/qbZMVy1nQ9U9ufY56",
+      "id": "pt-2026-1",
+      "answers": [
+        "Académico",
+        "Academico Viseu",
+        "Académico de Viseu",
+        "Academiko Viseu",
+        "Akademiko Vizeu",
+        "Viseu",
+        "Académico de Viseu"
+      ],
+      "crestSha256": "9200bea9057921dfd13fadc8717507f77569481eb42ddb3eebeed478d9534e10",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -7.90045,
+        40.65954
+      ],
+      "coordSource": "https://mapcarta.com/35970058",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "CD Nacional",
+      "officialName": "Clube Desportivo Nacional",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_CD_Nacional_AF_200x200_300_a3a56992f4.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/88/cd-nacional",
+      "stadium": "Estádio da Madeira",
+      "stadiumAddress": "https://maps.app.goo.gl/nzjdUfQXfp3RcwKb7",
+      "id": "pt-2026-2",
+      "answers": [
+        "CD Nacional",
+        "Nacional",
+        "Nacional Madeira",
+        "Nacional da Madeira",
+        "Nacional Funchal",
+        "Nacional Funšal"
+      ],
+      "crestSha256": "3c55d03d78bd9d65dd31b578532b146ef8738f6020e509f1715a8d0c82152b70",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.280556,
+              0.322222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.336111,
+              0.277778,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.391667,
+              0.238889,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.447222,
+              0.222222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.513889,
+              0.227778,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.575,
+              0.244444,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.636111,
+              0.277778,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.691667,
+              0.322222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.322222,
+              0.675,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.377778,
+              0.702778,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.427778,
+              0.736111,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.488889,
+              0.747222,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.55,
+              0.736111,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.611111,
+              0.713889,
+              0.055556,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.666667,
+              0.675,
+              0.055556,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        -16.88356,
+        32.67062
+      ],
+      "coordSource": "https://mapcarta.com/35984440",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Casa Pia AC",
+      "officialName": " Casa Pia Atlético Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Casa_Pia_AC_AF_200x200_300_aa0e9e9667.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/1",
+      "stadium": "Estádio Municipal de Rio Maior",
+      "stadiumAddress": "https://maps.app.goo.gl/ZND4MiZ7g6BtTj8e6",
+      "id": "pt-2026-3",
+      "answers": [
+        "Casa Pia AC",
+        "Casa Pia",
+        "Kasa Pia",
+        "Casa Pia Atlético Clube",
+        "Kaza Pija"
+      ],
+      "crestSha256": "ec34db9cc0bb1cbbd7a2801317012c0f20058e88f391bce09cbdca30ec092324",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.93453,
+        39.34436
+      ],
+      "coordSource": "https://mapcarta.com/R13900988",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Estoril Praia",
+      "officialName": "Estoril Praia",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Estoril_Praia_044249cca4.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/176/estoril-praia",
+      "stadium": "Estádio António Coimbra da Mota",
+      "stadiumAddress": "",
+      "id": "pt-2026-4",
+      "answers": [
+        "Estoril Praia",
+        "Estoril",
+        "Estoril Praja",
+        "GD Estoril Praia",
+        "Estoril FC"
+      ],
+      "crestSha256": "8f211ab70144e13301f817e35c44deddece3ffddccb1964f8751ed825173db62",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -9.40641,
+        38.71582
+      ],
+      "coordSource": "https://mapcarta.com/35968900",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Estrela Amadora",
+      "officialName": "CFEA - Club Football Estrela, SAD",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_CF_Est_Amadora_AF_200x200_300_576b195166.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/112/estrela-amadora",
+      "stadium": "Estádio José Gomes",
+      "stadiumAddress": "https://maps.app.goo.gl/5o1ttjZJqxtm8q8d9",
+      "id": "pt-2026-5",
+      "answers": [
+        "Estrela Amadora",
+        "Estrela",
+        "Amadora",
+        "Estrela da Amadora",
+        "CF Estrela da Amadora",
+        "Estrela Amadora CF"
+      ],
+      "crestSha256": "8ba84baf77973a23f8a8c51999906960e8dd3e30a20649f805bc0807f56d8d59",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -9.22798,
+        38.75208
+      ],
+      "coordSource": "https://mapcarta.com/35986488",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "FC Alverca",
+      "officialName": "Futebol Clube Alverca",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/FC_Alverca_280d268be1.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/135/fc-alverca",
+      "stadium": "Estádio do FC Alverca",
+      "stadiumAddress": "https://maps.app.goo.gl/Pr7z5TeXLdWKNC5AA",
+      "id": "pt-2026-6",
+      "answers": [
+        "FC Alverca",
+        "Alverca",
+        "Alverka",
+        "Alverka FC"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "6710076e4a3381460440952d501a394e609f66f108f3f8c830d092e42ce26975",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -9.03502,
+        38.89791
+      ],
+      "coordSource": "https://mapcarta.com/36097748",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "FC Arouca",
+      "officialName": "Futebol Clube de Arouca",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_FC_Arouca_AF_200x200_300_ab36fb5518.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/619/fc-arouca",
+      "stadium": "Estádio Municipal de Arouca",
+      "stadiumAddress": "https://maps.app.goo.gl/2FW1cfiyigVdHJnu7",
+      "id": "pt-2026-7",
+      "answers": [
+        "FC Arouca",
+        "Arouca",
+        "Arouka",
+        "Aruka",
+        "FC Aruka"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "dd3d850df308d8f716556b87ccb02486d33a0523565634f4ca697ba075baf7d2",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.25038,
+        40.93258
+      ],
+      "coordSource": "https://mapcarta.com/W445117210",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "FC Famalicão",
+      "officialName": "Futebol Clube de Famalicão",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_FC_Famalicao_AF_200x200_300_af9671a0a4.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/141/fc-famalicao",
+      "stadium": "Estádio Municipal de Famalicão",
+      "stadiumAddress": "https://maps.app.goo.gl/NbFu2XCindjy885n6",
+      "id": "pt-2026-8",
+      "answers": [
+        "FC Famalicão",
+        "Famalicão",
+        "Famalicao",
+        "Famalikao",
+        "Famalisao",
+        "Famalikaun",
+        "Famalikao FC"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "d686cb8ca9e57fe11787b3bbb50cd4ce430ccf8c9ff551c2c27624a309974fd5",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.52248,
+        41.40138
+      ],
+      "coordSource": "https://mapcarta.com/36094120",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "FC Porto",
+      "officialName": "Futebol Clube do Porto",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_FC_Porto_AF_200x200_300_0ff1ab3115.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/157/fc-porto",
+      "stadium": "Estádio do Dragão",
+      "stadiumAddress": "https://maps.app.goo.gl/WdFgzx2JGyEn518h8",
+      "id": "pt-2026-9",
+      "answers": [
+        "FC Porto",
+        "Porto",
+        "Futebol Clube do Porto",
+        "Porto FC",
+        "FCP"
+      ],
+      "crestSha256": "04b388437aab7c7b720757cce32697efa86fff278d66eb59246a1626f7c12c83",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.58375,
+        41.1618
+      ],
+      "coordSource": "https://mapcarta.com/pt/26253788",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Gil Vicente FC",
+      "officialName": "Gil Vicente Futebol Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Gil_Vicente_AF_200x200_300_d617d176cd.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/162/gil-vicente-fc",
+      "stadium": "Estádio Cidade de Barcelos",
+      "stadiumAddress": "https://maps.app.goo.gl/vhMVUnrLUeivNq6z6",
+      "id": "pt-2026-10",
+      "answers": [
+        "Gil Vicente FC",
+        "Gil Vicente",
+        "Žil Visente",
+        "Žil Vicente",
+        "Gil Visente",
+        "Gil Vicent"
+      ],
+      "crestSha256": "6360cb23c546bd8d2836316c5ea39b0eda5caa7b28d19011b5011b6077abf5a6",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.62311,
+        41.55123
+      ],
+      "coordSource": "https://mapcarta.com/pt/W107680289",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Marítimo",
+      "officialName": "Marítimo da Madeira",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Maritimo_M_AF_200x200_300_1b7f65a856.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/125/maritimo",
+      "stadium": "Estádio do Marítimo",
+      "stadiumAddress": "https://maps.app.goo.gl/YokHHtsadQdvarmC9",
+      "id": "pt-2026-11",
+      "answers": [
+        "Marítimo",
+        "Maritimo",
+        "Maritimu",
+        "CS Maritimo",
+        "Maritimo Madeira",
+        "Maritimo Funchal"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "9d6c99cbf28df2aafebd8ad8d89fbe69bc599963a2d746ff27cc24721f69f3f2",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -16.92838,
+        32.64555
+      ],
+      "coordSource": "https://mapcarta.com/35929290",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Moreirense FC",
+      "officialName": "Moreirense Futebol Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/MFC_logo_94240ed691.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/226/moreirense-fc",
+      "stadium": "Parque Desportivo Comendador Joaquim de Almeida Freitas",
+      "stadiumAddress": "https://maps.app.goo.gl/LD4twatdtj3byHyy6",
+      "id": "pt-2026-12",
+      "answers": [
+        "Moreirense FC",
+        "Moreirense",
+        "Moreirense Moreira",
+        "Morejrenze",
+        "Moreirense Moreira de Conegos"
+      ],
+      "crestSha256": "7ff42db4e4f2add9788c91d770790cff1ef0cc6038e5fec63d9800f98915e279",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.35492,
+        41.37806
+      ],
+      "coordSource": "https://mapcarta.com/W40700203",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Rio Ave FC",
+      "officialName": "Rio Ave Futebol Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Emb_Rio_Ave_FC_AF_200x200_300_e2e84f5563.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/241/rio-ave-fc",
+      "stadium": "Estádio do Rio Ave Futebol Clube",
+      "stadiumAddress": "https://maps.app.goo.gl/WiMe2NFrfKsQtmrx9",
+      "id": "pt-2026-13",
+      "answers": [
+        "Rio Ave FC",
+        "Rio Ave",
+        "Rio Ave Futebol Clube",
+        "Rio Avi",
+        "Rio Ave Vila do Conde"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "b73f0452827d6752923e2024107bdd45dcaba67d7180983820e262194d6c161f",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.74015,
+        41.36273
+      ],
+      "coordSource": "https://mapcarta.com/35981566",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "SC Braga",
+      "officialName": "Sporting Clube de Braga",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/SC_Braga_Logo_7d01d9b53e.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/285/sc-braga",
+      "stadium": "Estádio Municipal de Braga",
+      "stadiumAddress": "https://maps.app.goo.gl/xKXvqCsffz8KcPds6",
+      "id": "pt-2026-14",
+      "answers": [
+        "SC Braga",
+        "Braga",
+        "Sporting Braga",
+        "Sporting de Braga",
+        "Sporting Clube de Braga"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "2cd7616594c92dd89e4b53530908cb7efa137801a2dd6b394c1bb152dd3b81aa",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.497222,
+              0.872222,
+              0.05,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.547222,
+              0.861111,
+              0.05,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.597222,
+              0.838889,
+              0.05,
+              0.055556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.641667,
+              0.811111,
+              0.05,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.680556,
+              0.777778,
+              0.05,
+              0.055556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        -8.42987,
+        41.5625
+      ],
+      "coordSource": "https://mapcarta.com/29775104",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "SL Benfica",
+      "officialName": "Sport Lisboa e Benfica",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/SL_Benfica_ce95c304a1.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/278/sl-benfica",
+      "stadium": "Estádio do Sport Lisboa e Benfica",
+      "stadiumAddress": "https://maps.app.goo.gl/rWLsWZne4mPKvj3U7",
+      "id": "pt-2026-15",
+      "answers": [
+        "SL Benfica",
+        "Benfica",
+        "Benfika",
+        "Benfica Lisbon",
+        "Benfica Lisabon",
+        "Benfika Lisabon",
+        "Sport Lisboa e Benfica",
+        "SLB"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "628222a811288101bf64f5c84b83c50bc4052574904ae11198a268ca7c2e108c",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -9.18469,
+        38.75269
+      ],
+      "coordSource": "https://mapcarta.com/pt/W71229178",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Santa Clara",
+      "officialName": "Santa Clara Açores",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/CD_Santa_Clara_Emblema_1x1_2de61e70ec.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/7?tab=match_timeline",
+      "stadium": "Estádio de São Miguel",
+      "stadiumAddress": "https://g.co/kgs/PucdnKH",
+      "id": "pt-2026-16",
+      "answers": [
+        "Santa Clara",
+        "Santa Klara",
+        "CD Santa Clara",
+        "Santa Clara Açores",
+        "Santa Klara Azori"
+      ],
+      "crestSha256": "a41ed202a04fa8e1dd22da01900558783334a887f0a54e79c5d4f8eb22614925",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.305556,
+              0.086111,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.355556,
+              0.069444,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4,
+              0.063889,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.444444,
+              0.058333,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.488889,
+              0.058333,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.538889,
+              0.058333,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.588889,
+              0.063889,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.638889,
+              0.069444,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.694444,
+              0.080556,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.744444,
+              0.091667,
+              0.044444,
+              0.061111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1921",
+            "box": [
+              0.427778,
+              0.272222,
+              0.155556,
+              0.05
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        -25.62266,
+        37.76388
+      ],
+      "coordSource": "https://mapcarta.com/pt/W727331118",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Sporting CP",
+      "officialName": "Sporting Clube de Portugal",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/SPORTING_SITE_a4801efd3b.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/303/sporting-cp",
+      "stadium": "Estádio José Alvalade",
+      "stadiumAddress": "https://maps.app.goo.gl/6gaquexKhgoHGJGP9",
+      "id": "pt-2026-17",
+      "answers": [
+        "Sporting CP",
+        "Sporting",
+        "Sporting Lisbon",
+        "Sporting Lisabon",
+        "Sporting Portugal",
+        "Sporting Clube de Portugal",
+        "SCP",
+        "Sporting Lissabon"
+      ],
+      "crestSha256": "c26d16b78d8f8a3d30364304b90a0657eca6bd2ef9464c938ebbb43d8c84cbd5",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.277778,
+              0.038889,
+              0.148148,
+              0.211111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.425926,
+              0.038889,
+              0.148148,
+              0.211111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.574074,
+              0.038889,
+              0.148148,
+              0.211111
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "coord": [
+        -9.16078,
+        38.7612
+      ],
+      "coordSource": "https://mapcarta.com/26239066",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "PT",
+      "competitionCountry": "PT",
+      "tier": 1,
+      "league": "Liga Portugal Betclic",
+      "name": "Vitória SC",
+      "officialName": "Vitória Sport Clube",
+      "crestSource": "https://www.ligaportugal.pt/backoffice/assets/Simbolo_Original_Preto_branco_2f7cd164d2.png",
+      "rosterSource": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_362_fba25aee39.pdf",
+      "stadiumSource": "https://www.ligaportugal.pt/equipa/337/vitoria-sc",
+      "stadium": "Estádio D. Afonso Henriques",
+      "stadiumAddress": "https://maps.app.goo.gl/XHoc9mS8UJ9tJTLE9",
+      "id": "pt-2026-18",
+      "answers": [
+        "Vitória SC",
+        "Vitoria",
+        "Vitória Guimarães",
+        "Vitoria Guimaraes",
+        "Viktorija Guimaraes",
+        "Vitorija Gimaraes",
+        "Guimarães",
+        "Guimaraes",
+        "Vitoria Sport Clube"
+      ],
+      "crestSha256": "6fccc972eb49cfa0263dd5770c442d2ff5c0fb2d99e6efe53719191c1b0585f8",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        -8.30099,
+        41.44589
+      ],
+      "coordSource": "https://mapcarta.com/35983328",
+      "coordVerified": true,
+      "stadiumNameChecked": true,
+      "stadiumVerified": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    }
+  ]
+}
