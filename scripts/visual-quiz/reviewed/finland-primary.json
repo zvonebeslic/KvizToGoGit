@@ -1,0 +1,918 @@
+{
+  "status": "12 verified Finnish Jalkapalloliiga 2027 entries; official team logos, current club venue sources, coordinates and reviewed masks",
+  "clubs": [
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "AC Oulu",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/ac-oulu/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/AC_Oulu_logo.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/ac-oulu/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/ac-oulu/seura",
+      "crestSha256": "1e5fea49dd1a490e5d5da55ec7dc8def0bd6bc7b22f95ed6fa38c98d72b0331d",
+      "id": "fi-2027-1",
+      "officialName": "AC Oulu",
+      "answers": [
+        "AC Oulu",
+        "Oulu"
+      ],
+      "stadium": "OTC Stadion",
+      "coord": [
+        25.45139,
+        65.00111
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Hein%C3%A4p%C3%A4%C3%A4_Football_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "O",
+            "box": [
+              0.425,
+              0.116667,
+              0.094444,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.530556,
+              0.111111,
+              0.094444,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.636111,
+              0.122222,
+              0.094444,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.741667,
+              0.144444,
+              0.094444,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "FC Inter Turku",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/fc-inter/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/600x600px_0011_fcinter_logo.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/fc-inter/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/fc-inter/seura",
+      "crestSha256": "8ab9ca3833b79a750e1e312246a256bf076327cdc544ccfe8fa1fcf36304f56f",
+      "id": "fi-2027-2",
+      "officialName": "FC Inter Turku",
+      "answers": [
+        "FC Inter Turku",
+        "Inter Turku",
+        "FC Inter",
+        "Inter",
+        "Inter Tursku"
+      ],
+      "stadium": "Veritas Stadion",
+      "coord": [
+        22.29193,
+        60.4427
+      ],
+      "coordSource": "https://mapcarta.com/W119304871",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "I",
+            "box": [
+              0.252778,
+              0.169444,
+              0.061111,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.308333,
+              0.158333,
+              0.061111,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.363889,
+              0.136111,
+              0.061111,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.413889,
+              0.119444,
+              0.061111,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.463889,
+              0.108333,
+              0.061111,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1990",
+            "box": [
+              0.288889,
+              0.677778,
+              0.216667,
+              0.166667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "FC Lahti",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/fc-lahti/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/FCLahti_logo_uusi_valk.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/fc-lahti/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/fc-lahti/seura",
+      "crestSha256": "6fc325bcd08fae4abe09895ef1e8a8a1665bc67e04a9c859189f1bef92538b72",
+      "id": "fi-2027-3",
+      "officialName": "FC Lahti",
+      "answers": [
+        "FC Lahti",
+        "Lahti",
+        "Lahti FC"
+      ],
+      "stadium": "Lahden Stadion",
+      "coord": [
+        25.63414,
+        60.98354
+      ],
+      "coordSource": "https://mapcarta.com/fi/R365911",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.359756,
+              0.811111,
+              0.103659,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.463415,
+              0.811111,
+              0.103659,
+              0.094444
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.567073,
+              0.811111,
+              0.103659,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.670732,
+              0.811111,
+              0.103659,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.77439,
+              0.811111,
+              0.103659,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "crestDisplayBackground": "#26313a",
+      "stadiumAdditionalEvidence": "https://www.veikkausliiga.com/uutiset/2026/12/27/kisapuiston-stadionhankkeen-etenemista-seurataan-tiukasti-fc-lahdessa-antaa-uskoa-ja-toivoa"
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "FF Jaro",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/ff-jaro/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/600x600px_0008_Jaro_logo_2009.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/ff-jaro/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/ff-jaro/seura",
+      "crestSha256": "ec48b3f1111c066ca984885af3306bfd983fd9099724b7fe10480745604eb1f3",
+      "id": "fi-2027-4",
+      "officialName": "FF Jaro",
+      "answers": [
+        "FF Jaro",
+        "Jaro",
+        "Jaro Pietarsaari"
+      ],
+      "stadium": "Project Liv Arena",
+      "coord": [
+        22.693869981754705,
+        63.672441727343944
+      ],
+      "coordSource": "https://en.visitjakobstad.fi/product/project-liv-arena/",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "J",
+            "box": [
+              0.233333,
+              0.288889,
+              0.133333,
+              0.244444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.35,
+              0.277778,
+              0.133333,
+              0.244444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.483333,
+              0.233333,
+              0.133333,
+              0.244444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.622222,
+              0.227778,
+              0.133333,
+              0.244444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "65",
+            "box": [
+              0.433333,
+              0.738889,
+              0.138889,
+              0.105556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "HJK Helsinki",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/hjk/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/hjk_helsinki_1907_5stars_final_HJK_3_Stars_color.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/hjk/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/hjk/seura",
+      "crestSha256": "5aa8ff71c92d3d3ec6e8d55f4977d95c7e01e5bbef7b68377149bc0fa4d682c5",
+      "id": "fi-2027-5",
+      "officialName": "HJK Helsinki",
+      "answers": [
+        "HJK Helsinki",
+        "HJK",
+        "Helsingin Jalkapalloklubi",
+        "Helsinki"
+      ],
+      "stadium": "Bolt Arena",
+      "coord": [
+        24.92272,
+        60.18773
+      ],
+      "coordSource": "https://mapcarta.com/W4252926",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.267516,
+              0.502778,
+              0.140127,
+              0.15
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.433121,
+              0.536111,
+              0.140127,
+              0.15
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.573248,
+              0.497222,
+              0.140127,
+              0.15
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1907",
+            "box": [
+              0.382166,
+              0.738889,
+              0.235669,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "IF Gnistan",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/if-gnistan/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/Gnistan_logo_RGB.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/if-gnistan/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/if-gnistan/seura",
+      "crestSha256": "d08819fe83c5918d673ff14aaaf8f9403c6d2b29c1b7a5128bd2ab917036a552",
+      "id": "fi-2027-6",
+      "officialName": "IF Gnistan",
+      "answers": [
+        "IF Gnistan",
+        "Gnistan",
+        "Gnistan Helsinki"
+      ],
+      "stadium": "Markku.fi Areena",
+      "coord": [
+        24.9625,
+        60.23469
+      ],
+      "coordSource": "https://mapcarta.com/W30410445",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "Ilves Tampere",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/ilves/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/ilves-official-logo.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/ilves/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/ilves/seura",
+      "crestSha256": "15085ba9736efdee1fe7a851a05e1577e305b9d29708942b951a9fbf07d1ecc2",
+      "id": "fi-2027-7",
+      "officialName": "Ilves Tampere",
+      "answers": [
+        "Ilves Tampere",
+        "Ilves",
+        "Tampere Ilves"
+      ],
+      "stadium": "Tammelan Stadion",
+      "coord": [
+        23.78528,
+        61.50028
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q124219206",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "FC KTP Kotka",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/ktp/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/ktp_tunnus_600x600_39w0Van.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/ktp/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/ktp/seura",
+      "crestSha256": "f640d81731f0de0978e8703cabbbe755776e18694285737c9ca1b1307e9fea6f",
+      "id": "fi-2027-8",
+      "officialName": "FC KTP Kotka",
+      "answers": [
+        "FC KTP Kotka",
+        "KTP",
+        "FC KTP",
+        "KTP Kotka",
+        "Kotka",
+        "Kotkan Työväen Palloilijat"
+      ],
+      "stadium": "Arto Tolsa Areena",
+      "coord": [
+        26.93946,
+        60.45758
+      ],
+      "coordSource": "https://mapcarta.com/W1283840774",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.316667,
+              0.138889,
+              0.122222,
+              0.116667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.438889,
+              0.138889,
+              0.122222,
+              0.116667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.561111,
+              0.138889,
+              0.122222,
+              0.116667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "KuPS Kuopio",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/kups/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/kups_logo.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/kups/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/kups/seura",
+      "crestSha256": "8d86d0381329806a0930ea9b90683e1120b3aa2702202b95b858664d97c7b444",
+      "id": "fi-2027-9",
+      "officialName": "KuPS Kuopio",
+      "answers": [
+        "KuPS Kuopio",
+        "KuPS",
+        "Kuopio",
+        "Kuopion Palloseura"
+      ],
+      "stadium": "Väre Areena",
+      "coord": [
+        27.67161,
+        62.88461
+      ],
+      "coordSource": "https://mapcarta.com/W1119414180",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.316667,
+              0.333333,
+              0.093056,
+              0.172222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.409722,
+              0.333333,
+              0.093056,
+              0.172222
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.502778,
+              0.333333,
+              0.093056,
+              0.172222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.595833,
+              0.333333,
+              0.093056,
+              0.172222
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.280556,
+              0.755556,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.302778,
+              0.788889,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.330556,
+              0.816667,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.352778,
+              0.838889,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.380556,
+              0.861111,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.408333,
+              0.877778,
+              0.038889,
+              0.044444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.430556,
+              0.888889,
+              0.038889,
+              0.044444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1923",
+            "box": [
+              0.444444,
+              0.822222,
+              0.111111,
+              0.044444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "SJK Seinäjoki",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/sjk/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/600x600px_0001_SJK_logo.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/sjk/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/sjk/seura",
+      "crestSha256": "456696fbc278e9e3aa09ab7a37199f94c5ba09f30b0e1295e516d05ebaf5663f",
+      "id": "fi-2027-10",
+      "officialName": "SJK Seinäjoki",
+      "answers": [
+        "SJK Seinäjoki",
+        "SJK",
+        "SJK Seinajoki",
+        "Seinäjoki",
+        "Seinajoki",
+        "Seinäjoen Jalkapallokerho"
+      ],
+      "stadium": "OmaSP Stadion",
+      "coord": [
+        22.81483,
+        62.77877
+      ],
+      "coordSource": "https://mapcarta.com/W656482651",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.183333,
+              0.116667,
+              0.211111,
+              0.266667
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.394444,
+              0.116667,
+              0.211111,
+              0.266667
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.605556,
+              0.116667,
+              0.211111,
+              0.266667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "07",
+            "box": [
+              0.511111,
+              0.744444,
+              0.116667,
+              0.105556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "TPS Turku",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/tps/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/TPS-logo_2017_CMYK.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/tps/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/tps/seura",
+      "crestSha256": "8367a81ed1f7b908a137ab397d41ae0333afcb4f084af412f4d820d81ba1110b",
+      "id": "fi-2027-11",
+      "officialName": "TPS Turku",
+      "answers": [
+        "TPS Turku",
+        "TPS",
+        "Turun Palloseura"
+      ],
+      "stadium": "Veritas Stadion",
+      "coord": [
+        22.29193,
+        60.4427
+      ],
+      "coordSource": "https://mapcarta.com/W119304871",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.261111,
+              0.294444,
+              0.142593,
+              0.238889
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.403704,
+              0.294444,
+              0.142593,
+              0.238889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.546296,
+              0.294444,
+              0.142593,
+              0.238889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1922",
+            "box": [
+              0.505556,
+              0.655556,
+              0.177778,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumAdditionalEvidence": "https://fc.tps.fi/uutiset/tpsn-kausikortit-jalkapalloliigan-kaudelle-2027-tarjouksessa-viela-tanaan-muista-hyodyntaa-kulttuurietu/"
+    },
+    {
+      "country": "FI",
+      "competitionCountry": "FI",
+      "tier": 1,
+      "league": "Jalkapalloliiga",
+      "name": "VPS Vaasa",
+      "rosterSource": "https://www.veikkausliiga.com/",
+      "profile": "https://www.veikkausliiga.com/joukkueet/vps/",
+      "crestSource": "https://www.veikkausliiga.com/media/team-logos/VPS_uusi.png.400x400_q85.png",
+      "crestSourcePage": "https://www.veikkausliiga.com/joukkueet/vps/",
+      "stadiumSource": "https://jalkapalloliiga.fi/joukkueet/vps/seura",
+      "crestSha256": "45776abc52f12b411af6c1be06d9b2f359c3ed99c690d210cf1ee50cba7ce34f",
+      "id": "fi-2027-12",
+      "officialName": "VPS Vaasa",
+      "answers": [
+        "VPS Vaasa",
+        "VPS",
+        "Vaasa",
+        "Vaasan Palloseura"
+      ],
+      "stadium": "Lemonsoft Stadion",
+      "coord": [
+        21.62807,
+        63.08526
+      ],
+      "coordSource": "https://mapcarta.com/W1156466533",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.291667,
+              0.086111,
+              0.183333,
+              0.216667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.191667,
+              0.463889,
+              0.183333,
+              0.216667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.602778,
+              0.602778,
+              0.183333,
+              0.216667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
