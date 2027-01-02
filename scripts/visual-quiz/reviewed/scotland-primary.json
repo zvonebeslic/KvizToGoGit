@@ -1,0 +1,1320 @@
+{
+  "status": "12 reviewed Scottish premiership club crest and current stadium entries, SPFL primary sources, manually checked masks and exact venue coordinates",
+  "clubs": [
+    {
+      "id": "sco-2026-1",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Aberdeen",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Aberdeen_150x150.jpg",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/aberdeen",
+      "officialName": "Aberdeen",
+      "stadium": "Pittodrie Stadium",
+      "coord": [
+        -2.08813,
+        57.15869
+      ],
+      "coordSource": "https://mapcarta.com/24922844",
+      "answers": [
+        "Aberdeen",
+        "Aberdin",
+        "Aberdin FC",
+        "Aberdeen FC",
+        "AFC Aberdeen",
+        "The Dons"
+      ],
+      "crestSha256": "d8eb8abe4ff68dddb838a0812ffa50086f7bbb2da3d8e3ca68e0a2938af09a4f",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.25,
+              0.36,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.303333,
+              0.313333,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.363333,
+              0.286667,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.423333,
+              0.273333,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.49,
+              0.273333,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.556667,
+              0.293333,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.616667,
+              0.313333,
+              0.06,
+              0.08
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.676667,
+              0.36,
+              0.06,
+              0.08
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1903",
+            "box": [
+              0.413333,
+              0.7,
+              0.186667,
+              0.08
+            ]
+          }
+        ]
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-2",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Celtic",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Celtic%20FC%20Crest_Primary_Full%20Colour_CMYK.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/celtic",
+      "officialName": "Celtic",
+      "stadium": "Celtic Park",
+      "coord": [
+        -4.20556,
+        55.85007
+      ],
+      "coordSource": "https://mapcarta.com/24922796",
+      "answers": [
+        "Celtic",
+        "Celtic Glasgow",
+        "Glasgow Celtic",
+        "Seltik",
+        "Seltik Glazgov",
+        "Glazgov Seltik",
+        "Celtic FC",
+        "The Hoops"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "e8d01b87dd39a69926dbc4034dd82dd69b1dace26e33910c6fefb2843c3809e7",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.122222,
+              0.238889,
+              0.066667,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.172222,
+              0.172222,
+              0.066667,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.227778,
+              0.127778,
+              0.066667,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.283333,
+              0.094444,
+              0.066667,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.344444,
+              0.072222,
+              0.066667,
+              0.1
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.405556,
+              0.055556,
+              0.066667,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1888",
+            "box": [
+              0.394444,
+              0.855556,
+              0.222222,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-3",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Dundee",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Dundee_150x150.jpg",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/dundee",
+      "officialName": "Dundee",
+      "stadium": "Dens Park",
+      "coord": [
+        -2.97355,
+        56.47462
+      ],
+      "coordSource": "https://mapcarta.com/24922822",
+      "answers": [
+        "Dundee",
+        "Dandi",
+        "Dundee FC",
+        "Dandi FC",
+        "DFC"
+      ],
+      "crestSha256": "39f639d41ffb9165d569d3f5c04b40c6e4272235a57c6e4d3e124c493803943a",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-4",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Dundee United",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/DUFC_Crest-2021_RGB.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/dundee-united",
+      "officialName": "Dundee United",
+      "stadium": "CalForth Construction Arena at Tannadice Park",
+      "coord": [
+        -2.96911,
+        56.4746
+      ],
+      "coordSource": "https://mapcarta.com/24922824",
+      "answers": [
+        "Dundee United",
+        "Dundee Utd",
+        "Dandi Junajted",
+        "Dandi United",
+        "Dundee Junajted",
+        "Dundee U"
+      ],
+      "crestSha256": "c5688e7201f2fef1be3772f80744bc2806d0fe2842b46d0703ddec2f4356e356",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.119444,
+              0.180556,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.180556,
+              0.125,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.247222,
+              0.086111,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.319444,
+              0.052778,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.391667,
+              0.041667,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.463889,
+              0.036111,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.541667,
+              0.041667,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.608333,
+              0.047222,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.680556,
+              0.069444,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.736111,
+              0.102778,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.786111,
+              0.141667,
+              0.072222,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.836111,
+              0.186111,
+              0.072222,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-5",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Falkirk",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/FALKIRK%20FC%20150TH%20BADGE_NAVY%20RGB.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/falkirk",
+      "officialName": "Falkirk",
+      "stadium": "The Falkirk Stadium",
+      "coord": [
+        -3.755,
+        56.0052
+      ],
+      "coordSource": "https://mapcarta.com/24922806",
+      "answers": [
+        "Falkirk",
+        "Falkerk",
+        "Falkirk FC"
+      ],
+      "stadiumSameName": true,
+      "crestSha256": "9f95f760ed35320bf6b184d2d6cb6963ccb3cb773189ff342b23a077a3178e79",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.141667,
+              0.884393,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.175,
+              0.890173,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.208333,
+              0.895954,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.241667,
+              0.901734,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.275,
+              0.907514,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.308333,
+              0.907514,
+              0.038889,
+              0.057803
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.341667,
+              0.913295,
+              0.038889,
+              0.057803
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "150",
+            "box": [
+              0.272222,
+              0.017341,
+              0.133333,
+              0.075145
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-6",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Heart of Midlothian",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/HMFC%20Crest%20Full%20Colour%202023.jpg",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/heart-of-midlothian",
+      "officialName": "Heart of Midlothian",
+      "stadium": "Tynecastle Park",
+      "coord": [
+        -3.23227,
+        55.93896
+      ],
+      "coordSource": "https://mapcarta.com/27637756",
+      "answers": [
+        "Heart of Midlothian",
+        "Hearts",
+        "Hearts Edinburgh",
+        "Harts",
+        "Harts Edinburg",
+        "Heart of Midlothian FC",
+        "HMFC"
+      ],
+      "crestSha256": "15df834f4ee751a0e8ad337a69f10e612cd1dcd4e0a986a2c884b6a77fdf50b3",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-7",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Hibernian",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Hibernian%20Crest%202627.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/hibernian",
+      "officialName": "Hibernian",
+      "stadium": "Easter Road Stadium",
+      "coord": [
+        -3.16528,
+        55.96182
+      ],
+      "coordSource": "https://mapcarta.com/27637760",
+      "answers": [
+        "Hibernian",
+        "Hibernian Edinburgh",
+        "Hibernijan",
+        "Hibs",
+        "Hibsi",
+        "Hibernian FC"
+      ],
+      "crestSha256": "239b28d9b7d8c83e085f049cc1d4daeb29075caf6381342a3b014e9a4b3c02d6",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.144118,
+              0.183333,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.220588,
+              0.116667,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.297059,
+              0.072222,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.373529,
+              0.044444,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.45,
+              0.044444,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.532353,
+              0.055556,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.614706,
+              0.083333,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.691176,
+              0.127778,
+              0.088235,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.761765,
+              0.183333,
+              0.088235,
+              0.111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.017647,
+              0.472222,
+              0.158824,
+              0.1
+            ]
+          },
+          {
+            "char": "75",
+            "box": [
+              0.829412,
+              0.472222,
+              0.141176,
+              0.1
+            ]
+          }
+        ]
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-8",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Kilmarnock",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Killie%20Website.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/kilmarnock",
+      "officialName": "Kilmarnock",
+      "stadium": "The BBSP Stadium Rugby Park",
+      "coord": [
+        -4.5093,
+        55.60421
+      ],
+      "coordSource": "https://mapcarta.com/27637774",
+      "answers": [
+        "Kilmarnock",
+        "Kilmarnok",
+        "Kilmarnock FC",
+        "Killie",
+        "Kili"
+      ],
+      "crestSha256": "7a9670e2aa959b12afc8c1f677bbbf7cc207eaf29d4abaa55c1a5bee56194059",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.236667,
+              0.766667,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.29,
+              0.793333,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.343333,
+              0.806667,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.396667,
+              0.82,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.45,
+              0.826667,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.503333,
+              0.826667,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.556667,
+              0.82,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.61,
+              0.813333,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.663333,
+              0.8,
+              0.046667,
+              0.066667
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.71,
+              0.78,
+              0.046667,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-9",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Motherwell",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/Motherwell%20FC%20badge%202021.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/motherwell",
+      "officialName": "Motherwell",
+      "stadium": "Fir Park Stadium",
+      "coord": [
+        -3.98024,
+        55.78028
+      ],
+      "coordSource": "https://mapcarta.com/24922804",
+      "answers": [
+        "Motherwell",
+        "Maderuel",
+        "Maderwel",
+        "Motherwell FC"
+      ],
+      "crestSha256": "407b642c032dcc507107be74b4670987e27e07a4a52cf05451790f8d4db47b26",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.113636,
+              0.275,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.159091,
+              0.202778,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.210227,
+              0.147222,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.278409,
+              0.102778,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.346591,
+              0.069444,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.426136,
+              0.052778,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.505682,
+              0.052778,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.585227,
+              0.069444,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.659091,
+              0.108333,
+              0.079545,
+              0.105556
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.727273,
+              0.141667,
+              0.079545,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1886",
+            "box": [
+              0.488636,
+              0.85,
+              0.295455,
+              0.116667
+            ]
+          }
+        ]
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-10",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "Rangers",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/150%20150%20Rangers.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/rangers",
+      "officialName": "Rangers",
+      "stadium": "Ibrox Stadium",
+      "coord": [
+        -4.30865,
+        55.85327
+      ],
+      "coordSource": "https://mapcarta.com/24922788",
+      "answers": [
+        "Rangers",
+        "Glasgow Rangers",
+        "Rendžers",
+        "Rendzers",
+        "Glazgov Rendžers",
+        "Rangers Glasgow",
+        "Rangers FC"
+      ],
+      "crestSha256": "552091294d7f81b4edb9f9005c4ade9fca217f2b46a4a47f46306831571b9b88",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.14,
+              0.173333,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.233333,
+              0.093333,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.326667,
+              0.053333,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.446667,
+              0.033333,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.56,
+              0.046667,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.66,
+              0.093333,
+              0.106667,
+              0.133333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.753333,
+              0.18,
+              0.106667,
+              0.133333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-11",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "St. Johnstone",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/St%20Johnstone%202025.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/st-johnstone",
+      "officialName": "St. Johnstone",
+      "stadium": "McDiarmid Park",
+      "coord": [
+        -3.47689,
+        56.40987
+      ],
+      "coordSource": "https://mapcarta.com/24922808",
+      "answers": [
+        "St. Johnstone",
+        "St Johnstone",
+        "Saint Johnstone",
+        "Sent Džonston",
+        "St Džonston",
+        "Sent Dzonston"
+      ],
+      "crestSha256": "c885917998b69e7e5d979f43ac5f07b9cca4b3c1a95448f7810d42e096888583",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.194444,
+              0.672222,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.238889,
+              0.716667,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.283333,
+              0.75,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.333333,
+              0.777778,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.377778,
+              0.788889,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.422222,
+              0.8,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.472222,
+              0.8,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.522222,
+              0.788889,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.572222,
+              0.772222,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.622222,
+              0.75,
+              0.044444,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.677778,
+              0.722222,
+              0.044444,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "id": "sco-2026-12",
+      "country": "GB",
+      "competitionCountry": "SCO",
+      "tier": 1,
+      "league": "Scottish Premiership",
+      "name": "St. Mirren",
+      "crestSource": "https://spfl.co.uk/cms-content/images/shares/crests/St%20Mirren%202024.png",
+      "rosterSource": "https://spfl.co.uk/league/premiership/table",
+      "stadiumSource": "https://spfl.co.uk/clubs/st-mirren",
+      "officialName": "St. Mirren",
+      "stadium": "The Marbill Coaches Stadium",
+      "coord": [
+        -4.44421,
+        55.85052
+      ],
+      "coordSource": "https://mapcarta.com/27637862",
+      "answers": [
+        "St. Mirren",
+        "St Mirren",
+        "Saint Mirren",
+        "Sent Miren",
+        "St Miren",
+        "Saint Miren"
+      ],
+      "crestSha256": "a93ebf5d05b54f5f23e53bdffbb058048de2c0bb6099e3743c49e0d3defccadf",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.152778,
+              0.230556,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.125,
+              0.291667,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.097222,
+              0.369444,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.086111,
+              0.447222,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.097222,
+              0.525,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.113889,
+              0.608333,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.152778,
+              0.680556,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.208333,
+              0.741667,
+              0.072222,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1877",
+            "box": [
+              0.394444,
+              0.227778,
+              0.194444,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    }
+  ]
+}
