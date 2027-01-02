@@ -1,0 +1,1664 @@
+{
+  "status": "12 reviewed Niké liga 2026/27 entries, official league roster, club crests, recent match venues, coordinates and visual masks",
+  "clubs": [
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "ŠK Slovan Bratislava",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_6.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2914-slo-dac",
+      "crestSha256": "778819f94c0ed9753e8f35b210e167b130023e7829aae55000c24dbcbb472bfa",
+      "stadium": "Tehelné pole",
+      "id": "sk-2026-1",
+      "officialName": "ŠK Slovan Bratislava",
+      "answers": [
+        "ŠK Slovan Bratislava",
+        "Slovan",
+        "Slovan Bratislava",
+        "ŠK Slovan",
+        "SK Slovan"
+      ],
+      "coord": [
+        17.1368,
+        48.16346
+      ],
+      "coordSource": "https://mapcarta.com/W678498215",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.333333,
+              0.336111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.388889,
+              0.313889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.45,
+              0.302778,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.511111,
+              0.308333,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.566667,
+              0.319444,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.622222,
+              0.352778,
+              0.055556,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "FC DAC 1904 Dunajská Streda",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_10.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2909-dac-ska",
+      "crestSha256": "c09b94b312e85ca710a17737d678edb4e3588938e07c0b5b89f6202ba5357b2f",
+      "stadium": "MOL Aréna",
+      "id": "sk-2026-2",
+      "officialName": "FC DAC 1904 Dunajská Streda",
+      "answers": [
+        "FC DAC 1904 Dunajská Streda",
+        "DAC",
+        "DAC 1904",
+        "Dunajská Streda",
+        "Dunajska Streda",
+        "Dunajska Streda DAC",
+        "Dunaszerdahely"
+      ],
+      "coord": [
+        17.61895,
+        47.99907
+      ],
+      "coordSource": "https://mapcarta.com/W262953910",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "FC Spartak Trnava",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_8.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2912-spa-ruz",
+      "crestSha256": "2f87a934acf6f5dc066493dadf6ff3776563d8970cd1cc5cc968e168934aeda7",
+      "stadium": "Štadión Antona Malatinského",
+      "id": "sk-2026-3",
+      "officialName": "FC Spartak Trnava",
+      "answers": [
+        "FC Spartak Trnava",
+        "Spartak Trnava",
+        "Spartak"
+      ],
+      "coord": [
+        17.59177,
+        48.37367
+      ],
+      "coordSource": "https://mapcarta.com/W746063391",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.272222,
+              0.327778,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.322222,
+              0.316667,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.377778,
+              0.305556,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.427778,
+              0.305556,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.477778,
+              0.3,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.533333,
+              0.3,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.583333,
+              0.305556,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.633333,
+              0.305556,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.688889,
+              0.316667,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.744444,
+              0.327778,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.783333,
+              0.338889,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.816667,
+              0.35,
+              0.044444,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.838889,
+              0.361111,
+              0.044444,
+              0.077778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "MŠK Žilina",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_9.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2908-msk-spa",
+      "crestSha256": "cd39c06e9dc5fd60a6031431b214c374636b63eaa7cc723181815ee975b1f3ea",
+      "stadium": "Štadión MŠK Žilina",
+      "id": "sk-2026-4",
+      "officialName": "MŠK Žilina",
+      "answers": [
+        "MŠK Žilina",
+        "Žilina",
+        "Zilina",
+        "MSK Zilina"
+      ],
+      "coord": [
+        18.74514,
+        49.22964
+      ],
+      "coordSource": "https://mapcarta.com/sk/R9108227",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ž",
+            "box": [
+              0.45,
+              0.111111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.522222,
+              0.111111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.588889,
+              0.111111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.65,
+              0.116667,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.705556,
+              0.138889,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.761111,
+              0.172222,
+              0.077778,
+              0.111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1908",
+            "box": [
+              0.605556,
+              0.316667,
+              0.144444,
+              0.05
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "MFK Zemplín Michalovce",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_1.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2905-mic-slo",
+      "crestSha256": "607c52e014ae0bf22855061c2dab68cedcb9d4c8e9924807095099d00026ecc0",
+      "stadium": "Mestský futbalový štadión",
+      "id": "sk-2026-5",
+      "officialName": "MFK Zemplín Michalovce",
+      "answers": [
+        "MFK Zemplín Michalovce",
+        "Zemplín",
+        "Zemplin",
+        "Michalovce",
+        "Zemplín Michalovce",
+        "Zemplin Mihalovce"
+      ],
+      "coord": [
+        21.90955,
+        48.7631
+      ],
+      "coordSource": "https://mapcarta.com/W309692195",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Z",
+            "box": [
+              0.380556,
+              0.086111,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.447222,
+              0.075,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.513889,
+              0.080556,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.580556,
+              0.091667,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.652778,
+              0.113889,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "Í",
+            "box": [
+              0.719444,
+              0.152778,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.780556,
+              0.213889,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.15,
+              0.697222,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.216667,
+              0.747222,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.277778,
+              0.786111,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.344444,
+              0.813889,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.416667,
+              0.836111,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.488889,
+              0.841667,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.561111,
+              0.819444,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.633333,
+              0.797222,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.711111,
+              0.758333,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.783333,
+              0.702778,
+              0.066667,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "FK Železiarne Podbrezová",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_7.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2911-pod-msk",
+      "crestSha256": "750f7f254c1bdccf817ad49e6b75ca2df424a8636416bdb1cfdb2185dd3d56aa",
+      "stadium": "ZELPO Aréna",
+      "id": "sk-2026-6",
+      "officialName": "FK Železiarne Podbrezová",
+      "answers": [
+        "FK Železiarne Podbrezová",
+        "Podbrezová",
+        "Podbrezova",
+        "Železiarne Podbrezová",
+        "Zeleziarne Podbrezova",
+        "ŽP Šport Podbrezová"
+      ],
+      "coord": [
+        19.52310428,
+        48.80753352
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/1118060215",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ž",
+            "box": [
+              0.075,
+              0.383333,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.097222,
+              0.322222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.119444,
+              0.266667,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.158333,
+              0.216667,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.191667,
+              0.177778,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.230556,
+              0.144444,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.269444,
+              0.116667,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.330556,
+              0.088889,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.402778,
+              0.072222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.469444,
+              0.066667,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.547222,
+              0.075,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.608333,
+              0.091667,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.675,
+              0.119444,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.725,
+              0.158333,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.769444,
+              0.208333,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.802778,
+              0.258333,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.825,
+              0.319444,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.847222,
+              0.391667,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.852778,
+              0.458333,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.847222,
+              0.530556,
+              0.072222,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1920",
+            "box": [
+              0.377778,
+              0.822222,
+              0.261111,
+              0.111111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "coordAdditionalEvidence": "https://archiv.zpfutbal.sk/futbalovy_spravodajca/Futbalovy_spravodajca_06_2016.pdf"
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "FC Košice",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_27.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2907-kos-pod",
+      "crestSha256": "62e5cfdb26c566ca1b57b7d22835cd6643ffaaf623874241863273d13ba91971",
+      "stadium": "Košická futbalová aréna (KFA)",
+      "id": "sk-2026-7",
+      "officialName": "FC Košice",
+      "answers": [
+        "FC Košice",
+        "Košice",
+        "Kosice",
+        "FC Kosice"
+      ],
+      "coord": [
+        21.24518,
+        48.69677
+      ],
+      "coordSource": "https://mapcarta.com/W968453382",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.430556,
+              0.744444,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.497222,
+              0.738889,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "Š",
+            "box": [
+              0.558333,
+              0.727778,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.630556,
+              0.711111,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.680556,
+              0.688889,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.730556,
+              0.666667,
+              0.083333,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "AS Trenčín",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_2.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2910-tre-mic",
+      "crestSha256": "f0dadc88807e2613afe5229801641401e569777e3febe5f905f87f6ca9db04d1",
+      "stadium": "Štadión Sihoť",
+      "id": "sk-2026-8",
+      "officialName": "AS Trenčín",
+      "answers": [
+        "AS Trenčín",
+        "Trenčín",
+        "Trencin",
+        "AS Trencin",
+        "AS Trenčin"
+      ],
+      "coord": [
+        18.04485,
+        48.89869
+      ],
+      "coordSource": "https://mapcarta.com/W232514864",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.283333,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.37619,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.469048,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.561905,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "Č",
+            "box": [
+              0.654762,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "Í",
+            "box": [
+              0.747619,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.840476,
+              0.072222,
+              0.092857,
+              0.122222
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "MFK Skalica",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_12.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2913-ska-kfc",
+      "crestSha256": "c9b86d20afe72e2b62baa41282eaf1c8ce01b1a8a0e672e63d8e014bc9b21fdf",
+      "stadium": "Mestský futbalový štadión Skalica",
+      "id": "sk-2026-9",
+      "officialName": "MFK Skalica",
+      "answers": [
+        "MFK Skalica",
+        "Skalica"
+      ],
+      "coord": [
+        17.22667,
+        48.8396
+      ],
+      "coordSource": "https://mapcarta.com/W106405089",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.238889,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.314286,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.389683,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.465079,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.540476,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.615873,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.69127,
+              0.316667,
+              0.075397,
+              0.111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1920",
+            "box": [
+              0.494444,
+              0.205556,
+              0.155556,
+              0.055556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "MFK Ružomberok",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_3.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2906-ruz-tre",
+      "crestSha256": "5c2d893a7ca6bc5ea62c2ad8979b330d3f323cfb02cb61683901443c4de9b535",
+      "stadium": "MFK Ružomberok",
+      "id": "sk-2026-10",
+      "officialName": "MFK Ružomberok",
+      "answers": [
+        "MFK Ružomberok",
+        "Ružomberok",
+        "Ruzomberok",
+        "MFK Ruzomberok"
+      ],
+      "coord": [
+        19.28385,
+        49.08239
+      ],
+      "coordSource": "https://mapcarta.com/W58545426",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.338889,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.387778,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "Ž",
+            "box": [
+              0.436667,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.485556,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.534444,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.583333,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.632222,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.681111,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.73,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.778889,
+              0.055556,
+              0.048889,
+              0.077778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "KFC Komárno",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_29.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2904-kfc-dbb",
+      "crestSha256": "2cd33e845e6d22ca7e495c9b5f821280cca2a26df5f15f1fc36d7cfa2b1548b9",
+      "stadium": "Mestský štadión - KFC Komárno",
+      "id": "sk-2026-11",
+      "officialName": "KFC Komárno",
+      "answers": [
+        "KFC Komárno",
+        "Komárno",
+        "Komarno",
+        "KFC Komarno",
+        "Komárom",
+        "Komarom"
+      ],
+      "coord": [
+        18.13661606,
+        47.75832936
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/794166780",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.022222,
+              0.441667,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.033333,
+              0.391667,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.061111,
+              0.319444,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.088889,
+              0.263889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.122222,
+              0.213889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ň",
+            "box": [
+              0.155556,
+              0.163889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.211111,
+              0.119444,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.261111,
+              0.086111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.311111,
+              0.063889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.355556,
+              0.047222,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ý",
+            "box": [
+              0.383333,
+              0.025,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.213889,
+              0.683333,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.180556,
+              0.638889,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.158333,
+              0.583333,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.141667,
+              0.522222,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.141667,
+              0.45,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.158333,
+              0.394444,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.186111,
+              0.338889,
+              0.061111,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.208333,
+              0.283333,
+              0.061111,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1900",
+            "box": [
+              0.422222,
+              0.816667,
+              0.177778,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "stadiumAdditionalEvidence": "https://kfckomarno.sk/sk/stadion/ako-sa-dostat/"
+    },
+    {
+      "country": "SK",
+      "competitionCountry": "SK",
+      "tier": 1,
+      "league": "Niké liga",
+      "name": "MFK Dukla Banská Bystrica",
+      "crestSource": "https://www.nikeliga.sk/photo/team/team_26.png",
+      "rosterSource": "https://www.nikeliga.sk/text/8-ulk",
+      "stadiumSource": "https://www.nikeliga.sk/zapas/2915-dbb-kos",
+      "crestSha256": "a50f121e5107ac21dea3813d07835aa6a885402dd320e5e26e79ce5082e67a4c",
+      "stadium": "Štadión SNP Štiavničky",
+      "id": "sk-2026-12",
+      "officialName": "MFK Dukla Banská Bystrica",
+      "answers": [
+        "MFK Dukla Banská Bystrica",
+        "Dukla",
+        "Dukla Banská Bystrica",
+        "Dukla Banska Bystrica",
+        "Banská Bystrica",
+        "Banska Bistrica"
+      ],
+      "coord": [
+        19.13088,
+        48.73197
+      ],
+      "coordSource": "https://mapcarta.com/W61148378",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.288889,
+              0.211111,
+              0.083333,
+              0.127778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.372222,
+              0.211111,
+              0.083333,
+              0.127778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.455556,
+              0.211111,
+              0.083333,
+              0.127778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.538889,
+              0.211111,
+              0.083333,
+              0.127778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.622222,
+              0.211111,
+              0.083333,
+              0.127778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.25,
+              0.427778,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.255556,
+              0.505556,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.255556,
+              0.588889,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.255556,
+              0.666667,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.288889,
+              0.738889,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.344444,
+              0.794444,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.477778,
+              0.827778,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.561111,
+              0.8,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.622222,
+              0.761111,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.661111,
+              0.694444,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.677778,
+              0.622222,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.683333,
+              0.566667,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.683333,
+              0.505556,
+              0.066667,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.683333,
+              0.422222,
+              0.066667,
+              0.077778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
