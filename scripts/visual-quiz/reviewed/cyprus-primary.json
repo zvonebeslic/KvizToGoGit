@@ -1,0 +1,1808 @@
+{
+  "status": "fully reviewed official 2026/27 roster, official crests, letter masks, stadium and coordinate sources",
+  "clubs": [
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Krasava ENY",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/52431",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/f5e7b0a51f1db48df0941ecaf2c6dd5378de6210",
+      "stadium": "Ammochostos Epistrofi Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/52431",
+      "crestSha256": "8e59c00019bf3d3467eea30134f8b9c98c44b8db6db0fd5f348531106cee0a6d",
+      "id": "cy-2026-1",
+      "officialName": "KRASAVA Ε.Ν.Y.",
+      "answers": [
+        "Krasava ENY",
+        "KRASAVA Ε.Ν.Y.",
+        "Krasava",
+        "ENY Krasava"
+      ],
+      "coord": [
+        33.61306,
+        34.92972
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Ammochostos_Epistrofi_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "К",
+            "box": [
+              0.148936,
+              0.372222,
+              0.12766,
+              0.122222
+            ]
+          },
+          {
+            "char": "Р",
+            "box": [
+              0.361702,
+              0.35,
+              0.12766,
+              0.122222
+            ]
+          },
+          {
+            "char": "Ѕ",
+            "box": [
+              0.51773,
+              0.377778,
+              0.12766,
+              0.122222
+            ]
+          },
+          {
+            "char": "В",
+            "box": [
+              0.673759,
+              0.422222,
+              0.12766,
+              0.122222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "AEK Larnaca",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41154",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/c766f48728b4b6ccacbd9ff52d87a10fe3b8588b",
+      "stadium": "AEK Arena – Georgios Karapatakis",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41154",
+      "crestSha256": "5cd8d220f4bfdae9501f09606c7bc547f40f5ea5d563b19e5222b160cdad690b",
+      "id": "cy-2026-2",
+      "officialName": "ΑΕΚ ΛΑΡΝΑΚΑΣ",
+      "answers": [
+        "AEK Larnaca",
+        "ΑΕΚ ΛΑΡΝΑΚΑΣ",
+        "AEK Larnaka",
+        "AEK",
+        "ΑΕΚ Λάρνακας"
+      ],
+      "coord": [
+        33.59761,
+        34.92624
+      ],
+      "coordSource": "https://mapcarta.com/W514830180",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "AEL Limassol",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41123",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41123_646485787",
+      "stadium": "Alphamega Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41123",
+      "crestSha256": "cbd101de53f33905606120022388c5e90d7862f3087d7f9d7007312f30154bb1",
+      "id": "cy-2026-3",
+      "officialName": "ΑΕΛ ΛΕΜΕΣΟΥ",
+      "answers": [
+        "AEL Limassol",
+        "ΑΕΛ ΛΕΜΕΣΟΥ",
+        "AEL Lemesou",
+        "AEL",
+        "ΑΕΛ Λεμεσού"
+      ],
+      "coord": [
+        32.93924,
+        34.69225
+      ],
+      "coordSource": "https://mapcarta.com/W1186013803",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Λ",
+            "box": [
+              0.772222,
+              0.252778,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.811111,
+              0.325,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.838889,
+              0.402778,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.855556,
+              0.486111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.844444,
+              0.558333,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.822222,
+              0.636111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.788889,
+              0.702778,
+              0.055556,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1930",
+            "box": [
+              0.361111,
+              0.827778,
+              0.294444,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "ALS Omonia 29M",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/63422",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/0457c64cbe3797e35d4f2b37338f5b02d5d106dd",
+      "stadium": "Katokopia Epistrofi – Glafkos Kliridis Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/63422",
+      "crestSha256": "dad03c693c69eeb4995a621ed9af026859c3237231f2a4f8bc564d853ccf2e4c",
+      "id": "cy-2026-4",
+      "officialName": "ΑΛΣ ΟΜΟΝΟΙΑ 29 Μ",
+      "answers": [
+        "ALS Omonia 29M",
+        "ΑΛΣ ΟΜΟΝΟΙΑ 29 Μ",
+        "Omonia 29M",
+        "Omonia 29 May",
+        "Omonia 29is Maiou",
+        "Ομόνοια 29Μ"
+      ],
+      "coord": [
+        33.0837668,
+        35.12943862
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/235328408",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Μ",
+            "box": [
+              0.508333,
+              0.272222,
+              0.027778,
+              0.044444
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.536111,
+              0.272222,
+              0.027778,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.563889,
+              0.277778,
+              0.027778,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.586111,
+              0.283333,
+              0.027778,
+              0.044444
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.613889,
+              0.294444,
+              0.027778,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.283333,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.343651,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.403968,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Ν",
+            "box": [
+              0.464286,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.524603,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.584921,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.645238,
+              0.855556,
+              0.060317,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "2018",
+            "box": [
+              0.461111,
+              0.222222,
+              0.083333,
+              0.044444
+            ]
+          },
+          {
+            "char": "29",
+            "box": [
+              0.372222,
+              0.288889,
+              0.061111,
+              0.05
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Anorthosis Famagusta",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41124",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41124_646257320",
+      "stadium": "Antonis Papadopoulos Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41124",
+      "crestSha256": "97a6c9385690c7e915cc1f170fb8e603cb0d9e358a4556ec2ff3affdb19effb7",
+      "id": "cy-2026-5",
+      "officialName": "ΑΝΟΡΘΩΣΗ ΑΜΜΟΧΩΣΤΟΥ",
+      "answers": [
+        "Anorthosis Famagusta",
+        "ΑΝΟΡΘΩΣΗ ΑΜΜΟΧΩΣΤΟΥ",
+        "Anorthosis",
+        "Anortosis",
+        "Ανόρθωση Αμμοχώστου"
+      ],
+      "coord": [
+        33.62056,
+        34.93732
+      ],
+      "coordSource": "https://mapcarta.com/W537525043",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Α",
+            "box": [
+              0.224138,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ν",
+            "box": [
+              0.283525,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.342912,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ρ",
+            "box": [
+              0.402299,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Θ",
+            "box": [
+              0.461686,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ω",
+            "box": [
+              0.521073,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.58046,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.639847,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.699234,
+              0.483333,
+              0.059387,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1911",
+            "box": [
+              0.212644,
+              0.555556,
+              0.522989,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "APOEL Nicosia",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41125",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41125_646430824",
+      "stadium": "GSP Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41125",
+      "crestSha256": "198ee29a328a8ac51437115f99374cfd1f16d172c267fb7f6bb3329168180762",
+      "id": "cy-2026-6",
+      "officialName": "ΑΠΟΕΛ ΛΕΥΚΩΣΙΑΣ",
+      "answers": [
+        "APOEL Nicosia",
+        "ΑΠΟΕΛ ΛΕΥΚΩΣΙΑΣ",
+        "APOEL",
+        "APOEL Nikozija",
+        "ΑΠΟΕΛ"
+      ],
+      "coord": [
+        33.36159,
+        35.11428
+      ],
+      "coordSource": "https://mapcarta.com/W201496787",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Α",
+            "box": [
+              0.219697,
+              0.597222,
+              0.151515,
+              0.116667
+            ]
+          },
+          {
+            "char": "Π",
+            "box": [
+              0.340909,
+              0.536111,
+              0.151515,
+              0.116667
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.469697,
+              0.475,
+              0.151515,
+              0.116667
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.598485,
+              0.408333,
+              0.151515,
+              0.116667
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.689394,
+              0.352778,
+              0.151515,
+              0.116667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Apollon Limassol",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/40985",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/40985_646559445",
+      "stadium": "Alphamega Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/40985",
+      "crestSha256": "323eea0f45c729814564d87e1918247f57d04106e1a28230dcdc11f958158631",
+      "id": "cy-2026-7",
+      "officialName": "ΑΠΟΛΛΩΝΑΣ ΛΕΜΕΣΟΥ",
+      "answers": [
+        "Apollon Limassol",
+        "ΑΠΟΛΛΩΝΑΣ ΛΕΜΕΣΟΥ",
+        "Apollon",
+        "Apolon Limassol",
+        "Απόλλων Λεμεσού"
+      ],
+      "coord": [
+        32.93924,
+        34.69225
+      ],
+      "coordSource": "https://mapcarta.com/W1186013803",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Α",
+            "box": [
+              0.203488,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Π",
+            "box": [
+              0.288206,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.372924,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.457641,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.542359,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ω",
+            "box": [
+              0.627076,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ν",
+            "box": [
+              0.711794,
+              0.083333,
+              0.084718,
+              0.111111
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.27907,
+              0.794444,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.337209,
+              0.827778,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.401163,
+              0.85,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.476744,
+              0.855556,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.552326,
+              0.844444,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.622093,
+              0.822222,
+              0.05814,
+              0.055556
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.680233,
+              0.783333,
+              0.05814,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1954",
+            "box": [
+              0.418605,
+              0.694444,
+              0.174419,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Aris Limassol",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41032",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41032_651430340",
+      "stadium": "Alphamega Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41032",
+      "crestSha256": "7d2e359dc1d907b29a09ad34caff6cddf981fbe0ed732c5c46c1b4c793025456",
+      "id": "cy-2026-8",
+      "officialName": "ΑΡΗΣ ΛΕΜΕΣΟΥ",
+      "answers": [
+        "Aris Limassol",
+        "ΑΡΗΣ ΛΕΜΕΣΟΥ",
+        "Aris Lemesou",
+        "Aris",
+        "Άρης Λεμεσού"
+      ],
+      "coord": [
+        32.93924,
+        34.69225
+      ],
+      "coordSource": "https://mapcarta.com/W1186013803",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Α",
+            "box": [
+              0.216667,
+              0.116667,
+              0.147222,
+              0.138889
+            ]
+          },
+          {
+            "char": "Ρ",
+            "box": [
+              0.363889,
+              0.116667,
+              0.147222,
+              0.138889
+            ]
+          },
+          {
+            "char": "Η",
+            "box": [
+              0.511111,
+              0.116667,
+              0.147222,
+              0.138889
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.658333,
+              0.116667,
+              0.147222,
+              0.138889
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.161111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.261111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.361111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.461111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.561111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.661111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.761111,
+              0.511111,
+              0.1,
+              0.133333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Karmiotissa Polemidion",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41095",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/02b8f783f013a955c9ee1ae7b662cde714701c56",
+      "stadium": "Stelios Kyriakides Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41095",
+      "crestSha256": "1ac2c7b9f3a14868d366f9a51208faea511fc11aa40dab9043f93149e4f675b9",
+      "id": "cy-2026-9",
+      "officialName": "ΚΑΡΜΙΩΤΙΣΣΑ ΠΟΛΕΜΙΔΙΩΝ",
+      "answers": [
+        "Karmiotissa Polemidion",
+        "ΚΑΡΜΙΩΤΙΣΣΑ ΠΟΛΕΜΙΔΙΩΝ",
+        "Karmiotissa",
+        "Karmiotisa",
+        "Καρμιώτισσα Πολεμιδιών"
+      ],
+      "coord": [
+        32.44,
+        34.76934
+      ],
+      "coordSource": "https://mapcarta.com/W181471162",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Κ",
+            "box": [
+              0.133803,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.201024,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Ρ",
+            "box": [
+              0.268246,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.335467,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.402689,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Ω",
+            "box": [
+              0.46991,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Τ",
+            "box": [
+              0.537132,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.604353,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.671575,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.738796,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.806018,
+              0.355556,
+              0.067222,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1979",
+            "box": [
+              0.373239,
+              0.472222,
+              0.253521,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Nea Salamina Famagusta",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41056",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41056_651481944",
+      "stadium": "Ammochostos Epistrofi Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41056",
+      "crestSha256": "0cfd5cd184e514da90f06491b21a8999b54b76fde816055db7e1c0dbf7f705e2",
+      "id": "cy-2026-10",
+      "officialName": "ΝΕΑ ΣΑΛΑΜΙΝΑ ΑΜΜΟΧΩΣΤΟΥ",
+      "answers": [
+        "Nea Salamina Famagusta",
+        "ΝΕΑ ΣΑΛΑΜΙΝΑ ΑΜΜΟΧΩΣΤΟΥ",
+        "Nea Salamina",
+        "Nea Salamis",
+        "Νέα Σαλαμίνα"
+      ],
+      "coord": [
+        33.61306,
+        34.92972
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Ammochostos_Epistrofi_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ν",
+            "box": [
+              0.427778,
+              0.122222,
+              0.046296,
+              0.066667
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.474074,
+              0.122222,
+              0.046296,
+              0.066667
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.52037,
+              0.122222,
+              0.046296,
+              0.066667
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.338889,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.384921,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.430952,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.476984,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.523016,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.569048,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.615079,
+              0.188889,
+              0.046032,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1948",
+            "box": [
+              0.411111,
+              0.766667,
+              0.177778,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Olympiakos Nicosia",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41057",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41057_571311978",
+      "stadium": "GSP Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41057",
+      "crestSha256": "2ef95c7d07dc26f529b980a14214e9732f35ba146ab20418017d783a667c74b1",
+      "id": "cy-2026-11",
+      "officialName": "ΟΛΥΜΠΙΑΚΟΣ ΛΕΥΚΩΣΙΑΣ",
+      "answers": [
+        "Olympiakos Nicosia",
+        "ΟΛΥΜΠΙΑΚΟΣ ΛΕΥΚΩΣΙΑΣ",
+        "Olympiakos Nikozija",
+        "Olympiakos Lefkosias",
+        "Ολυμπιακός Λευκωσίας"
+      ],
+      "coord": [
+        33.36159,
+        35.11428
+      ],
+      "coordSource": "https://mapcarta.com/W201496787",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ο",
+            "box": [
+              0.042553,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.131206,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.219858,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.308511,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Π",
+            "box": [
+              0.397163,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.485816,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.574468,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Κ",
+            "box": [
+              0.663121,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.751773,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.840426,
+              0.216667,
+              0.088652,
+              0.116667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Omonia Aradippou",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41138",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41138_651685574",
+      "stadium": "AEK Arena – Georgios Karapatakis",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41138",
+      "crestSha256": "7a20943bd4d2d519dba7de0e41f3db791f8616278db3bef0d08c85149b939518",
+      "id": "cy-2026-12",
+      "officialName": "ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ",
+      "answers": [
+        "Omonia Aradippou",
+        "ΟΜΟΝΟΙΑ ΑΡΑΔΙΠΠΟΥ",
+        "Omonia Aradipu",
+        "Ομόνοια Αραδίππου"
+      ],
+      "coord": [
+        33.59761,
+        34.92624
+      ],
+      "coordSource": "https://mapcarta.com/W514830180",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ο",
+            "box": [
+              0.159091,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.258658,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.358225,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ν",
+            "box": [
+              0.457792,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.557359,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.656926,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.756494,
+              0.194444,
+              0.099567,
+              0.083333
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.265152,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ρ",
+            "box": [
+              0.320707,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.376263,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Δ",
+            "box": [
+              0.431818,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.487374,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Π",
+            "box": [
+              0.542929,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Π",
+            "box": [
+              0.598485,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.65404,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.709596,
+              0.272222,
+              0.055556,
+              0.044444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1929",
+            "box": [
+              0.424242,
+              0.666667,
+              0.174242,
+              0.055556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Omonia Nicosia",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/41001",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/41001_650430115",
+      "stadium": "GSP Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/41001",
+      "crestSha256": "0d85c7d2d2a8f89c24ad599b4d7906631abfc36fb977817233bb395f8637016f",
+      "id": "cy-2026-13",
+      "officialName": "ΟΜΟΝΟΙΑ ΛΕΥΚΩΣΙΑΣ",
+      "answers": [
+        "Omonia Nicosia",
+        "ΟΜΟΝΟΙΑ ΛΕΥΚΩΣΙΑΣ",
+        "Omonia",
+        "Omonia Nikozija",
+        "Omonia Lefkosias",
+        "Ομόνοια Λευκωσίας"
+      ],
+      "coord": [
+        33.36159,
+        35.11428
+      ],
+      "coordSource": "https://mapcarta.com/W201496787",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ο",
+            "box": [
+              0.188889,
+              0.716667,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Μ",
+            "box": [
+              0.227778,
+              0.766667,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.272222,
+              0.805556,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ν",
+            "box": [
+              0.316667,
+              0.833333,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.372222,
+              0.855556,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.416667,
+              0.872222,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.477778,
+              0.877778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Λ",
+            "box": [
+              0.516667,
+              0.877778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ε",
+            "box": [
+              0.566667,
+              0.866667,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Υ",
+            "box": [
+              0.616667,
+              0.844444,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Κ",
+            "box": [
+              0.666667,
+              0.822222,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ω",
+            "box": [
+              0.705556,
+              0.788889,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.744444,
+              0.75,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ι",
+            "box": [
+              0.772222,
+              0.711111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.794444,
+              0.661111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.816667,
+              0.616667,
+              0.044444,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1948",
+            "box": [
+              0.405556,
+              0.538889,
+              0.188889,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "CY",
+      "competitionCountry": "CY",
+      "tier": 1,
+      "league": "Cyprus League by Stoiximan",
+      "name": "Pafos FC",
+      "rosterSource": "https://www.cfa.com.cy/En/competitions/68124755",
+      "profile": "https://www.cfa.com.cy/En/clubprofile/68153713/52429",
+      "crestSource": "https://www.cfa.com.cy/images/ClubLogos/Club/d57ba27a4a5639a16d569db775e6c633b319de53",
+      "stadium": "Stelios Kyriakides Stadium",
+      "stadiumSource": "https://www.cfa.com.cy/En/clubprofile/68153713/52429",
+      "crestSha256": "027ea38c061adbea6e4b10b2b800418727adadef3b00eac6fd4b410dcb1bb5c2",
+      "id": "cy-2026-14",
+      "officialName": "ΠΑΦΟΣ F.C.",
+      "answers": [
+        "Pafos FC",
+        "ΠΑΦΟΣ F.C.",
+        "Pafos",
+        "Paphos",
+        "Paphos FC",
+        "Πάφος"
+      ],
+      "coord": [
+        32.44,
+        34.76934
+      ],
+      "coordSource": "https://mapcarta.com/W181471162",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Π",
+            "box": [
+              0.188889,
+              0.138889,
+              0.123333,
+              0.133333
+            ]
+          },
+          {
+            "char": "Α",
+            "box": [
+              0.312222,
+              0.138889,
+              0.123333,
+              0.133333
+            ]
+          },
+          {
+            "char": "Φ",
+            "box": [
+              0.435556,
+              0.138889,
+              0.123333,
+              0.133333
+            ]
+          },
+          {
+            "char": "Ο",
+            "box": [
+              0.558889,
+              0.138889,
+              0.123333,
+              0.133333
+            ]
+          },
+          {
+            "char": "Σ",
+            "box": [
+              0.682222,
+              0.138889,
+              0.123333,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [],
+        "protectedText": [
+          {
+            "char": "FC",
+            "box": [
+              0.422222,
+              0.055556,
+              0.155556,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    }
+  ]
+}
