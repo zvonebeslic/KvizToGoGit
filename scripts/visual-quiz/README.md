@@ -1,0 +1,26 @@
+# Visual quiz image masks
+Python 3 + Pillow; Tesseract is optional for draft OCR. These are preparation
+tools, not browser dependencies. For each crest, use a current source image
+with provenance, record its source, dimensions and approved character boxes,
+and generate a masked WebP. Each letter gets its own solid black circular mask,
+digit boxes stay clear. OCR suggestions must be reviewed (curved, stylized,
+and rotated lettering is frequently missed by automated OCR). Reject uncertain
+annotations rather than publish a readable name or cover a digit. The quiz
+only loads prepared, masked images, so an unmasked image cannot flash during
+loading. Serve original proportions and preload five next masked images.
+
+## Football club data - review checkpoint (2027-01-02)
+
+`club-roster-draft.json` is NOT a game file or a release. It contains 63
+requested competitions and 1,034 roster entries (including reserve sides).
+The candidate image links are discovery references, not certification that an
+image is current or an image licence. Corrected Germany tier 3, Spain tier 2,
+Hungary, Bosnia and Herzegovina, Montenegro and North Macedonia against
+official current-season sources. Other rosters still require confirmation
+against the organizing leagues, especially calendar-year leagues. Check all
+active crest versions against club/league primary sources, then verify home
+stadium names and coordinates (not city centroids) and preserve source links.
+For sides sharing the parent club's crest, use the same official crest with
+team/tier context and the correct venue. Do not publish incomplete entries or
+claim draft counts are verified. Only add the live game/menu/analytics once
+the checked dataset is ready. Preserve the existing flag quiz.
