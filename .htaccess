@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# Umjetnost je isključivo ABC; stari URL-ovi vode na ABC kviz.
+RewriteRule ^(?:kvizovi/)?(?:kviz|scroll)-umjetnost(?:\.html)?/?$ /abc-umjetnost [R=301,L]
+RewriteRule ^(?:pitanja/)?Umjetnost\.json$ - [G,L,NC]
+
 # Stare verzije kviza mogu tražiti baze pitanja na dosadašnjim adresama.
 RewriteCond %{DOCUMENT_ROOT}/pitanja/$1 -f
 RewriteRule ^([A-Za-z0-9_-]+\.json)$ pitanja/$1 [L]

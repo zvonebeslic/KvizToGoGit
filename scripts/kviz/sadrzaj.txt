@@ -1,6 +1,6 @@
 # Adresa | naslov | uvod
 online-kviz|Online kvizovi znanja i kviz pitanja|Upiši odgovor, biraj između A, B i C ili skrolaj kroz pitanja. Za dvoboj pozovi prijatelja, a za usporedbu s ostalim igračima odigraj Dnevnih 30.
-tematski-kvizovi|Tematski kvizovi znanja|Odaberi jednu od 16 tema. Upiši odgovor iz glave, preskoči pitanje na kojem zapneš i na kraju pogledaj koje odgovore vrijedi ponoviti.
+tematski-kvizovi|Tematski kvizovi znanja|Odaberi jednu od 15 tema. Upiši odgovor iz glave, preskoči pitanje na kojem zapneš i na kraju pogledaj koje odgovore vrijedi ponoviti.
 abc-kviz|ABC kviz općeg znanja s ponuđenim odgovorima|Svako pitanje ima tri ponuđena odgovora. Odaberi Blitz 60s za utrku s vremenom ili Bezvremenski za igru vlastitim tempom. Za jednu temu odaberi njezin gumb.
 scroll-znanje|Kviz pitanja s odgovorima za vježbanje|Odgovaraj na kartice redom kojim želiš. Svaki odgovor provjeri zasebno, a pitanje koje te iznenadi pošalji prijatelju.
 blitz-kviz|Brzi kviz općeg znanja u 60 sekundi|Koliko točnih odgovora stigneš upisati u jednoj minuti? Blitz 60s miješa pitanja iz različitih područja. Preskoči pitanje koje ti uzima previše vremena.
@@ -54,7 +54,5 @@ scroll-brendovi|Poznati brendovi i logotipi – pitanja i odgovori|Otkrij odakle
 kviz-showbiz|Showbiz kviz o poznatim osobama i zvijezdama|Prepoznaj glazbenike i glumce po nadimcima, pravim imenima i trenucima iz karijere. Upiši ime domaće ili svjetske zvijezde na koju se pitanje odnosi.
 abc-showbiz|ABC kviz o slavnima iz svijeta filma i glazbe|Znaš li povezati slavnu osobu s ulogom, nastupom ili umjetničkim imenom? Izaberi jedno od tri imena iz domaćeg i svjetskog showbiza.
 scroll-showbiz|Poznate osobe – pitanja i odgovori iz showbiza|Ponovi priče o filmskim zvijezdama, slavnim parovima i dodjelama nagrada. Provjeravaj odgovore redom ili pošalji odabrano pitanje prijatelju.
-kviz-umjetnost|Kviz iz umjetnosti – slikarstvo, kiparstvo, arhitektura i književnost|Prepoznaj umjetnike, slavna djela, umjetničke pravce i velikane književnosti. Upiši odgovore bez vremenskog ograničenja.
 abc-umjetnost|Umjetnost – ABC kviz s 919 pitanja|Provjeri znanje o umjetnicima, slikama, skulpturama, arhitekturi, književnosti, kazalištu i klasičnoj glazbi. Odaberi jedan od tri ponuđena odgovora.
-scroll-umjetnost|Pitanja i odgovori iz umjetnosti za pub kviz|Listaj pitanja iz povijesti umjetnosti, slikarstva, kiparstva i književnosti. Provjeri odgovor ili pošalji zanimljivu karticu prijatelju.
 scroll-povijest|Povijesna pitanja i odgovori za pub kviz|Listaj povijesna pitanja o vladarima, bitkama i otkrićima. Provjeri svaki odgovor zasebno.

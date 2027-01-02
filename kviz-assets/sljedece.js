@@ -139,10 +139,11 @@
   }
 
   async function populate({pool = [], history = []} = {}) {
-    const {quizTopic, scrollSource, game} = document.body.dataset;
+    const {quizTopic, scrollSource, game, quizMode} = document.body.dataset;
     const previous = read(recentKey);
     const recent = Array.isArray(previous) ? previous : [];
     const available = topics.filter(([key, slug, kind]) =>
+      (key !== "Umjetnost" || String(quizMode || "").startsWith("abc_")) &&
       key !== quizTopic && key + ".json" !== scrollSource && !(kind === "special" && game === slug));
     // Prefer topics absent from the last three groups, then use the oldest ones.
     const fresh = available.filter(([key]) => !recent.includes(key));

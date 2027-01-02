@@ -66,6 +66,7 @@ for group in groups:
     ordering = topics if group!='scroll' else sorted((k for k,t in topics.items() if t.get('scroll')),key=lambda k: topics[k]['order'])
     for key in ordering:
         t = topics[key]
+        if group != "abc" and t.get("abc_only"): continue
         slug=group+'-'+t['slug']
         mode={'abc':'abc_themed','kviz':'themed','scroll':'topic'}[group]
         param='abc_topic=' if group=='abc' else 'topic='
@@ -81,7 +82,7 @@ def count_ids():
     for key,slug in [(k,t['slug']) for k,t in topics.items()]+[('Svastara','svastara'),('questions-blitz','questions-blitz')]:
         file=('povijest' if key=='Povijest' else key)+'.json'
         prefix={'FloraFauna':'flora','questions-blitz':'blitz'}.get(key,key[:1].lower()+key[1:])
-        for abc in [False,True]:
+        for abc in ([True] if topics.get(key, {}).get("abc_only") else [False,True]):
             bank=ROOT/('ABC pitanja' if abc else 'pitanja')/file
             for i,q in enumerate(json.loads(bank.read_text(encoding='utf-8-sig'))):
                 qid=q.get('id')
@@ -136,9 +137,9 @@ def group_grid(group,heading=True):
     result+='<div class="kt-grid">'+'\n'.join(card(k) for k in games if k not in special)+'</div></section>'
     return result
 
-def next_quiz():
+def next_quiz(abc_mode=False):
     # Use the same topic keys and destinations as the quiz menu.
-    catalog = [[k,t['slug']] for k,t in topics.items()]
+    catalog = [[k,t['slug']] for k,t in topics.items() if abc_mode or not t.get('abc_only')]
     catalog += [["Procjena","procjena","special"],["Izbaci uljeza","izbaci-uljeza","special"]]
     data = json.dumps(catalog,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     return f'''<section class="kt-next" id="kt-next" hidden aria-labelledby="kt-next-title">
@@ -276,7 +277,7 @@ def page(slug):
             game=fragment('game').replace('>Blitz kviz</h2>',f'>{e(hr)}</h2>').replace('Brza pitanja u 60 sekundi','ABC pitanja' if group=='abc' else 'KvizToGo')
             if mode not in ('blitz60','abc_blitz'): game=game.replace('>60.0</span>','>0:00</span>' if mode=='daily30' else '>∞</span>')
             # The grid is the scrollable window while the player is on a phone.
-            game=game.replace('<!--NEXT-->',next_quiz())
+            game=game.replace('<!--NEXT-->',next_quiz(group=='abc'))
             body+=['<noscript>Za igranje uključi JavaScript.</noscript>',game,script('kviz-assets/sljedece.js')]
         if main or mode=='daily30':body.append(fragment('leaderboard'))
         if main:body.append(fragment('how'))

@@ -8,7 +8,7 @@
 - [Tematski kvizovi](https://kviztogo.com/tematski-kvizovi) s upisivanjem odgovora po područjima znanja.
 - [ABC pitanja](https://kviztogo.com/abc-kviz) s tri ponuđena odgovora, s vremenom ili bez njega.
 - [Scrollanjem do Znanja](https://kviztogo.com/scroll-znanje) za vježbu i dijeljenje pojedinačnih pitanja.
-- Umjetnost: [tematski kviz](https://kviztogo.com/kviz-umjetnost), [ABC kviz](https://kviztogo.com/abc-umjetnost) i [pitanja za Scroll](https://kviztogo.com/scroll-umjetnost).
+- [Umjetnost – ABC kviz](https://kviztogo.com/abc-umjetnost) s 919 pitanja i tri ponuđena odgovora.
 - [Dnevnih 30](https://kviztogo.com/dnevnih-30) donosi istih 30 pitanja svim igračima toga dana.
 - [Multiplayer](https://kviztogo.com/multiplayer): Dvoboj s prijateljem ili traženje protivnika.
 

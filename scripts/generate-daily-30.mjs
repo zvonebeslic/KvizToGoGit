@@ -108,7 +108,7 @@ function looksLikeQuestionCollection(value) {
 
 function discoverQuestionFiles() {
   return fs.readdirSync(questionDir)
-    .filter(fileName => fileName.toLowerCase().endsWith(".json"))
+    .filter(fileName => fileName.toLowerCase().endsWith(".json") && fileName.toLowerCase() !== "umjetnost.json")
     .filter(fileName => {
       try {
         const value = JSON.parse(fs.readFileSync(path.join(questionDir, fileName), "utf8"));
