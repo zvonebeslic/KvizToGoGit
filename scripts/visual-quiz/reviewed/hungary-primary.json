@@ -1,0 +1,1350 @@
+{
+  "status": "12 reviewed OTP Bank Liga 2026/27 entries, MLSZ official roster, actual match venues, crest masks and answers",
+  "clubs": [
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Nyíregyháza Spartacus FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/4/3980.gif",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186479.html",
+      "crestSha256": "bf5850c5ffd05490e01784d8b667e66f215ac7c7cafbb3929bd09a00972fe03b",
+      "stadium": "Nyíregyháza Városi Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-1",
+      "officialName": "NYÍREGYHÁZA SPARTACUS FC",
+      "answers": [
+        "Nyíregyháza Spartacus FC",
+        "Nyíregyháza Spartacus",
+        "Nyiregyhaza Spartacus",
+        "Nyiregyhaza",
+        "Njiređhaza",
+        "Njiredhaza",
+        "Spartacus"
+      ],
+      "coord": [
+        21.7127778,
+        47.9702778
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q129980668",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.238889,
+              0.222222,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.194444,
+              0.261111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Í",
+            "box": [
+              0.161111,
+              0.3,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.133333,
+              0.338889,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.116667,
+              0.383333,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.111111,
+              0.427778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.116667,
+              0.477778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.127778,
+              0.527778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.144444,
+              0.577778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.172222,
+              0.627778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.211111,
+              0.683333,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.255556,
+              0.736111,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.311111,
+              0.763889,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.366667,
+              0.791667,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.422222,
+              0.808333,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.477778,
+              0.819444,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.538889,
+              0.802778,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.594444,
+              0.797222,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.65,
+              0.775,
+              0.044444,
+              0.061111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.7,
+              0.747222,
+              0.044444,
+              0.061111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Vasas FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/12/11494.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186476.html",
+      "crestSha256": "f962eb84249bd1b76418276d78c4a6f33e7e62dedbe28dc4d68f312f75c4e035",
+      "stadium": "Illovszky Rudolf Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-2",
+      "officialName": "VASAS FC",
+      "answers": [
+        "Vasas FC",
+        "Vasas",
+        "Vasaš",
+        "Vasas Budapest"
+      ],
+      "coord": [
+        19.0802,
+        47.53672
+      ],
+      "coordSource": "https://mapcarta.com/uz/W801993121",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.1,
+              0.541667,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.094444,
+              0.469444,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.105556,
+              0.391667,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.127778,
+              0.319444,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.177778,
+              0.247222,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.377778,
+              0.35,
+              0.05,
+              0.044444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.427778,
+              0.35,
+              0.05,
+              0.044444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.477778,
+              0.35,
+              0.05,
+              0.044444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.527778,
+              0.35,
+              0.05,
+              0.044444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.577778,
+              0.35,
+              0.05,
+              0.044444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1911",
+            "box": [
+              0.566667,
+              0.627778,
+              0.1,
+              0.05
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Debreceni VSC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/12/11492.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186480.html",
+      "crestSha256": "b52784a803f86bc534ed36123f2359619eaf0451e73bbad6f2d90718d40ea0a8",
+      "stadium": "Debreceni Nagyerdei Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-3",
+      "officialName": "DVSC",
+      "answers": [
+        "Debreceni VSC",
+        "DVSC",
+        "Debrecen",
+        "Debrecen VSC",
+        "Debrecin"
+      ],
+      "coord": [
+        21.63361,
+        47.55359
+      ],
+      "coordSource": "https://mapcarta.com/R7245088",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.233333,
+              0.116667,
+              0.093333,
+              0.127778
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.326667,
+              0.116667,
+              0.093333,
+              0.127778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.42,
+              0.116667,
+              0.093333,
+              0.127778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.513333,
+              0.116667,
+              0.093333,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1902",
+            "box": [
+              0.42,
+              0.572222,
+              0.166667,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Paksi FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/4/3520.gif",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186475.html",
+      "crestSha256": "e7eb96434593c6bde9cc001228bc459d045d168f42000b2990e22694515375ef",
+      "stadium": "Paksi FC Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-4",
+      "officialName": "PAKSI FC",
+      "answers": [
+        "Paksi FC",
+        "Paks",
+        "Paksi",
+        "Pakš"
+      ],
+      "coord": [
+        18.85247,
+        46.63374
+      ],
+      "coordSource": "https://mapcarta.com/W1013356226",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.180556,
+              0.133333,
+              0.072222,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.319444,
+              0.044444,
+              0.072222,
+              0.1
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.480556,
+              0.033333,
+              0.072222,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.636111,
+              0.055556,
+              0.072222,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.763889,
+              0.127778,
+              0.072222,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "2006",
+            "box": [
+              0.383333,
+              0.2,
+              0.238889,
+              0.122222
+            ]
+          },
+          {
+            "char": "1952",
+            "box": [
+              0.394444,
+              0.733333,
+              0.216667,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Újpest FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/15/14374.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186483.html",
+      "crestSha256": "0adfc22262564638b2fb1bf27910530cf3185553bbfaa6d982bf72fea233f9f9",
+      "stadium": "Szusza Ferenc Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-5",
+      "officialName": "ÚJPEST FC",
+      "answers": [
+        "Újpest FC",
+        "Újpest",
+        "Ujpest",
+        "Ujpešt",
+        "Ujpest FC",
+        "UTE",
+        "Újpesti Dózsa"
+      ],
+      "coord": [
+        19.08383,
+        47.57469
+      ],
+      "coordSource": "https://mapcarta.com/R6066904",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.333333,
+              0.727778,
+              0.12037,
+              0.15
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.453704,
+              0.727778,
+              0.12037,
+              0.15
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.574074,
+              0.727778,
+              0.12037,
+              0.15
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1885",
+            "box": [
+              0.272222,
+              0.577778,
+              0.422222,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Ferencvárosi TC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/13/12402.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186477.html",
+      "crestSha256": "e5aa43ee49c1def8428dc39a64cf1253d3a4f374edde5f270e526704ca589530",
+      "stadium": "Groupama Aréna",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-6",
+      "officialName": "FERENCVÁROSI TC",
+      "answers": [
+        "Ferencvárosi TC",
+        "Ferencváros",
+        "Ferencvaros",
+        "Ferencvarosi",
+        "Ferencvaroš",
+        "Ferencvaroş",
+        "Fradi",
+        "FTC"
+      ],
+      "coord": [
+        19.09522,
+        47.4754
+      ],
+      "coordSource": "https://mapcarta.com/W248534138",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.056738,
+              0.633333,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.035461,
+              0.577778,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.042553,
+              0.516667,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.056738,
+              0.45,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.085106,
+              0.388889,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.120567,
+              0.338889,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.170213,
+              0.3,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.234043,
+              0.266667,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.304965,
+              0.238889,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.375887,
+              0.222222,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.446809,
+              0.216667,
+              0.070922,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.510638,
+              0.222222,
+              0.070922,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.241135,
+              0.838889,
+              0.170213,
+              0.1
+            ]
+          },
+          {
+            "char": "99",
+            "box": [
+              0.560284,
+              0.838889,
+              0.177305,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Kispest-Honvéd FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/13/12740.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186484.html",
+      "crestSha256": "06d91f7a67e8b92c0e4270042ccd51d074a773d1c3a0940ca73ef21b9ff932f8",
+      "stadium": "Bozsik Aréna",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-7",
+      "officialName": "KISPEST–HONVÉD FC",
+      "answers": [
+        "Kispest-Honvéd FC",
+        "Honvéd",
+        "Honved",
+        "Kispest Honved",
+        "Kispest",
+        "Honved Budapest",
+        "Budapest Honvéd",
+        "Budapest Honved"
+      ],
+      "coord": [
+        19.155,
+        47.4425
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Bozsik_Ar%C3%A9na",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.146667,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.247619,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.348571,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.449524,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.550476,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.651429,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.752381,
+              0.238889,
+              0.100952,
+              0.1
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.133333,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.254444,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.375556,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.496667,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.617778,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.738889,
+              0.666667,
+              0.121111,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.133333,
+              0.472222,
+              0.193333,
+              0.1
+            ]
+          },
+          {
+            "char": "09",
+            "box": [
+              0.673333,
+              0.472222,
+              0.193333,
+              0.1
+            ]
+          }
+        ],
+        "protectedText": [
+          {
+            "char": "FC",
+            "box": [
+              0.406667,
+              0.805556,
+              0.2,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "ETO FC Győr",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/15/14482.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186473.html",
+      "crestSha256": "198046f97b1393b6a45c0729abb3d038713affb2c2f0895cfbebbfffe5e8063b",
+      "stadium": "ETO Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-8",
+      "officialName": "ETO FC",
+      "answers": [
+        "ETO FC Győr",
+        "ETO",
+        "ETO FC",
+        "Györ",
+        "Gyor",
+        "Győr",
+        "Gyori ETO",
+        "Đer",
+        "Djer"
+      ],
+      "coord": [
+        17.663827,
+        47.695769
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q522693",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Kisvárda FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/13/12703.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186481.html",
+      "crestSha256": "f656dbfee9f06622dbf069c5ed1b586fdfdea03296e049f21013182514d6ea4d",
+      "stadium": "Kisvárdai Várkerti Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-9",
+      "officialName": "KISVÁRDA MASTER GOOD",
+      "answers": [
+        "Kisvárda FC",
+        "Kisvárda",
+        "Kisvarda",
+        "Kišvarda",
+        "Kisvárda Master Good"
+      ],
+      "coord": [
+        22.07457,
+        48.2327
+      ],
+      "coordSource": "https://mapcarta.com/hu/R15767045",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.305556,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.345833,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.386111,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.426389,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "Á",
+            "box": [
+              0.466667,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.506944,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.547222,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5875,
+              0.111732,
+              0.040278,
+              0.078212
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1911",
+            "box": [
+              0.416667,
+              0.826816,
+              0.166667,
+              0.072626
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "MTK Budapest",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/12/11497.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186474.html",
+      "crestSha256": "c73c6e491263075ce651167f55722d0266d33cdffb1504b2d34db4e5cb0ca91a",
+      "stadium": "Új Hidegkuti Nándor Stadion",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-10",
+      "officialName": "MTK BUDAPEST",
+      "answers": [
+        "MTK Budapest",
+        "MTK",
+        "MTK Budimpešta"
+      ],
+      "coord": [
+        19.10662,
+        47.491
+      ],
+      "coordSource": "https://mapcarta.com/W694954549",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.337278,
+              0.183333,
+              0.104536,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.441815,
+              0.183333,
+              0.104536,
+              0.1
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.546351,
+              0.183333,
+              0.104536,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1888",
+            "box": [
+              0.420118,
+              0.911111,
+              0.171598,
+              0.061111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "Puskás Akadémia FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/12/11493.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/18/2186482.html",
+      "crestSha256": "48317828e7dbe610e5cd4c36d9071290ddb770501a5e7f25594322f82a493796",
+      "stadium": "Puskás Akadémia Pancho Aréna",
+      "id": "hu-2026-11",
+      "officialName": "PUSKÁS AKADÉMIA FC",
+      "answers": [
+        "Puskás Akadémia FC",
+        "Puskás Akadémia",
+        "Puskas Akademia",
+        "Puškaš Akademija",
+        "Puskas Academy",
+        "Puskas",
+        "Puškaš"
+      ],
+      "coord": [
+        18.58673,
+        47.46397
+      ],
+      "coordSource": "https://mapcarta.com/W281956654",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "HU",
+      "competitionCountry": "HU",
+      "tier": 1,
+      "league": "OTP Bank Liga",
+      "name": "ZTE FC",
+      "rosterSource": "https://adatbank.mlsz.hu/league/67/0/33586/18.html",
+      "crestSource": "https://adatbank.mlsz.hu/img/EgyesuletLogo/Logo/13/12751.png",
+      "stadiumSource": "https://adatbank.mlsz.hu/match/67/0/33586/17/2186478.html",
+      "crestSha256": "ecbad01cf165e57d6d1d075195bb1056f375e99193048593f713ea897359c3d0",
+      "stadium": "ZTE Aréna",
+      "crestRender": {
+        "format": "bitmap-upscale",
+        "maxSide": 360,
+        "resampling": "LANCZOS",
+        "renderer": "Pillow"
+      },
+      "id": "hu-2026-12",
+      "officialName": "ZTE FC",
+      "answers": [
+        "ZTE FC",
+        "ZTE",
+        "Zalaegerszeg",
+        "ZTE Zalaegerszeg",
+        "Zalaegerseg"
+      ],
+      "coord": [
+        16.8487,
+        46.84862
+      ],
+      "coordSource": "https://mapcarta.com/W791567335",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    }
+  ]
+}
