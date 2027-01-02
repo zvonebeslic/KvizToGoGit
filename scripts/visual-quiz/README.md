@@ -38,3 +38,8 @@ verification against the actual venues. The raw roster remains a draft.
 answer matching, shared-club identities, edit-distance thresholds, and five
 ahead image loading with automatic retries. `stadium-candidates.py` generates
 a candidate-only cross-reference, not final stadium data.
+
+User refinement 12:46: preserve standalone one/two-letter graphic monograms
+(e.g. Dinamo's d and Varaždin's V) and generic club-type initials (NK/FC/HNK);
+mask textual club names that give away the answer. Always preserve numerals.
+The HNL reviewed annotations were updated accordingly and re-rendered.
