@@ -45,6 +45,8 @@ def render(source, specification, output, max_side=480):
     for x0,y0,x1,y1 in digits:
         rect=(math.floor(x0),math.floor(y0),math.ceil(x1),math.ceil(y1))
         im.paste(original.crop(rect),rect[:2])
+    # Keep the original silhouette and alpha channel; no black spill outside the crest.
+    im.putalpha(original.getchannel("A"))
     output.parent.mkdir(parents=True,exist_ok=True)
     im.save(output,format="WEBP",lossless=True,method=6)
 

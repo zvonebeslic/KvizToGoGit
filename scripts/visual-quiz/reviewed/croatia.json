@@ -1,0 +1,1155 @@
+{
+  "status": "review checkpoint: coordinate verification pending",
+  "clubs": [
+    {
+      "id": "hr-dinamo",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "GNK Dinamo Zagreb",
+      "answers": [
+        "Dinamo",
+        "Dinamo Zagreb",
+        "Dinamozagreb",
+        "Modri"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/dinamo.png",
+      "crestSha256": "3591d686d027c4bd8e59a316e92b9461e37078975ab47900cddaf11f1589cdd9",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "d",
+            "box": [
+              0.3277777777777778,
+              0.2861111111111111,
+              0.5,
+              0.5611111111111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Stadion Maksimir",
+      "stadiumCity": "Zagreb",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        16.01806,
+        45.81889
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-gorica",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "HNK Gorica",
+      "answers": [
+        "Gorica",
+        "Velika Gorica",
+        "HNKGorica"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/gorica.png",
+      "crestSha256": "3c134afb697b3278cf26b27faf9a5f74b940010349b40c7fc716e7cea1cc0cde",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.17341040462427745,
+              0.835,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.23699421965317918,
+              0.86,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.3179190751445087,
+              0.88,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.4277456647398844,
+              0.895,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.49710982658959535,
+              0.89,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5664739884393064,
+              0.875,
+              0.06936416184971098,
+              0.06
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6329479768786127,
+              0.855,
+              0.04046242774566474,
+              0.06
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6734104046242775,
+              0.835,
+              0.06358381502890173,
+              0.06
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7341040462427746,
+              0.7975,
+              0.06936416184971098,
+              0.075
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Gradski stadion",
+      "stadiumCity": "Velika Gorica",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        16.0732,
+        45.724
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-hajduk",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "HNK Hajduk Split",
+      "answers": [
+        "Hajduk",
+        "Hajduk Split",
+        "Bili",
+        "Hajduk iz Splita"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/hajduk.png",
+      "crestSha256": "1ae4325a6fc99815f29560f60701c2b3a9b101cc5453ca535c5d12a19502b01f",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.1111111111111111,
+              0.20277777777777778,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.2388888888888889,
+              0.10277777777777777,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.37777777777777777,
+              0.058333333333333334,
+              0.07777777777777778,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.4722222222222222,
+              0.04722222222222222,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.6138888888888889,
+              0.09722222222222222,
+              0.12777777777777777,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.7166666666666667,
+              0.18888888888888888,
+              0.14444444444444443,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.2,
+              0.7361111111111112,
+              0.1,
+              0.11666666666666667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.32222222222222224,
+              0.8166666666666667,
+              0.1,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.44166666666666665,
+              0.8333333333333334,
+              0.09444444444444444,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5694444444444444,
+              0.8194444444444444,
+              0.06111111111111111,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6555555555555556,
+              0.75,
+              0.1111111111111111,
+              0.12222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Gradski stadion Poljud",
+      "stadiumCity": "Split",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        16.431667,
+        43.519444
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-istra",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Istra 1961",
+      "answers": [
+        "Istra",
+        "Istra 1961",
+        "Istra Pula",
+        "Istra1961",
+        "Nk Istra"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/istra.png",
+      "crestSha256": "ab557f8a2d6b967b3e2e278b783335d0b820d633ad8b54b27cabe540f3311477",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.08156028368794327,
+              0.2575,
+              0.09219858156028368,
+              0.075
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.17375886524822695,
+              0.2575,
+              0.09219858156028368,
+              0.075
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.07801418439716312,
+              0.4275,
+              0.09929078014184398,
+              0.445
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.19148936170212766,
+              0.415,
+              0.18439716312056736,
+              0.47
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.375886524822695,
+              0.415,
+              0.1702127659574468,
+              0.52
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.549645390070922,
+              0.435,
+              0.20567375886524822,
+              0.49
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.776595744680851,
+              0.43,
+              0.1773049645390071,
+              0.43
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1961",
+            "box": [
+              0.6631205673758865,
+              0.255,
+              0.3049645390070922,
+              0.08
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadium": "Aldo Drosina",
+      "stadiumCity": "Pula",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        13.851561,
+        44.861565
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-lokomotiva",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Lokomotiva Zagreb",
+      "answers": [
+        "Lokomotiva",
+        "Lokomotiva Zagreb",
+        "Lokosi"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/lokomotiva.png",
+      "crestSha256": "96dca81045e5db227ef0a28418432db5029c739789aa099b7a01c81dc53894a5",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.12012987012987013,
+              0.705,
+              0.05844155844155844,
+              0.06
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.18506493506493507,
+              0.705,
+              0.05844155844155844,
+              0.06
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.2727272727272727,
+              0.705,
+              0.05194805194805195,
+              0.06
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3246753246753247,
+              0.705,
+              0.06493506493506493,
+              0.06
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.39285714285714285,
+              0.705,
+              0.05844155844155844,
+              0.06
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.44805194805194803,
+              0.705,
+              0.06493506493506493,
+              0.06
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.5194805194805194,
+              0.705,
+              0.06493506493506493,
+              0.06
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5974025974025974,
+              0.705,
+              0.06493506493506493,
+              0.06
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6623376623376623,
+              0.705,
+              0.05194805194805195,
+              0.06
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.724025974025974,
+              0.705,
+              0.032467532467532464,
+              0.06
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.75,
+              0.705,
+              0.05844155844155844,
+              0.06
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.8051948051948052,
+              0.705,
+              0.06493506493506493,
+              0.06
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.35714285714285715,
+              0.7675,
+              0.05194805194805195,
+              0.035
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4090909090909091,
+              0.7675,
+              0.05194805194805195,
+              0.035
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.4675324675324675,
+              0.7675,
+              0.05194805194805195,
+              0.035
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5194805194805194,
+              0.7675,
+              0.05194805194805195,
+              0.035
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5811688311688312,
+              0.7675,
+              0.045454545454545456,
+              0.035
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.6298701298701299,
+              0.7675,
+              0.05194805194805195,
+              0.035
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1914",
+            "box": [
+              0.36363636363636365,
+              0.605,
+              0.2597402597402597,
+              0.08
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadium": "Stadion Maksimir",
+      "stadiumCity": "Zagreb",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        16.01806,
+        45.81889
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-osijek",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Osijek",
+      "answers": [
+        "Osijek",
+        "NK Osijek",
+        "Bijelo plavi"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/osijek.png",
+      "crestSha256": "562f7238e86f4b10bb307c3991f7890ec0cf6f06f240b2077331c9ab7a1c2992",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.1213235294117647,
+              0.2075,
+              0.09558823529411764,
+              0.065
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.23161764705882354,
+              0.2075,
+              0.09558823529411764,
+              0.065
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3786764705882353,
+              0.2075,
+              0.09558823529411764,
+              0.065
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4852941176470588,
+              0.2075,
+              0.08823529411764706,
+              0.065
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5735294117647058,
+              0.2075,
+              0.04411764705882353,
+              0.065
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.6139705882352942,
+              0.2075,
+              0.08088235294117647,
+              0.065
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6985294117647058,
+              0.2075,
+              0.08823529411764706,
+              0.065
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.7757352941176471,
+              0.2075,
+              0.09558823529411764,
+              0.065
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Opus Arena",
+      "stadiumCity": "Osijek",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        18.6575,
+        45.56638888888889
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-rijeka",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "HNK Rijeka",
+      "answers": [
+        "Rijeka",
+        "HNK Rijeka",
+        "Riječani"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/rijeka.png",
+      "crestSha256": "07c4db16dd7a32cb82efe074099b7e8b55df46b49c41bd4b74cbd088f8d7e61c",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.1317365269461078,
+              0.155,
+              0.10778443113772455,
+              0.12
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.23353293413173654,
+              0.155,
+              0.10778443113772455,
+              0.12
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.344311377245509,
+              0.155,
+              0.10179640718562874,
+              0.12
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.1437125748502994,
+              0.5625,
+              0.1317365269461078,
+              0.125
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.25449101796407186,
+              0.5075,
+              0.08982035928143713,
+              0.095
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.3263473053892216,
+              0.425,
+              0.12574850299401197,
+              0.11
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4341317365269461,
+              0.33,
+              0.1377245508982036,
+              0.12
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.5479041916167665,
+              0.24,
+              0.1377245508982036,
+              0.12
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6616766467065869,
+              0.16,
+              0.1377245508982036,
+              0.12
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "HNK Rijeka",
+      "stadiumCity": "Rijeka",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": true,
+      "coordCandidate": null,
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-rudes",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Rudeš",
+      "answers": [
+        "Rudeš",
+        "Rudes",
+        "NK Rudeš"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/rudes.png",
+      "crestSha256": "fbd90586c0cbba1c1a34e7b0ee2a13c022387f6e60d09eb780450787454dfa22",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.1638888888888889,
+              0.33668341708542715,
+              0.09444444444444444,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.25833333333333336,
+              0.33668341708542715,
+              0.09444444444444444,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.39444444444444443,
+              0.33668341708542715,
+              0.1,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.49166666666666664,
+              0.33668341708542715,
+              0.10555555555555556,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.5944444444444444,
+              0.33668341708542715,
+              0.1,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6944444444444444,
+              0.33668341708542715,
+              0.1,
+              0.10050251256281408
+            ]
+          },
+          {
+            "char": "Š",
+            "box": [
+              0.7388888888888889,
+              0.3241206030150754,
+              0.1,
+              0.10552763819095477
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Gradski stadion",
+      "stadiumCity": "Velika Gorica",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": [
+        16.0732,
+        45.724
+      ],
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-slaven",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Slaven Belupo",
+      "answers": [
+        "Slaven",
+        "Slaven Belupo",
+        "Belupo",
+        "Slaven Koprivnica",
+        "Farmaceuti"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/slaven.png",
+      "crestSha256": "349a406725de6fb9ca86977ba1efc830bb6b22e565eac6f5224a79422d3ba1ba",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.06388888888888888,
+              0.4222222222222222,
+              0.15,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.21388888888888888,
+              0.4222222222222222,
+              0.1388888888888889,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3416666666666667,
+              0.4222222222222222,
+              0.15,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.49166666666666664,
+              0.4222222222222222,
+              0.15,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6194444444444445,
+              0.4222222222222222,
+              0.15,
+              0.16666666666666666
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7583333333333333,
+              0.4222222222222222,
+              0.16111111111111112,
+              0.16666666666666666
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.26666666666666666,
+              0.7555555555555555,
+              0.12222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "07",
+            "box": [
+              0.6083333333333333,
+              0.7555555555555555,
+              0.12777777777777777,
+              0.08888888888888889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadium": "Gradski stadion Ivan Kušek Apaš",
+      "stadiumCity": "Koprivnica",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": null,
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    },
+    {
+      "id": "hr-varazdin",
+      "country": "HR",
+      "league": "SuperSport HNL",
+      "tier": 1,
+      "name": "NK Varaždin",
+      "answers": [
+        "Varaždin",
+        "Varazdin",
+        "NK Varaždin",
+        "Varaždinci"
+      ],
+      "rosterSource": "https://www.hnl.hr/klubovi/",
+      "crestSource": "https://www.hnl.hr/static/images/clubs/mq/varazdin.png",
+      "crestSha256": "8c7a92736d9c3a673ab16b741cb00893bdc5894fb3910126f662aed79030e9dc",
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.0950920245398773,
+              0.3025,
+              0.25153374233128833,
+              0.455
+            ]
+          },
+          {
+            "char": "n",
+            "box": [
+              0.6533742331288344,
+              0.5425,
+              0.06748466257668712,
+              0.075
+            ]
+          },
+          {
+            "char": "k",
+            "box": [
+              0.7269938650306749,
+              0.5425,
+              0.06748466257668712,
+              0.075
+            ]
+          },
+          {
+            "char": "v",
+            "box": [
+              0.31901840490797545,
+              0.645,
+              0.0736196319018405,
+              0.08
+            ]
+          },
+          {
+            "char": "a",
+            "box": [
+              0.37423312883435583,
+              0.645,
+              0.0736196319018405,
+              0.08
+            ]
+          },
+          {
+            "char": "r",
+            "box": [
+              0.44785276073619634,
+              0.645,
+              0.049079754601226995,
+              0.08
+            ]
+          },
+          {
+            "char": "a",
+            "box": [
+              0.49079754601226994,
+              0.645,
+              0.0736196319018405,
+              0.08
+            ]
+          },
+          {
+            "char": "ž",
+            "box": [
+              0.5674846625766872,
+              0.6325,
+              0.07975460122699386,
+              0.085
+            ]
+          },
+          {
+            "char": "d",
+            "box": [
+              0.6411042944785276,
+              0.6325,
+              0.07975460122699386,
+              0.085
+            ]
+          },
+          {
+            "char": "i",
+            "box": [
+              0.7055214723926381,
+              0.64,
+              0.03680981595092025,
+              0.08
+            ]
+          },
+          {
+            "char": "n",
+            "box": [
+              0.7361963190184049,
+              0.645,
+              0.0736196319018405,
+              0.08
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadium": "Stadion Varteks",
+      "stadiumCity": "Varaždin",
+      "stadiumSource": "https://semafor.hns.family/natjecanja/114137140/supersport-hnl/",
+      "stadiumSameName": false,
+      "coordCandidate": null,
+      "coordVerified": false,
+      "stadiumNameChecked": true
+    }
+  ]
+}

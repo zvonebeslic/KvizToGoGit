@@ -24,3 +24,17 @@ For sides sharing the parent club's crest, use the same official crest with
 team/tier context and the correct venue. Do not publish incomplete entries or
 claim draft counts are verified. Only add the live game/menu/analytics once
 the checked dataset is ready. Preserve the existing flag quiz.
+
+### 2027-01-02 HNL review pass
+
+`reviewed/croatia.json` stores 10 official HNL crest source URLs, hashes and
+manually placed letter/number annotations. The masks were rendered and
+visually inspected on a contact sheet. The HNS 2026/27 fixture list confirms
+venue labels; Rudeš uses Velika Gorica's Gradski stadion, Dinamo and Lokomotiva
+share Maksimir, Osijek uses Opus Arena, and the HNS labels Rijeka's Rujevica
+ground "HNK Rijeka" (mask the name). Coordinate candidates still need explicit
+verification against the actual venues. The raw roster remains a draft.
+`visual-core.js` and `test-visual-core.js` provide and test reusable short
+answer matching, shared-club identities, edit-distance thresholds, and five
+ahead image loading with automatic retries. `stadium-candidates.py` generates
+a candidate-only cross-reference, not final stadium data.
