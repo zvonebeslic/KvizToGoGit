@@ -1,0 +1,1460 @@
+{
+  "status": "16 reviewed Allsvenskan 2027 entries, official club logos and venues including new 2027 names Mobill Stadion and Idrottsparken, masks visually checked",
+  "clubs": [
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "AIK",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/AIK/lo739j5e-aik.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/aik",
+      "crestSha256": "acb2bc821bcae7b05468455e8382f8a75901f99854bbe53db85843dc04991f1c",
+      "id": "se-2027-1",
+      "officialName": "AIK",
+      "answers": [
+        "AIK",
+        "AIK Solna",
+        "AIK Stockholm",
+        "AIK Fotboll"
+      ],
+      "stadium": "Strawberry Arena",
+      "stadiumSource": "https://www.aikfotboll.se/pressmeddelande/260424-aik-fotboll-forlanger-avtalet-for-nationalarenan-strawberry-arena-regulatorisk",
+      "coord": [
+        17.99989,
+        59.37279
+      ],
+      "coordSource": "https://mapcarta.com/32906434",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.293706,
+              0.575,
+              0.13986,
+              0.127778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.454545,
+              0.441667,
+              0.13986,
+              0.127778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.615385,
+              0.308333,
+              0.13986,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1891",
+            "box": [
+              0.573427,
+              0.633333,
+              0.328671,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "BK Häcken",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/BKH/lo70ljkw-bkh.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/bk-hacken",
+      "crestSha256": "380d9323db03d030ce6ced01655f154736f92e9ba28a9eb72eb40ca56a4b7418",
+      "id": "se-2027-2",
+      "officialName": "BK Häcken",
+      "answers": [
+        "BK Häcken",
+        "Häcken",
+        "Hacken",
+        "BK Hacken",
+        "Heken",
+        "Häcken Göteborg"
+      ],
+      "stadium": "Nordic Wellness Arena",
+      "stadiumSource": "https://bkhacken.se/sida/bravida-arena",
+      "coord": [
+        11.93056,
+        57.71917
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Nordic_Wellness_Arena",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.153571,
+              0.513889,
+              0.135714,
+              0.127778
+            ]
+          },
+          {
+            "char": "Ä",
+            "box": [
+              0.260714,
+              0.441667,
+              0.135714,
+              0.127778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.367857,
+              0.358333,
+              0.135714,
+              0.127778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.475,
+              0.275,
+              0.135714,
+              0.127778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.589286,
+              0.197222,
+              0.135714,
+              0.127778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.717857,
+              0.113889,
+              0.135714,
+              0.127778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Djurgårdens IF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/DIF/lo8dlmz8-Djurgrden.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/djurgardens-if",
+      "crestSha256": "b4ef683ea0e2838561525505b02338280595286ad508bb08197100fe3f8fffa8",
+      "id": "se-2027-3",
+      "officialName": "Djurgårdens IF",
+      "answers": [
+        "Djurgårdens IF",
+        "Djurgården",
+        "Djurgarden",
+        "Djurgardens IF",
+        "DIF",
+        "Jurgorden",
+        "Đurgorden"
+      ],
+      "stadium": "3Arena",
+      "stadiumSource": "https://www.dif.se/om-dif/vara-arenor/3arena",
+      "coord": [
+        18.08448,
+        59.2911
+      ],
+      "coordSource": "https://mapcarta.com/32906414",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.24026,
+              0.491667,
+              0.168831,
+              0.172222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.428571,
+              0.347222,
+              0.168831,
+              0.172222
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.616883,
+              0.180556,
+              0.168831,
+              0.172222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Falkenbergs FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/FFF/m4wm2mu1-FFF-logga-glow.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/falkenbergs-ff",
+      "crestSha256": "244930088d22c1d2672b0687ab486b0b1c2ed0dbd6b5791091ffc6fb1fdec19c",
+      "id": "se-2027-4",
+      "officialName": "Falkenbergs FF",
+      "answers": [
+        "Falkenbergs FF",
+        "Falkenberg",
+        "Falkenberg FF",
+        "FFF"
+      ],
+      "stadium": "Falcon Alkoholfri Arena",
+      "stadiumSource": "https://falkenbergsff.se/vart-fff/kontakt/",
+      "coord": [
+        12.51179,
+        56.89411
+      ],
+      "coordSource": "https://mapcarta.com/sv/R10213367",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "GAIS",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/GAIS/lo72z1bx-gais.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/gais",
+      "crestSha256": "d76158e50d573e0df5a0b070196464f6ef1a4e77a6c288f927f671245b03dfeb",
+      "id": "se-2027-5",
+      "officialName": "GAIS",
+      "answers": [
+        "GAIS",
+        "Gais Göteborg",
+        "GAIS Goteborg",
+        "Gajs"
+      ],
+      "stadium": "Gamla Ullevi",
+      "stadiumSource": "https://www.gais.se/klubben/om-gais",
+      "coord": [
+        11.98012,
+        57.70626
+      ],
+      "coordSource": "https://mapcarta.com/28743976",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.203593,
+              0.505556,
+              0.143713,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.209581,
+              0.277778,
+              0.143713,
+              0.133333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.652695,
+              0.277778,
+              0.143713,
+              0.133333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.652695,
+              0.505556,
+              0.143713,
+              0.133333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Hammarby IF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/HAM/lopo2qqr-hammarby-2.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/hammarby-if",
+      "crestSha256": "1f1068dce82fc128eb8c7ae2af2df38fd1156e4f38497768c74b3676e0212bc5",
+      "id": "se-2027-6",
+      "officialName": "Hammarby IF",
+      "answers": [
+        "Hammarby IF",
+        "Hammarby",
+        "Hammarbi",
+        "Bajen",
+        "HIF"
+      ],
+      "stadium": "3Arena",
+      "stadiumSource": "https://3arena.se/en/the-arena/home-teams/",
+      "coord": [
+        18.08448,
+        59.2911
+      ],
+      "coordSource": "https://mapcarta.com/32906414",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.383333,
+              0.276836,
+              0.066667,
+              0.124294
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.522222,
+              0.378531,
+              0.066667,
+              0.124294
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.655556,
+              0.502825,
+              0.066667,
+              0.124294
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IF Brommapojkarna",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IFBP/le8buz9z-BPlogoguldtransparent.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/if-brommapojkarna",
+      "crestSha256": "8c6d0588957b0ff0cf7377e20f4346f9c150652a5c12427ba2f8bc4f6d1b3675",
+      "id": "se-2027-7",
+      "officialName": "IF Brommapojkarna",
+      "answers": [
+        "IF Brommapojkarna",
+        "Brommapojkarna",
+        "Brommapojkarna IF",
+        "Bromapojkarna",
+        "BP"
+      ],
+      "stadium": "Grimsta IP",
+      "stadiumSource": "https://bpfotboll.se/forening/sasongskort-2027-sakra-din-plats-pa-grimsta/",
+      "coord": [
+        17.85197,
+        59.36229
+      ],
+      "coordSource": "https://mapcarta.com/28024356",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.186131,
+              0.569444,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.222628,
+              0.619444,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.273723,
+              0.647222,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.317518,
+              0.675,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.368613,
+              0.691667,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.419708,
+              0.702778,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.470803,
+              0.702778,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.521898,
+              0.702778,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.580292,
+              0.691667,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.631387,
+              0.675,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.675182,
+              0.647222,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.718978,
+              0.619444,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.755474,
+              0.586111,
+              0.065693,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.784672,
+              0.552778,
+              0.065693,
+              0.061111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IF Elfsborg",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IFE/lo70p360-ife.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/if-elfsborg",
+      "crestSha256": "e56682be339fac3df23cff0c0a13b0139e1d1e4ae018b982a1659aea644ba1f8",
+      "id": "se-2027-8",
+      "officialName": "IF Elfsborg",
+      "answers": [
+        "IF Elfsborg",
+        "Elfsborg",
+        "Elfsborg Borås",
+        "Elfsborg Boras"
+      ],
+      "stadium": "Borås Arena",
+      "stadiumSource": "https://elfsborg.se/2026/12/24/god-jul-onskar-if-elfsborg-2/",
+      "coord": [
+        12.93477,
+        57.73434
+      ],
+      "coordSource": "https://mapcarta.com/W38051824",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.208333,
+              0.387417,
+              0.216667,
+              0.311258
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.316667,
+              0.5,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.366667,
+              0.5,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.422222,
+              0.44702,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.488889,
+              0.380795,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.555556,
+              0.347682,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.627778,
+              0.31457,
+              0.088889,
+              0.152318
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.722222,
+              0.360927,
+              0.088889,
+              0.152318
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IFK Göteborg",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/GBG/lo8dlo50-ifkgoteborgfotboll.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ifk-goteborg",
+      "crestSha256": "0f1959bf7db5ddb870281cbf91ad61f8ca9a0d4d0a86b616a675f4f6f5de2465",
+      "id": "se-2027-9",
+      "officialName": "IFK Göteborg",
+      "answers": [
+        "IFK Göteborg",
+        "Göteborg",
+        "Goteborg",
+        "Geteborg",
+        "IFK Goteborg"
+      ],
+      "stadium": "Gamla Ullevi",
+      "stadiumSource": "https://ifkgoteborg.se/nyheter/nyheter/2026/allt-om-arskort-2027/",
+      "coord": [
+        11.98012,
+        57.70626
+      ],
+      "coordSource": "https://mapcarta.com/28743976",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IFK Norrköping",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/NOR/lo70rrkn-nor.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ifk-norrkoping",
+      "crestSha256": "a4cafda5ae830f94a2a8ae44dbdd56e3d715db9aa18bb453bd3e9c8085d187b1",
+      "id": "se-2027-10",
+      "officialName": "IFK Norrköping",
+      "answers": [
+        "IFK Norrköping",
+        "Norrköping",
+        "Norrkoping",
+        "Norčeping",
+        "Norceping",
+        "IFK Norrkoping"
+      ],
+      "stadium": "Idrottsparken",
+      "stadiumSource": "https://ifknorrkoping.se/idrottsparken-for-evigt/",
+      "coord": [
+        16.173,
+        58.58428
+      ],
+      "coordSource": "https://mapcarta.com/32906480",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.189542,
+              0.6,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.287582,
+              0.572222,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.366013,
+              0.533333,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.437908,
+              0.5,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.51634,
+              0.455556,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ö",
+            "box": [
+              0.581699,
+              0.411111,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.653595,
+              0.372222,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.712418,
+              0.327778,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.777778,
+              0.272222,
+              0.104575,
+              0.111111
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.843137,
+              0.216667,
+              0.104575,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IK Sirius",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IKS/lo70q4e1-iks.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ik-sirius",
+      "crestSha256": "c46d2d03b426546e727de18bdea9f812a2ec46f0552b7f42e3acbb3f58fc4a3a",
+      "id": "se-2027-11",
+      "officialName": "IK Sirius",
+      "answers": [
+        "IK Sirius",
+        "Sirius",
+        "IK Sirius FK",
+        "Sirius Uppsala"
+      ],
+      "stadium": "Studenternas",
+      "stadiumSource": "https://www.siriusfotboll.se/matchdag/studenternas/",
+      "coord": [
+        17.64557434,
+        59.84931912
+      ],
+      "coordSource": "https://www.openstreetmap.org/way/281425374",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.070866,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.213911,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.356955,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.643045,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.786089,
+              0.066667,
+              0.143045,
+              0.177778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.110236,
+              0.305556,
+              0.19685,
+              0.1
+            ]
+          },
+          {
+            "char": "07",
+            "box": [
+              0.685039,
+              0.305556,
+              0.19685,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Kalmar FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/KFF/lg28qjru-kalmarff_2023_emblem.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/kalmar-ff",
+      "crestSha256": "ea72432d490909f7c290c43db4ac2529affedd41fda20a0cf4697ba5c8a40f5f",
+      "id": "se-2027-12",
+      "officialName": "Kalmar FF",
+      "answers": [
+        "Kalmar FF",
+        "Kalmar"
+      ],
+      "stadium": "Guldfågeln Arena",
+      "stadiumSource": "https://allsvenskan.se/lagen/kalmar-ff",
+      "coord": [
+        16.3148,
+        56.69068
+      ],
+      "coordSource": "https://mapcarta.com/sv/R1374647",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.186111,
+              0.255682,
+              0.105556,
+              0.147727
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.275,
+              0.295455,
+              0.105556,
+              0.147727
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.363889,
+              0.318182,
+              0.105556,
+              0.147727
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.463889,
+              0.318182,
+              0.105556,
+              0.147727
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.563889,
+              0.289773,
+              0.105556,
+              0.147727
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.669444,
+              0.25,
+              0.105556,
+              0.147727
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Malmö FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/MFF/lo70qypl-mff.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/malmo-ff",
+      "crestSha256": "3d916474f1e57d7daab97f9a8b97d793a37784db142d9869e0becbda349f5383",
+      "id": "se-2027-13",
+      "officialName": "Malmö FF",
+      "answers": [
+        "Malmö FF",
+        "Malmö",
+        "Malmo",
+        "Malme",
+        "Malmo FF",
+        "MFF"
+      ],
+      "stadium": "Mobill Stadion",
+      "stadiumSource": "https://www.mff.se/nyheter/mobill-blir-ny-namnpartner-till-stadion-2026-12-02/",
+      "coord": [
+        12.98772,
+        55.5837
+      ],
+      "coordSource": "https://mapcarta.com/W175446799",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.237288,
+              0.072222,
+              0.177966,
+              0.1
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.415254,
+              0.072222,
+              0.177966,
+              0.1
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.59322,
+              0.072222,
+              0.177966,
+              0.1
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.004237,
+              0.686111,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.139831,
+              0.719444,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.266949,
+              0.741667,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.385593,
+              0.736111,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "Ö",
+            "box": [
+              0.54661,
+              0.702778,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.716102,
+              0.686111,
+              0.144068,
+              0.127778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.834746,
+              0.652778,
+              0.144068,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Mjällby AIF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/MAIF/lfsbc2d2-Mjallby.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/mjallby-aif",
+      "crestSha256": "3caa9932895363d59fd721938b41c744828c91f3ec6241e16b37d0ff88a3ca8c",
+      "id": "se-2027-14",
+      "officialName": "Mjällby AIF",
+      "answers": [
+        "Mjällby AIF",
+        "Mjällby",
+        "Mjallby",
+        "Mjellby",
+        "Mjelbi",
+        "MAIF"
+      ],
+      "stadium": "Strandvallen",
+      "stadiumSource": "https://maif.se/2026/12/02/nu-slapps-arskorten-till-sasongen-2027/",
+      "coord": [
+        14.71705,
+        56.01213
+      ],
+      "coordSource": "https://mapcarta.com/de/W56685974",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.194444,
+              0.375,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.283333,
+              0.423611,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "Ä",
+            "box": [
+              0.366667,
+              0.444444,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.45,
+              0.458333,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.55,
+              0.458333,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.633333,
+              0.430556,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.722222,
+              0.395833,
+              0.088889,
+              0.152778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.35,
+              0.631944,
+              0.1,
+              0.131944
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.45,
+              0.631944,
+              0.1,
+              0.131944
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.55,
+              0.631944,
+              0.1,
+              0.131944
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Västerås SK",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/VSK/llcaaiyn-vsk.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/vasteras-sk",
+      "crestSha256": "dee823e12ae5abcd7975959d390bf9b3589649736e006f12eb6f8cd0ef6abbcd",
+      "id": "se-2027-15",
+      "officialName": "Västerås SK",
+      "answers": [
+        "Västerås SK",
+        "Västerås",
+        "Vasteras",
+        "Vesteros",
+        "VSK"
+      ],
+      "stadium": "Hitachi Energy Arena",
+      "stadiumSource": "https://www.vskfotboll.nu/vasteras-stad-investerar-i-hitachi-energy-arena/",
+      "coord": [
+        16.53069,
+        59.62754
+      ],
+      "coordSource": "https://mapcarta.com/W172455934",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.33908,
+              0.266667,
+              0.111111,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.450192,
+              0.266667,
+              0.111111,
+              0.1
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.561303,
+              0.266667,
+              0.111111,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.068966,
+              0.427778,
+              0.137931,
+              0.094444
+            ]
+          },
+          {
+            "char": "04",
+            "box": [
+              0.781609,
+              0.427778,
+              0.137931,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Örgryte IS",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/OIS/me1h9yq7-ois2026.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/orgryte-is",
+      "crestSha256": "fe4b38180b39bf79aed503acb4d7a7ffbce7cbb5e3236d06af3cb0f8839b30b3",
+      "id": "se-2027-16",
+      "officialName": "Örgryte IS",
+      "answers": [
+        "Örgryte IS",
+        "Örgryte",
+        "Orgryte",
+        "Orgrite",
+        "ÖIS",
+        "OIS"
+      ],
+      "stadium": "Gamla Ullevi",
+      "stadiumSource": "https://allsvenskan.se/nyheter/orgryte-is-blir-kvar-i-allsvenskan/",
+      "coord": [
+        11.98012,
+        57.70626
+      ],
+      "coordSource": "https://mapcarta.com/28743976",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ö",
+            "box": [
+              0.355556,
+              0.366667,
+              0.092593,
+              0.183333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.448148,
+              0.366667,
+              0.092593,
+              0.183333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.540741,
+              0.366667,
+              0.092593,
+              0.183333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
