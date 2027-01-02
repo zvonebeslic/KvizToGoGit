@@ -1,0 +1,2227 @@
+{
+  "status": "18 current-season club crests and exact stadiums reviewed against official league; all masked renderings inspected.",
+  "clubs": [
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "ADO Den Haag",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/ado-den-haag/ADODenHaag_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "WerkTalent Stadion",
+      "clubWebsite": "https://adodenhaag.nl/nl/tickets/kaartverkoop",
+      "id": "nl-2026-1",
+      "officialName": "ADO Den Haag",
+      "answers": [
+        "ADO Den Haag",
+        "ADO",
+        "Den Haag",
+        "Den Hag",
+        "ADO Hag",
+        "ADO The Hague",
+        "Hag"
+      ],
+      "crestSha256": "1388fede69229557932283bd3e5798f519b8d9614967f4093598b1adb0b09372",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.255556,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.304444,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.353333,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.402222,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.451111,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.548889,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.597778,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.646667,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.695556,
+              0.588889,
+              0.048889,
+              0.061111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1905",
+            "box": [
+              0.444444,
+              0.838889,
+              0.111111,
+              0.05
+            ]
+          }
+        ]
+      },
+      "coord": [
+        4.38293,
+        52.06277
+      ],
+      "coordSource": "https://mapcarta.com/W962685696",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Ajax",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/ajax/Ajax_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Johan Cruijff ArenA",
+      "clubWebsite": "https://www.ajax.nl/fans/kaartverkoop/",
+      "id": "nl-2026-2",
+      "officialName": "Ajax",
+      "answers": [
+        "Ajax",
+        "Ajax Amsterdam",
+        "Ajaks",
+        "Ajaks Amsterdam",
+        "AFC Ajax",
+        "Ajax AFC",
+        "Ajax Amsterdám"
+      ],
+      "crestSha256": "799ffad4b58cec3541ca243750b31b9672a54866c7104b875e60e5d96fa4eafd",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.094444,
+              0.516667,
+              0.133333,
+              0.166667
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.105556,
+              0.3,
+              0.133333,
+              0.166667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.25,
+              0.116667,
+              0.133333,
+              0.166667
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.477778,
+              0.05,
+              0.133333,
+              0.166667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.942,
+        52.31436
+      ],
+      "coordSource": "https://mapcarta.com/25433994",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "AZ",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/az/AZ_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "AFAS Stadion",
+      "clubWebsite": "https://www.az.nl/wedstrijden/tickets",
+      "id": "nl-2026-3",
+      "officialName": "AZ Alkmaar",
+      "answers": [
+        "AZ",
+        "AZ Alkmaar",
+        "Alkmaar",
+        "AZ Alkmar",
+        "Alkmar"
+      ],
+      "crestSha256": "3dde0016ad743b4e6c9db80579b19812425b3a31e18f9b7bbc9a0e922e03ca42",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        4.74206,
+        52.61281
+      ],
+      "coordSource": "https://mapcarta.com/W712632609",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Excelsior Rotterdam",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/excelsior-rotterdam/ExcelsiorRotterdam_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Stadion Woudestein",
+      "clubWebsite": "https://excelsiorrotterdam.nl/supporters/kaartverkoop/",
+      "id": "nl-2026-4",
+      "officialName": "Excelsior Rotterdam",
+      "answers": [
+        "Excelsior Rotterdam",
+        "Excelsior",
+        "Ekscelsior",
+        "Ekselsior",
+        "Excelsior Roterdam"
+      ],
+      "crestSha256": "1522a7aac814ec290dbd26150390d2c2eca74e2a29158765038c7ea90bf00b96",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.197222,
+              0.25,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.269444,
+              0.172222,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.347222,
+              0.127778,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.441667,
+              0.111111,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.530556,
+              0.111111,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.613889,
+              0.138889,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.697222,
+              0.188889,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.758333,
+              0.255556,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.802778,
+              0.327778,
+              0.083333,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.188889,
+              0.636111,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.25,
+              0.691667,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.311111,
+              0.736111,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.383333,
+              0.763889,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.466667,
+              0.775,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.55,
+              0.769444,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.633333,
+              0.741667,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.705556,
+              0.697222,
+              0.077778,
+              0.105556
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.766667,
+              0.636111,
+              0.077778,
+              0.105556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.111111,
+              0.466667,
+              0.111111,
+              0.072222
+            ]
+          },
+          {
+            "char": "02",
+            "box": [
+              0.766667,
+              0.466667,
+              0.122222,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "coord": [
+        4.52054,
+        51.91707
+      ],
+      "coordSource": "https://mapcarta.com/W19840836",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Groningen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-groningen/fc_groningen_logo_2026.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Euroborg",
+      "clubWebsite": "https://tickets.fcgroningen.nl/",
+      "id": "nl-2026-5",
+      "officialName": "FC Groningen",
+      "answers": [
+        "FC Groningen",
+        "Groningen",
+        "Groningen FC",
+        "Groningem",
+        "Hroningen"
+      ],
+      "crestSha256": "cb4ebaa0f1bb56edf87f35a64315cea8dc38cae48f02789ac5e85cc6bbc5eada",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.247222,
+              0.775,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.313889,
+              0.802778,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.380556,
+              0.819444,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.447222,
+              0.836111,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.513889,
+              0.830556,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.580556,
+              0.813889,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.647222,
+              0.786111,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.708333,
+              0.741667,
+              0.072222,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.763889,
+              0.691667,
+              0.072222,
+              0.105556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        6.59153,
+        53.20613
+      ],
+      "coordSource": "https://mapcarta.com/W268957094",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Twente",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-twente/FCTwente_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Grolsch Veste",
+      "clubWebsite": "https://kaartverkoop.fctwente.nl/dashboard",
+      "id": "nl-2026-6",
+      "officialName": "FC Twente",
+      "answers": [
+        "FC Twente",
+        "Twente",
+        "Tvente",
+        "FC Tvente",
+        "Twente Enschede",
+        "Twente Enšede"
+      ],
+      "crestSha256": "96c361ceb6fd88c908d3f4923460d1c53609de81a1b696278b5288df82a17b1b",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.338889,
+              0.127778,
+              0.077778,
+              0.088889
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.416667,
+              0.111111,
+              0.077778,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5,
+              0.111111,
+              0.077778,
+              0.088889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.572222,
+              0.122222,
+              0.077778,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.644444,
+              0.133333,
+              0.077778,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.722222,
+              0.161111,
+              0.077778,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1965",
+            "box": [
+              0.4,
+              0.755556,
+              0.216667,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "coord": [
+        6.83778,
+        52.23647
+      ],
+      "coordSource": "https://mapcarta.com/W166822622",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "FC Utrecht",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fc-utrecht/FCUtrecht_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Stadion Galgenwaard",
+      "clubWebsite": "https://fcutrecht.nl/teams/selectie/programma/",
+      "id": "nl-2026-7",
+      "officialName": "FC Utrecht",
+      "answers": [
+        "FC Utrecht",
+        "Utrecht",
+        "Utreht",
+        "FC Utreht",
+        "Utrecht FC"
+      ],
+      "crestSha256": "9da6b81b6a3657cf9f1843d0699380dcf220b626e5718069d323a629ee48d144",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.227778,
+              0.558333,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3,
+              0.486111,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.372222,
+              0.408333,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.45,
+              0.336111,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.522222,
+              0.263889,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.594444,
+              0.191667,
+              0.111111,
+              0.138889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.677778,
+              0.119444,
+              0.111111,
+              0.138889
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        5.14574,
+        52.07837
+      ],
+      "coordSource": "https://mapcarta.com/25433980",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Feyenoord",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/feyenoord/Feyenoord_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Kuip",
+      "clubWebsite": "https://tickets.feyenoord.nl/dashboard",
+      "id": "nl-2026-8",
+      "officialName": "Feyenoord",
+      "answers": [
+        "Feyenoord",
+        "Feyenoord Rotterdam",
+        "Feijenoord",
+        "Fejenord",
+        "Feyenord",
+        "Fejenord Roterdam"
+      ],
+      "crestSha256": "c359599dd2a145e33d9a4696746478bda2d0a87d20d29d3038df787faa1881b5",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.075,
+              0.258333,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.141667,
+              0.197222,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.225,
+              0.141667,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.302778,
+              0.102778,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.386111,
+              0.075,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.475,
+              0.069444,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.569444,
+              0.086111,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.647222,
+              0.136111,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.725,
+              0.213889,
+              0.105556,
+              0.127778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.083333,
+              0.616667,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.15,
+              0.688889,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.233333,
+              0.738889,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.327778,
+              0.772222,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.427778,
+              0.783333,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.522222,
+              0.772222,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.611111,
+              0.738889,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.688889,
+              0.683333,
+              0.1,
+              0.122222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.755556,
+              0.605556,
+              0.1,
+              0.122222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.52323,
+        51.89386
+      ],
+      "coordSource": "https://mapcarta.com/W54096891",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Fortuna Sittard",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/fortuna-sittard/FortunaSittard_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Fortuna Sittard Stadion",
+      "clubWebsite": "https://fortunasittard.nl/info/tickets",
+      "id": "nl-2026-9",
+      "officialName": "Fortuna Sittard",
+      "answers": [
+        "Fortuna Sittard",
+        "Fortuna",
+        "Fortuna Sitard",
+        "Sittard",
+        "Sitard"
+      ],
+      "crestSha256": "0683a42515c1c2e9b57ca02b19e6b1bd02c3621c3c0a798a41bc0e1105e47e28",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.175,
+              0.727778,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.230556,
+              0.783333,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.302778,
+              0.816667,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.369444,
+              0.844444,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.441667,
+              0.861111,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.513889,
+              0.861111,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.586111,
+              0.838889,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.619444,
+              0.811111,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.675,
+              0.772222,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.719444,
+              0.727778,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.758333,
+              0.677778,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.791667,
+              0.622222,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.802778,
+              0.561111,
+              0.072222,
+              0.111111
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.825,
+              0.494444,
+              0.072222,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        5.84345,
+        50.99211
+      ],
+      "coordSource": "https://mapcarta.com/W1052612648",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Go Ahead Eagles",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/go-ahead-eagles/GoAheadEagles_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "De Adelaarshorst",
+      "clubWebsite": "https://www.ga-eagles.nl/wedstrijdbezoek/",
+      "id": "nl-2026-10",
+      "officialName": "Go Ahead Eagles",
+      "answers": [
+        "Go Ahead Eagles",
+        "Go Ahead",
+        "Eagles",
+        "Go Ahed Igls",
+        "Go Ahed Eagles"
+      ],
+      "crestSha256": "616336f8198a38d6e76eceb0981ac12b7f916defbacb24a2b11fb6727601d381",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.166667,
+              0.230556,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.222222,
+              0.213889,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.277778,
+              0.197222,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.327778,
+              0.191667,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.383333,
+              0.186111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.438889,
+              0.180556,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.494444,
+              0.186111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.55,
+              0.186111,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.605556,
+              0.191667,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.661111,
+              0.202778,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.716667,
+              0.208333,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.772222,
+              0.225,
+              0.055556,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.816667,
+              0.236111,
+              0.055556,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        6.17266,
+        52.26041
+      ],
+      "coordSource": "https://mapcarta.com/W1140359560",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "N.E.C. Nijmegen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/nec-nijmegen/NEC_Nijmegen_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Goffertstadion",
+      "clubWebsite": "https://www.nec-nijmegen.nl/supporters-1/wedstrijdbezoek.htm",
+      "id": "nl-2026-11",
+      "officialName": "N.E.C. Nijmegen",
+      "answers": [
+        "N.E.C. Nijmegen",
+        "NEC Nijmegen",
+        "NEC",
+        "Nijmegen",
+        "Nimegen",
+        "Najmegen",
+        "NEC Nimegen"
+      ],
+      "crestSha256": "575f42221cd164d504bd17a756cea0c8ccdefd30b2c88b930759a0ca3f1e3a92",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.188889,
+              0.433333,
+              0.209259,
+              0.227778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.398148,
+              0.433333,
+              0.209259,
+              0.227778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.607407,
+              0.433333,
+              0.209259,
+              0.227778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.277778,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.335417,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.393056,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.450694,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.508333,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.565972,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.623611,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.68125,
+              0.733333,
+              0.057639,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1900",
+            "box": [
+              0.433333,
+              0.8,
+              0.122222,
+              0.033333
+            ]
+          }
+        ]
+      },
+      "coord": [
+        5.83721,
+        51.82243
+      ],
+      "coordSource": "https://mapcarta.com/W663046810",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "PEC Zwolle",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/pec-zwolle/PECZwolle_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "MAC³PARK Stadion",
+      "clubWebsite": "https://peczwolle.nl/kaartverkoopinformatie",
+      "id": "nl-2026-12",
+      "officialName": "PEC Zwolle",
+      "answers": [
+        "PEC Zwolle",
+        "PEC",
+        "Zwolle",
+        "Zvole",
+        "PEC Zvole",
+        "Zwolle PEC"
+      ],
+      "crestSha256": "d83fa5282fe61b8c639a2f1e67a536f5eb4f6820c83dfd2be90c27f779651f3b",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.172222,
+              0.116667,
+              0.066667,
+              0.122222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.238889,
+              0.116667,
+              0.066667,
+              0.122222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.305556,
+              0.116667,
+              0.066667,
+              0.122222
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.405556,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.475926,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.546296,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.616667,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.687037,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.757407,
+              0.116667,
+              0.07037,
+              0.122222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        6.12114,
+        52.51633
+      ],
+      "coordSource": "https://mapcarta.com/nl/R21435851",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "PSV",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/psv/PSV_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Philips Stadion",
+      "clubWebsite": "https://ticketshop.psv.nl/",
+      "id": "nl-2026-13",
+      "officialName": "PSV Eindhoven",
+      "answers": [
+        "PSV",
+        "PSV Eindhoven",
+        "Eindhoven",
+        "Ajndhoven",
+        "PSV Ajndhoven"
+      ],
+      "crestSha256": "9b088e685b3ca4086fa3562ea1372cb6bf3e73d5ec0fb520047153ea8461c337",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.333333,
+              0.4,
+              0.109259,
+              0.138889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.442593,
+              0.4,
+              0.109259,
+              0.138889
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.551852,
+              0.4,
+              0.109259,
+              0.138889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1913",
+            "box": [
+              0.516667,
+              0.761111,
+              0.144444,
+              0.061111
+            ]
+          }
+        ]
+      },
+      "coord": [
+        5.46739,
+        51.44171
+      ],
+      "coordSource": "https://mapcarta.com/25736900",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "SC Cambuur",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sc-cambuur/SCCambuur_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Kooi Stadion",
+      "clubWebsite": "https://cambuur.nl/thuiswedstrijden/",
+      "id": "nl-2026-14",
+      "officialName": "SC Cambuur",
+      "answers": [
+        "SC Cambuur",
+        "Cambuur",
+        "Kambur",
+        "Cambuur Leeuwarden",
+        "SC Kambur"
+      ],
+      "crestSha256": "93d06338dd7ea00586b77f0ca3f638242f0206d24b1075260caf95624edc92d2",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.338889,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.404762,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.470635,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.536508,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.602381,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.668254,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.734127,
+              0.094444,
+              0.065873,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        5.76836,
+        53.20048
+      ],
+      "coordSource": "https://mapcarta.com/W1307980157",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "SC Heerenveen",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sc-heerenveen/scHeerenveen_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Abe Lenstra Stadion",
+      "clubWebsite": "https://tickets.sc-heerenveen.nl/dashboard",
+      "id": "nl-2026-15",
+      "officialName": "sc Heerenveen",
+      "answers": [
+        "sc Heerenveen",
+        "SC Heerenveen",
+        "Heerenveen",
+        "Herenven",
+        "Herenveen",
+        "Herenvejn",
+        "Heerenven"
+      ],
+      "crestSha256": "1f4cc9f9c0083081f763563172028d2907893792b6202d2a9b23404b35c917bd",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.283333,
+              0.458333,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.338889,
+              0.441667,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.394444,
+              0.425,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.45,
+              0.408333,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.511111,
+              0.391667,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.566667,
+              0.369444,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.622222,
+              0.358333,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.677778,
+              0.341667,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.733333,
+              0.330556,
+              0.055556,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.783333,
+              0.313889,
+              0.055556,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        5.93616,
+        52.95868
+      ],
+      "coordSource": "https://mapcarta.com/W44966221",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Sparta Rotterdam",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/sparta-rotterdam/SpartaRotterdam_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Spartastadion Het Kasteel",
+      "clubWebsite": "https://www.sparta-rotterdam.nl/clubliefde/ticketinformatie/",
+      "id": "nl-2026-16",
+      "officialName": "Sparta Rotterdam",
+      "answers": [
+        "Sparta Rotterdam",
+        "Sparta",
+        "Sparta Roterdam",
+        "Sparta Roterdam FC"
+      ],
+      "crestSha256": "0965fafa56451ee4ddd374e842d887c5b815fc7964931d4292ff1735dfc273a8",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.161111,
+              0.652778,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.233333,
+              0.719444,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.305556,
+              0.758333,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.377778,
+              0.786111,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.461111,
+              0.791667,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.544444,
+              0.786111,
+              0.088889,
+              0.116667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.675,
+              0.758333,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.725,
+              0.725,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.758333,
+              0.691667,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.786111,
+              0.641667,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.819444,
+              0.597222,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.841667,
+              0.558333,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.852778,
+              0.513889,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.863889,
+              0.475,
+              0.05,
+              0.061111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.863889,
+              0.436111,
+              0.05,
+              0.061111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "coord": [
+        4.43355,
+        51.91946
+      ],
+      "coordSource": "https://mapcarta.com/W275123728",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Telstar",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/telstar/Telstar_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "BUKO Stadion",
+      "clubWebsite": "https://sctelstar.nl/tickets-informatie/tickets-prijzen",
+      "id": "nl-2026-17",
+      "officialName": "Telstar",
+      "answers": [
+        "Telstar",
+        "SC Telstar",
+        "Telstar Velsen"
+      ],
+      "crestSha256": "4c822367ba5d35549943a8a87c537d685afc29eb407bda624a04e53d1d3e907f",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.338889,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.385714,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.43254,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.479365,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.52619,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.573016,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.619841,
+              0.544444,
+              0.046825,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.344444,
+              0.794444,
+              0.15,
+              0.111111
+            ]
+          },
+          {
+            "char": "63",
+            "box": [
+              0.583333,
+              0.772222,
+              0.127778,
+              0.133333
+            ]
+          }
+        ]
+      },
+      "coord": [
+        4.63492,
+        52.45522
+      ],
+      "coordSource": "https://mapcarta.com/W482698293",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true
+    },
+    {
+      "country": "NL",
+      "competitionCountry": "NL",
+      "tier": 1,
+      "league": "Eredivisie",
+      "name": "Willem II",
+      "crestSource": "https://eredivisie.b-cdn.net/production/clubs/willem-ii/WillemII_Logo.png",
+      "rosterSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadiumSource": "https://eredivisie.nl/competitie/tickets/",
+      "stadium": "Koning Willem II Stadion",
+      "clubWebsite": "https://www.willem-ii.nl/wedstrijdbezoek",
+      "id": "nl-2026-18",
+      "officialName": "Willem II",
+      "answers": [
+        "Willem II",
+        "Willem 2",
+        "Willem",
+        "Vilem II",
+        "Willem Tilburg",
+        "Willem 2 Tilburg",
+        "Vilem 2"
+      ],
+      "crestSha256": "a45f2387fe28ba182c532e884091c24ce8dbdaef0d0ad8266083ef9a07258071",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "coord": [
+        5.06681,
+        51.54268
+      ],
+      "coordSource": "https://mapcarta.com/W568445979",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "maskReviewed": true,
+      "stadiumSameName": true
+    }
+  ]
+}
