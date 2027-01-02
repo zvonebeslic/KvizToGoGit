@@ -1,0 +1,1221 @@
+{
+  "season": "2026/27",
+  "clubs": [
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Otrant-Olympic",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/otrant-olympic-48012/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/48012_-1631662978_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "ad3d24c15ad101c554bb526dbc7b36981bd1051507401b2ee61fd246750c4833",
+      "id": "me-2026-1",
+      "officialName": "FK Otrant-Olympic",
+      "answers": [
+        "FK Otrant-Olympic",
+        "Otrant Olympic",
+        "Otrant Olimpik",
+        "Otrant",
+        "Otrant-Olimpik"
+      ],
+      "stadium": "Stadion Velika plaža",
+      "coord": [
+        19.24389,
+        41.9125
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Stadion_Olympic",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "O",
+            "box": [
+              0.129032,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.182382,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.235732,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.289082,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.342432,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.395782,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.449132,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.502481,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.555831,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.609181,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.662531,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.715881,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.769231,
+              0.24,
+              0.05335,
+              0.1
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Budućnost Podgorica",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/buducnost-40063/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40063_e39cadc0-5ef6-4b73-b8ef-d4c4e17c24e7_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "26965bf4654cc26e2c181b1865b474f73adc886c6ca9c164281d8f83abadc4ff",
+      "id": "me-2026-2",
+      "officialName": "FK Budućnost Podgorica",
+      "answers": [
+        "FK Budućnost Podgorica",
+        "Budućnost",
+        "Buducnost",
+        "Budućnost Podgorica",
+        "Buducnost Podgorica"
+      ],
+      "stadium": "Gradski stadion Podgorica",
+      "coord": [
+        19.26451,
+        42.44473
+      ],
+      "coordSource": "https://mapcarta.com/W153735656",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.046512,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.145995,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.245478,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.344961,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "Ć",
+            "box": [
+              0.444444,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.543928,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.643411,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.742894,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.842377,
+              0.346667,
+              0.099483,
+              0.106667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1925",
+            "box": [
+              0.569767,
+              0.48,
+              0.232558,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Dečić",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/decic-40071/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/2d/6/_resized/2d6c6ae3c31b6543fdefaf6662a9d9c4814059a3_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "a569f0b6936667bf77d1ac3e760d75f88f17a19b90eb147ae16f826ab885ab9c",
+      "id": "me-2026-3",
+      "officialName": "FK Dečić",
+      "answers": [
+        "FK Dečić",
+        "Dečić",
+        "Decic",
+        "Dečić Tuzi",
+        "Deciqi",
+        "Deçiqi"
+      ],
+      "stadium": "Arena Besa",
+      "coord": [
+        19.3258,
+        42.36096
+      ],
+      "coordSource": "https://mapcarta.com/de/W282543253",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.064516,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.136201,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "Č",
+            "box": [
+              0.207885,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.27957,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "Ć",
+            "box": [
+              0.351254,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.494624,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.566308,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "Ç",
+            "box": [
+              0.637993,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.709677,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "Q",
+            "box": [
+              0.781362,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.853047,
+              0.046667,
+              0.071685,
+              0.086667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Mornar Bar",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/mornar-40052/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40052_-1631605193_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "dad5b0dfae78c950c13eca344f5eb37c93d5b9317d003ed7768f054f4662e1ab",
+      "id": "me-2026-4",
+      "officialName": "FK Mornar Bar",
+      "answers": [
+        "FK Mornar Bar",
+        "Mornar",
+        "Mornar Bar"
+      ],
+      "stadium": "SRC Topolica",
+      "coord": [
+        19.09002,
+        42.10455
+      ],
+      "coordSource": "https://mapcarta.com/W167251197",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.064103,
+              0.453333,
+              0.128205,
+              0.133333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.41453,
+              0.453333,
+              0.128205,
+              0.133333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.594017,
+              0.453333,
+              0.128205,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.747863,
+              0.453333,
+              0.128205,
+              0.133333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.867521,
+              0.453333,
+              0.128205,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1923",
+            "box": [
+              0.581197,
+              0.133333,
+              0.367521,
+              0.113333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "OFK Petrovac",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/petrovac-40059/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/40059_1365087002835.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "c835989c2d4153ff6f4b8c558a904a5a0c57671eabfddd8b74e28c7697bc4e4e",
+      "id": "me-2026-5",
+      "officialName": "OFK Petrovac",
+      "answers": [
+        "OFK Petrovac",
+        "Petrovac"
+      ],
+      "stadium": "Stadion Mitar Mićo Goliš",
+      "coord": [
+        18.94615,
+        42.20353
+      ],
+      "coordSource": "https://mapcarta.com/W56215280",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.36,
+              0.823333,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.446667,
+              0.843333,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.52,
+              0.85,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.586667,
+              0.836667,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.653333,
+              0.816667,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.726667,
+              0.79,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.793333,
+              0.75,
+              0.08,
+              0.086667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.84,
+              0.703333,
+              0.08,
+              0.086667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Sutjeska Nikšić",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/sutjeska-40054/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40054_963413208_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "1bc2bcf17562f73a208f4a5f795da1a371f5eaee999facc5c991c6eeaeb9a03c",
+      "id": "me-2026-6",
+      "officialName": "FK Sutjeska Nikšić",
+      "answers": [
+        "FK Sutjeska Nikšić",
+        "Sutjeska",
+        "Sutjeska Nikšić",
+        "Sutjeska Niksic"
+      ],
+      "stadium": "Gradski stadion Nikšić",
+      "coord": [
+        18.95376,
+        42.78491
+      ],
+      "coordSource": "https://mapcarta.com/W211260826",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.26,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.331667,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.403333,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.475,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.546667,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.618333,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.69,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.761667,
+              0.633333,
+              0.071667,
+              0.08
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1920",
+            "box": [
+              0.373333,
+              0.8,
+              0.28,
+              0.106667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Jezero Plav",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/jezero-40064/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40064_233b0684-f8fd-44ab-8772-41e41ca62cfa_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "b35caadd71d6e4039767ea2d3e5cb0ff27069515f8dc6f0b02ad2eb7a82786d1",
+      "id": "me-2026-7",
+      "officialName": "FK Jezero Plav",
+      "answers": [
+        "FK Jezero Plav",
+        "Jezero",
+        "Jezero Plav"
+      ],
+      "stadium": "Gradski stadion Berane",
+      "coord": [
+        19.86628,
+        42.84337
+      ],
+      "coordSource": "https://mapcarta.com/W56947959",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "J",
+            "box": [
+              0.409091,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.483586,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.558081,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.632576,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.707071,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.781566,
+              0.093333,
+              0.074495,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1934",
+            "box": [
+              0.674242,
+              0.486667,
+              0.19697,
+              0.08
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Bokelj Kotor",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/bokelj-sbbet-40068/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40068_2008964861_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "386fbca881df80057f90d97faef8c9a29cfc4794c5fbaf2a0b946694432b5e9f",
+      "id": "me-2026-8",
+      "officialName": "FK Bokelj Kotor",
+      "answers": [
+        "FK Bokelj Kotor",
+        "Bokelj",
+        "Bokelj Kotor",
+        "Bokelj sbbet",
+        "Бокељ"
+      ],
+      "stadium": "Stadion pod Vrmcem",
+      "coord": [
+        18.76509,
+        42.4195
+      ],
+      "coordSource": "https://mapcarta.com/W167167811",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Б",
+            "box": [
+              0.332117,
+              0.4,
+              0.124088,
+              0.16
+            ]
+          },
+          {
+            "char": "О",
+            "box": [
+              0.427007,
+              0.346667,
+              0.124088,
+              0.16
+            ]
+          },
+          {
+            "char": "К",
+            "box": [
+              0.521898,
+              0.26,
+              0.124088,
+              0.16
+            ]
+          },
+          {
+            "char": "Е",
+            "box": [
+              0.616788,
+              0.186667,
+              0.124088,
+              0.16
+            ]
+          },
+          {
+            "char": "Љ",
+            "box": [
+              0.69708,
+              0.12,
+              0.124088,
+              0.16
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "OFK Mladost Donja Gorica",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/ofk-mladostlobbet-49984/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/49984_1ba8d420-0420-4f72-998b-065d6aa56fdc_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "990d000d6b5c0a907bf0eb963f645773dc48ffac18289fb20e542b3a2517f613",
+      "id": "me-2026-9",
+      "officialName": "OFK Mladost Donja Gorica",
+      "answers": [
+        "OFK Mladost Donja Gorica",
+        "Mladost",
+        "Mladost Donja Gorica",
+        "OFK Mladost Lob.bet",
+        "Mladost Lobbet"
+      ],
+      "stadium": "DG Arena",
+      "coord": [
+        19.21765,
+        42.4128
+      ],
+      "coordSource": "https://mapcarta.com/pt/W1042930848",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.049587,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.095632,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.141677,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.187721,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.233766,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.279811,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.325856,
+              0.053333,
+              0.046045,
+              0.066667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.280992,
+              0.253333,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.355372,
+              0.226667,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.438017,
+              0.22,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.520661,
+              0.226667,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.603306,
+              0.246667,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.677686,
+              0.28,
+              0.082645,
+              0.08
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.752066,
+              0.326667,
+              0.082645,
+              0.08
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "20",
+            "box": [
+              0.049587,
+              0.506667,
+              0.14876,
+              0.093333
+            ]
+          },
+          {
+            "char": "19",
+            "box": [
+              0.793388,
+              0.506667,
+              0.14876,
+              0.093333
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "ME",
+      "competitionCountry": "ME",
+      "tier": 1,
+      "league": "Meridianbet 1. CFL",
+      "name": "FK Arsenal Tivat",
+      "rosterSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "profile": "https://fscg.me/klubovi/arsenal-40074/?cid=9278739",
+      "crestSource": "https://fscg.me/files/images_comet/Club/_resized/40074_3d97e704-8af0-4b5e-a2aa-323f09a758e5_150_150_withoutgrow.png",
+      "stadiumSource": "https://fscg.me/takmicenja/meridianbet-1-cfl/",
+      "crestSha256": "16a58ed36f44e05fe41855a97f5b4a99d73d7d3180cf3cda7fd8301456f93655",
+      "id": "me-2026-10",
+      "officialName": "FK Arsenal Tivat",
+      "answers": [
+        "FK Arsenal Tivat",
+        "Arsenal Tivat",
+        "Arsenal"
+      ],
+      "stadium": "Stadion FK Arsenal",
+      "coord": [
+        18.695344,
+        42.432531
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Stadion_u_Parku",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.258333,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.332143,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.405952,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.479762,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.553571,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.627381,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.70119,
+              0.133333,
+              0.07381,
+              0.06
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1914",
+            "box": [
+              0.4,
+              0.766667,
+              0.216667,
+              0.086667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    }
+  ]
+}
