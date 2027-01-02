@@ -1,0 +1,4653 @@
+{
+  "status": "36 reviewed primary source crest, stadium venue, coordinate and masked-image entries for 2026/27.",
+  "clubs": [
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "AJ Auxerre",
+      "officialName": "Auxerre",
+      "shortName": "AJ Auxerre",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_2_512x512_4bed22ddd777a8b0977284bee7f416a7.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/2/aj-auxerre/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade de l’Abbé-Deschamps",
+      "stadiumAddress": {
+        "streetAddress": "Route de Vaux",
+        "zipcode": "89000",
+        "city": "AUXERRE"
+      },
+      "clubWebsite": "https://www.aja.fr",
+      "coord": [
+        3.58871,
+        47.7867
+      ],
+      "coordSource": "https://mapcarta.com/W269095205",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-0",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.355556,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.42619,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.496825,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.56746,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.638095,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.70873,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.779365,
+              0.05,
+              0.070635,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "422b921bc68da9fb0c3b68e44fe14f6796b520f9f51b9dfceb46321394a80c60",
+      "answers": [
+        "AJ Auxerre",
+        "Auxerre",
+        "Až Oser",
+        "Oser",
+        "Oxer",
+        "Okser",
+        "AJ Oser",
+        "A J Auxerre"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "MC",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "AS Monaco",
+      "officialName": "Monaco",
+      "shortName": "AS Monaco",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_9_512x512_ad7dd146950eee8eb68ea9588a674fe8.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/9/as-monaco/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Louis-ii",
+      "stadiumAddress": {
+        "streetAddress": "7 Avenue des Castellans",
+        "zipcode": "98000",
+        "city": "MONACO"
+      },
+      "clubWebsite": "https://www.asmonaco.com/fr/",
+      "coord": [
+        7.415556,
+        43.727778
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q318851",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-1",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.36,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.409444,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.458889,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.508333,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.557778,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.607222,
+              0.383333,
+              0.049444,
+              0.073333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "a5cdf554803a005aec6348e8cfbf24d6a7d794195915071c498bf992f9f316b8",
+      "answers": [
+        "AS Monaco",
+        "Monaco",
+        "Monako",
+        "AS Monako",
+        "Monaco FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Angers SCO",
+      "officialName": "Angers",
+      "shortName": "Angers SCO",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_37_512x512_b5149d8c4312c158b2975298205510eb.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/37/angers-sco/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Raymond-kopa",
+      "stadiumAddress": {
+        "streetAddress": "Boulevard de Coubertin",
+        "zipcode": "49100",
+        "city": "ANGERS"
+      },
+      "clubWebsite": "https://www.angers-sco.fr",
+      "coord": [
+        -0.53163,
+        47.45905
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q387213",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-2",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.288889,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.360185,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.431481,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.502778,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.574074,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.64537,
+              0.044444,
+              0.071296,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "dbc9a0ab2775bb78fa87c774f4b0e5e3b89192bc804980808eaf01410cbe8132",
+      "answers": [
+        "Angers SCO",
+        "Angers",
+        "Anžer",
+        "Anže",
+        "SCO Angers"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "ESTAC Troyes",
+      "officialName": "Troyes",
+      "shortName": "Troyes",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_33_512x512_fa84337aa111aaf34990dd2590ba1789.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/33/estac-troyes/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade DE L'aube",
+      "stadiumAddress": {
+        "streetAddress": "120 - Avenue Robert Schuman",
+        "zipcode": "10000",
+        "city": "TROYES"
+      },
+      "clubWebsite": "https://www.estac.fr",
+      "coord": [
+        4.0982,
+        48.30616
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q2001732",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-3",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.243333,
+              0.263333,
+              0.102,
+              0.133333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.345333,
+              0.263333,
+              0.102,
+              0.133333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.447333,
+              0.263333,
+              0.102,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.549333,
+              0.263333,
+              0.102,
+              0.133333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.651333,
+              0.263333,
+              0.102,
+              0.133333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.25,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.333889,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.417778,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.501667,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.585556,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.669444,
+              0.433333,
+              0.083889,
+              0.073333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1986",
+            "box": [
+              0.383333,
+              0.06,
+              0.233333,
+              0.073333
+            ]
+          },
+          {
+            "char": "10",
+            "box": [
+              0.426667,
+              0.62,
+              0.153333,
+              0.116667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "827aa6fa087abc69619b5a798486e78b3cfc5456ef940bea8292c95ebea1ef4e",
+      "answers": [
+        "ESTAC Troyes",
+        "Troyes",
+        "Troa",
+        "Troje",
+        "ESTAC",
+        "ESTAC Troa"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "FC Lorient",
+      "officialName": "Lorient",
+      "shortName": "FC Lorient",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_7_512x512_7d0c497c5f41d0dcf5dabad2910699e3.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/7/fc-lorient/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Yves-allainmat",
+      "stadiumAddress": {
+        "streetAddress": "Rue du Tour des Portes Tribune Présidentielle",
+        "zipcode": "56100",
+        "city": "LORIENT"
+      },
+      "clubWebsite": "https://www.fclweb.fr",
+      "coord": [
+        -3.36929,
+        47.74869
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q39189",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-4",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.338889,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.406349,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.47381,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.54127,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.60873,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.67619,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.743651,
+              0.3,
+              0.06746,
+              0.116667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "4b1b8d9c7320a79917a602c70cdd977928e65158ea24a7ac0ac9cbd60a5b1193",
+      "answers": [
+        "FC Lorient",
+        "Lorient",
+        "Lorijan",
+        "Lorijen",
+        "FC Lorijan"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Le Havre",
+      "officialName": "Le Havre Athletic Club",
+      "shortName": "Havre AC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_5_512x512_e9bf970697e022dcbd3d51e245f3682d.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/5/havre-athletic-club/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Océane",
+      "stadiumAddress": {
+        "streetAddress": "Boulevard de Leningrad",
+        "zipcode": "76600",
+        "city": "LE HAVRE"
+      },
+      "clubWebsite": "https://www.hac-foot.com",
+      "coord": [
+        0.1697,
+        49.4988
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q219462",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-5",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.238889,
+              0.177778,
+              0.17037,
+              0.194444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.409259,
+              0.177778,
+              0.17037,
+              0.194444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.57963,
+              0.177778,
+              0.17037,
+              0.194444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1872",
+            "box": [
+              0.388889,
+              0.761111,
+              0.238889,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "crestSha256": "45148452b553ffc8191a55dea86b55dfa8a9274b16fcfe1ef8dfcc2bbd456289",
+      "answers": [
+        "Havre Athletic Club",
+        "Le Havre",
+        "Havre",
+        "Le Avr",
+        "Avr",
+        "HAC",
+        "Le Havre AC",
+        "Havre AC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "LOSC Lille",
+      "officialName": "Lille",
+      "shortName": "LOSC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_158_512x512_39a605746d9cf4eb12d9cd4f63adb27c.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/158/losc-lille/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Decathlon Arena – Stade Pierre-mauroy",
+      "stadiumAddress": {
+        "streetAddress": "261, Boulevard de Tournai",
+        "zipcode": "59 65",
+        "city": "VILLENEUVE D'ASCQ"
+      },
+      "clubWebsite": "https://www.losc.fr",
+      "coord": [
+        3.13051,
+        50.61191
+      ],
+      "coordSource": "https://mapcarta.com/W151494291",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-6",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.277778,
+              0.733333,
+              0.1125,
+              0.161111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.390278,
+              0.733333,
+              0.1125,
+              0.161111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.502778,
+              0.733333,
+              0.1125,
+              0.161111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.615278,
+              0.733333,
+              0.1125,
+              0.161111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "e62dbb573db5b0bae9fa2ebe1da5460b9229b4bdff47158cef0541d0f9515538",
+      "answers": [
+        "LOSC Lille",
+        "Lille",
+        "Lil",
+        "LOSC",
+        "LOSC Lil"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Le Mans FC",
+      "officialName": "Le Mans",
+      "shortName": "Le Mans FC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/daabb8d9-230e-4fe2-8214-682fbbdedb5e",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/26/le-mans-fc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Marie-Marvingt",
+      "stadiumAddress": {
+        "streetAddress": "Chemin aux Boeufs",
+        "zipcode": "72100",
+        "city": "LE MANS"
+      },
+      "clubWebsite": "https://www.lemansfc.fr/",
+      "coord": [
+        0.2231,
+        47.95916
+      ],
+      "coordSource": "https://mapcarta.com/W482284852",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-7",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.105,
+              0.066667,
+              0.083333,
+              0.126667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.171667,
+              0.053333,
+              0.083333,
+              0.126667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.268333,
+              0.036667,
+              0.083333,
+              0.126667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.375,
+              0.033333,
+              0.083333,
+              0.126667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.481667,
+              0.04,
+              0.083333,
+              0.126667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.598333,
+              0.056667,
+              0.083333,
+              0.126667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "ba8f4a61816e297829b0a61aab0d1b4465e62460faf0f507516fb3919c8b1a09",
+      "answers": [
+        "Le Mans FC",
+        "Le Mans",
+        "Le Man",
+        "Leman"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "OGC Nice",
+      "officialName": "Nice",
+      "shortName": "OGC Nice",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_30_512x512_2ccb89a2f1fbad23e693d1c5d101a25d.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/30/ogc-nice/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Allianz Riviera",
+      "stadiumAddress": {
+        "streetAddress": "",
+        "zipcode": "",
+        "city": "NICE"
+      },
+      "clubWebsite": "https://www.ogcnice.com",
+      "coord": [
+        7.19261,
+        43.7051
+      ],
+      "coordSource": "https://mapcarta.com/29606272",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-8",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.355556,
+              0.416667,
+              0.076389,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.431944,
+              0.416667,
+              0.076389,
+              0.083333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.508333,
+              0.416667,
+              0.076389,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.584722,
+              0.416667,
+              0.076389,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "5557c3ab47ca45b64cd8936f3616f296dd17736b6ae1b1bff86a5f47cd002077",
+      "answers": [
+        "OGC Nice",
+        "Nice",
+        "Nica",
+        "Nis",
+        "OGC Nica",
+        "OGC Nis"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Olympique Lyonnais",
+      "officialName": "Lyon",
+      "shortName": "OL",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_159_512x512_1a9c2cd8f58fba433bb5cd568b3de7d0.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/159/olympique-lyonnais/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Groupama Stadium",
+      "stadiumAddress": {
+        "streetAddress": "10 avenue Simone Veil",
+        "zipcode": "69150",
+        "city": "DECINES-CHARPIEU"
+      },
+      "clubWebsite": "https://www.olweb.fr",
+      "coord": [
+        4.982131,
+        45.765224
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q8507",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-9",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "O",
+            "box": [
+              0.15,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.228395,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.30679,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.385185,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.46358,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.541975,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "Q",
+            "box": [
+              0.62037,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.698765,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.77716,
+              0.066667,
+              0.078395,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.15,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.239583,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.329167,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.41875,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.508333,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.597917,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6875,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.777083,
+              0.177778,
+              0.089583,
+              0.105556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "bd92e9c1f63dc9c3bb746ee03a9260a13632717f7cdb7d7a9d45774b1c17fb13",
+      "answers": [
+        "Olympique Lyonnais",
+        "Lyon",
+        "Lion",
+        "OL",
+        "Olympique Lyon",
+        "Olimpik Lion",
+        "Olimpik Lyon"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Olympique de Marseille",
+      "officialName": "Marseille",
+      "shortName": "OM",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2025_1_1_512x512_16ca4f08072a6b6d99169ba2b6a8b228.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/1/olympique-de-marseille/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Orange Vélodrome",
+      "stadiumAddress": {
+        "streetAddress": "3, bd Michelet",
+        "zipcode": "13008",
+        "city": "MARSEILLE"
+      },
+      "clubWebsite": "https://www.om.net",
+      "coord": [
+        5.394907,
+        43.269241
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q202150",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-10",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "c5b935faf493355eaac0a6890338810698f22511b07ca9b1003de2126fd36990",
+      "answers": [
+        "Olympique de Marseille",
+        "Marseille",
+        "Marsej",
+        "Marseill",
+        "OM",
+        "Olimpik Marsej",
+        "Olympique Marseille",
+        "Olympique Marsej"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Paris FC",
+      "officialName": "Paris FC",
+      "shortName": "Paris FC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_90_512x512_175b2336e893d20e113b3bbdf7217201.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://parisfc.fr/billetterie/",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Jean-Bouin",
+      "stadiumAddress": {
+        "streetAddress": "20-40 avenue du Général Sarrail",
+        "zipcode": "75016",
+        "city": "Paris"
+      },
+      "clubWebsite": "https://www.parisfootballclub.com",
+      "stadiumReconciliation": "Official 2026/27 Paris FC season ticket page explicitly confirms all 17 Ligue 1 home fixtures at Jean Bouin; supersedes stale league club summary Charléty.",
+      "stadiumSecondarySource": "https://parisfc.fr/club/communique-officiel-29/",
+      "coord": [
+        2.25295,
+        48.84332
+      ],
+      "coordSource": "https://mapcarta.com/25586222",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-11",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.195,
+              0.111667,
+              0.09,
+              0.103333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.298333,
+              0.091667,
+              0.09,
+              0.103333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.371667,
+              0.088333,
+              0.09,
+              0.103333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.448333,
+              0.085,
+              0.09,
+              0.103333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.545,
+              0.095,
+              0.09,
+              0.103333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "1910fe386d25b68b8bc2e0f5cc68f8093cf32914b427dbf70b0f2e9165bcbdc9",
+      "answers": [
+        "Paris FC",
+        "Pariz FC",
+        "Paris Football Club",
+        "PFC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Paris Saint-Germain",
+      "officialName": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_13_512x512_4a9438034a011c1368c52d097a93b98f.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/13/paris-saint-germain/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Parc des Princes",
+      "stadiumAddress": {
+        "streetAddress": "24 Rue du Cdt Guilbaud",
+        "zipcode": "75016",
+        "city": "PARIS"
+      },
+      "clubWebsite": "https://www.psg.fr",
+      "coord": [
+        2.25305,
+        48.84137
+      ],
+      "coordSource": "https://mapcarta.com/25260180",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-12",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.186111,
+              0.155556,
+              0.116667,
+              0.133333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.286111,
+              0.1,
+              0.116667,
+              0.133333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.419444,
+              0.072222,
+              0.116667,
+              0.133333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.563889,
+              0.094444,
+              0.116667,
+              0.133333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.691667,
+              0.161111,
+              0.116667,
+              0.133333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.2,
+              0.708333,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.25,
+              0.747222,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.305556,
+              0.780556,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.366667,
+              0.808333,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.427778,
+              0.825,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.494444,
+              0.830556,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.561111,
+              0.819444,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.622222,
+              0.802778,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.677778,
+              0.775,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.722222,
+              0.741667,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.761111,
+              0.702778,
+              0.055556,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.794444,
+              0.663889,
+              0.055556,
+              0.061111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "d347a5e87634d6a18b42d8882e5800d8ee6cb1e5be4ae9d4d6579bcccb853391",
+      "answers": [
+        "Paris Saint-Germain",
+        "PSG",
+        "Paris SG",
+        "Pari Sen Žermen",
+        "Pari Sen Zermen",
+        "Pariz Sen Žermen",
+        "Paris Saint Germain",
+        "Pari Sen Žerme",
+        "Pari Sen Žerman"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "RC Lens",
+      "officialName": "Lens",
+      "shortName": "RC Lens",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_6_512x512_d08b45acce8a87d13b938cde8974362f.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/6/rc-lens/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Bollaert-Delelis",
+      "stadiumAddress": {
+        "streetAddress": "1 rue Maurice Carton",
+        "zipcode": "62300",
+        "city": "LENS"
+      },
+      "clubWebsite": "https://www.rclens.fr",
+      "coord": [
+        2.81491,
+        50.4329
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q854122",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-13",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.666667,
+              0.088889,
+              0.038889,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.705556,
+              0.088889,
+              0.038889,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.744444,
+              0.088889,
+              0.038889,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.783333,
+              0.088889,
+              0.038889,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1906",
+            "box": [
+              0.438889,
+              0.038889,
+              0.127778,
+              0.05
+            ]
+          }
+        ]
+      },
+      "crestSha256": "1a9e9efbad9b146310c34e062cfb082eef7de0fef9dde68a628e7c72c7b9d559",
+      "answers": [
+        "RC Lens",
+        "Lens",
+        "Lans",
+        "Lens RC",
+        "Racing Club de Lens"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "RC Strasbourg Alsace",
+      "officialName": "Strasbourg",
+      "shortName": "Strasbourg",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_15_512x512_e9553990e86d8098a3cf94febe8b4b96.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/15/rc-strasbourg-alsace/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade DE LA Meinau",
+      "stadiumAddress": {
+        "streetAddress": "12 Rue de l Extenwoerth STADE DE LA MEINAU",
+        "zipcode": "67100",
+        "city": "STRASBOURG"
+      },
+      "clubWebsite": "http://www.rcstrasbourgalsace.fr/",
+      "coord": [
+        7.75738,
+        48.55942
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q374883",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-14",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.771667,
+              0.258333,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.801667,
+              0.301667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.831667,
+              0.341667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.858333,
+              0.391667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.871667,
+              0.441667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.875,
+              0.498333,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.875,
+              0.551667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.861667,
+              0.581667,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.845,
+              0.615,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.818333,
+              0.645,
+              0.05,
+              0.056667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.131667,
+              0.686667,
+              0.05,
+              0.06
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.165,
+              0.72,
+              0.05,
+              0.06
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.208333,
+              0.75,
+              0.05,
+              0.06
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.251667,
+              0.78,
+              0.05,
+              0.06
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.291667,
+              0.803333,
+              0.05,
+              0.06
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.325,
+              0.816667,
+              0.05,
+              0.06
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "7874dd97d9b3ad8a8d5d457b0069c6227bad501cc649ddf52113c4eea8fea5ca",
+      "answers": [
+        "RC Strasbourg Alsace",
+        "Strasbourg",
+        "Strasburg",
+        "Strazbur",
+        "Strasbur",
+        "Strassburg",
+        "Racing Strasbourg",
+        "RC Strasbourg"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Stade Brestois 29",
+      "officialName": "Brest",
+      "shortName": "Brest",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_44_512x512_b8930455bc938de7b9f4e128e1036989.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/44/stade-brestois-29/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Francis-Le Blé",
+      "stadiumAddress": {
+        "streetAddress": "Route de Quimper",
+        "zipcode": "29200",
+        "city": "BREST"
+      },
+      "clubWebsite": "https://www.sb29.com",
+      "coord": [
+        -4.46148,
+        48.40293
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1432517",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-15",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "13939bae93a6c4a469c17da22d22f32aa00bd685c4cf6d873778c88bb16497d5",
+      "answers": [
+        "Stade Brestois 29",
+        "Brest",
+        "Stade Brestois",
+        "Brestois",
+        "Brest 29",
+        "Stade Brestois 29"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Stade Rennais FC",
+      "officialName": "Rennes",
+      "shortName": "Rennes",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_14_512x512_28c7492293ca34c6e26d6cb71e858a57.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/14/stade-rennais-fc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Roazhon Park",
+      "stadiumAddress": {
+        "streetAddress": "111, Route de Lorient",
+        "zipcode": "35000",
+        "city": "RENNES"
+      },
+      "clubWebsite": "https://www.staderennais.com",
+      "coord": [
+        -1.71263,
+        48.10756
+      ],
+      "coordSource": "https://mapcarta.com/W1313073237",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-16",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.455556,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.510317,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.565079,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.619841,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.674603,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.729365,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.784127,
+              0.577778,
+              0.054762,
+              0.072222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1901",
+            "box": [
+              0.422222,
+              0.755556,
+              0.183333,
+              0.044444
+            ]
+          }
+        ]
+      },
+      "crestSha256": "15e156d164d25a5f70cc1a4ce88070eccf8488fb62a2a5ee1b4b1f9d2c7a4974",
+      "answers": [
+        "Stade Rennais FC",
+        "Rennes",
+        "Ren",
+        "Stade Rennais",
+        "Rennais",
+        "Stad Ren",
+        "Stade Rennais FC",
+        "Roazhon",
+        "Roazhon FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      },
+      "stadiumSameName": true
+    },
+    {
+      "country": "FR",
+      "tier": 1,
+      "league": "Ligue 1",
+      "name": "Toulouse FC",
+      "officialName": "Toulouse",
+      "shortName": "Toulouse FC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_16_512x512_a7be4e575396227614acc0ed47083503.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue1",
+      "stadiumSource": "https://ligue1.com/en/club/16/toulouse-fc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stadium",
+      "stadiumAddress": {
+        "streetAddress": "Allée Gabriel Bienes",
+        "zipcode": "31400",
+        "city": "TOULOUSE"
+      },
+      "clubWebsite": "https://www.tfc.info",
+      "coord": [
+        1.43405,
+        43.58325
+      ],
+      "coordSource": "https://mapcarta.com/25742506",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-17",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.161111,
+              0.166667,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.227778,
+              0.105556,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.305556,
+              0.072222,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.388889,
+              0.05,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.477778,
+              0.055556,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.572222,
+              0.083333,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.655556,
+              0.122222,
+              0.088889,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.727778,
+              0.177778,
+              0.088889,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.066667,
+              0.461111,
+              0.105556,
+              0.077778
+            ]
+          },
+          {
+            "char": "37",
+            "box": [
+              0.827778,
+              0.461111,
+              0.111111,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "crestSha256": "0ab99a50aebdaaedbe91f2da3940a692b4f9d3d1f1fb74cd873b32ff0cfb676c",
+      "answers": [
+        "Toulouse FC",
+        "Toulouse",
+        "Tuluz",
+        "Tuluza",
+        "TFC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "AS Nancy Lorraine",
+      "officialName": "AS Nancy Lorraine",
+      "shortName": "Nancy",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/37dc45cd-6bc3-4bf5-bb2f-7bc598f0f07a",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/11/as-nancy-lorraine/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Marcel-picot",
+      "stadiumAddress": {
+        "streetAddress": "90, Bd Jean Jaurès",
+        "zipcode": "54510",
+        "city": "TOMBLAINE"
+      },
+      "clubWebsite": "https://www.asnl.net",
+      "coord": [
+        6.21222,
+        48.696
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1341607",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-18",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.216667,
+              0.126667,
+              0.114667,
+              0.14
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.331333,
+              0.126667,
+              0.114667,
+              0.14
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.446,
+              0.126667,
+              0.114667,
+              0.14
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.560667,
+              0.126667,
+              0.114667,
+              0.14
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.675333,
+              0.126667,
+              0.114667,
+              0.14
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.263333,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.319167,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.375,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.430833,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.486667,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5425,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.598333,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.654167,
+              0.276667,
+              0.055833,
+              0.05
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1967",
+            "box": [
+              0.426667,
+              0.826667,
+              0.17,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "a9b58a8ef41cd01cf0f4b9d7c7ef7296b4b09b6b937a9ba6b66987fe78cc339e",
+      "answers": [
+        "AS Nancy Lorraine",
+        "Nancy",
+        "Nansi",
+        "Nansy",
+        "AS Nansi",
+        "Nancy Lorraine"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "AS Saint-Étienne",
+      "officialName": "Saint-Étienne",
+      "shortName": "ASSE",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_31_512x512_5b548ce238a23e1b8e0191a74cc3df30.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/31/as-saint-etienne/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Geoffroy-Guichard",
+      "stadiumAddress": {
+        "streetAddress": "14 Rue Pierre et Paul Guichard",
+        "zipcode": "42028",
+        "city": "SAINT ETIENNE CEDEX 1"
+      },
+      "clubWebsite": "https://www.asse.fr",
+      "coord": [
+        4.39013,
+        45.46077
+      ],
+      "coordSource": "https://mapcarta.com/fr/W499335246",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-19",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.195,
+              0.256667,
+              0.123333,
+              0.16
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.358333,
+              0.236667,
+              0.123333,
+              0.16
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.505,
+              0.236667,
+              0.123333,
+              0.16
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.681667,
+              0.256667,
+              0.123333,
+              0.16
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3,
+              0.421667,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.33,
+              0.411667,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.363333,
+              0.405,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.396667,
+              0.401667,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.43,
+              0.398333,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.463333,
+              0.395,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.496667,
+              0.395,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.53,
+              0.398333,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.563333,
+              0.405,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.596667,
+              0.411667,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.63,
+              0.421667,
+              0.033333,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.656667,
+              0.431667,
+              0.033333,
+              0.05
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1933",
+            "box": [
+              0.453333,
+              0.823333,
+              0.096667,
+              0.063333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "29270ff0afc816e91d841734f9036ab7eac90fb49d0fecd195b894eb0ad81436",
+      "answers": [
+        "AS Saint-Étienne",
+        "Saint-Étienne",
+        "Saint Etienne",
+        "Sent Etjen",
+        "Sen Etjen",
+        "St Etienne",
+        "Saint Etjen",
+        "ASSE",
+        "St Etjen"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Clermont Foot 63",
+      "officialName": "Clermont",
+      "shortName": "Clermont",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_40_512x512_cdb33ada40f20c19c7183291b293f620.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/40/clermont-foot-63/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Gabriel-montpied",
+      "stadiumAddress": {
+        "streetAddress": "4, rue Adrien Mabrut",
+        "zipcode": "63100",
+        "city": "CLERMONT FERRAND"
+      },
+      "clubWebsite": "https://www.clermontfoot.com",
+      "coord": [
+        3.12162,
+        45.81584
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1128263",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-20",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.13,
+              0.156667,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.18,
+              0.13,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.243333,
+              0.106667,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.306667,
+              0.086667,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.376667,
+              0.07,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.443333,
+              0.056667,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.503333,
+              0.056667,
+              0.06,
+              0.086667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.563333,
+              0.063333,
+              0.06,
+              0.086667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "63",
+            "box": [
+              0.416667,
+              0.773333,
+              0.176667,
+              0.126667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "d37433909965f130df9695ba712fd3ded09a2994bc723e966aff1485b241b61f",
+      "answers": [
+        "Clermont Foot 63",
+        "Clermont",
+        "Klermon",
+        "Clermont Foot",
+        "CF63",
+        "Klermon Fut"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Dijon FCO",
+      "officialName": "Dijon",
+      "shortName": "Dijon FCO",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2022_4_2130_512x512_2d68ecf437a4c1265e3035788c8d09ad.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/74/dijon-fco/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Gaston-gérard",
+      "stadiumAddress": {
+        "streetAddress": "Place Gaston Gérard",
+        "zipcode": "21000",
+        "city": "DIJON"
+      },
+      "clubWebsite": "https://www.dfco.fr",
+      "coord": [
+        5.06793,
+        47.3261
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1848312",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-21",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.123333,
+              0.116667,
+              0.190833,
+              0.186667
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.314167,
+              0.116667,
+              0.190833,
+              0.186667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.505,
+              0.116667,
+              0.190833,
+              0.186667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.695833,
+              0.116667,
+              0.190833,
+              0.186667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1998",
+            "box": [
+              0.373333,
+              0.326667,
+              0.246667,
+              0.076667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "1ac40ba3beb205986c263295af3d55434bcffc07b2241f37b128ab40e7eb7baa",
+      "answers": [
+        "Dijon FCO",
+        "Dijon",
+        "Dižon",
+        "Dizon",
+        "DFCO"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "En Avant Guingamp",
+      "officialName": "Guingamp",
+      "shortName": "EA Guingamp",
+      "crestSource": "https://s3.eu-west-3.amazonaws.com/ligue1.image/636b507b-bd05-4664-b039-75254a128d69",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/24/en-avant-guingamp/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Municipal DE Roudourou",
+      "stadiumAddress": {
+        "streetAddress": "Rue du Manoir",
+        "zipcode": "22200",
+        "city": "GUINGAMP"
+      },
+      "clubWebsite": "https://www.eaguingamp.com/",
+      "coord": [
+        -3.16552,
+        48.56516
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1817621",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-22",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.176667,
+              0.073333,
+              0.213333,
+              0.29
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.39,
+              0.073333,
+              0.213333,
+              0.29
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.603333,
+              0.073333,
+              0.213333,
+              0.29
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.06,
+              0.458333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.116667,
+              0.448333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.18,
+              0.438333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.24,
+              0.428333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.296667,
+              0.421667,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.35,
+              0.411667,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.41,
+              0.401667,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.476667,
+              0.391667,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.533333,
+              0.381667,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.596667,
+              0.375,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.653333,
+              0.365,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.713333,
+              0.355,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.773333,
+              0.348333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.833333,
+              0.338333,
+              0.046667,
+              0.083333
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.886667,
+              0.331667,
+              0.046667,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1912",
+            "box": [
+              0.426667,
+              0.69,
+              0.143333,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "88e037f202bd0a392c43b3db85af9e70e9521be4aa624df744724e0e50da7c18",
+      "answers": [
+        "En Avant Guingamp",
+        "Guingamp",
+        "Gengan",
+        "Gengamp",
+        "EAG",
+        "EA Guingamp"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "FC Annecy",
+      "officialName": "Annecy",
+      "shortName": "FC Annecy",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_1782_512x512_4398e5d7cfcfd94d6703877c7c928088.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/1782/fc-annecy/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Parc des Sports Annecy",
+      "stadiumAddress": {
+        "streetAddress": "1 Rue du Baron Pierre de Coubertin",
+        "zipcode": "74000",
+        "city": "ANNECY"
+      },
+      "clubWebsite": "https://www.fc-annecy.fr/",
+      "coord": [
+        6.11972,
+        45.91722
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q428115",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-23",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.338889,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.392593,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.446296,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.553704,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.607407,
+              0.238889,
+              0.053704,
+              0.061111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1927",
+            "box": [
+              0.411111,
+              0.833333,
+              0.166667,
+              0.055556
+            ]
+          }
+        ]
+      },
+      "crestSha256": "1866ee9131b9889efb4bbbd7fd3ce17fd3c5cdbc6b9d07deedddf55630e17316",
+      "answers": [
+        "FC Annecy",
+        "Annecy",
+        "Ansi",
+        "Anesi",
+        "FC Ansi"
+      ],
+      "stadiumSameName": true,
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "FC Metz",
+      "officialName": "Metz",
+      "shortName": "FC Metz",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/2024_145_512x512.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/8/fc-metz/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Saint-symphorien",
+      "stadiumAddress": {
+        "streetAddress": "Boulevard Saint Symphorien",
+        "zipcode": "57050",
+        "city": "LONGEVILLE LES METZ"
+      },
+      "clubWebsite": "https://www.fcmetz.com",
+      "coord": [
+        6.159532,
+        49.109945
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1483409",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-24",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.411111,
+              0,
+              0.109722,
+              0.166667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.520833,
+              0,
+              0.109722,
+              0.166667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.630556,
+              0,
+              0.109722,
+              0.166667
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.740278,
+              0,
+              0.109722,
+              0.166667
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "crestSha256": "754d59dd121a0fba1db05d4b52713b1fe7b6c72e509a499d95ec557be31650bc",
+      "answers": [
+        "FC Metz",
+        "Metz",
+        "Mec",
+        "Mes",
+        "FC Mec"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "FC Nantes",
+      "officialName": "Nantes",
+      "shortName": "FC Nantes",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_12_512x512_8aeaa2c15c8654db7cfd1451351939da.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/12/fc-nantes/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade DE LA Beaujoire-louis Fonteneau",
+      "stadiumAddress": {
+        "streetAddress": "5 boulevard de la Beaujoire",
+        "zipcode": "44300",
+        "city": "NANTES"
+      },
+      "clubWebsite": "https://www.fcnantes.com",
+      "coord": [
+        -1.52466,
+        47.2561
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1053455",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-25",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.355556,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.431481,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.507407,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.583333,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.659259,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.735185,
+              0.094444,
+              0.075926,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "af931f1a61ad7278439684d33b1997d2e4c7d62cf27347003c4887c025c5ab8e",
+      "answers": [
+        "FC Nantes",
+        "Nantes",
+        "Nant",
+        "Nant FC",
+        "Nantes FC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "FC Sochaux-Montbéliard",
+      "officialName": "Sochaux",
+      "shortName": "FCSM",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2025_10_160_512x512_8191a9ef3b2076c95fe31ac632b10a43.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/160/fc-sochaux-montbeliard/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Auguste-bonal",
+      "stadiumAddress": {
+        "streetAddress": "Impasse de la Forge",
+        "zipcode": "25200",
+        "city": "MONTBELIARD"
+      },
+      "clubWebsite": "https://www.fcsochaux.fr",
+      "coord": [
+        6.81116,
+        47.51238
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1341629",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-26",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.226667,
+              0.14,
+              0.135833,
+              0.166667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3625,
+              0.14,
+              0.135833,
+              0.166667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.498333,
+              0.14,
+              0.135833,
+              0.166667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.634167,
+              0.14,
+              0.135833,
+              0.166667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.226667,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.26619,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.305714,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.345238,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.384762,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.424286,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.46381,
+              0.36,
+              0.039524,
+              0.033333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.516667,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.540303,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.563939,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.587576,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.611212,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.634848,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.658485,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.682121,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.705758,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.729394,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.75303,
+              0.36,
+              0.023636,
+              0.033333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1928",
+            "box": [
+              0.423333,
+              0.823333,
+              0.153333,
+              0.04
+            ]
+          }
+        ],
+        "protectedText": [
+          {
+            "char": "FOOTBALL CLUB",
+            "box": [
+              0.226667,
+              0.323333,
+              0.553333,
+              0.03
+            ]
+          }
+        ]
+      },
+      "crestSha256": "17cbe7613d9b5a56b97d6f62d0ec18ff81c6fa34f0fe18470cfe3e8b3f332733",
+      "answers": [
+        "FC Sochaux-Montbéliard",
+        "Sochaux",
+        "Sošo",
+        "Soso",
+        "FC Sošo",
+        "FCSM",
+        "Sochaux Montbeliard",
+        "Sošo Monbeljar"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Grenoble Foot 38",
+      "officialName": "Grenoble",
+      "shortName": "Grenoble",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_38_512x512_d135729654509d135ae04a45206d2060.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/38/grenoble-foot-38/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade des Alpes",
+      "stadiumAddress": {
+        "streetAddress": "Boulevard Jean Pain",
+        "zipcode": "38000",
+        "city": "GRENOBLE"
+      },
+      "clubWebsite": "https://www.gf38.fr/",
+      "coord": [
+        5.74013,
+        45.18743
+      ],
+      "coordSource": "https://mapcarta.com/W25532413",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-27",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.09,
+              0.078333,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.153333,
+              0.061667,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.226667,
+              0.045,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3,
+              0.031667,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.373333,
+              0.018333,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.446667,
+              0.011667,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.51,
+              0.011667,
+              0.073333,
+              0.09
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.573333,
+              0.015,
+              0.073333,
+              0.09
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "38",
+            "box": [
+              0.396667,
+              0.76,
+              0.193333,
+              0.153333
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "crestSha256": "5876ed5952953473cb38b6e3a2f5ffbf078464cd0eec18cfa799e9aa3a74e76d",
+      "answers": [
+        "Grenoble Foot 38",
+        "Grenoble",
+        "Grenobl",
+        "Grenoble Foot",
+        "GF38"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Montpellier Hérault SC",
+      "officialName": "Montpellier",
+      "shortName": "Montpellier",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/dcd56294-92f9-4cd5-abe9-1cf8456ea041",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/10/montpellier-herault-sc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade DE LA Mosson ET DU Mondial 98",
+      "stadiumAddress": {
+        "streetAddress": "Avenue Heidelberg",
+        "zipcode": "34085",
+        "city": "MONTPELLIER"
+      },
+      "clubWebsite": "https://www.mhscfoot.com",
+      "coord": [
+        3.81279,
+        43.62061
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q815833",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-28",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.125,
+              0.691667,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.078333,
+              0.628333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.051667,
+              0.548333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.055,
+              0.465,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.058333,
+              0.398333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.085,
+              0.331667,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.121667,
+              0.278333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.171667,
+              0.218333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.225,
+              0.175,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.288333,
+              0.128333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.345,
+              0.098333,
+              0.07,
+              0.083333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.421667,
+              0.048333,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "É",
+            "box": [
+              0.495,
+              0.055,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.561667,
+              0.075,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.618333,
+              0.098333,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.671667,
+              0.135,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.718333,
+              0.171667,
+              0.063333,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.745,
+              0.211667,
+              0.063333,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1974",
+            "box": [
+              0.366667,
+              0.86,
+              0.266667,
+              0.103333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "1e585f657fb97e4e9e8d14b5a6b13821a284a9b8635c1ef43896bdd24b90c3ae",
+      "answers": [
+        "Montpellier Hérault SC",
+        "Montpellier",
+        "Monpelje",
+        "Monpelier",
+        "Montpelje",
+        "MHSC",
+        "Montpellier HSC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Pau FC",
+      "officialName": "Pau FC",
+      "shortName": "Pau FC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_73_512x512_39158eb6c09ab9b4015c378483fc8142.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/73/pau-fc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Nouste Camp",
+      "stadiumAddress": {
+        "streetAddress": "Chemin de l'Aviation (Larribau)",
+        "zipcode": "64320",
+        "city": "PAU"
+      },
+      "clubWebsite": "https://paufc.fr/",
+      "coord": [
+        -0.325233941,
+        43.307676531
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q63975205",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-29",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.327778,
+              0.088889,
+              0.112963,
+              0.116667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.440741,
+              0.088889,
+              0.112963,
+              0.116667
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.553704,
+              0.088889,
+              0.112963,
+              0.116667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.094444,
+              0.466667,
+              0.088889,
+              0.072222
+            ]
+          },
+          {
+            "char": "95",
+            "box": [
+              0.827778,
+              0.466667,
+              0.088889,
+              0.072222
+            ]
+          }
+        ]
+      },
+      "crestSha256": "907b5a7322734e552f3a5ecddc4342d70bb2a4bcfd3e1764d5624fb7752ecee6",
+      "answers": [
+        "Pau FC",
+        "Pau",
+        "Po",
+        "Pau Football Club"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Red Star FC",
+      "officialName": "Red Star FC",
+      "shortName": "Red Star FC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/3887748f-c250-46f2-a4f5-6ad646a1a32f",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/29/red-star-fc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Bauer",
+      "stadiumAddress": {
+        "streetAddress": "92 rue du Docteur Bauer",
+        "zipcode": "93400",
+        "city": "SAINT-OUEN"
+      },
+      "clubWebsite": "https://www.redstar.fr",
+      "coord": [
+        2.34105,
+        48.9061
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1320249",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-30",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.147222,
+              0.136111,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.208333,
+              0.086111,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.280556,
+              0.052778,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.386111,
+              0.019444,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.463889,
+              0.013889,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.547222,
+              0.025,
+              0.072222,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.625,
+              0.047222,
+              0.072222,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1897",
+            "box": [
+              0.383333,
+              0.883333,
+              0.266667,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "crestSha256": "65ac8754c09b516adf67431969252b463b4a3c9db2a2f1180037cced0beeb4d7",
+      "answers": [
+        "Red Star FC",
+        "Red Star",
+        "Red Star Paris",
+        "Red Star Saint Ouen",
+        "Crvena Zvijezda Pariz"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Rodez Aveyron Football",
+      "officialName": "Rodez",
+      "shortName": "Rodez AF",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_64_512x512_09cbe43ec48e226507db76a72a65bb0d.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/64/rodez-aveyron-football/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Paul-lignon",
+      "stadiumAddress": {
+        "streetAddress": "Rue Vieussens",
+        "zipcode": "12000",
+        "city": "RODEZ"
+      },
+      "clubWebsite": "https://rodezaveyronfootball.com/",
+      "coord": [
+        2.56376,
+        44.35161
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q2325894",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-31",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.176667,
+              0.156667,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.213333,
+              0.143333,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.256667,
+              0.13,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.296667,
+              0.12,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.333333,
+              0.113333,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.376667,
+              0.106667,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.41,
+              0.103333,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.45,
+              0.103333,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.486667,
+              0.103333,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.523333,
+              0.106667,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.56,
+              0.11,
+              0.033333,
+              0.073333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6,
+              0.113333,
+              0.033333,
+              0.073333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1929",
+            "box": [
+              0.63,
+              0.68,
+              0.133333,
+              0.1
+            ]
+          }
+        ],
+        "protectedText": [
+          {
+            "char": "Football",
+            "box": [
+              0.64,
+              0.103333,
+              0.18,
+              0.143333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "a73b1ad15be13c6a4fa2e39ae1372f5d9eb0507cd444e9dc9f7e66550166f957",
+      "answers": [
+        "Rodez Aveyron Football",
+        "Rodez",
+        "Rode",
+        "Rodez AF",
+        "RAF",
+        "Rodez Aveyron"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Stade Lavallois MFC",
+      "officialName": "Laval",
+      "shortName": "Laval MFC",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_4_25_512x512_e9fdfc79fede5caf299ac39caf434da6.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/25/stade-lavallois-mfc/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Francis-le-basser",
+      "stadiumAddress": {
+        "streetAddress": "130 Avenue Pierre de Coubertin",
+        "zipcode": "53000",
+        "city": "LAVAL"
+      },
+      "clubWebsite": "https://www.stade-lavallois.com",
+      "coord": [
+        -0.75351,
+        48.08387
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q1128228",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-32",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.17,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.243333,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.316667,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.39,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.463333,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.536667,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.61,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.683333,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.756667,
+              0.17,
+              0.073333,
+              0.156667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1902",
+            "box": [
+              0.47,
+              0.72,
+              0.09,
+              0.06
+            ]
+          }
+        ]
+      },
+      "crestSha256": "84edebf1311742c952505f68dccbcea0149767235e4d5e6a1dc73329a912a4c1",
+      "answers": [
+        "Stade Lavallois MFC",
+        "Laval",
+        "Laval FC",
+        "Stade Lavallois",
+        "Lavallois",
+        "Stade Laval",
+        "Laval MFC"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "Stade de Reims",
+      "officialName": "Reims",
+      "shortName": "Reims",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2023_1_41_512x512_f32c01fb9955ff258883198ae4ec88b5.png",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/41/stade-de-reims/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Auguste-delaune",
+      "stadiumAddress": {
+        "streetAddress": "33, chaussé Bocquaine",
+        "zipcode": "51100",
+        "city": "REIMS"
+      },
+      "clubWebsite": "https://www.stade-de-reims.com/",
+      "coord": [
+        4.02478,
+        49.24716
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q530735",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-33",
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "ee5955cd6fef52ae9c23a3f5246dfa223477aac7690e8c97af26588906576939",
+      "answers": [
+        "Stade de Reims",
+        "Reims",
+        "Rems",
+        "Stade Reims",
+        "Rheims",
+        "Stad Rems"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "US Boulogne CO",
+      "officialName": "US Boulogne CO",
+      "shortName": "Boulogne",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/87086861-a83d-4932-9941-59cf5e854f77",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/84/us-boulogne-co/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade DE LA Libération",
+      "stadiumAddress": {
+        "streetAddress": "Boulevard Eurvin",
+        "zipcode": "",
+        "city": "BOULOGNE"
+      },
+      "clubWebsite": "https://www.usbco.com/",
+      "coord": [
+        1.61907,
+        50.7244
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q2067371",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-34",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.226667,
+              0.14,
+              0.1,
+              0.086667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.346667,
+              0.116667,
+              0.1,
+              0.086667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.453333,
+              0.106667,
+              0.1,
+              0.086667
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.566667,
+              0.113333,
+              0.1,
+              0.086667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.686667,
+              0.14,
+              0.1,
+              0.086667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1898",
+            "box": [
+              0.46,
+              0.21,
+              0.086667,
+              0.04
+            ]
+          }
+        ]
+      },
+      "crestSha256": "0b333daee8d1137c50ee8cd77d0632948a7b0c5986b7ca2feab4059b8d0f0ef6",
+      "answers": [
+        "US Boulogne CO",
+        "Boulogne",
+        "Bulonj",
+        "Boulogne sur Mer",
+        "Boulogne CO",
+        "US Boulogne",
+        "USBCO"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    },
+    {
+      "country": "FR",
+      "tier": 2,
+      "league": "Ligue 2",
+      "name": "USL Dunkerque",
+      "officialName": "Dunkerque",
+      "shortName": "Dunkerque",
+      "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/ad7ca13d-bf10-4a1e-b872-66a7ca670854",
+      "rosterSource": "https://ligue1.com/en/calendar/ligue2",
+      "stadiumSource": "https://ligue1.com/en/club/48/usl-dunkerque/info",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "stadium": "Stade Marcel-tribut",
+      "stadiumAddress": {
+        "streetAddress": "Avenue du Stade",
+        "zipcode": "59140",
+        "city": "DUNKERQUE"
+      },
+      "clubWebsite": "https://www.usldunkerque.com/accueil/",
+      "coord": [
+        2.39027778,
+        51.03555556
+      ],
+      "coordSource": "https://www.wikidata.org/wiki/Q2325881",
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "competitionCountry": "FR",
+      "id": "fr-2026-35",
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.188889,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.259877,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.330864,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.401852,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.47284,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.543827,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "Q",
+            "box": [
+              0.614815,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.685802,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.75679,
+              0.116667,
+              0.070988,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1909",
+            "box": [
+              0.416667,
+              0.861111,
+              0.133333,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "crestSha256": "d38e65537185d414e787afa4b14b3b9b369b25430468108c6530f3af8706510d",
+      "answers": [
+        "USL Dunkerque",
+        "Dunkerque",
+        "Dunkerk",
+        "Dankerk",
+        "USL Dunkerk"
+      ],
+      "crestRender": {
+        "format": "png"
+      }
+    }
+  ]
+}
