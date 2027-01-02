@@ -1,0 +1,1488 @@
+{
+  "status": "16 reviewed Eliteserien 2027 clubs, official club badges, NFF venue coordinates and actual 2027 fixtures; HamKam venue discrepancy resolved",
+  "clubs": [
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "FK Bodø/Glimt",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/14fd944c-8ec7-4f6d-93e7-cb96fd63b70a:9f8a018c9e80d52a57197873a9bd108ff82a2851/height-300/Glimtlogo.svg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Aspmyra stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=3257",
+      "crestSha256": "167a4a0e97a62b6d73e2b1f71e29d9bb58e3e891cfa6e819036e39542b5fe91f",
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      },
+      "coord": [
+        14.3849783535,
+        67.2766852975
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=3257",
+      "id": "no-2027-1",
+      "officialName": "FK Bodø/Glimt",
+      "answers": [
+        "FK Bodø/Glimt",
+        "Bodø Glimt",
+        "Bodo Glimt",
+        "Bodo/Glimt",
+        "Bodø/Glimt",
+        "Bodo",
+        "Bodø",
+        "Glimt"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.266667,
+              0.388889,
+              0.155556,
+              0.155556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.422222,
+              0.388889,
+              0.155556,
+              0.155556
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.577778,
+              0.388889,
+              0.155556,
+              0.155556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.733333,
+              0.388889,
+              0.155556,
+              0.155556
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.294444,
+              0.577778,
+              0.0875,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.381944,
+              0.577778,
+              0.0875,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.469444,
+              0.577778,
+              0.0875,
+              0.094444
+            ]
+          },
+          {
+            "char": "Ø",
+            "box": [
+              0.556944,
+              0.577778,
+              0.0875,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1916",
+            "box": [
+              0.672222,
+              0.583333,
+              0.25,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "SK Brann",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/85a189b6-e6b0-49c9-a767-62a4c7dad0c1:821be56583626c06c70949c04bc85e1d8d297651/height-300/brann.jpg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Brann stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=5895",
+      "crestSha256": "a5b82f33812bc3a89bef4d61285bbeda5828cc655c0cedc303c354945f07df3c",
+      "coord": [
+        5.357418376670921,
+        60.36691135922323
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=5895",
+      "id": "no-2027-2",
+      "officialName": "SK Brann",
+      "answers": [
+        "SK Brann",
+        "Brann",
+        "Bran",
+        "Brann Bergen"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.211111,
+              0.270833,
+              0.118889,
+              0.458333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.33,
+              0.270833,
+              0.118889,
+              0.458333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.448889,
+              0.270833,
+              0.118889,
+              0.458333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.567778,
+              0.270833,
+              0.118889,
+              0.458333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.686667,
+              0.270833,
+              0.118889,
+              0.458333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Fredrikstad FK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/4766981e-9bbc-40db-8fe5-7b633e62bf52:74fb92e49eef49f68328f9bb991b695de35a1416/height-300/FFK%20Logo.jpg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Fredrikstad stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=5199",
+      "crestSha256": "26072ebab8722ad3d77599ffa9b88722e8653bf09cec09b8b93229754ddd4e02",
+      "coord": [
+        10.92811996826174,
+        59.213080973971586
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=5199",
+      "id": "no-2027-3",
+      "officialName": "Fredrikstad FK",
+      "answers": [
+        "Fredrikstad FK",
+        "Fredrikstad",
+        "FFK"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "FK Haugesund",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/ccbdb0b3-4a81-4f04-9e84-a614903493fa:d279c0a696f5af29a70b1650eaa750977f7864ac/height-300/FKH_hoved_RGB.svg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Haugesund Sparebank Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=986",
+      "crestSha256": "60925e063f4e17544ba3ebff3bbe3677e30433c1b60361b60616bf6937cb03ce",
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      },
+      "coord": [
+        5.27964126482118,
+        59.41302386306783
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=986",
+      "id": "no-2027-4",
+      "officialName": "FK Haugesund",
+      "answers": [
+        "FK Haugesund",
+        "Haugesund",
+        "Haugesund FK",
+        "Haugesun"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.311111,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.380864,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.450617,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.52037,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.590123,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.659877,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.72963,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.799383,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.869136,
+              0.724409,
+              0.069753,
+              0.149606
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "HamKam",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/df4d10bd-66f7-4cb6-849d-05de6141bec9:573cbfc7bb7026a141efdaff000b0a85f39ed073/height-300/hamkam.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Briskeby",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=1323",
+      "crestSha256": "3ab8d6463ab1b854b81fef08cafb930a91ef9a6073e2c6fec8dd5363e388a5f0",
+      "coord": [
+        11.0924174345,
+        60.7954654916
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=1323",
+      "id": "no-2027-5",
+      "officialName": "HamKam",
+      "answers": [
+        "HamKam",
+        "Ham Kam",
+        "Hamarkameratene",
+        "Hamar Kameratene"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.122222,
+              0.638889,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.088889,
+              0.527778,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.083333,
+              0.411111,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.122222,
+              0.3,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.166667,
+              0.194444,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.261111,
+              0.122222,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.366667,
+              0.072222,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.483333,
+              0.044444,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.594444,
+              0.061111,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.711111,
+              0.105556,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.783333,
+              0.183333,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.844444,
+              0.288889,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.877778,
+              0.4,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.866667,
+              0.511111,
+              0.055556,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.838889,
+              0.638889,
+              0.055556,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1918",
+            "box": [
+              0.333333,
+              0.844444,
+              0.344444,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumAdditionalEvidence": "https://www.hamkam.no/nyheter/sesongkort-2026-copy",
+      "stadiumNote": "Official 2027 season ticket sales confirm Briskeby; some early fixture entries erroneously say Børstad Kunstgress."
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Kristiansund BK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/kristiansund.gif",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Nordmøre stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7009",
+      "crestSha256": "be4b77cd940b89e0fc065ff6b42063bc7d421ecfb4eb1a10a8106078762c3835",
+      "coord": [
+        7.718195915222168,
+        63.12461576921755
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7009",
+      "id": "no-2027-6",
+      "officialName": "Kristiansund BK",
+      "answers": [
+        "Kristiansund BK",
+        "Kristiansund",
+        "KBK",
+        "Kristiansun"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.144444,
+              0.138889,
+              0.231481,
+              0.322222
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.375926,
+              0.138889,
+              0.231481,
+              0.322222
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.607407,
+              0.138889,
+              0.231481,
+              0.322222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "KFUM Oslo",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/cdbc05bd-265f-4508-b2f9-d07093f04d07:e89407ce7e6d742f14a7bc6f7db5dfaec77846e3/height-300/KFUM.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "KFUM-Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=10154",
+      "crestSha256": "1c2afb8af6c0ff7c9dfd43febb8143fc15a778a9e124a0dbb8ed94a4d52a6525",
+      "coord": [
+        10.7831171,
+        59.8895755
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=10154",
+      "id": "no-2027-7",
+      "officialName": "KFUM Oslo",
+      "answers": [
+        "KFUM Oslo",
+        "KFUM",
+        "KFUM-Kameratene Oslo",
+        "KFUM Kameratene",
+        "Kåffa",
+        "Kaffa"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.311111,
+              0.438889,
+              0.097222,
+              0.083333
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.408333,
+              0.438889,
+              0.097222,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.505556,
+              0.438889,
+              0.097222,
+              0.083333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.602778,
+              0.438889,
+              0.097222,
+              0.083333
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.158333,
+              0.716667,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.219444,
+              0.777778,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.280556,
+              0.822222,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.352778,
+              0.85,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.425,
+              0.872222,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.502778,
+              0.872222,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.586111,
+              0.855556,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.658333,
+              0.827778,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.719444,
+              0.777778,
+              0.072222,
+              0.077778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.786111,
+              0.716667,
+              0.072222,
+              0.077778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1-1-1939",
+            "box": [
+              0.294444,
+              0.055556,
+              0.433333,
+              0.116667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Lillestrøm SK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.lsk.no/_/asset/no.seeds.app.football:000001a25c76b060/img/logo/lsk/logo.png",
+      "crestSourcePage": "https://www.lsk.no/",
+      "stadium": "Åråsen stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7349",
+      "crestSha256": "cff509f4bff9729dcad3e764d674a3b4b973db4531f4009d533520736e8ff95e",
+      "coord": [
+        11.0635739947,
+        59.962769021
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7349",
+      "id": "no-2027-8",
+      "officialName": "Lillestrøm SK",
+      "answers": [
+        "Lillestrøm SK",
+        "Lillestrøm",
+        "Lillestrom",
+        "Lileström",
+        "Lilestrum",
+        "LSK"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.14,
+              0.42,
+              0.24,
+              0.18
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.38,
+              0.42,
+              0.24,
+              0.18
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.62,
+              0.42,
+              0.24,
+              0.18
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Molde FK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/2a5597c2-a8b8-41df-b376-f5ae58e4a51e:a53e7e1c76d66d221efc180c5a2e2fd9cb037755/height-300/Molde.jpg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Aker stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=1974",
+      "crestSha256": "097deecb9f57d936870049c3b5a63420031c8a02e5247742f2d07cff0a80d546",
+      "coord": [
+        7.147630421704093,
+        62.73329583333674
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=1974",
+      "id": "no-2027-9",
+      "officialName": "Molde FK",
+      "answers": [
+        "Molde FK",
+        "Molde",
+        "MFK"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Rosenborg BK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/84708205-d45d-4fbf-8c40-e2305cadc99d:ed6627ea84095e78c2579ac25a995369be14aa0a/height-300/RBK.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Lerkendal stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=6375",
+      "crestSha256": "c6b5ea695d7a7db0d98208c709a44378a1b7ac3b863f88bd27f8f62ef5b5180f",
+      "coord": [
+        10.4043350814,
+        63.4119654285
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=6375",
+      "id": "no-2027-10",
+      "officialName": "Rosenborg BK",
+      "answers": [
+        "Rosenborg BK",
+        "Rosenborg",
+        "Rozenborg",
+        "RBK"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.316667,
+              0.301587,
+              0.127778,
+              0.444444
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.444444,
+              0.301587,
+              0.127778,
+              0.444444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.572222,
+              0.301587,
+              0.127778,
+              0.444444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.183333,
+              0.349206,
+              0.083333,
+              0.285714
+            ]
+          },
+          {
+            "char": "17",
+            "box": [
+              0.738889,
+              0.349206,
+              0.077778,
+              0.285714
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Sandefjord Fotball",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/5359d499-9736-40c1-a490-344d9b70aa85:041cf57554f238d16fcfe91d08ace3395287a962/height-300/Sandefjord.svg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Jotun Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=10124",
+      "crestSha256": "dc6b2bf9fa09b95d28974b7afe1cfc3e2359f68412aba30bf8e4341f03585107",
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      },
+      "coord": [
+        10.179518486877441,
+        59.137188704414505
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=10124",
+      "id": "no-2027-11",
+      "officialName": "Sandefjord Fotball",
+      "answers": [
+        "Sandefjord Fotball",
+        "Sandefjord",
+        "Sandefjord FK",
+        "Sandefjord Football"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.084848,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.168485,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.252121,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.335758,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.419394,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.50303,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.586667,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.670303,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.753939,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.837576,
+              0.227778,
+              0.083636,
+              0.144444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Sarpsborg 08",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/590dfe5a-28c4-4533-82f7-df1dc25bd810:ca8587a5b5a86b88df855155c31eec5699974d46/height-300/Sarpsborg_08_logo.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Sarpsborg stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7285",
+      "crestSha256": "58be69eb5a829d0118363dc63e02e9989cd94a8514bf4dd6211833d589bc0623",
+      "coord": [
+        11.097686577246122,
+        59.28628252994011
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=7285",
+      "id": "no-2027-12",
+      "officialName": "Sarpsborg 08",
+      "answers": [
+        "Sarpsborg 08",
+        "Sarpsborg",
+        "Sarpsborg08"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Strømsgodset IF",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/1ff07bfb-13d5-4caf-8428-36ac65f56500:5ecbcd9d19e9c1e2f291acc2f3378771052092da/height-300/Stromsgodset%20ny.jpg",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Marienlyst stadion",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=88",
+      "crestSha256": "cd55925a50201766cbae39bc48f1df33b98e4c948395de120c744940b2662544",
+      "coord": [
+        10.202927930513397,
+        59.73483590242128
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=88",
+      "id": "no-2027-13",
+      "officialName": "Strømsgodset IF",
+      "answers": [
+        "Strømsgodset IF",
+        "Strømsgodset",
+        "Stromsgodset",
+        "Stromsgodset IF",
+        "Stremsgodset",
+        "SIF"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.211111,
+              0.438889,
+              0.194444,
+              0.127778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.405556,
+              0.438889,
+              0.194444,
+              0.127778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.6,
+              0.438889,
+              0.194444,
+              0.127778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.105556,
+              0.294444,
+              0.133333,
+              0.088889
+            ]
+          },
+          {
+            "char": "07",
+            "box": [
+              0.75,
+              0.294444,
+              0.138889,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Tromsø IL",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/19aa4645-ece0-47de-a95f-e9d4cc5cd35a:b18c9aa48221b4238a88c1cb9ba26f4b57cd8b1c/height-300/Troms%C3%B8.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Romssa Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=3620",
+      "crestSha256": "e5273018ed95e36c8c0dfe45cc06ba782fed1ee26a00f9ec9cb530487a029831",
+      "coord": [
+        18.9346031471,
+        69.6487169882
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=3620",
+      "id": "no-2027-14",
+      "officialName": "Tromsø IL",
+      "answers": [
+        "Tromsø IL",
+        "Tromsø",
+        "Tromso",
+        "Tromse",
+        "Tromso IL",
+        "TIL"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.276398,
+              0.277778,
+              0.167702,
+              0.388889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.431677,
+              0.261111,
+              0.167702,
+              0.388889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.586957,
+              0.244444,
+              0.167702,
+              0.388889
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Viking FK",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/6b12c7da-b3e1-442e-96af-fdaa29be1afd:146b388e0a9be3439d662f22fb76a07bfc039f8d/height-300/Viking_Logo_RGB.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Lyse Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=9005",
+      "crestSha256": "4860ec4d70e10d22f36f976cad71b005eafdc13b8fb631772397f0475502566f",
+      "coord": [
+        5.730975255017029,
+        58.9145402699231
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=9005",
+      "id": "no-2027-15",
+      "officialName": "Viking FK",
+      "answers": [
+        "Viking FK",
+        "Viking",
+        "Viking Stavanger"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.2,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.260185,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.32037,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.380556,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.440741,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.500926,
+              0.22963,
+              0.060185,
+              0.118519
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.233333,
+              0.474074,
+              0.072222,
+              0.074074
+            ]
+          },
+          {
+            "char": "99",
+            "box": [
+              0.594444,
+              0.474074,
+              0.077778,
+              0.074074
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "NO",
+      "competitionCountry": "NO",
+      "tier": 1,
+      "league": "Eliteserien",
+      "name": "Vålerenga IF",
+      "rosterSource": "https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=213161",
+      "crestSource": "https://www.eliteserien.no/klubbene/_/image/1addb8de-78b8-4c1c-b902-38f4a01b0c74:dcc18db9c315605350737218a8becf7527c042a3/height-300/V%C3%A5lerenga.png",
+      "crestSourcePage": "https://www.eliteserien.no/klubbene",
+      "stadium": "Intility Arena",
+      "stadiumSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=19380",
+      "crestSha256": "476f81b8242851e577a135cb75cb1801722fdb8d99bebd8f79da0eb38246e8ca",
+      "coord": [
+        10.804731845855713,
+        59.91833341977906
+      ],
+      "coordSource": "https://www.fotball.no/fotballdata/anlegg/hjem/?fiksId=19380",
+      "id": "no-2027-16",
+      "officialName": "Vålerenga IF",
+      "answers": [
+        "Vålerenga IF",
+        "Vålerenga",
+        "Valerenga",
+        "Volerenga",
+        "VIF"
+      ],
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.233333,
+              0.31068,
+              0.17963,
+              0.359223
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.412963,
+              0.31068,
+              0.17963,
+              0.359223
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.592593,
+              0.31068,
+              0.17963,
+              0.359223
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "29-7-13",
+            "box": [
+              0.305556,
+              0.728155,
+              0.383333,
+              0.165049
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    }
+  ]
+}
