@@ -1,0 +1,2052 @@
+{
+  "status": "fully reviewed official 2026/27 roster, official crests, letter masks, stadium and coordinate sources",
+  "clubs": [
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Corvinul Hunedoara",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/corvinul-hunedoara/39",
+      "crestSource": "https://lpf.ro/files/echipa/bdc3764a5a4addc155107d3905aeadc9.png",
+      "crestSha256": "6673888198fb2b658a4ae405161175b9c95c5e69426df6cea7e322a83cec9508",
+      "id": "ro-2026-1",
+      "officialName": "CORVINUL HUNEDOARA",
+      "answers": [
+        "Corvinul Hunedoara",
+        "CORVINUL HUNEDOARA",
+        "Corvinul",
+        "FC Corvinul"
+      ],
+      "stadium": "Stadionul Francisc Neuman",
+      "stadiumSource": "https://www.superliga.ro/cluburi/corvinul-hunedoara",
+      "coord": [
+        21.311862495349033,
+        46.192756962467485
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/corvinul-hunedoara",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.322368,
+              0.163889,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.407895,
+              0.136111,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.486842,
+              0.136111,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.565789,
+              0.152778,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.638158,
+              0.175,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.710526,
+              0.219444,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.769737,
+              0.275,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.828947,
+              0.336111,
+              0.078947,
+              0.083333
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.128289,
+              0.644444,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.194079,
+              0.688889,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.266447,
+              0.733333,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.351974,
+              0.761111,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.444079,
+              0.772222,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.536184,
+              0.766667,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.621711,
+              0.738889,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.707237,
+              0.7,
+              0.085526,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.773026,
+              0.644444,
+              0.085526,
+              0.088889
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Dinamo București",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/dinamo-bucuresti/14",
+      "crestSource": "https://lpf.ro/files/echipa/41f604ac7052a071bd12b6f3f3e5c302.png",
+      "crestSha256": "235725cfff0a2e732d1152a76515ca185ef29b08776573a8875302fd665efa7b",
+      "id": "ro-2026-2",
+      "officialName": "DINAMO BUCURESTI",
+      "answers": [
+        "Dinamo București",
+        "DINAMO BUCURESTI",
+        "Dinamo Bucuresti",
+        "Dinamo Bukurešt",
+        "Dinamo Bucharest",
+        "Dinamo"
+      ],
+      "stadium": "Stadionul Arcul de Triumf",
+      "stadiumSource": "https://www.superliga.ro/cluburi/dinamo-bucuresti",
+      "coord": [
+        26.07498,
+        44.46887
+      ],
+      "coordSource": "https://mapcarta.com/W860306171",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.230263,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.325658,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.421053,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.516447,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.611842,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.707237,
+              0.85,
+              0.095395,
+              0.072222
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.236842,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.299708,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.362573,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.425439,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.488304,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.55117,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.614035,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.676901,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.739766,
+              0.927778,
+              0.062865,
+              0.033333
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true,
+      "stadiumNote": "Club season-ticket announcement 2026/27 confirms both Arcul de Triumf and Arena Națională; league profile lists Arcul de Triumf as home.",
+      "additionalStadiumSource": "https://dinamo1948.ro/abonamente-2026-2027/"
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "FC Argeș Pitești",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-arges/27",
+      "crestSource": "https://lpf.ro/files/echipa/685af733c56d0fc-arges-logo.png",
+      "crestSha256": "0ab9966265b49abf3634ce91231626b2f57a42e5ebae42286e4d5ca56661f450",
+      "id": "ro-2026-3",
+      "officialName": "FC Argeș",
+      "answers": [
+        "FC Argeș Pitești",
+        "FC Argeș",
+        "Arges",
+        "FC Arges",
+        "Arges Pitesti",
+        "FC Arges Pitesti"
+      ],
+      "stadium": "Stadionul Orășenesc Mioveni",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fc-arges",
+      "coord": [
+        24.94059,
+        44.96015
+      ],
+      "coordSource": "https://mapcarta.com/W217616613",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.632258,
+              0.094444,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.690323,
+              0.094444,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.741935,
+              0.105556,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.793548,
+              0.122222,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "Ș",
+            "box": [
+              0.851613,
+              0.138889,
+              0.051613,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1953",
+            "box": [
+              0.451613,
+              0.822222,
+              0.122581,
+              0.061111
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "FC Botoșani",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-botosani/8",
+      "crestSource": "https://lpf.ro/files/echipa/62d704cb31406fcbotosanilogo.png",
+      "crestSha256": "7c65014d49a5e9b9d8ad16989d5e90f4e05315f29be835fa0523c5a0a2e53245",
+      "id": "ro-2026-4",
+      "officialName": "FC BOTOSANI",
+      "answers": [
+        "FC Botoșani",
+        "FC BOTOSANI",
+        "Botosani",
+        "FC Botosani",
+        "Botošani"
+      ],
+      "stadium": "Stadionul Municipal Botoșani",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fc-botosani",
+      "coord": [
+        26.652107872116744,
+        47.74830439227811
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/fc-botosani",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "CFR Cluj",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-cfr-1907-cluj/5",
+      "crestSource": "https://lpf.ro/files/echipa/5e53726d5ac83echipa__0005_Layer-8.png",
+      "crestSha256": "1129e616e77488fea0fb7a9402c5ad5f646e451bc66182cc14e442fa5d113c76",
+      "id": "ro-2026-5",
+      "officialName": "FC CFR 1907 CLUJ",
+      "answers": [
+        "CFR Cluj",
+        "FC CFR 1907 CLUJ",
+        "CFR 1907 Cluj",
+        "Cluj CFR"
+      ],
+      "stadium": "Stadionul Dr. Constantin Rădulescu",
+      "stadiumSource": "https://www.superliga.ro/cluburi/cfr-cluj",
+      "coord": [
+        23.577347499065382,
+        46.779858402837036
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/cfr-cluj",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.296774,
+              0.316667,
+              0.131183,
+              0.144444
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.427957,
+              0.316667,
+              0.131183,
+              0.144444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.55914,
+              0.316667,
+              0.131183,
+              0.144444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.4,
+              0.555556,
+              0.05,
+              0.038889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.45,
+              0.555556,
+              0.05,
+              0.038889
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.5,
+              0.555556,
+              0.05,
+              0.038889
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.55,
+              0.555556,
+              0.05,
+              0.038889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1907",
+            "box": [
+              0.4,
+              0.483333,
+              0.193548,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Farul Constanța",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-farul-constanta/12",
+      "crestSource": "https://lpf.ro/files/echipa/62da989e4786c60e932705a209logo_farul_constanta.png",
+      "crestSha256": "d3880f07305b49152f2cdd4ccc081c7a51fe631e002b6dfdb40c59abc856bdae",
+      "id": "ro-2026-6",
+      "officialName": "FC FARUL CONSTANTA",
+      "answers": [
+        "Farul Constanța",
+        "FC FARUL CONSTANTA",
+        "Farul",
+        "Farul Constanta",
+        "FC Farul Constanta"
+      ],
+      "stadium": "Stadionul Central Ovidiu",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fc-farul-constanta",
+      "coord": [
+        28.56645626794961,
+        44.23647470685993
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/fc-farul-constanta",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.209677,
+              0.519444,
+              0.083871,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.325806,
+              0.558333,
+              0.083871,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.46129,
+              0.591667,
+              0.083871,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.596774,
+              0.563889,
+              0.083871,
+              0.094444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.725806,
+              0.508333,
+              0.083871,
+              0.094444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.229032,
+              0.794444,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3,
+              0.811111,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.377419,
+              0.833333,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.454839,
+              0.844444,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.532258,
+              0.844444,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.603226,
+              0.833333,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.674194,
+              0.816667,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "Ț",
+            "box": [
+              0.732258,
+              0.794444,
+              0.070968,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.777419,
+              0.766667,
+              0.070968,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.109677,
+              0.644444,
+              0.116129,
+              0.105556
+            ]
+          },
+          {
+            "char": "20",
+            "box": [
+              0.722581,
+              0.65,
+              0.122581,
+              0.094444
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Petrolul Ploiești",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-petrolul/32",
+      "crestSource": "https://lpf.ro/files/echipa/62bee38208ba3fcpetrolul.png",
+      "crestSha256": "546f79f6f1564f96a983fa7e9a7e54c556824eab47268f01cef5ec4b4a913394",
+      "id": "ro-2026-7",
+      "officialName": "FC PETROLUL",
+      "answers": [
+        "Petrolul Ploiești",
+        "FC PETROLUL",
+        "Petrolul",
+        "Petrolul Ploiesti",
+        "FC Petrolul"
+      ],
+      "stadium": "Stadionul Ilie Oană",
+      "stadiumSource": "https://www.superliga.ro/cluburi/petrolul-ploiesti",
+      "coord": [
+        26.034502741320086,
+        44.940746151054206
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/petrolul-ploiesti",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.129032,
+              0.336111,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.135484,
+              0.397222,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.141935,
+              0.458333,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.174194,
+              0.536111,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2,
+              0.602778,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.23871,
+              0.669444,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.296774,
+              0.736111,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.36129,
+              0.769444,
+              0.090323,
+              0.083333
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.564516,
+              0.736111,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.635484,
+              0.691667,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.680645,
+              0.630556,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.725806,
+              0.563889,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.751613,
+              0.497222,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ș",
+            "box": [
+              0.770968,
+              0.425,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.777419,
+              0.352778,
+              0.083871,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.777419,
+              0.313889,
+              0.083871,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Rapid București",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-rapid/30",
+      "crestSource": "https://lpf.ro/files/echipa/60db044c6364crapid.png",
+      "crestSha256": "7683e5432ed2c368af9bb9f0d8b85a8ad93e8a905a75dc3b3f599d72452bbfd2",
+      "id": "ro-2026-8",
+      "officialName": "FC RAPID",
+      "answers": [
+        "Rapid București",
+        "FC RAPID",
+        "Rapid",
+        "Rapid Bucuresti",
+        "Rapid Bukurešt",
+        "Rapid Bucharest"
+      ],
+      "stadium": "Stadionul Giulești",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fc-rapid-bucuresti",
+      "coord": [
+        26.056914856171293,
+        44.45637116766507
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/fc-rapid-bucuresti",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.322581,
+              0.244444,
+              0.074839,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.397419,
+              0.244444,
+              0.074839,
+              0.094444
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.472258,
+              0.244444,
+              0.074839,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.547097,
+              0.244444,
+              0.074839,
+              0.094444
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.621935,
+              0.244444,
+              0.074839,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Universitatea Cluj",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-universitatea-cluj/33",
+      "crestSource": "https://lpf.ro/files/echipa/62bee393b786dfcucluj.png",
+      "crestSha256": "966e355d90daf198c8425237110f7ed3a1d2cf2077d83b5cfeec0dbe58c67707",
+      "id": "ro-2026-9",
+      "officialName": "FC UNIVERSITATEA CLUJ",
+      "answers": [
+        "Universitatea Cluj",
+        "FC UNIVERSITATEA CLUJ",
+        "U Cluj",
+        "FC Universitatea Cluj"
+      ],
+      "stadium": "Cluj Arena",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fc-universitatea-cluj",
+      "coord": [
+        23.572109792954496,
+        46.76879614171182
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/fc-universitatea-cluj",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.145161,
+              0.336111,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.177419,
+              0.286111,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.222581,
+              0.241667,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.274194,
+              0.208333,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.332258,
+              0.186111,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.390323,
+              0.169444,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.441935,
+              0.163889,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5,
+              0.163889,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.558065,
+              0.175,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.609677,
+              0.191667,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.66129,
+              0.225,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.712903,
+              0.263889,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.751613,
+              0.302778,
+              0.058065,
+              0.061111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.793548,
+              0.330556,
+              0.051613,
+              0.061111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.825806,
+              0.386111,
+              0.051613,
+              0.061111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.845161,
+              0.436111,
+              0.051613,
+              0.061111
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.851613,
+              0.497222,
+              0.051613,
+              0.061111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1919",
+            "box": [
+              0.316129,
+              0.8,
+              0.36129,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "FC Voluntari",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fc-voluntari/6",
+      "crestSource": "https://lpf.ro/files/echipa/8ced2c448e3f4cf19b9947114a269426.png",
+      "crestSha256": "6a7a3cc3b870d8ca9a0e0913b3dda7ba3aa496b143ff6d7b1c760680b8084931",
+      "id": "ro-2026-10",
+      "officialName": "FC VOLUNTARI",
+      "answers": [
+        "FC Voluntari",
+        "FC VOLUNTARI",
+        "Voluntari"
+      ],
+      "stadium": "Stadionul Anghel Iordănescu",
+      "stadiumSource": "https://fcvoluntari.ro/club",
+      "coord": [
+        26.14576,
+        44.49923
+      ],
+      "coordSource": "https://mapcarta.com/W1334584788",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.167742,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.240143,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.312545,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.384946,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.457348,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.529749,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.602151,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.674552,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.746953,
+              0.244444,
+              0.072401,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "2010",
+            "box": [
+              0.154839,
+              0.394444,
+              0.212903,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "FCSB",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fcsb/3",
+      "crestSource": "https://lpf.ro/files/echipa/5e537262549aaechipa__0007_Layer-6.png",
+      "crestSha256": "a51a3ea9d12344b454813670172b1313cd4dbd36f3a095eb9db2bfa0982da128",
+      "id": "ro-2026-11",
+      "officialName": "FCSB",
+      "answers": [
+        "FCSB",
+        "FC FCSB"
+      ],
+      "stadium": "Arena Națională",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fcsb",
+      "coord": [
+        26.152550725959433,
+        44.43745240345902
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/fcsb",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.46129,
+              0.277778,
+              0.083871,
+              0.077778
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.46129,
+              0.827778,
+              0.083871,
+              0.077778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.158065,
+              0.55,
+              0.083871,
+              0.077778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.764516,
+              0.55,
+              0.083871,
+              0.077778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "FK Csíkszereda",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/fk-csikszereda-miercurea-ciuc/37",
+      "crestSource": "https://lpf.ro/files/echipa/685af75042823cic-logo.png",
+      "crestSha256": "18d4152b80072eab8b8082c5e7386fb0d799505af348817a8cf4c69e2a180ece",
+      "id": "ro-2026-12",
+      "officialName": "FK CSIKSZEREDA MIERCUREA CIUC",
+      "answers": [
+        "FK Csíkszereda",
+        "FK CSIKSZEREDA MIERCUREA CIUC",
+        "Csikszereda",
+        "Csikszereda Miercurea Ciuc",
+        "FK Csikszereda",
+        "FK Miercurea Ciuc",
+        "Miercurea Ciuc"
+      ],
+      "stadium": "Stadionul Municipal Miercurea Ciuc",
+      "stadiumSource": "https://www.superliga.ro/cluburi/fk-csikszereda",
+      "coord": [
+        25.802917,
+        46.36694
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Miercurea_Ciuc_Municipal_Stadium",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.522581,
+              0.172222,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.580645,
+              0.183333,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "Í",
+            "box": [
+              0.63871,
+              0.205556,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.683871,
+              0.222222,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.729032,
+              0.255556,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.774194,
+              0.288889,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.806452,
+              0.327778,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.832258,
+              0.366667,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.858065,
+              0.394444,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.870968,
+              0.427778,
+              0.051613,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.883871,
+              0.461111,
+              0.051613,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1904",
+            "box": [
+              0.425806,
+              0.694444,
+              0.180645,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Oțelul Galați",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/sc-otelul-galati/34",
+      "crestSource": "https://lpf.ro/files/echipa/649b0bdd69d98asc_otelul_galati.svg.1687162182.png",
+      "crestSha256": "1c6ef446f3ffcd97156f892dca72736c26dee10c5adb505f20d1a819b700fbbb",
+      "id": "ro-2026-13",
+      "officialName": "SC OTELUL GALATI",
+      "answers": [
+        "Oțelul Galați",
+        "SC OTELUL GALATI",
+        "Otelul",
+        "Otelul Galati",
+        "SC Otelul Galati"
+      ],
+      "stadium": "Stadionul Oțelul",
+      "stadiumSource": "https://www.superliga.ro/cluburi/otelul-galati",
+      "coord": [
+        28.022304854834378,
+        45.430290626916616
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/otelul-galati",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "O",
+            "box": [
+              0.125,
+              0.661111,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "Ț",
+            "box": [
+              0.169444,
+              0.722222,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.236111,
+              0.766667,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.302778,
+              0.805556,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.369444,
+              0.827778,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.441667,
+              0.833333,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.541667,
+              0.838889,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.613889,
+              0.827778,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.680556,
+              0.805556,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.752778,
+              0.772222,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "Ț",
+            "box": [
+              0.813889,
+              0.722222,
+              0.083333,
+              0.1
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.863889,
+              0.661111,
+              0.083333,
+              0.1
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1964",
+            "box": [
+              0.438889,
+              0.65,
+              0.144444,
+              0.055556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Sepsi OSK",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/sepsi-osk/16",
+      "crestSource": "https://lpf.ro/files/echipa/2d448242d83b5e323a594040820e35ef.png",
+      "crestSha256": "323198171623bb6f2f289798125e45fd80358e898358f49d665cc2cb347a9f6e",
+      "id": "ro-2026-14",
+      "officialName": "SEPSI OSK",
+      "answers": [
+        "Sepsi OSK",
+        "SEPSI OSK",
+        "Sepsi",
+        "Sepsi Sfantu Gheorghe"
+      ],
+      "stadium": "Sepsi OSK Arena",
+      "stadiumSource": "https://www.superliga.ro/cluburi/sepsi-osk",
+      "coord": [
+        25.80664221252311,
+        45.88372791590464
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/sepsi-osk",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.181102,
+              0.372222,
+              0.132283,
+              0.116667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.313386,
+              0.372222,
+              0.132283,
+              0.116667
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.445669,
+              0.372222,
+              0.132283,
+              0.116667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.577953,
+              0.372222,
+              0.132283,
+              0.116667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.710236,
+              0.372222,
+              0.132283,
+              0.116667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.228346,
+              0.541667,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.448819,
+              0.541667,
+              0.110236,
+              0.094444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.645669,
+              0.541667,
+              0.110236,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "2011",
+            "box": [
+              0.346457,
+              0.261111,
+              0.338583,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "Universitatea Craiova",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/universitatea-craiova/9",
+      "crestSource": "https://lpf.ro/files/echipa/5e53728820ce1echipa__0011_Layer-2.png",
+      "crestSha256": "15950c38f8efba6a5ff86ad6ee3b90879847100192a1f0dccb4dfac7830fae1f",
+      "id": "ro-2026-15",
+      "officialName": "UNIVERSITATEA CRAIOVA",
+      "answers": [
+        "Universitatea Craiova",
+        "UNIVERSITATEA CRAIOVA",
+        "U Craiova",
+        "CS Universitatea Craiova"
+      ],
+      "stadium": "Stadionul Ion Oblemenco",
+      "stadiumSource": "https://www.superliga.ro/cluburi/universitatea-craiova",
+      "coord": [
+        23.784317425954566,
+        44.31417065177982
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/universitatea-craiova",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.187097,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.275576,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.364055,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.452535,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.541014,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.629493,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.717972,
+              0.15,
+              0.088479,
+              0.105556
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "RO",
+      "competitionCountry": "RO",
+      "tier": 1,
+      "league": "SuperLiga",
+      "name": "UTA Arad",
+      "rosterSource": "https://lpf.ro/",
+      "profile": "https://lpf.ro/cluburi/uta-arad/22",
+      "crestSource": "https://lpf.ro/files/echipa/5f537d3010412logo-uta.1597331445.png",
+      "crestSha256": "e598b4d9091a37bc1ad84b7b55eefaaf9cfb18a61e73ee98d1da991c9be85601",
+      "id": "ro-2026-16",
+      "officialName": "UTA ARAD",
+      "answers": [
+        "UTA Arad",
+        "UTA ARAD",
+        "UTA",
+        "FC UTA Arad"
+      ],
+      "stadium": "Stadionul Francisc Neuman",
+      "stadiumSource": "https://www.superliga.ro/cluburi/uta-arad",
+      "coord": [
+        21.311862495349033,
+        46.192756962467485
+      ],
+      "coordSource": "https://www.superliga.ro/cluburi/uta-arad",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "U",
+            "box": [
+              0.410112,
+              0.177778,
+              0.191011,
+              0.166667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.410112,
+              0.405556,
+              0.191011,
+              0.166667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.410112,
+              0.638889,
+              0.191011,
+              0.166667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
