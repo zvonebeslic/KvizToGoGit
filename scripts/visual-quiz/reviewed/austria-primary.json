@@ -1,0 +1,1379 @@
+{
+  "status": "12 current-season reviewed crest/stadium/coordinate entries, official league sources and visually checked masks",
+  "clubs": [
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "LASK",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6465.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/lask/6465",
+      "officialName": "LASK",
+      "stadium": "Raiffeisen Arena",
+      "stadiumSource": "https://www.bundesliga.at/team/lask/6465",
+      "id": "at-2026-1",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.305556,
+              0.238889,
+              0.098611,
+              0.127778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.404167,
+              0.238889,
+              0.098611,
+              0.127778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.502778,
+              0.238889,
+              0.098611,
+              0.127778
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.601389,
+              0.238889,
+              0.098611,
+              0.127778
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "51dc80962e373ee1d2c3d8f0bda4c131b716350cf9b6b1f778f2f770b35aa930",
+      "coord": [
+        14.27657,
+        48.29358
+      ],
+      "coordSource": "https://mapcarta.com/W1011098666",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "LASK",
+        "Lask Linz",
+        "LASK Linz",
+        "Linzer ASK",
+        "Linzer Athletik Sport Klub"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Sturm Graz",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6505.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/sk-puntigamer-sturm-graz/6505",
+      "officialName": "SK Puntigamer Sturm Graz",
+      "stadium": "Stadion Graz-Liebenau",
+      "stadiumSource": "https://sksturm.at/c/merkur-arena",
+      "id": "at-2026-2",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.377778,
+              0.227778,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.422222,
+              0.211111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.466667,
+              0.211111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.511111,
+              0.211111,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.55,
+              0.222222,
+              0.044444,
+              0.055556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.591667,
+              0.238889,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.625,
+              0.261111,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.658333,
+              0.288889,
+              0.038889,
+              0.055556
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.686111,
+              0.316667,
+              0.038889,
+              0.055556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1909",
+            "box": [
+              0.5,
+              0.716667,
+              0.138889,
+              0.061111
+            ]
+          }
+        ]
+      },
+      "crestSha256": "9661835d3c461d89530a36ee92e24e9bc68e643a2675fa4fd57aab2349677fd9",
+      "coord": [
+        15.45479,
+        47.04569
+      ],
+      "coordSource": "https://mapcarta.com/de/R2896823",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Sturm Graz",
+        "SK Puntigamer Sturm Graz",
+        "Sturm",
+        "Šturm Graz",
+        "Sturm Grac",
+        "Šturm Grac",
+        "SK Sturm",
+        "SK Sturm Graz"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Red Bull Salzburg",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6428.png?timestamp=1780904565624",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/fc-red-bull-salzburg/6428",
+      "officialName": "FC Red Bull Salzburg",
+      "stadium": "Red Bull Arena",
+      "stadiumSource": "https://www.bundesliga.at/team/fc-red-bull-salzburg/6428",
+      "id": "at-2026-3",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.25,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.323016,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.396032,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.469048,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.542063,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.615079,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.688095,
+              0.227778,
+              0.073016,
+              0.138889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.275,
+              0.586111,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.330556,
+              0.636111,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.397222,
+              0.669444,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.458333,
+              0.686111,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.525,
+              0.686111,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.591667,
+              0.658333,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.647222,
+              0.625,
+              0.061111,
+              0.094444
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.691667,
+              0.580556,
+              0.061111,
+              0.094444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "e57b86471e18a37bde3993cfebef661aa6832dc35ba8913562c5f129ce81a8c4",
+      "coord": [
+        12.99819,
+        47.81631
+      ],
+      "coordSource": "https://mapcarta.com/25731750",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Red Bull Salzburg",
+        "FC Red Bull Salzburg",
+        "RB Salzburg",
+        "Salzburg",
+        "Salcburg",
+        "Red Bull Salcburg",
+        "RB Salcburg",
+        "Red Bull"
+      ],
+      "stadiumSameName": true
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Austria Wien",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6411.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/fk-austria-wien/6411",
+      "officialName": "FK Austria Wien",
+      "stadium": "Generali-Arena",
+      "stadiumSource": "https://www.bundesliga.at/team/fk-austria-wien/6411",
+      "id": "at-2026-4",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.302778,
+              0.625,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.341667,
+              0.658333,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.380556,
+              0.680556,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.419444,
+              0.697222,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.458333,
+              0.702778,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.497222,
+              0.697222,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.536111,
+              0.691667,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.569444,
+              0.680556,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.602778,
+              0.663889,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.636111,
+              0.636111,
+              0.038889,
+              0.061111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.675,
+              0.602778,
+              0.038889,
+              0.061111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.25,
+              0.472222,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "11",
+            "box": [
+              0.688889,
+              0.472222,
+              0.066667,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "crestSha256": "06f9e87402214049f522ed5512a575a8807143e8a6fd2a2182fc2a2d02e4d03d",
+      "coord": [
+        16.38696,
+        48.16297
+      ],
+      "coordSource": "https://mapcarta.com/de/R9217779",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Austria Wien",
+        "FK Austria Wien",
+        "Austria Vienna",
+        "Austrija Beč",
+        "Austria Beč",
+        "Austrija Wien",
+        "Austria",
+        "FAK"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Rapid Wien",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6478.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/sk-rapid/6478",
+      "officialName": "SK Rapid",
+      "stadium": "Allianz Stadion",
+      "stadiumSource": "https://www.bundesliga.at/team/sk-rapid/6478",
+      "id": "at-2026-5",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.227778,
+              0.433333,
+              0.107778,
+              0.15
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.335556,
+              0.433333,
+              0.107778,
+              0.15
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.443333,
+              0.433333,
+              0.107778,
+              0.15
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.551111,
+              0.433333,
+              0.107778,
+              0.15
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.658889,
+              0.433333,
+              0.107778,
+              0.15
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "7cdce987e6f100463bbf030167e8fe5460e185fe38ff337e89ada24195e9d4ba",
+      "coord": [
+        16.26595,
+        48.19875
+      ],
+      "coordSource": "https://mapcarta.com/R3015485",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Rapid Wien",
+        "SK Rapid",
+        "Rapid",
+        "Rapid Vienna",
+        "Rapid Beč",
+        "Rapid Wieden"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Hartberg",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6522.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/tsv-egger-glas-hartberg/6522",
+      "officialName": "TSV Egger Glas Hartberg",
+      "stadium": "Profertil Arena Hartberg",
+      "stadiumSource": "https://www.bundesliga.at/team/tsv-egger-glas-hartberg/6522",
+      "id": "at-2026-6",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.411111,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.456944,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.502778,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.548611,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.594444,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.640278,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.686111,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.731944,
+              0.338889,
+              0.045833,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1946",
+            "box": [
+              0.494444,
+              0.211111,
+              0.083333,
+              0.05
+            ]
+          }
+        ]
+      },
+      "crestSha256": "f5a2918f754206935b1100dfcedfa99d10db741b76c78b399934dc2baf458c6c",
+      "coord": [
+        15.97775,
+        47.2812
+      ],
+      "coordSource": "https://mapcarta.com/W27857254",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Hartberg",
+        "TSV Egger Glas Hartberg",
+        "Hartberg TSV",
+        "TSV Hartberg"
+      ],
+      "stadiumSameName": true
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "SV Ried",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6514.png?timestamp=1750061961941",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/sv-oberbank-ried/6514",
+      "officialName": "SV Oberbank Ried",
+      "stadium": "BWT Oberösterreichische Arena",
+      "stadiumSource": "https://www.svried.at/bwt-oberoesterreichische-arena/",
+      "id": "at-2026-7",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "c94138b66e31c7a5baf96af42251eaa13ffcd20333cd6298a7fdb04a256410fc",
+      "coord": [
+        13.47856,
+        48.20774
+      ],
+      "coordSource": "https://mapcarta.com/W144382347",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "SV Ried",
+        "SV Oberbank Ried",
+        "Ried",
+        "Rid",
+        "SV Rid",
+        "Oberbank Ried"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Wolfsberger AC",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/9722.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/rz-pellets-wac/9722",
+      "officialName": "RZ Pellets WAC",
+      "stadium": "Lavanttal-Arena",
+      "stadiumSource": "https://www.bundesliga.at/team/rz-pellets-wac/9722",
+      "id": "at-2026-8",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.316667,
+              0.2,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.344444,
+              0.188889,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.372222,
+              0.183333,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.4,
+              0.177778,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.427778,
+              0.172222,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.455556,
+              0.172222,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.483333,
+              0.172222,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.511111,
+              0.172222,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.538889,
+              0.177778,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.566667,
+              0.183333,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.594444,
+              0.188889,
+              0.033333,
+              0.044444
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.355556,
+              0.5,
+              0.1,
+              0.144444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.472222,
+              0.461111,
+              0.1,
+              0.144444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.605556,
+              0.405556,
+              0.1,
+              0.144444
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "d52b188754d6bbf55ae1cb28a7624aa4686fe5ab20cc12cf7f67ea7594711fea",
+      "coord": [
+        14.85109,
+        46.82616
+      ],
+      "coordSource": "https://mapcarta.com/32800060",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Wolfsberger AC",
+        "RZ Pellets WAC",
+        "Wolfsberg",
+        "Wolfsberger",
+        "WAC",
+        "Volfsberg",
+        "Volfsberger"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "SCR Altach",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6495.png?timestamp=1750060711874",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/scr-altach/6495",
+      "officialName": "SCR Altach",
+      "stadium": "Stadion Schnabelholz",
+      "stadiumSource": "https://www.scra.at/spielplan",
+      "id": "at-2026-9",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestSha256": "facbdc3b39fe66d44c14722271bcce79dd30fe46d1327709163cb6518860877d",
+      "coord": [
+        9.63666,
+        47.35402
+      ],
+      "coordSource": "https://mapcarta.com/de/36852812",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "SCR Altach",
+        "Altach",
+        "Altah",
+        "SC Rheindorf Altach",
+        "Rheindorf Altach"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Grazer AK",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6457.png?timestamp=1750840654495",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/grazer-ak-1902/6457",
+      "officialName": "Grazer AK 1902",
+      "stadium": "Stadion Graz-Liebenau",
+      "stadiumSource": "https://www.bundesliga.at/team/grazer-ak-1902/6457",
+      "id": "at-2026-10",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "G",
+            "box": [
+              0.219444,
+              0.577778,
+              0.05,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.202778,
+              0.533333,
+              0.05,
+              0.066667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.197222,
+              0.483333,
+              0.05,
+              0.066667
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.202778,
+              0.427778,
+              0.05,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.219444,
+              0.383333,
+              0.05,
+              0.066667
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.241667,
+              0.338889,
+              0.05,
+              0.066667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1902",
+            "box": [
+              0.405556,
+              0.727778,
+              0.2,
+              0.077778
+            ]
+          }
+        ]
+      },
+      "crestSha256": "a03b52b4bc7a61545bc23d8140df00ef0a0c99c05a35682280671d837b1222d7",
+      "coord": [
+        15.45479,
+        47.04569
+      ],
+      "coordSource": "https://mapcarta.com/de/R2896823",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Grazer AK",
+        "Grazer AK 1902",
+        "GAK",
+        "Grazer",
+        "Grazer Athletiksport Klub",
+        "Gracer AK"
+      ]
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "WSG Tirol",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/6540.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/wsg-tirol/6540",
+      "officialName": "WSG Tirol",
+      "stadium": "Tivoli Stadion Tirol",
+      "stadiumSource": "https://www.bundesliga.at/team/wsg-tirol/6540",
+      "id": "at-2026-11",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.222222,
+              0.511111,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.283333,
+              0.583333,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.355556,
+              0.633333,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.55,
+              0.663889,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.611111,
+              0.630556,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.666667,
+              0.591667,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.716667,
+              0.552778,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.761111,
+              0.491667,
+              0.066667,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "a2af7179c7013d92cb924027c639d7768a69d5dfd344cedee40e0bc21de51b8c",
+      "coord": [
+        11.41116,
+        47.25601
+      ],
+      "coordSource": "https://mapcarta.com/25731748",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "WSG Tirol",
+        "Tirol",
+        "WSG",
+        "WSG Wattens",
+        "Wattens"
+      ],
+      "stadiumSameName": true
+    },
+    {
+      "country": "AT",
+      "competitionCountry": "AT",
+      "league": "ADMIRAL Bundesliga",
+      "tier": 1,
+      "name": "Austria Lustenau",
+      "crestSource": "https://bundesliga-craftcms-production-bucket.s3.eu-central-1.amazonaws.com/craft-cms-oefbl/Klubs/Icons/9795.png",
+      "rosterSource": "https://www.bundesliga.at/de/klubs",
+      "profileSource": "https://www.bundesliga.at/team/sc-austria-lustenau/9795",
+      "officialName": "SC Austria Lustenau",
+      "stadium": "SUN MINIMEAL Arena",
+      "stadiumSource": "https://www.bundesliga.at/team/sc-austria-lustenau/9795",
+      "id": "at-2026-12",
+      "maskReviewed": true,
+      "coordVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.333333,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.381746,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.430159,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.478571,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.526984,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.575397,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.62381,
+              0.2,
+              0.048413,
+              0.083333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.35,
+              0.575,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.4,
+              0.541667,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.444444,
+              0.513889,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.483333,
+              0.486111,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.527778,
+              0.452778,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.583333,
+              0.419444,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.627778,
+              0.391667,
+              0.044444,
+              0.072222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.672222,
+              0.352778,
+              0.044444,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestSha256": "083f0d9e7d3e4273224d5aeb58dc4de967400a3450693912fb98cfd2316c6ecd",
+      "coord": [
+        9.65292,
+        47.42107
+      ],
+      "coordSource": "https://mapcarta.com/W29391089",
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "answers": [
+        "Austria Lustenau",
+        "SC Austria Lustenau",
+        "Austrija Lustenau",
+        "Lustenau",
+        "Lustenau SC"
+      ]
+    }
+  ]
+}
