@@ -62,7 +62,7 @@
 
   const svgNS='http://www.w3.org/2000/svg';
   const svg=(tag,attrs={})=>{const node=document.createElementNS(svgNS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,String(value));return node;};
-  let bank=[],world=[],pathByCode=new Map(),queue=[],index=0,correct=0,wrong=0,skipped=0,locked=true,loading=false,complete=false,summaryShown=false,zoomed=false,initialized=false;
+  let bank=[],world=[],pathByCode=new Map(),queue=[],preparedQueue=null,index=0,correct=0,wrong=0,skipped=0,locked=true,loading=false,complete=false,summaryShown=false,zoomed=false,initialized=false;
   let tracker=null,elapsedMs=0,activeSince=null,questionSince=null,questionMs=0,started=false,request=0,lastResult=null;
   const country=()=>queue[index];
   const name=q=>lang==='en'?q.nameEn:q.name;
@@ -74,17 +74,36 @@
   function pauseClock(){const now=performance.now();if(activeSince!==null){elapsedMs+=Math.max(0,now-activeSince);activeSince=null;}if(questionSince!==null){questionMs+=Math.max(0,now-questionSince);questionSince=null;}}
   function questionDuration(){return (questionMs+(questionSince===null?0:performance.now()-questionSince))/1000;}
   const flagURL=q=>'zastave-assets/zastave/'+q.code+'.svg';
-  const imgCache=new Map();
-  function preload(q) {
+  const imgCache=new Map(), PRELOAD_AHEAD=5, MAX_FLAG_ATTEMPTS=3;
+  // Warm a small rolling window rather than downloading the whole bank.
+  // Use the same loaded image element on screen, avoiding a second request.
+  function preload(q,priority='low') {
     if(!q)return Promise.resolve(null);
-    if(imgCache.has(q.code))return imgCache.get(q.code);
-    const promise=new Promise((resolve,reject)=>{
-      const img=new Image(); img.decoding='async';
-      img.onload=()=>resolve(img);
-      img.onerror=()=>{imgCache.delete(q.code);reject(new Error('flag '+q.code));};
-      img.src=flagURL(q);
-    });
-    imgCache.set(q.code,promise);return promise;
+    const cached=imgCache.get(q.code);
+    if(cached){if(priority==='high'){cached.priority='high';if(cached.img)cached.img.fetchPriority='high';}return cached.promise;}
+    const entry={priority,img:null,promise:null};
+    entry.promise=(async()=>{
+      for(let attempt=0;attempt<MAX_FLAG_ATTEMPTS;attempt++){
+        if(attempt)await new Promise(resolve=>setTimeout(resolve,250*attempt));
+        try{
+          return await new Promise((resolve,reject)=>{
+            const img=new Image();entry.img=img;img.decoding='async';img.fetchPriority=entry.priority;
+            const timeout=setTimeout(()=>{finish(new Error('flag timeout '+q.code));img.removeAttribute('src');},10000);
+            function finish(err){clearTimeout(timeout);img.onload=img.onerror=null;if(err)reject(err);else resolve(img);}
+            img.onload=()=>finish();
+            img.onerror=()=>finish(new Error('flag '+q.code));
+            // On retry bypass any cached transient error; normal loads use the cache.
+            img.src=flagURL(q)+(attempt?'?retry='+Date.now()+'-'+attempt:'');
+          });
+        }catch(err){if(attempt===MAX_FLAG_ATTEMPTS-1)throw err;}
+      }
+    })().catch(err=>{if(imgCache.get(q.code)===entry)imgCache.delete(q.code);throw err;});
+    imgCache.set(q.code,entry);return entry.promise;
+  }
+  function warmWindow(items,position){
+    const upcoming=items.slice(position,position+PRELOAD_AHEAD+1),keep=new Set(upcoming.map(q=>q.code));
+    for(const code of imgCache.keys())if(!keep.has(code))imgCache.delete(code);
+    upcoming.forEach((q,i)=>{void preload(q,i===0?'high':'low').catch(()=>{});});
   }
   function zoomView(q){
     const [x,y]=q.point,b=q.bounds,w=b[2]-b[0],h=b[3]-b[1];
@@ -141,16 +160,16 @@
   async function show(){
     const q=country(),token=++request;locked=true;loading=true;lastResult=null;zoomed=false;questionMs=0;questionSince=null;
     $('question').textContent=question();$('visuals').style.visibility='hidden';$('form').hidden=false;$('answer').value='';$('answer').disabled=true;$('check').disabled=true;$('skip').disabled=true;$('next').hidden=true;$('feedback').textContent=tx('Učitavam zastavu…','Loading flag…');$('feedback').removeAttribute('data-result');
-    updateScore();
+    updateScore();warmWindow(queue,index);
     try{
-      const loaded=await preload(q); if(token!==request)return;
-      $('image').src=loaded.src;drawMap(q);
-      for(const code of imgCache.keys())if(code!==q.code&&code!==queue[index+1]?.code)imgCache.delete(code);$('visuals').style.visibility='visible';
+      const loaded=await preload(q,'high'); if(token!==request)return;
+      const previous=$('image');loaded.id=previous.id;loaded.alt=previous.alt;
+      if(previous!==loaded)previous.replaceWith(loaded);drawMap(q);
+      $('visuals').style.visibility='visible';
       locked=false;loading=false;$('answer').disabled=false;$('check').disabled=false;$('skip').disabled=false;renderFeedback();
       if(activeSince!==null)questionSince=performance.now();
       // A question is counted as viewed only when the image and map are ready.
       if(document.visibilityState==='visible')void tracker?.view(q.code);
-      void preload(queue[index+1]).catch(()=>{});
     }catch(err){
       if(token!==request)return;
       loading=false;$('feedback').textContent=tx('Slika se nije učitala. Pokušaj ponovno.','Image failed to load. Try again.');$('skip').disabled=true;$('next').hidden=false;$('next').textContent=tx('Pokušaj ponovno','Try again');$('next').dataset.retry='yes';
@@ -195,7 +214,7 @@
   function restart(){
     if(!initialized)return;
     finish(false);
-    queue=shuffle(bank);index=correct=wrong=skipped=0;complete=false;summaryShown=false;started=true;elapsedMs=questionMs=0;questionSince=activeSince=null;tracker=window.KvizSpecialTracking?.create({mode:'zastave',topic:'Zastave država'});
+    queue=preparedQueue||shuffle(bank);preparedQueue=null;index=correct=wrong=skipped=0;complete=false;summaryShown=false;started=true;elapsedMs=questionMs=0;questionSince=activeSince=null;tracker=window.KvizSpecialTracking?.create({mode:'zastave',topic:'Zastave država'});
     $('start').hidden=true;$('game').hidden=false;$('visuals').hidden=false;$('form').hidden=false;$('skip').hidden=false;$('history-list').replaceChildren();$('history').hidden=true;
     $('next').hidden=true;delete $('next').dataset.retry;resumeClock();void show();
   }
@@ -207,7 +226,7 @@
   $('next').addEventListener('click',()=>{if($('next').dataset.retry==='yes'){delete $('next').dataset.retry;void show();return;}if(!locked)return;if(complete){if(summaryShown)restart();else showSummary();return;}index++;void show();});
   $('answer').addEventListener('input',()=>tracker?.interact());
   window.addEventListener('focus',resumeClock);window.addEventListener('blur',()=>{pauseClock();if(started)void tracker?.checkpoint(getSeconds());});
-  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){resumeClock();if(started&&!loading&&country())void tracker?.view(country().code,{start:false});}else{pauseClock();if(started)void tracker?.checkpoint(getSeconds());}});
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){resumeClock();if(started&&!loading&&(!locked||lastResult)&&country())void tracker?.view(country().code,{start:false});}else{pauseClock();if(started)void tracker?.checkpoint(getSeconds());}});
   window.addEventListener('pagehide',event=>{if(event.persisted){pauseClock();if(started)void tracker?.checkpoint(getSeconds());}else finish(false);});
   window.addEventListener('pageshow',resumeClock);
   setInterval(()=>{if(started){ if(getSeconds()%15===0)void tracker?.checkpoint(getSeconds());}},1000);
@@ -218,6 +237,7 @@
       if(!Array.isArray(bank)||bank.length!==195||new Set(bank.map(q=>q.code)).size!==195||!Array.isArray(world)||!bank.every(q=>/^[a-z]{2}$/.test(q.code)&&q.name&&q.capital&&q.answers?.length&&q.point?.length===2))throw Error('Neispravni podaci');
       for(const [code,d] of world){const path=svg('path',{d,class:'land','fill-rule':'evenodd'});$('land').append(path);$('detail-land').append(path.cloneNode(true));if(code){if(!pathByCode.has(code))pathByCode.set(code,[]);pathByCode.get(code).push(d);}}
       if(!bank.every(q=>pathByCode.has(q.code.toUpperCase())))throw Error('Nedostaje teritorij');
+      preparedQueue=shuffle(bank);warmWindow(preparedQueue,0);
       initialized=true;$('begin').disabled=false;$('load').hidden=true;refreshLanguage();
     }catch(error){$('load').textContent=tx('Podaci se nisu učitali. Osvježi stranicu.','Data could not be loaded. Reload the page.');console.error(error);}
   }
