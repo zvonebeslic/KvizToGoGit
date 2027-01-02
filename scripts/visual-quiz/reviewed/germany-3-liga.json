@@ -1,0 +1,2058 @@
+{
+  "status": "20 official DFB 3. Liga entries and current home stadiums, including reserve clubs, exact coordinates and mask review",
+  "clubs": [
+    {
+      "id": "de-1-fc-saarbruecken",
+      "name": "1. FC Saarbrücken",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/222/original_saarbruecken.jpg?1493059538",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/1-fc-saarbruecken?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "2b4b0a3d0ba693e667a9c3374869ad026cca3462ece4d5f3c57943e7eb1295d6",
+      "venueLine": "Samstag, 12. Dezember 2026, 14:00 Uhr, Ludwigsparkstadion, Saarbrücken, Deutschland",
+      "stadium": "Ludwigsparkstadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/1-fc-saarbruecken-fc-wuerzburger-kickers-2424031",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.9839,
+        49.24814
+      ],
+      "coordSource": "https://mapcarta.com/W1177001117",
+      "officialName": "1. FC Saarbrücken",
+      "coordVerified": true,
+      "answers": [
+        "1. FC Saarbrücken",
+        "Saarbrücken",
+        "Saarbrucken",
+        "Saarbruecken",
+        "Zarbriken",
+        "Zarbruken",
+        "Saarbriken",
+        "FC Saarbrücken",
+        "FCS"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-alemannia-aachen",
+      "name": "Alemannia Aachen",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/106/original_aachen.jpg?1493059500",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/alemannia-aachen?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "ebee65ac18089ea40d5cfbdca9fee256f0ccec66e9f16524188e6b55d8bfc59f",
+      "venueLine": "Sonntag, 06. Dezember 2026, 19:30 Uhr, Tivoli, Aachen, Deutschland",
+      "stadium": "Tivoli",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/alemannia-aachen-tsv-havelse-2423999",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.09513,
+        50.79027
+      ],
+      "coordSource": "https://mapcarta.com/17989822",
+      "officialName": "Alemannia Aachen",
+      "coordVerified": true,
+      "answers": [
+        "Alemannia Aachen",
+        "Alemannia",
+        "Alemanija",
+        "Aachen",
+        "Ahen",
+        "Alemanija Ahen",
+        "Alemannia Ahen"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.20277777777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.27152777777777776,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3402777777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.40902777777777777,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4777777777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5465277777777777,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6152777777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6840277777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7527777777777778,
+              0.05,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-fc-ingolstadt",
+      "name": "FC Ingolstadt 04",
+      "crestSource": "https://assets.dfb.de/uploads/000/200/946/original_FC_Ingolstadt_Logo.jpg?1560333603",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/fc-ingolstadt?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "81edc2a1d60fe7451d4d98dc3a1d09d347024480ef66a2fb720de94ca7c6e4da",
+      "venueLine": "Sonntag, 13. Dezember 2026, 16:30 Uhr, Audi Sportpark, Ingolstadt, Deutschland",
+      "stadium": "Audi Sportpark",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/fc-ingolstadt-fortuna-koeln-2424029",
+      "stadiumNameChecked": true,
+      "coord": [
+        11.4855,
+        48.74546
+      ],
+      "coordSource": "https://mapcarta.com/W67237986",
+      "officialName": "FC Ingolstadt 04",
+      "coordVerified": true,
+      "answers": [
+        "FC Ingolstadt 04",
+        "Ingolstadt",
+        "Ingolstadt 04",
+        "Ingolštat",
+        "Ingolštad",
+        "Schanzer",
+        "FC Ingolstadt",
+        "FCI"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "I",
+            "box": [
+              0.28888888888888886,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.34197530864197523,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.3950617283950616,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.44814814814814824,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5012345679012346,
+              0.10833333333333334,
+              0.06666666666666635,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5543209876543213,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6074074074074076,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.660493827160494,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7135802469135804,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.7666666666666667,
+              0.10833333333333334,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.2222222222222222,
+              0.5444444444444444,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.29841269841269846,
+              0.5031746031746033,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.3746031746031747,
+              0.4619047619047619,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.45079365079365064,
+              0.4206349206349207,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5269841269841271,
+              0.3793650793650794,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.603174603174603,
+              0.3380952380952381,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.679365079365079,
+              0.2968253968253968,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.7555555555555555,
+              0.25555555555555554,
+              0.08888888888888889,
+              0.12222222222222222
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "04",
+            "box": [
+              0.3472222222222222,
+              0.6444444444444445,
+              0.15,
+              0.1111111111111111
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-fc-viktoria-koeln",
+      "name": "FC Viktoria Köln",
+      "crestSource": "https://assets.dfb.de/uploads/000/201/050/original_Viktoria_Koeln.jpg?1560415707",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/fc-viktoria-koeln?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "9a67b84c61c0410abc80d905a21bd03604597d9e049da3355c816cfe146f4f24",
+      "venueLine": "Freitag, 18. Dezember 2026, 19:00 Uhr, Sportpark Höhenberg, Köln, Deutschland",
+      "stadium": "Sportpark Höhenberg",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/fc-viktoria-koeln-sv-waldhof-mannheim-2424047",
+      "stadiumNameChecked": true,
+      "coord": [
+        7.03048,
+        50.94511
+      ],
+      "coordSource": "https://mapcarta.com/W26490834",
+      "officialName": "FC Viktoria Köln",
+      "coordVerified": true,
+      "answers": [
+        "FC Viktoria Köln",
+        "Viktoria Köln",
+        "Viktoria Koln",
+        "Viktoria Keln",
+        "Viktorija Keln",
+        "Viktoria",
+        "Viktorija",
+        "Viktoria Cologne"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.07226034271327851,
+              0.39284935915805547,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.07518373775094334,
+              0.5044893115630625,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.11061975752883894,
+              0.6103964110127177,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.17547163098317609,
+              0.7013153843956211,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.26407192124027257,
+              0.7693007782526606,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.3686778056910687,
+              0.808411315832771,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4801477250380041,
+              0.8152291081679928,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5887402686237888,
+              0.7891583450585642,
+              0.10555555555555556,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.7020882693569439,
+              0.7179558428339088,
+              0.1111111111111111,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "Ö",
+            "box": [
+              0.7727029651343135,
+              0.6286489999958205,
+              0.1111111111111111,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.8135036675929156,
+              0.5223595361890907,
+              0.1111111111111111,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.8207846637235485,
+              0.4087411638508847,
+              0.1111111111111111,
+              0.10555555555555556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1904",
+            "box": [
+              0.36944444444444446,
+              0.07777777777777778,
+              0.2611111111111111,
+              0.13333333333333333
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-fc-wuerzburger-kickers",
+      "name": "Würzburger Kickers",
+      "crestSource": "https://assets.dfb.de/uploads/000/229/379/original_54966-logo_wuerzburger_kickers_ro.jpg?1602679392",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/fc-wuerzburger-kickers?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "bf2321c03570ac77b0d9651097f25f84eaa50e2f55c51f2562b10a895f36190c",
+      "venueLine": "Samstag, 19. Dezember 2026, 14:00 Uhr, AKON Arena, Würzburg, Deutschland",
+      "stadium": "AKON Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/fc-wuerzburger-kickers-sg-sonnenhof-grossaspach-2424055",
+      "stadiumNameChecked": true,
+      "coord": [
+        9.93289,
+        49.76721
+      ],
+      "coordSource": "https://mapcarta.com/W663167079",
+      "officialName": "Würzburger Kickers",
+      "coordVerified": true,
+      "answers": [
+        "Würzburger Kickers",
+        "Wurzburger Kickers",
+        "Wuerzburger Kickers",
+        "Vircburger Kickers",
+        "Vircburger Kikers",
+        "Würzburg",
+        "Virzburg",
+        "Kickers",
+        "FWK",
+        "FC Würzburger Kickers"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-fortuna-duesseldorf",
+      "name": "Fortuna Düsseldorf",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/147/original_Fortuna_Duesseldorf.jpg?1493059512",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/fortuna-duesseldorf?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "3e4732b2d8a6f3a5313e27bf3b26232ae688d02595ac4e0cab4dc6fae6738c8f",
+      "venueLine": "Sonntag, 20. Dezember 2026, 19:30 Uhr, Merkur Spiel-Arena, Düsseldorf, Deutschland",
+      "stadium": "Merkur Spiel-Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/fortuna-duesseldorf-rot-weiss-essen-2424039",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.73315,
+        51.26163
+      ],
+      "coordSource": "https://mapcarta.com/W24547706",
+      "officialName": "Fortuna Düsseldorf",
+      "coordVerified": true,
+      "answers": [
+        "Fortuna Düsseldorf",
+        "Fortuna Dusseldorf",
+        "Fortuna Duesseldorf",
+        "Fortuna Dizeldorf",
+        "Fortuna Diseldorf",
+        "Düsseldorf",
+        "Dusseldorf",
+        "Dizeldorf",
+        "Fortuna",
+        "F95"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-fortuna-koeln",
+      "name": "SC Fortuna Köln",
+      "crestSource": "https://assets.dfb.de/uploads/000/321/765/original_Fortuna_Koeln.jpg?1750937579",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/fortuna-koeln?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "4a7aec6a61612f290e6c08864a64c6cb91b8338090736c256c0317b258dbb6eb",
+      "venueLine": "Samstag, 05. Dezember 2026, 14:00 Uhr, Kölner Südstadion, Köln, Deutschland",
+      "stadium": "Kölner Südstadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/16-spieltag/fortuna-koeln-hansa-rostock-2424009",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.94356,
+        50.91746
+      ],
+      "coordSource": "https://mapcarta.com/W27816189",
+      "officialName": "SC Fortuna Köln",
+      "coordVerified": true,
+      "answers": [
+        "SC Fortuna Köln",
+        "Fortuna Köln",
+        "Fortuna Koln",
+        "Fortuna Keln",
+        "Fortuna Cologne",
+        "Fortuna",
+        "SC Fortuna"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.17543398019757006,
+              0.15318826213910483,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3095364990215418,
+              0.07101013291222481,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.4650880716291612,
+              0.04776279462458477,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6173575079001361,
+              0.08714234840421745,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7421354455323156,
+              0.18288782745374432,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.8195834036497549,
+              0.3197766299965486,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.8373879086917441,
+              0.47604476519490946,
+              0.1111111111111111,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.1749540386028948,
+              0.7320182367160833,
+              0.12222222222222222,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "Ö",
+            "box": [
+              0.343464141180131,
+              0.821616647586643,
+              0.12222222222222222,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5343136365976466,
+              0.821616647586643,
+              0.1222222222222223,
+              0.13333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7028237391748829,
+              0.7320182367160833,
+              0.12222222222222222,
+              0.13333333333333333
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-hansa-rostock",
+      "name": "FC Hansa Rostock",
+      "crestSource": "https://assets.dfb.de/uploads/000/321/597/original_FC_Hansa_Rostock_500x500.jpg?1750666400",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/hansa-rostock?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "7e6106b9851ed38a7d69254ccdf6dd79cc51e5e47debbed2dc15dc82bc0c2e7f",
+      "venueLine": "Samstag, 19. Dezember 2026, 14:00 Uhr, Ostseestadion, Rostock, Deutschland",
+      "stadium": "Ostseestadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/hansa-rostock-preussen-muenster-2424043",
+      "stadiumNameChecked": true,
+      "coord": [
+        12.09511,
+        54.08498
+      ],
+      "coordSource": "https://mapcarta.com/25584226",
+      "officialName": "FC Hansa Rostock",
+      "coordVerified": true,
+      "answers": [
+        "FC Hansa Rostock",
+        "Hansa Rostock",
+        "Hansa",
+        "Hanza",
+        "Rostock",
+        "Rostok",
+        "Hanza Rostok",
+        "FC Hansa"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.3532311251263056,
+              0.7009945629158892,
+              0.09444444444444444,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4612606981138397,
+              0.7193148863435315,
+              0.09444444444444444,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5679703451822885,
+              0.6944336863545951,
+              0.09444444444444444,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6567562526210237,
+              0.6302224293147062,
+              0.09444444444444444,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7138035057738635,
+              0.5366722620349078,
+              0.09444444444444444,
+              0.10555555555555556
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-jahn-regensburg",
+      "name": "SSV Jahn Regensburg",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/163/original_Jahn_Regensburg.jpg?1493059518",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/jahn-regensburg?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "257a73f1b943b6b8dd423574d328a5ff18516a399c3e3b2a2e0a04ef81939dc2",
+      "venueLine": "Samstag, 19. Dezember 2026, 14:00 Uhr, Jahnstadion Regensburg, Regensburg, Deutschland",
+      "stadium": "Jahnstadion Regensburg",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/jahn-regensburg-fortuna-koeln-2424049",
+      "stadiumNameChecked": true,
+      "coord": [
+        12.10734,
+        48.99082
+      ],
+      "coordSource": "https://mapcarta.com/W365735150",
+      "officialName": "SSV Jahn Regensburg",
+      "coordVerified": true,
+      "answers": [
+        "SSV Jahn Regensburg",
+        "Jahn Regensburg",
+        "Jahn",
+        "Regensburg",
+        "Regenzburg",
+        "Jan Regensburg",
+        "Jahn Regenzburg",
+        "SSV Jahn"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "de-msv-duisburg",
+      "name": "MSV Duisburg",
+      "crestSource": "https://assets.dfb.de/uploads/000/300/936/original_MSV_Duisburg_500x500_2024.jpg?1712667217",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/msv-duisburg?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "f504e6fe9e62a625ea7de666856e9bd4a6e9ead82f58f9e73391056166aee27f",
+      "venueLine": "Samstag, 19. Dezember 2026, 14:00 Uhr, Schauinsland-Reisen-Arena, Duisburg, Deutschland",
+      "stadium": "Schauinsland-Reisen-Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/msv-duisburg-alemannia-aachen-2424041",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.77868,
+        51.40903
+      ],
+      "coordSource": "https://mapcarta.com/es/W1576428128",
+      "officialName": "MSV Duisburg",
+      "coordVerified": true,
+      "answers": [
+        "MSV Duisburg",
+        "Duisburg",
+        "Duisburk",
+        "Duizburg",
+        "MSV",
+        "MSV Duisburg 02",
+        "Zebras"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "D",
+            "box": [
+              0.7509688343585361,
+              0.6183881253976797,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7722739326906491,
+              0.6591905637031181,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.7839654710469833,
+              0.7037108300710596,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.785457186874739,
+              0.7497164924453731,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7766742793134509,
+              0.7949006348116938,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7580571600224699,
+              0.8369975355992276,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.7305393691013649,
+              0.873896280421138,
+              0.05,
+              0.05555555555555555
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.6955007634912092,
+              0.9037466121363141,
+              0.05,
+              0.05555555555555555
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "02",
+            "box": [
+              0.6944444444444444,
+              0.5416666666666666,
+              0.06666666666666667,
+              0.05
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-preussen-muenster",
+      "name": "SC Preußen Münster",
+      "crestSource": "https://assets.dfb.de/uploads/000/323/551/original_Preussen_Muenster.jpg?1756903050",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/preussen-muenster?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "e1bbbc1dbb0b51db001a78d2777600992a52b745fece2d7b24e8a97396a431bc",
+      "venueLine": "Samstag, 12. Dezember 2026, 16:30 Uhr, LVM-Preußenstadion, Münster, Deutschland",
+      "stadium": "LVM-Preußenstadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/preussen-muenster-sv-meppen-2424019",
+      "stadiumNameChecked": true,
+      "coord": [
+        7.62457,
+        51.9298
+      ],
+      "coordSource": "https://mapcarta.com/de/R1360363",
+      "officialName": "SC Preußen Münster",
+      "coordVerified": true,
+      "answers": [
+        "SC Preußen Münster",
+        "Preußen Münster",
+        "Preussen Munster",
+        "Preussen Muenster",
+        "Preußen",
+        "Preussen",
+        "Projsen Minster",
+        "Minster",
+        "Münster",
+        "SCP"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "de-rot-weiss-essen",
+      "name": "Rot-Weiss Essen",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/110/original_Rot-Weiss-Essen.jpg?1493059502",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/rot-weiss-essen?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "a34757a336d357a35144bba7e488c6b1b23356ff9543c599ff48d2a9ed7de60b",
+      "venueLine": "Samstag, 12. Dezember 2026, 14:00 Uhr, Stadion an der Hafenstraße, Essen, Deutschland",
+      "stadium": "Stadion an der Hafenstraße",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/rot-weiss-essen-msv-duisburg-2424021",
+      "stadiumNameChecked": true,
+      "coord": [
+        6.9766,
+        51.48688
+      ],
+      "coordSource": "https://mapcarta.com/W610528384",
+      "officialName": "Rot-Weiss Essen",
+      "coordVerified": true,
+      "answers": [
+        "Rot-Weiss Essen",
+        "Rot Weiss Essen",
+        "Rot-Weiß Essen",
+        "Rot Vajs Esen",
+        "Rot Vajs Essen",
+        "Essen",
+        "Esen",
+        "RWE"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-sc-verl",
+      "name": "SC Verl",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/130/original_verl.jpg?1493059507",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/sc-verl?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "3cb782ee3b3fa598a91f58cee534d810e414defd3ca1c3c40356e1af3fa5f71b",
+      "venueLine": "Sonntag, 20. Dezember 2026, 16:30 Uhr, Sportclub Arena, Verl, Deutschland",
+      "stadium": "Sportclub Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/sc-verl-tsv-havelse-2424045",
+      "stadiumNameChecked": true,
+      "coord": [
+        8.51339,
+        51.88335
+      ],
+      "coordSource": "https://mapcarta.com/W35710101",
+      "officialName": "SC Verl",
+      "coordVerified": true,
+      "answers": [
+        "SC Verl",
+        "Verl",
+        "Ferl",
+        "Sportclub Verl",
+        "SC Verl 1924"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-sg-sonnenhof-grossaspach",
+      "name": "SG Sonnenhof Großaspach",
+      "crestSource": "https://assets.dfb.de/uploads/000/201/170/original_SG_Sonnenhof_Grossaspach.jpg?1560608045",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/sg-sonnenhof-grossaspach?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "8ac537b2f9d263c51069c5195389230d770a0c37311343b6d8411d092d4d10cf",
+      "venueLine": "Sonntag, 13. Dezember 2026, 13:30 Uhr, WIRmachenDRUCK Arena, Großaspach, Deutschland",
+      "stadium": "WIRmachenDRUCK Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/sg-sonnenhof-grossaspach-alemannia-aachen-2424035",
+      "stadiumNameChecked": true,
+      "coord": [
+        9.39291,
+        48.98052
+      ],
+      "coordSource": "https://mapcarta.com/W372567612",
+      "officialName": "SG Sonnenhof Großaspach",
+      "coordVerified": true,
+      "answers": [
+        "SG Sonnenhof Großaspach",
+        "Sonnenhof Großaspach",
+        "Sonnenhof Grossaspach",
+        "Sonnenhof",
+        "Zonenhof",
+        "Großaspach",
+        "Grossaspach",
+        "Grosaspah",
+        "SG Sonnenhof"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.3111111111111111,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.36875,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4263888888888889,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4840277777777778,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5416666666666666,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5993055555555555,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.6569444444444444,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.7145833333333333,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.7722222222222223,
+              0.027777777777777776,
+              0.06666666666666667,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.1638888888888889,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.21611111111111114,
+              0.15833333333333333,
+              0.061111111111110956,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2683333333333334,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3205555555555555,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.37277777777777793,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.425,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4772222222222221,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.5294444444444445,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5816666666666666,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6338888888888891,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.6861111111111111,
+              0.15833333333333333,
+              0.06111111111111111,
+              0.07222222222222222
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-sv-meppen",
+      "name": "SV Meppen",
+      "crestSource": "https://assets.dfb.de/uploads/000/335/753/original_SV_Meppen_2026.jpg?1783189254",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/sv-meppen?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "083a44dfbbfef59c5e0662004625fa170e0de8d61046089f3fca25dc81cae116",
+      "venueLine": "Samstag, 19. Dezember 2026, 16:30 Uhr, Hänsch-Arena, Meppen, Deutschland",
+      "stadium": "Hänsch-Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/sv-meppen-fc-ingolstadt-2424053",
+      "stadiumNameChecked": true,
+      "coord": [
+        7.29806,
+        52.708
+      ],
+      "coordSource": "https://mapcarta.com/W196582775",
+      "officialName": "SV Meppen",
+      "coordVerified": true,
+      "answers": [
+        "SV Meppen",
+        "Meppen",
+        "Mepen",
+        "SVM",
+        "SV Mepen"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "de-sv-waldhof-mannheim",
+      "name": "SV Waldhof Mannheim",
+      "crestSource": "https://assets.dfb.de/uploads/000/226/162/original_Waldhof_Mannheim.jpg?1598610609",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/sv-waldhof-mannheim?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "745c695bfb0de1fe404b71ea8d54718f016370a1d84f8d500167879e3cf413d6",
+      "venueLine": "Samstag, 12. Dezember 2026, 14:00 Uhr, Carl-Benz-Stadion, Mannheim, Deutschland",
+      "stadium": "Carl-Benz-Stadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/sv-waldhof-mannheim-jahn-regensburg-2424025",
+      "stadiumNameChecked": true,
+      "coord": [
+        8.50251,
+        49.4795
+      ],
+      "coordSource": "https://mapcarta.com/W181915119",
+      "officialName": "SV Waldhof Mannheim",
+      "coordVerified": true,
+      "answers": [
+        "SV Waldhof Mannheim",
+        "Waldhof Mannheim",
+        "Waldhof",
+        "Mannheim",
+        "Manhajm",
+        "Valdhof Manhajm",
+        "SV Waldhof",
+        "SVW"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.3416666666666667,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3851851851851854,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.4287037037037035,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.4722222222222222,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5157407407407409,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.559259259259259,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.6027777777777777,
+              0.5555555555555556,
+              0.05,
+              0.06666666666666667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "07",
+            "box": [
+              0.43333333333333335,
+              0.6416666666666667,
+              0.16666666666666666,
+              0.12777777777777777
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-sv-wehen-wiesbaden",
+      "name": "SV Wehen Wiesbaden",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/173/original_Wehen_Wiesbaden.jpg?1493059521",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/sv-wehen-wiesbaden?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "d73fb6d47ff79db45ea63c53396b364605c90cfb2603f7ea076b924636a0f859",
+      "venueLine": "Samstag, 12. Dezember 2026, 14:00 Uhr, BRITA-Arena, Wiesbaden, Deutschland",
+      "stadium": "BRITA-Arena",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/sv-wehen-wiesbaden-vfb-stuttgart-ii-2424024",
+      "stadiumNameChecked": true,
+      "coord": [
+        8.25666,
+        50.07126
+      ],
+      "coordSource": "https://mapcarta.com/W201467283",
+      "officialName": "SV Wehen Wiesbaden",
+      "coordVerified": true,
+      "answers": [
+        "SV Wehen Wiesbaden",
+        "Wehen Wiesbaden",
+        "Wehen",
+        "Wiesbaden",
+        "Visbaden",
+        "Vehen Visbaden",
+        "SVWW",
+        "SV Wehen"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.07289514602312264,
+              0.6282572049648559,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.10915838554711475,
+              0.6960188719267928,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.1569612603666441,
+              0.7561981973569039,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.21476079156170347,
+              0.8068527158509754,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.2806913286132183,
+              0.8463474032700915,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.35262476878177534,
+              0.8734074519720334,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4282392479066364,
+              0.8871594189917259,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5050940854266969,
+              0.8871594189917259,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5807085645515586,
+              0.8734074519720334,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.652642004720115,
+              0.8463474032700915,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7185725417716299,
+              0.8068527158509753,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7763720729666892,
+              0.7561981973569039,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.8241749477862186,
+              0.6960188719267927,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.8604381873102107,
+              0.6282572049648559,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "26",
+            "box": [
+              0.40555555555555556,
+              0.6583333333333333,
+              0.18888888888888888,
+              0.15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-tsg-hoffenheim-ii",
+      "name": "TSG Hoffenheim II",
+      "crestSource": "https://assets.dfb.de/uploads/000/113/632/original_1899_hoffenheim.jpg?1493132487",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/tsg-hoffenheim-ii?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "684159c8495bff7d05e62966176822d8424736ab11a3c4619feb636a3d4dd591",
+      "venueLine": "Samstag, 19. Dezember 2026, 14:00 Uhr, Dietmar-Hopp-Stadion, Sinsheim, Deutschland",
+      "stadium": "Dietmar-Hopp-Stadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/18-spieltag/tsg-hoffenheim-ii-sv-wehen-wiesbaden-2424038",
+      "stadiumNameChecked": true,
+      "coord": [
+        8.84216,
+        49.27832
+      ],
+      "coordSource": "https://mapcarta.com/W28482163",
+      "officialName": "TSG Hoffenheim II",
+      "coordVerified": true,
+      "answers": [
+        "TSG Hoffenheim II",
+        "Hoffenheim II",
+        "Hoffenheim",
+        "Hofenheim",
+        "Hofenhajm",
+        "Hoffenhajm",
+        "TSG 1899 Hoffenheim",
+        "Hoffenheim 1899",
+        "TSG",
+        "Hoffenheim B",
+        "Hoffenheim 2",
+        "TSG Hoffenheim",
+        "Hofen hajm"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.35555555555555557,
+              0.6666666666666666,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3888888888888889,
+              0.6351851851851852,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.4222222222222222,
+              0.6037037037037036,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.45555555555555555,
+              0.5722222222222222,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4888888888888889,
+              0.5407407407407407,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5222222222222223,
+              0.5092592592592592,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5555555555555556,
+              0.4777777777777778,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5888888888888889,
+              0.44629629629629636,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6222222222222222,
+              0.41481481481481486,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.6555555555555556,
+              0.38333333333333336,
+              0.05555555555555555,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.4388888888888889,
+              0.39166666666666666,
+              0.06666666666666667,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "8",
+            "box": [
+              0.475,
+              0.35555555555555557,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "9",
+            "box": [
+              0.5138888888888888,
+              0.31666666666666665,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "9",
+            "box": [
+              0.5472222222222223,
+              0.2777777777777778,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          }
+        ]
+      },
+      "identity": "de-tsg-hoffenheim"
+    },
+    {
+      "id": "de-tsv-havelse",
+      "name": "TSV Havelse",
+      "crestSource": "https://assets.dfb.de/uploads/000/018/183/original_TSV_Havelse.jpg?1493059525",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/tsv-havelse?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "e761a05b85709b4ae9f51b728a1ee028c2cdb9424baad964bdb67c6731aee1ad",
+      "venueLine": "Samstag, 12. Dezember 2026, 14:00 Uhr, Eilenriedestadion, Hannover, Deutschland",
+      "stadium": "Eilenriedestadion",
+      "stadiumSource": "https://datencenter.dfb.de/datencenter/3-liga/2026-2027/17-spieltag/tsv-havelse-tsg-hoffenheim-ii-2424033",
+      "stadiumNameChecked": true,
+      "coord": [
+        9.7728,
+        52.37667
+      ],
+      "coordSource": "https://mapcarta.com/W179158024",
+      "officialName": "TSV Havelse",
+      "coordVerified": true,
+      "answers": [
+        "TSV Havelse",
+        "Havelse",
+        "Havelze",
+        "Havelze TSV",
+        "TSV Havelse 1912"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.14722222222222223,
+              0.058333333333333334,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.23981481481481481,
+              0.15648148148148158,
+              0.11666666666666663,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.3324074074074074,
+              0.25462962962962954,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.425,
+              0.3527777777777778,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5175925925925925,
+              0.45092592592592573,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6101851851851853,
+              0.5490740740740743,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7027777777777777,
+              0.6472222222222223,
+              0.11666666666666667,
+              0.1388888888888889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1",
+            "box": [
+              0.16111111111111112,
+              0.48333333333333334,
+              0.1111111111111111,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "9",
+            "box": [
+              0.2222222222222222,
+              0.5666666666666667,
+              0.12222222222222222,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "1",
+            "box": [
+              0.3333333333333333,
+              0.6666666666666666,
+              0.1111111111111111,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "2",
+            "box": [
+              0.42777777777777776,
+              0.7555555555555555,
+              0.12222222222222222,
+              0.12222222222222222
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-vfb-stuttgart-ii",
+      "name": "VfB Stuttgart II",
+      "crestSource": "https://assets.dfb.de/uploads/000/027/692/original_vfb.jpg?1493068594",
+      "clubProfile": "https://datencenter.dfb.de/competitions/3-liga/seasons/2026-2027/teams/vfb-stuttgart-ii?datacenter_name=datencenter",
+      "tier": 3,
+      "country": "DE",
+      "competitionCountry": "DE",
+      "league": "3. Liga",
+      "rosterSource": "https://datencenter.dfb.de/competitions/4/seasons/current/teams",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "9c9ade12aafcc30377499860248525ae1958034f392fa763dab3f1cf9c9e88c5",
+      "venueLine": "Sonntag, 20. Dezember 2026, 13:30 Uhr, MHPArena, Stuttgart, Deutschland",
+      "stadium": "WIRmachenDRUCK Arena",
+      "stadiumSource": "https://www.vfb.de/de/vfb/aktuell/neues/junge-wilde/26-27/ansetzungen-spieltage-21---24/",
+      "stadiumNameChecked": true,
+      "coord": [
+        9.39291,
+        48.98052
+      ],
+      "coordSource": "https://mapcarta.com/W372567612",
+      "officialName": "VfB Stuttgart II",
+      "coordVerified": true,
+      "answers": [
+        "VfB Stuttgart II",
+        "Stuttgart II",
+        "Stuttgart",
+        "Štutgart",
+        "Stutgart",
+        "VFB",
+        "VfB Štutgart",
+        "VfB Stuttgart B",
+        "Stuttgart 2",
+        "VfB Stuttgart",
+        "Stuttgart VfB"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "identity": "de-vfb-stuttgart",
+      "stadiumNote": "Last December home game transferred exceptionally to MHPArena; regular venue is WIRmachenDRUCK Arena."
+    }
+  ]
+}
