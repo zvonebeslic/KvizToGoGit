@@ -1,0 +1,1064 @@
+{
+  "season": "2026/27",
+  "clubs": [
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Borac Banja Luka",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/424-fk-borac/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/FKBORAC.png",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "e8bbcbe44e46dad454b8534924619520c57be9121eb223a9330e580ac4d19a68",
+      "id": "ba-2026-1",
+      "officialName": "FK Borac Banja Luka",
+      "answers": [
+        "FK Borac Banja Luka",
+        "Borac",
+        "Borac Banja Luka",
+        "Borac Banjaluka",
+        "Borac BL",
+        "Борац",
+        "ФК Борац"
+      ],
+      "stadium": "Gradski stadion Banja Luka",
+      "coord": [
+        17.19953,
+        44.77604
+      ],
+      "coordSource": "https://mapcarta.com/W59565171",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Б",
+            "box": [
+              0.252874,
+              0.477778,
+              0.137931,
+              0.133333
+            ]
+          },
+          {
+            "char": "О",
+            "box": [
+              0.362069,
+              0.416667,
+              0.137931,
+              0.133333
+            ]
+          },
+          {
+            "char": "Р",
+            "box": [
+              0.465517,
+              0.355556,
+              0.137931,
+              0.133333
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.563218,
+              0.305556,
+              0.137931,
+              0.133333
+            ]
+          },
+          {
+            "char": "Ц",
+            "box": [
+              0.678161,
+              0.244444,
+              0.137931,
+              0.133333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1926",
+            "box": [
+              0.356322,
+              0.044444,
+              0.298851,
+              0.088889
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "crestEvidence": "https://www.fkborac.net/"
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "HŠK Zrinjski Mostar",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/517-hsk-zrinjski/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/zrinjski.gif",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "5201ffb10b27ded155ea409fef26d1b308f2a659bc37609694058e703f18df8b",
+      "id": "ba-2026-2",
+      "officialName": "HŠK Zrinjski Mostar",
+      "answers": [
+        "HŠK Zrinjski Mostar",
+        "Zrinjski",
+        "Zrinjski Mostar",
+        "HŠK Zrinjski",
+        "HSK Zrinjski"
+      ],
+      "stadium": "Stadion HŠK Zrinjski",
+      "coord": [
+        17.79512,
+        43.34529
+      ],
+      "coordSource": "https://mapcarta.com/W630996438",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Z",
+            "box": [
+              0.31875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.36875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.41875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.46875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.51875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.56875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.61875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.66875,
+              0.4875,
+              0.05,
+              0.0625
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1905",
+            "box": [
+              0.40625,
+              0.56875,
+              0.21875,
+              0.075
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true,
+      "crestEvidence": "https://hskzrinjski.ba/wp-content/themes/zrinjski/public/img/logo.svg"
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Sarajevo",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/409-fk-sarajevo/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/sarajevo.gif",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "cbd718b3ef651406909dc26b93b30478146d1d89b0ec54ddcb27c07a920afeda",
+      "id": "ba-2026-3",
+      "officialName": "FK Sarajevo",
+      "answers": [
+        "FK Sarajevo",
+        "Sarajevo",
+        "FC Sarajevo"
+      ],
+      "stadium": "Olimpijski stadion Asim Ferhatović-Hase",
+      "coord": [
+        18.40858,
+        43.87375
+      ],
+      "coordSource": "https://mapcarta.com/hr/W23480568",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.272222,
+              0.288889,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.261111,
+              0.366667,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.266667,
+              0.45,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.3,
+              0.533333,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.35,
+              0.6,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.422222,
+              0.644444,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.488889,
+              0.672222,
+              0.088889,
+              0.088889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.55,
+              0.683333,
+              0.088889,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1946",
+            "box": [
+              0.466667,
+              0.516667,
+              0.238889,
+              0.083333
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK BSK Banja Luka",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/436-bsk/",
+      "crestSource": "https://fkvelez.ba/wp-content/uploads/2026/08/BSK-BANJA-LUKA.png",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "a10ea3601cc96e22e2144743d2ad4b42676abc701feef828ea0468ea716643bb",
+      "crestEvidence": "https://fkvelez.ba/fixture-results/11-kolo-wwin-lige-bih-fk-velez-mostar-fk-bsk-banja-luka/",
+      "id": "ba-2026-4",
+      "officialName": "FK BSK Banja Luka",
+      "answers": [
+        "FK BSK Banja Luka",
+        "BSK",
+        "BSK Banja Luka",
+        "BSK Banjaluka",
+        "Banjalučki sportski klub",
+        "БСК"
+      ],
+      "stadium": "Stadion Krupa",
+      "coord": [
+        17.147383,
+        44.617561
+      ],
+      "coordSource": "https://en.wikipedia.org/wiki/Gradski_Stadion_(Krupa_na_Vrbasu)",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Б",
+            "box": [
+              0.221831,
+              0.572222,
+              0.147887,
+              0.111111
+            ]
+          },
+          {
+            "char": "С",
+            "box": [
+              0.426056,
+              0.694444,
+              0.147887,
+              0.111111
+            ]
+          },
+          {
+            "char": "К",
+            "box": [
+              0.616197,
+              0.572222,
+              0.147887,
+              0.111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1932",
+            "box": [
+              0.676056,
+              0.794444,
+              0.190141,
+              0.15
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "NK Široki Brijeg",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/831-nk-siroki-brijeg/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/siroki.gif",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "2936c0a03eebe969ca380f5c3e2d26033b03072923941207f0d0bdff46c1f9b5",
+      "id": "ba-2026-5",
+      "officialName": "NK Široki Brijeg",
+      "answers": [
+        "NK Široki Brijeg",
+        "Široki Brijeg",
+        "Široki",
+        "Siroki Brijeg",
+        "Siroki",
+        "NK Široki"
+      ],
+      "stadium": "Stadion Pecara",
+      "coord": [
+        17.59803,
+        43.37874
+      ],
+      "coordSource": "https://mapcarta.com/hr/W180755425",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Š",
+            "box": [
+              0.121875,
+              0.615625,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.171875,
+              0.690625,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.240625,
+              0.746875,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.340625,
+              0.796875,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.428125,
+              0.828125,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.509375,
+              0.834375,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.596875,
+              0.809375,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.690625,
+              0.746875,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.746875,
+              0.665625,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.784375,
+              0.571875,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.796875,
+              0.459375,
+              0.10625,
+              0.11875
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.778125,
+              0.371875,
+              0.10625,
+              0.11875
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "NK Čelik Zenica",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/462-nk-celik/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/celik-26.png",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "cce854b0b1876832c19b01e9b6a6620297b51180c77e31584e560898d202d13f",
+      "id": "ba-2026-6",
+      "officialName": "NK Čelik Zenica",
+      "answers": [
+        "NK Čelik Zenica",
+        "Čelik",
+        "Celik",
+        "Čelik Zenica",
+        "Celik Zenica",
+        "NK Čelik"
+      ],
+      "stadium": "Bilino polje",
+      "coord": [
+        17.90716,
+        44.20578
+      ],
+      "coordSource": "https://mapcarta.com/36723796",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Č",
+            "box": [
+              0.419192,
+              0.8375,
+              0.111111,
+              0.0875
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.530303,
+              0.85,
+              0.111111,
+              0.0875
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.631313,
+              0.825,
+              0.111111,
+              0.0875
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.722222,
+              0.8,
+              0.111111,
+              0.0875
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.813131,
+              0.7625,
+              0.111111,
+              0.0875
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Radnik Bijeljina",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/530-fk-radnik/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/Radnik.GIF",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "d3ec5c29480c30c420686132e37de754f949812f0370c15203dcc4975d6bb1e7",
+      "id": "ba-2026-7",
+      "officialName": "FK Radnik Bijeljina",
+      "answers": [
+        "FK Radnik Bijeljina",
+        "Radnik",
+        "Radnik Bijeljina",
+        "Radnik Bjeljina",
+        "Радник"
+      ],
+      "stadium": "Gradski stadion Bijeljina",
+      "coord": [
+        19.22518,
+        44.7543
+      ],
+      "coordSource": "https://mapcarta.com/W542723196",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Р",
+            "box": [
+              0.367188,
+              0.061538,
+              0.09375,
+              0.138462
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.453125,
+              0.076923,
+              0.09375,
+              0.138462
+            ]
+          },
+          {
+            "char": "Д",
+            "box": [
+              0.539062,
+              0.1,
+              0.09375,
+              0.138462
+            ]
+          },
+          {
+            "char": "Н",
+            "box": [
+              0.625,
+              0.146154,
+              0.09375,
+              0.138462
+            ]
+          },
+          {
+            "char": "И",
+            "box": [
+              0.710938,
+              0.207692,
+              0.09375,
+              0.138462
+            ]
+          },
+          {
+            "char": "К",
+            "box": [
+              0.78125,
+              0.3,
+              0.09375,
+              0.138462
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Velež Mostar",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/607-fk-velez/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/fkvelez.png",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "17a7301fa80fcd4bf850adb349e6ad349c70463ae3483f3be7f1deccc52f3713",
+      "id": "ba-2026-8",
+      "officialName": "FK Velež Mostar",
+      "answers": [
+        "FK Velež Mostar",
+        "Velež",
+        "Velez",
+        "Velež Mostar",
+        "Velez Mostar"
+      ],
+      "stadium": "Stadion Rođeni",
+      "coord": [
+        17.85438,
+        43.37842
+      ],
+      "coordSource": "https://mapcarta.com/W168114489",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.366667,
+              0.366667,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.416667,
+              0.333333,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.472222,
+              0.327778,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.522222,
+              0.338889,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "Ž",
+            "box": [
+              0.577778,
+              0.366667,
+              0.066667,
+              0.066667
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Željezničar Sarajevo",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/411-fk-zeljeznicar/",
+      "crestSource": "https://www.nfsbih.ba/images/COMET-GRBOVI-PREMIJERLIGASA/zeljo.gif",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "e88c579e8d698211d59d43b14d11b42ebc100177ef554b14c951c01b314b60c3",
+      "id": "ba-2026-9",
+      "officialName": "FK Željezničar Sarajevo",
+      "answers": [
+        "FK Željezničar Sarajevo",
+        "Željezničar",
+        "Zeljeznicar",
+        "Željo",
+        "Zeljo",
+        "Željezničar Sarajevo"
+      ],
+      "stadium": "Stadion Grbavica",
+      "coord": [
+        18.38751,
+        43.84656
+      ],
+      "coordSource": "https://mapcarta.com/36723800",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "Ž",
+            "box": [
+              0.25,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.298864,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.347727,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.396591,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.445455,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "Z",
+            "box": [
+              0.494318,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.543182,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.592045,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "Č",
+            "box": [
+              0.640909,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.689773,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.738636,
+              0.3125,
+              0.048864,
+              0.0875
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.05625,
+              0.5,
+              0.0875,
+              0.0875
+            ]
+          },
+          {
+            "char": "21",
+            "box": [
+              0.85625,
+              0.5,
+              0.09375,
+              0.0875
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "BA",
+      "competitionCountry": "BA",
+      "tier": 1,
+      "league": "WWin liga BiH",
+      "name": "FK Sloga Doboj",
+      "rosterSource": "https://www.nfsbih.ba/takmicenja/nogomet-muskarci/wwin-liga-bih?view=standings",
+      "profile": "https://www.nfsbih.ba/stats/team/54152223/593-fk-sloga-doboj/",
+      "crestSource": "https://www.nfsbih.ba/images/GRBOVI-PREMIJERLIGASA/SlogaD.png",
+      "stadiumSource": "https://www.nfsbih.ba/en/competitions/football-men/wwin-league-bh/matchday-schedule-wwin-league-bh/",
+      "crestSha256": "9b861777af2625fac5625506348e23fb42615326df66943acb6a673f6c00d6a2",
+      "id": "ba-2026-10",
+      "officialName": "FK Sloga Doboj",
+      "answers": [
+        "FK Sloga Doboj",
+        "Sloga",
+        "Sloga Doboj",
+        "Sloga Meridian",
+        "Слога Добој"
+      ],
+      "stadium": "Stadion Luke",
+      "coord": [
+        18.09385,
+        44.73244
+      ],
+      "coordSource": "https://mapcarta.com/W194102580",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "С",
+            "box": [
+              0.127778,
+              0.416667,
+              0.144444,
+              0.183333
+            ]
+          },
+          {
+            "char": "Л",
+            "box": [
+              0.272222,
+              0.416667,
+              0.144444,
+              0.183333
+            ]
+          },
+          {
+            "char": "О",
+            "box": [
+              0.416667,
+              0.416667,
+              0.144444,
+              0.183333
+            ]
+          },
+          {
+            "char": "Г",
+            "box": [
+              0.561111,
+              0.416667,
+              0.144444,
+              0.183333
+            ]
+          },
+          {
+            "char": "А",
+            "box": [
+              0.705556,
+              0.416667,
+              0.144444,
+              0.183333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    }
+  ]
+}
