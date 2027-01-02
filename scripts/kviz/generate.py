@@ -312,7 +312,7 @@ def build(date):
             if count != 1: raise ValueError(f'Expected one {key} block in {path}')
         if save(path,output):changed.add(slug)
     # GitHub Pages has no server rewrites. Resolve bookmarks to moved files only.
-    old_names = json.dumps(sorted([*pages,'multiplayer','procjena','izbaci-uljeza']),separators=(',',':'))
+    old_names = json.dumps(sorted([*pages,'multiplayer','procjena','izbaci-uljeza','zastave-grbovi','prepoznaj-zastavu-drzave']),separators=(',',':'))
     save('404.html',fragment('404').replace('<!--QUIZ_NAMES-->',old_names))
     # Keep unrelated URLs and their timestamps. Quiz canonical URLs follow the existing Hostinger redirect.
     sm=ROOT/'sitemap.xml'
@@ -323,7 +323,7 @@ def build(date):
         key=loc.removeprefix(HOST+'/').removesuffix('.html')
         if key in pages or key in ('multiplayer','podrska','legalno'): loc=HOST+'/'+key
         urls[loc]=item.findtext('{*}lastmod')
-    for key in [*pages,'multiplayer','kompletni-kvizovi/pub-kvizovi','procjena','izbaci-uljeza']:
+    for key in [*pages,'multiplayer','kompletni-kvizovi/pub-kvizovi','procjena','izbaci-uljeza','zastave-grbovi','prepoznaj-zastavu-drzave']:
         loc=HOST+'/'+key
         if loc not in urls or key in changed:urls[loc]=date
     xml=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

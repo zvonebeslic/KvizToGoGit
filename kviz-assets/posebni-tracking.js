@@ -1,10 +1,12 @@
 (() => {
   'use strict';
   const PREFIX = 'kviztogo_special_outbox_v1:';
+  // Separate new mode so a cached older page cannot discard pending flag games.
+  const FLAGS_PREFIX = 'kviztogo_flags_outbox_v1:';
   const GUEST = 'kviztogo_guest_identity_v1';
   const AUTH_KEY = 'sb-hssfjguysejbosvholqu-auth-token';
   const FALLBACK_GUEST = 'kviztogo_special_guest_v1';
-  const MODES = new Set(['procjena', 'izbaci_uljeza', 'pub_quiz']);
+  const MODES = new Set(['procjena', 'izbaci_uljeza', 'pub_quiz', 'zastave']);
   const LIMIT_RUNS = 24, LIMIT_ANSWERS = 1500, IDLE_MS = 300000;
   const readJSON = (key, fallback) => {
     try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch (_) { return fallback; }
@@ -25,8 +27,8 @@
     setJSON(GUEST,{version:1,id:fallbackGuest,createdAt:date.toISOString(),timestamp,suffix:fallbackGuest.replace(/[^a-z0-9]/gi,'').slice(-8).padStart(8,'0').toUpperCase(),displayName:''});
     return fallbackGuest;
   }
-  function storageKey(userId, visitorId) {
-    return PREFIX + (userId ? 'u:' + userId : 'g:' + visitorId);
+  function storageKey(userId, visitorId, flags = false) {
+    return (flags ? FLAGS_PREFIX : PREFIX) + (userId ? 'u:' + userId : 'g:' + visitorId);
   }
   function getRuns(key) {
     const value = readJSON(key, []);
@@ -49,11 +51,10 @@
     return cachedClient;
   }
   function read({userId = null} = {}) {
-    if (userId) return getRuns(storageKey(userId));
+    if (userId) return [...getRuns(storageKey(userId)), ...getRuns(storageKey(userId,null,true))];
     const currentGuest = guestId();
     const oldGuest = readJSON(FALLBACK_GUEST, null);
-    return [...(oldGuest && oldGuest !== currentGuest ? getRuns(storageKey(null, oldGuest)) : []),
-      ...getRuns(storageKey(null, currentGuest))];
+    return [...new Set([oldGuest,currentGuest].filter(Boolean))].flatMap(id=>[...getRuns(storageKey(null,id)),...getRuns(storageKey(null,id,true))]);
   }
   function create({mode, topic = null, sessionId = uuid(), client, startedAt: suppliedStart, userId: expectedUser} = {}) {
     if (!MODES.has(mode)) throw new TypeError('Nepoznata rubrika.');
@@ -70,20 +71,22 @@
         if (result?.error) return null;
         const userId = result?.data?.session?.user?.id || null;
         if (expectedUser !== undefined && expectedUser !== userId) return null;
-        return {userId, visitorId: visitorAtStart, key: storageKey(userId, visitorAtStart)};
+        return {userId, visitorId: visitorAtStart, key: storageKey(userId, visitorAtStart, mode === 'zastave')};
       } catch (_) { return null; }
     });
     const bufferedViews=new Set();
     let chain = Promise.resolve(), closed = false, contributed = false;
     let active=false, activeMs = 0, lastTick = Date.now(), lastAction = lastTick;
-    let visible = document.visibilityState === 'visible';
+    const isVisible = () => document.visibilityState === 'visible' && (mode !== 'zastave' || document.hasFocus());
+    let visible = isVisible();
     const tick = () => {
       const now = Date.now();
       if (active && visible && now - lastAction < IDLE_MS) activeMs += Math.max(0, now - lastTick);
       lastTick = now;
     };
-    const visibility = () => { tick(); visible = document.visibilityState === 'visible'; };
+    const visibility = () => { tick(); visible = isVisible(); };
     document.addEventListener('visibilitychange', visibility);
+    if(mode==='zastave'){window.addEventListener('focus',visibility);window.addEventListener('blur',visibility);}
     function enqueue(change) {
       const task = async () => {
         const identity = await owner;
@@ -187,6 +190,7 @@
       if (closed) return chain;
       closed = true; tick();
       document.removeEventListener('visibilitychange', visibility);
+      if(mode==='zastave'){window.removeEventListener('focus',visibility);window.removeEventListener('blur',visibility);}
       const durationSeconds = Number.isFinite(durationOverride) ? Math.max(0, Math.round(durationOverride)) : Math.round(activeMs / 1000);
       const finishedAt = new Date().toISOString();
       return enqueue(current => {
@@ -273,7 +277,7 @@
       const session=result?.data?.session||null,userId=session?.user?.id||null;
       if(session&&(!userId||!session.access_token))return;
       const visitor=guestId(),prior=readJSON(FALLBACK_GUEST,null);
-      const keys=userId?[storageKey(userId)]:[...new Set([visitor,prior].filter(Boolean).map(id=>storageKey(null,id)))];
+      const keys=userId?[storageKey(userId),storageKey(userId,null,true)]:[...new Set([visitor,prior].filter(Boolean).flatMap(id=>[storageKey(null,id),storageKey(null,id,true)]))];
       const items=keys.flatMap(key=>getRuns(key).filter(run=>pending(run)&&(run.userId||null)===userId&&run.answers.length<=650)
         .map(run=>({key,run,attemptKey:key+':'+run.sessionId})));
       if(!items.length)return;

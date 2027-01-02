@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepoznaj zastavu države – kviz 195 zastava | KvizToGo</title>
+<meta name="description" content="Pogodi državu prema zastavi, istaknutom teritoriju na karti svijeta i označenom glavnom gradu. Upiši odgovor u besplatnom kvizu 195 država.">
+<link rel="canonical" href="https://kviztogo.com/prepoznaj-zastavu-drzave">
+<meta property="og:type" content="website"><meta property="og:title" content="Prepoznaj zastavu države – kviz 195 zastava | KvizToGo"><meta property="og:description" content="Pogodi državu prema zastavi, istaknutom teritoriju na karti svijeta i označenom glavnom gradu. Upiši odgovor u besplatnom kvizu 195 država."><meta property="og:url" content="https://kviztogo.com/prepoznaj-zastavu-drzave"><meta property="og:image" content="https://kviztogo.com/images/KvizToGo-kvizovi-i-kviz-pitanja.jpg">
+<link rel="icon" href="images/KvizToGo-online-kviz-pitanja.png">
+<link rel="stylesheet" href="kviz-assets/okvir.css?v=9373a9d86f">
+<link rel="stylesheet" href="zastave-assets/zastave.css?v=d1fecc27da">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Prepoznaj zastavu države – kviz 195 zastava", "description": "Pogodi državu prema zastavi, istaknutom teritoriju na karti svijeta i označenom glavnom gradu. Upiši odgovor u besplatnom kvizu 195 država.", "url": "https://kviztogo.com/prepoznaj-zastavu-drzave", "inLanguage": "hr", "isPartOf": {"@type": "WebSite", "name": "KvizToGo", "url": "https://kviztogo.com/"}}</script>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
+<script defer src="kviz-assets/posebni-tracking.js?v=77cb64805d"></script>
+<script defer src="zastave-assets/zastave.js?v=1b263c280f"></script>
+</head>
+<body class="kt-flags" data-flags-bank="zastave-assets/data.json?v=e4f89387e7">
+<header class="site-header kt-header"><div class="kt-return-slot"><a class="kt-return" href="kvizovi/zastave-grbovi.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span data-en="Back">Natrag</span></a></div><a class="brand-logo" href="./" aria-label="KvizToGo"><span class="logo-kviz">Kviz</span><span class="logo-to">To</span><span class="logo-go">Go</span></a><div class="kt-actions"><button type="button" class="flag-toggle" id="flags-lang" aria-label="Change language"><span class="flag-icon" aria-hidden="true"></span></button></div></header>
+<main class="flags-main">
+<div class="flags-heading"><p class="flags-kicker" data-en="Flags and coats of arms">Zastave i grbovi</p><h1 data-en="Recognise the country's flag">Prepoznaj zastavu države</h1><p data-en="Identify 195 countries by their flags, location on the world map and capital city.">Prepoznaj 195 država prema zastavi, položaju na karti svijeta i glavnom gradu.</p></div>
+<section class="flags-card flags-start" id="flags-start"><h2 data-en="Ready to explore the world?">Spreman za put oko svijeta?</h2><p data-en="Type the country and check your answer. No timer, no repeated flags within a game.">Upiši ime države i provjeri odgovor. Bez vremenskog ograničenja i bez ponavljanja zastava unutar partije.</p><button class="flags-primary" id="flags-begin" type="button" disabled data-en="Start quiz">Kreni s kvizom</button><span id="flags-load" role="status" data-en="Loading flags and map…">Učitavam zastave i kartu…</span></section>
+<section class="flags-card" id="flags-game" hidden>
+  <div class="flags-meta"><span id="flags-progress" class="flags-progress" aria-live="polite">1 / 195</span><div class="flags-score"><span class="flags-chip green">✓ <span id="flags-correct">0</span></span><span class="flags-chip red">✗ <span id="flags-wrong">0</span></span><span class="flags-chip" id="flags-elapsed">0:00</span></div></div>
+  <div class="flags-trackbar" aria-hidden="true"><div id="flags-bar"></div></div>
+  <h2 id="flags-question" tabindex="-1" data-en="Which country's flag is in the picture?">Zastava koje države je na slici?</h2>
+  <div class="flags-visuals" id="flags-visuals">
+   <figure class="flags-figure"><img id="flags-image" alt="Zastava države koju treba prepoznati" decoding="async"></figure>
+   <figure class="flags-map-card"><div class="flags-map-frame"><svg id="flags-map" viewBox="0 0 1000 500" role="img" aria-label="Karta svijeta s označenom državom i glavnim gradom"><g id="flags-land"></g><g id="flags-highlight"></g><g id="flags-capital-marker"></g></svg><svg id="flags-detail" class="flags-inset" hidden viewBox="0 0 1000 500" aria-hidden="true"><g id="flags-detail-land"></g><g id="flags-detail-highlight"></g></svg></div><figcaption><div class="flags-map-caption"><span class="flags-capital" id="flags-capital"></span><button class="flags-secondary flags-map-tools" id="flags-zoom" type="button" aria-pressed="false" data-en="Zoom in">Približi kartu</button></div><p class="flags-note" id="flags-note" hidden></p></figcaption></figure>
+  </div>
+  <form id="flags-form" class="flags-form" autocomplete="off"><label for="flags-answer" data-en="Enter the country">Upiši državu</label><div class="flags-form-row"><input class="flags-input" id="flags-answer" type="text" maxlength="90" autocapitalize="words" spellcheck="false" autocomplete="off" placeholder="Naziv države" required><button class="flags-primary" id="flags-check" type="submit" data-en="Check">Provjeri</button></div></form>
+  <p id="flags-feedback" class="flags-feedback" role="status" aria-live="polite"></p>
+  <div class="flags-controls"><button class="flags-secondary" id="flags-skip" type="button" data-en="Skip">Preskoči</button><button class="flags-primary" id="flags-next" type="button" hidden data-en="Next flag">Sljedeća zastava</button><button class="flags-secondary" id="flags-reset" type="button" data-en="New game">Novi kviz</button></div>
+</section>
+<section class="flags-card flags-history" id="flags-history" hidden><h2 data-en="Results and history">Rezultati i povijest</h2><ol id="flags-history-list"></ol></section>
+<p class="flags-credit"><span data-en="195 states: 193 UN members and two observer states. Flags in their original proportions. Simplified geographical outlines show Natural Earth's cartographic boundaries; for microstates the capital and zoom indicator are emphasized.">195 država: 193 članice UN-a i dvije države promatračice. Zastave su u izvornim proporcijama. Karta prikazuje pojednostavljene geografske obrise prema Natural Earth; kod mikrodržava naglašeni su točka i približeni prikaz.</span> <a href="zastave-assets/izvori.txt" data-en="Sources">Izvori</a>.</p>
+<noscript>Za igranje uključi JavaScript.</noscript>
+</main>
+</body>
+</html>

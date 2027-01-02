@@ -1,0 +1,21 @@
+KVIZTOGO — PREPOZNAJ ZASTAVU DRŽAVE
+Podaci i izvori, pregled 2. siječnja 2027.
+Obuhvat: 193 članice UN-a i dvije države promatračice.
+https://www.un.org/en/about-us/member-states
+https://www.un.org/en/about-us/non-member-states
+
+Zastave: Accurate country flags, Hampus Borgos / Wikimedia Commons
+https://github.com/hampusborgos/country-flags
+Revizija c09927e63705529bbf59ca6684cd9b23225dddad.
+Izvorne proporcije, SVG; prema repozitoriju nacionalne zastave su u javnoj domeni.
+Obrisi: Natural Earth, 1:50m Admin 0 Countries i Populated Places, public domain.
+https://www.naturalearthdata.com/
+https://github.com/nvkelso/natural-earth-vector
+Karta je pojednostavljena obrazovna vizualizacija; granice slijede prikaz Natural Earth, uključujući de facto granice; ne predstavljaju političko stajalište.
+Glavni gradovi: Natural Earth, uz ažuriranje i uredničke korekcije.
+Ekvatorska Gvineja: https://www.guineaecuatorialpress.com/index.php/noticias/el_presidente_de_la_republica_proclama_la_ciudad_de_la_paz_como_capital_de_la_republica_de_guinea_ecuatorial_con_la_firma_de_un_decreto_ley
+Koordinate Ciudad de la Paz: https://assets.publishing.service.gov.uk/media/695fb2f757e7407fe07765d8/Equatorial_Guinea_Toponymic_Factfile.pdf
+Indonezija: https://en.mkri.id/news/details/2026-10-29/Court_Declares_IKN_Law_Petition_Inadmissible
+Hrvatski nazivi država: Unicode CLDR / Intl.DisplayNames (hr), uz uredničke dopune i sinonime.
+Burundi: https://primature.gov.bi/presentation-generale/
+Kazahstan: https://www.gov.kz/article/19305?lang=en

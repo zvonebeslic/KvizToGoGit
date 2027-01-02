@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const modes = Object.freeze(['pub_quiz', 'procjena', 'izbaci_uljeza']);
+  const modes = Object.freeze(['pub_quiz', 'procjena', 'izbaci_uljeza', 'zastave']);
   const blank = () => ({gamesPlayed:0, finishedGames:0, viewedQuestions:0, totalCorrect:0, totalWrong:0, bestScore:0, bestTotal:0, bestPercent:0, longestStreak:null, durationSeconds:0, discoveredQuestionIds:[]});
   const empty = () => Object.fromEntries(modes.map(mode => [mode, blank()]));
   const count = n => Math.max(0, Math.trunc(Number(n) || 0));
@@ -130,7 +130,8 @@
     const SPECIAL_PROFILE_MODES = Object.freeze([
       {id:"pub_quiz", title:["Kompletni pub kvizovi","Full pub quizzes"], badge:"PUB", copy:["Tvoji odgovori iz samostalne i grupne igre.","Your answers from solo and group play."]},
       {id:"procjena", title:["Procjena","Estimation"], badge:"±5%", copy:["Tvoji odgovori na pitanja s brojčanom procjenom.","Your answers to numerical estimation questions."]},
-      {id:"izbaci_uljeza", title:["Izbaci uljeza","Odd One Out"], badge:"1 / 5", copy:["Tvoji odgovori iz igre prepoznavanja uljeza.","Your answers from Odd One Out."]}
+      {id:"izbaci_uljeza", title:["Izbaci uljeza","Odd One Out"], badge:"1 / 5", copy:["Tvoji odgovori iz igre prepoznavanja uljeza.","Your answers from Odd One Out."]},
+      {id:"zastave",title:["Zastave i grbovi","Flags and coats of arms"],badge:"195",copy:["Tvoji odgovori iz kviza Prepoznaj zastavu države.","Your answers from the country flag quiz."]}
     ]);
     function achievementGroups(profileSpecialStats, playerProgressText, makeAchievement) {
       const specs = {
@@ -147,6 +148,13 @@
           ["Osjećaj za brojke","A Feel for Numbers","Pokušaj odgovoriti na 25 pitanja u Procjeni.","Attempt 25 Estimation questions.","attempts",25],
           ["Pedeset pravih mjera","Fifty on the Mark","Pogodi 50 procjena.","Get 50 estimates right.","totalCorrect",50],
           ["Majstor procjene","Estimation Master","Pogodi 100 procjena.","Get 100 estimates right.","totalCorrect",100]
+        ],
+        zastave: [
+          ["Prva zastava","First Flag","Prepoznaj prvu zastavu.","Identify your first flag.","totalCorrect",1],
+          ["Putnik","Traveller","Prepoznaj 10 zastava.","Identify 10 flags.","totalCorrect",10],
+          ["Svjetski putnik","Globetrotter","Prepoznaj 50 zastava.","Identify 50 flags.","totalCorrect",50],
+          ["Zastavoljubac","Flag Enthusiast","Prepoznaj 100 zastava.","Identify 100 flags.","totalCorrect",100],
+          ["Oko za zastave","Flag Expert","Odigraj svih 195 zastava.","Finish a game of 195 flags.","finishedGames",1]
         ],
         izbaci_uljeza: [
           ["Prvi uljez","First Odd One Out","Ispravno pronađi prvog uljeza.","Find your first odd one out.","totalCorrect",1],
@@ -180,7 +188,7 @@
           stat(playerProgressText("Ukupni rezultat","Total score"), `${data.totalCorrect}/${data.totalCorrect + data.totalWrong}`, accuracy(data.totalCorrect + data.totalWrong ? Math.round(100 * data.totalCorrect / (data.totalCorrect + data.totalWrong)) : 0)),
           stat(playerProgressText("Najbolja partija","Best game"), `${data.bestScore}/${data.bestTotal}`, accuracy(data.bestPercent)),
           stat(playerProgressText("Pokrenuto partija","Games started"),data.gamesPlayed),
-          ...(id === "pub_quiz" ? [stat(playerProgressText("Završeno kvizova","Quizzes finished"),data.finishedGames)] : []),
+          ...(["pub_quiz","zastave"].includes(id) ? [stat(playerProgressText("Završeno kvizova","Quizzes finished"),data.finishedGames)] : []),
           stat(playerProgressText("Prikazano pitanja","Questions shown"),data.viewedQuestions),
           stat(playerProgressText("Najduži niz točnih","Longest correct streak"),data.longestStreak ?? "—")
         ].join("") : `<p class="player-section-copy" role="status">${profileSpecialStatus === "loading" ? playerProgressText("Učitavam statistiku…","Loading statistics…") : playerProgressText("Statistika trenutačno nije dostupna.","Statistics are currently unavailable.")}</p>`;
