@@ -34,15 +34,16 @@ def render(source, specification, output, max_side=480):
     original=im.copy()
     letters=[box_px(x["box"], im.size) for x in specification.get("letters",[])]
     digits=[box_px(x["box"], im.size) for x in specification.get("digits",[])]
+    protected = digits + [box_px(x["box"], im.size) for x in specification.get("protectedText",[])]
     for a in letters:
-        if any(overlaps(a,b) for b in digits):
-            raise ValueError("Letter and protected digit boxes overlap; review manually.")
+        if any(overlaps(a,b) for b in protected):
+            raise ValueError("Letter and protected text or digit boxes overlap; review manually.")
     draw=ImageDraw.Draw(im)
     for x,y,r in [circle_for(p,max(1,min(im.size)*.003)) for p in letters]:
         draw.ellipse((math.floor(x-r),math.floor(y-r),math.ceil(x+r),math.ceil(y+r)),fill=(0,0,0,255))
     # The circular masks may cross a numeral's bounding box. Restore only
     # verified numeral boxes, never letters. The originals are not served.
-    for x0,y0,x1,y1 in digits:
+    for x0,y0,x1,y1 in protected:
         rect=(math.floor(x0),math.floor(y0),math.ceil(x1),math.ceil(y1))
         im.paste(original.crop(rect),rect[:2])
     # Keep the original silhouette and alpha channel; no black spill outside the crest.
@@ -88,3 +89,4 @@ def main():
     if a.command=="suggest":a.manifest.write_text(json.dumps(suggest(a.image),ensure_ascii=False,indent=2)+"\n")
     else:render(a.image,json.loads(a.manifest.read_text()),a.output,a.max_side)
 if __name__=="__main__":main()
+
