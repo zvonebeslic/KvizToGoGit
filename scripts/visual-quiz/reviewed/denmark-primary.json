@@ -1,0 +1,1375 @@
+{
+  "status": "12 reviewed Danish Superliga crest images sourced from the official 2026/27 media manual; PDF crop metadata reproducible, stadiums from DBU current official competition, coordinates checked and masked contacts inspected.",
+  "clubs": [
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "AC Horsens",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 15,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          199,
+          114,
+          636,
+          551
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Hybel Arena Horsens",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "f81de0d66d16587ac78cf38a00286e4c36152613c311dbc477366a3a2cb1c43d",
+      "id": "dk-2026-1",
+      "answers": [
+        "AC Horsens",
+        "Horsens",
+        "Horsens AC",
+        "Horsens FC"
+      ],
+      "officialName": "AC Horsens",
+      "coord": [
+        9.85768,
+        55.8721
+      ],
+      "coordSource": "https://mapcarta.com/de/R8250697",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.361111,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.421429,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.481746,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.542063,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.602381,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.662698,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.723016,
+              0.755556,
+              0.060317,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "AGF",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 17,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          240,
+          123,
+          602,
+          549
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Ceres Park Vejlby",
+      "stadiumSource": "https://www.agf.dk/klubben/ceres-park-vejlby",
+      "crestSha256": "06d1703a6b497a4ed65d922fbfd506b5916758f5de10edcbc6a220daa18a0903",
+      "id": "dk-2026-2",
+      "answers": [
+        "AGF",
+        "AGF Aarhus",
+        "Aarhus",
+        "Arhus",
+        "Orhus",
+        "AGF Orhus",
+        "Aarhus Gymnastikforening"
+      ],
+      "officialName": "AGF",
+      "coord": [
+        10.21019,
+        56.19244
+      ],
+      "coordSource": "https://mapcarta.com/W808833488",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.104575,
+              0.072222,
+              0.265795,
+              0.255556
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.37037,
+              0.072222,
+              0.265795,
+              0.255556
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.636166,
+              0.072222,
+              0.265795,
+              0.255556
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.215686,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.311547,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.407407,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.503268,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.599129,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.694989,
+              0.761111,
+              0.095861,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Brøndby IF",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 19,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          251,
+          131,
+          589,
+          543
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Brøndby Stadion",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "1fcedda537e89216cf62d93b3fe164266df0d05ad270f0492d7a13b4df1a748b",
+      "id": "dk-2026-3",
+      "answers": [
+        "Brøndby IF",
+        "Brondby",
+        "Brøndby",
+        "Brendbi",
+        "Brondbi",
+        "Brondby IF"
+      ],
+      "officialName": "Brøndby IF",
+      "coord": [
+        12.4199,
+        55.64931
+      ],
+      "coordSource": "https://mapcarta.com/W988265306",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "F.C. København",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 21,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          202,
+          117,
+          640,
+          555
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Parken",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "b9f049d1f813d416d940110e77c87bf97c6c5ac9057120b9db64aa10516149cc",
+      "id": "dk-2026-4",
+      "answers": [
+        "F.C. København",
+        "FC Copenhagen",
+        "FC København",
+        "København",
+        "Kopenhagen",
+        "Kopenhagen FC",
+        "FC Kopenhagen",
+        "FCK",
+        "Copenhagen"
+      ],
+      "officialName": "F.C. København",
+      "coord": [
+        12.57231,
+        55.70271
+      ],
+      "coordSource": "https://mapcarta.com/36017940",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "K",
+            "box": [
+              0.122222,
+              0.227778,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "Ø",
+            "box": [
+              0.172222,
+              0.172222,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.227778,
+              0.105556,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3,
+              0.061111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.366667,
+              0.022222,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.444444,
+              0.011111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.522222,
+              0.011111,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.594444,
+              0.022222,
+              0.077778,
+              0.111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.677778,
+              0.055556,
+              0.077778,
+              0.111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "FC Midtjylland",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 23,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          197,
+          114,
+          640,
+          557
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "MCH Arena",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "c38a13659ea43f6b836ebb9f7604c2d9ff21bd4258a769f73d9027b1cc4f5849",
+      "id": "dk-2026-5",
+      "answers": [
+        "FC Midtjylland",
+        "Midtjylland",
+        "Mitjiland",
+        "Mitjiland FC",
+        "Midtjyland",
+        "FCM",
+        "Midtjiland"
+      ],
+      "officialName": "FC Midtjylland",
+      "coord": [
+        8.95181,
+        56.11688
+      ],
+      "coordSource": "https://mapcarta.com/W122316541",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.205556,
+              0.116667,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.261111,
+              0.088889,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.327778,
+              0.066667,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4,
+              0.05,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.466667,
+              0.044444,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.533333,
+              0.055556,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6,
+              0.072222,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.672222,
+              0.111111,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.75,
+              0.161111,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.811111,
+              0.255556,
+              0.066667,
+              0.088889
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.872222,
+              0.355556,
+              0.066667,
+              0.088889
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1999",
+            "box": [
+              0.311111,
+              0.844444,
+              0.366667,
+              0.1
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "FC Nordsjælland",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 25,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          247,
+          36,
+          590,
+          562
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Right to Dream Park",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "a92be7c64e413722447223cc8b1703de8ea8fee7ff9418e59c40e5a1ab98a1ca",
+      "id": "dk-2026-6",
+      "answers": [
+        "FC Nordsjælland",
+        "Nordsjaelland",
+        "Nordsjeland",
+        "Nordsjelan",
+        "Nordsjælland",
+        "FC Nordsjeland",
+        "FCN"
+      ],
+      "officialName": "FC Nordsjælland",
+      "coord": [
+        12.35306,
+        55.81608
+      ],
+      "coordSource": "https://mapcarta.com/W4787262",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.094017,
+              0.25,
+              0.282051,
+              0.15
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.376068,
+              0.25,
+              0.282051,
+              0.15
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.65812,
+              0.25,
+              0.282051,
+              0.15
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Lyngby BK",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 27,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          199,
+          114,
+          638,
+          553
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Lyngby Stadion",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "b3cd7a7b8bd4255a818cb68611063bcac2dc4e8f06f38a38e4d488876873c298",
+      "id": "dk-2026-7",
+      "answers": [
+        "Lyngby BK",
+        "Lyngby",
+        "Lingbi",
+        "Lingby",
+        "Lyngby Boldklub",
+        "LBK"
+      ],
+      "officialName": "Lyngby BK",
+      "coord": [
+        12.50572,
+        55.78128
+      ],
+      "coordSource": "https://mapcarta.com/W25567353",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.305556,
+              0.097222,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.361111,
+              0.075,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.416667,
+              0.063889,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.483333,
+              0.063889,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.544444,
+              0.075,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.616667,
+              0.097222,
+              0.066667,
+              0.083333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.066667,
+              0.472222,
+              0.066667,
+              0.066667
+            ]
+          },
+          {
+            "char": "21",
+            "box": [
+              0.855556,
+              0.472222,
+              0.072222,
+              0.066667
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "OB",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 29,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          204,
+          105,
+          630,
+          531
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Nature Energy Park",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "e0b2735cf3ff162f1825cab2efe8f108146524c57b92b5bb9c3236084f192db2",
+      "id": "dk-2026-8",
+      "answers": [
+        "OB",
+        "Odense BK",
+        "Odense",
+        "Odense Boldklub",
+        "Odense FC"
+      ],
+      "officialName": "OB",
+      "coord": [
+        10.35012,
+        55.39776
+      ],
+      "coordSource": "https://mapcarta.com/W49015271",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Randers FC",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 31,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          185,
+          102,
+          652,
+          569
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Cepheus Park Randers",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "be119046c5346ad2ec5a6f6e047e771310913c463472290a166d8eb20cbb7468",
+      "id": "dk-2026-9",
+      "answers": [
+        "Randers FC",
+        "Randers",
+        "Randers FK",
+        "RFC"
+      ],
+      "officialName": "Randers FC",
+      "coord": [
+        10.01026,
+        56.46594
+      ],
+      "coordSource": "https://mapcarta.com/W630755699",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.052778,
+              0.363889,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.102778,
+              0.313889,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.152778,
+              0.263889,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.208333,
+              0.208333,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.258333,
+              0.158333,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.308333,
+              0.108333,
+              0.061111,
+              0.072222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.358333,
+              0.058333,
+              0.061111,
+              0.072222
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Silkeborg IF",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 33,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          197,
+          114,
+          640,
+          557
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "JYSK Park",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "5ac1a5bd654ab8b24cb0cb9b45061682a06eb8f254676d453a7dd8bc48e1b93e",
+      "id": "dk-2026-10",
+      "answers": [
+        "Silkeborg IF",
+        "Silkeborg",
+        "Silkeborg FC",
+        "Silkeborg Idraetsforening",
+        "SIF"
+      ],
+      "officialName": "Silkeborg IF",
+      "coord": [
+        9.57516,
+        56.1842
+      ],
+      "coordSource": "https://mapcarta.com/W511921392",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.222222,
+              0.072222,
+              0.122222,
+              0.166667
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.438889,
+              0.033333,
+              0.122222,
+              0.166667
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.633333,
+              0.072222,
+              0.122222,
+              0.166667
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1917",
+            "box": [
+              0.283333,
+              0.788889,
+              0.444444,
+              0.155556
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Sønderjyske Fodbold",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 35,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          196,
+          114,
+          641,
+          559
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "AL Sydbank Park",
+      "stadiumSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "crestSha256": "f40db37d058bd84667f274ab48ec505aab9d734ab12293b7ebbcc242c5bdc48d",
+      "id": "dk-2026-11",
+      "answers": [
+        "Sønderjyske Fodbold",
+        "Sonderjyske",
+        "Sønderjyske",
+        "Sonderjiske",
+        "Sonderjisk",
+        "Sonderjyske FC"
+      ],
+      "officialName": "Sønderjyske Fodbold",
+      "coord": [
+        9.48772,
+        55.26133
+      ],
+      "coordSource": "https://mapcarta.com/no/W149407785",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.105556,
+              0.241667,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "Ø",
+            "box": [
+              0.166667,
+              0.169444,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.233333,
+              0.113889,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.305556,
+              0.075,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.372222,
+              0.052778,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.455556,
+              0.047222,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "J",
+            "box": [
+              0.533333,
+              0.058333,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.605556,
+              0.086111,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.677778,
+              0.125,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.738889,
+              0.175,
+              0.066667,
+              0.083333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.8,
+              0.247222,
+              0.066667,
+              0.083333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "maskReviewed": true
+    },
+    {
+      "country": "DK",
+      "competitionCountry": "DK",
+      "tier": 1,
+      "league": "3F Superliga",
+      "name": "Viborg FF",
+      "crestSource": "https://cms.superliga.dk/media/vvcaa1ba/mediemanual-2026-27.pdf",
+      "crestRender": {
+        "format": "pdf",
+        "page": 37,
+        "clipPoints": [
+          140,
+          35,
+          280,
+          135
+        ],
+        "scale": 6,
+        "cropPixels": [
+          200,
+          117,
+          637,
+          554
+        ],
+        "pdfSha256": "b259e4477b7fe65ba44646f2cf3e28ff61a97c449d01bf329de90fb8e577bdda"
+      },
+      "rosterSource": "https://www.dbu.dk/resultater/pulje/506118/holdoversigt",
+      "stadium": "Energi Viborg Arena",
+      "stadiumSource": "https://superliga.dk/klubber/viborg-ff",
+      "crestSha256": "7ba54658e364a5d944dc25da71bc61465f5e78c8b23bace511aac751056d16a9",
+      "id": "dk-2026-12",
+      "answers": [
+        "Viborg",
+        "Viborg FF",
+        "Viborg Fodsports Forening",
+        "VFF"
+      ],
+      "officialName": "Viborg",
+      "coord": [
+        9.40202,
+        56.4559
+      ],
+      "coordSource": "https://mapcarta.com/W94231402",
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "stadiumNameChecked": true,
+      "crestVerified": true,
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "V",
+            "box": [
+              0.194444,
+              0.758333,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.15,
+              0.686111,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.105556,
+              0.619444,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.077778,
+              0.547222,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.061111,
+              0.458333,
+              0.066667,
+              0.094444
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.077778,
+              0.380556,
+              0.066667,
+              0.094444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1896",
+            "box": [
+              0.366667,
+              0.838889,
+              0.277778,
+              0.094444
+            ]
+          }
+        ]
+      },
+      "maskReviewed": true,
+      "stadiumSameName": true
+    }
+  ]
+}
