@@ -230,17 +230,18 @@
       "shortName": "Paris FC",
       "crestSource": "https://s3.eu-west-1.amazonaws.com/image.mpg/assets/clubs/logo/2026_1_90_512x512_175b2336e893d20e113b3bbdf7217201.png",
       "rosterSource": "https://ligue1.com/en/calendar/ligue1",
-      "stadiumSource": "https://ligue1.com/en/club/90/paris-fc/info",
+      "stadiumSource": "https://parisfc.fr/billetterie/",
       "maskReviewed": false,
       "coordVerified": false,
-      "stadium": "STADE CHARLÉTY",
+      "stadium": "Stade Jean-Bouin",
       "stadiumAddress": {
-        "streetAddress": "99 boulevard Kellerman",
-        "zipcode": "75013",
-        "city": "PARIS"
+        "streetAddress": "20-40 avenue du Général Sarrail",
+        "zipcode": "75016",
+        "city": "Paris"
       },
       "clubWebsite": "https://www.parisfootballclub.com",
-      "stadiumNeedsReconciliation": "League club summary still says Stade Charléty; confirm actual 2026/27 home venue against club and latest home match (potential Stade Jean-Bouin)."
+      "stadiumReconciliation": "Official 2026/27 Paris FC season ticket page explicitly confirms all 17 Ligue 1 home fixtures at Jean Bouin; supersedes stale league club summary Charléty.",
+      "stadiumSecondarySource": "https://parisfc.fr/club/communique-officiel-29/"
     },
     {
       "country": "FR",
