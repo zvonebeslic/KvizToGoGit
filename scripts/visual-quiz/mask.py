@@ -46,7 +46,10 @@ def render(source, specification, output, max_side=480):
         rect=(math.floor(x0),math.floor(y0),math.ceil(x1),math.ceil(y1))
         im.paste(original.crop(rect),rect[:2])
     # Keep the original silhouette and alpha channel; no black spill outside the crest.
-    im.putalpha(original.getchannel("A"))
+    if not specification.get("allowTransparentLetterMasks", False):
+        im.putalpha(original.getchannel("A"))
+    # Standalone lettering on a transparent background needs opaque circles;
+    # otherwise its glyph silhouettes remain legible. Opt in only after review.
     output.parent.mkdir(parents=True,exist_ok=True)
     im.save(output,format="WEBP",lossless=True,method=6)
 

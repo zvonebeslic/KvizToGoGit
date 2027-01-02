@@ -1,0 +1,3327 @@
+{
+  "status": "20 reviewed current Premier League club crests, official league stadium, exact stadium coordinates",
+  "clubs": [
+    {
+      "id": "en-3",
+      "name": "Arsenal",
+      "stadium": "Emirates Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/3/arsenal/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/3.svg",
+      "crestSha256": "34846859662c2f27d51e0880d82998cbe15edbaaf265df191e18a050cb8b6216",
+      "coord": [
+        -0.1084,
+        51.55505
+      ],
+      "coordSource": "https://mapcarta.com/24922774",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Arsenal",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Arsenal",
+        "Arsenal FC",
+        "Arsenel",
+        "Gunners",
+        "Topnici"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.1355421686746988,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.23293172690763048,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3303212851405622,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.42771084337349397,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5251004016064257,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6224899598393575,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.7198795180722891,
+              0.16,
+              0.13855421686746988,
+              0.14
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-7",
+      "name": "Aston Villa",
+      "stadium": "Villa Park",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/7/aston-villa/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/7.svg",
+      "crestSha256": "7f3c149342283f285bceb557eb94c47a8e0f0cfc8b0e25cccf3c3478cd690d52",
+      "coord": [
+        -1.88482,
+        52.5091
+      ],
+      "coordSource": "https://mapcarta.com/24922758",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Aston Villa",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Aston Villa",
+        "Aston Vila",
+        "Villa",
+        "Vila",
+        "Aston Villa FC",
+        "Aston",
+        "Villans"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "A",
+            "box": [
+              0.1610738255033557,
+              0.72,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.24161073825503357,
+              0.755,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3221476510067114,
+              0.78,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.40268456375838924,
+              0.78,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4966442953020134,
+              0.785,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.5838926174496645,
+              0.78,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6644295302013423,
+              0.765,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.738255033557047,
+              0.745,
+              0.08053691275167785,
+              0.07
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.8053691275167785,
+              0.715,
+              0.08053691275167785,
+              0.07
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1874",
+            "box": [
+              0.40939597315436244,
+              0.7175,
+              0.18791946308724833,
+              0.055
+            ]
+          }
+        ]
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-91",
+      "name": "AFC Bournemouth",
+      "stadium": "Vitality Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/91/bournemouth/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/91.svg",
+      "crestSha256": "3815981d1993309836ba0ef09cad8bda57becd61530e6449ffad14ca08c89d43",
+      "coord": [
+        -1.83832,
+        50.7352
+      ],
+      "coordSource": "https://mapcarta.com/27636532",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "AFC Bournemouth",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "AFC Bournemouth",
+        "Bournemouth",
+        "Bornmut",
+        "Bornmout",
+        "Bornemut",
+        "Bournemouth AFC",
+        "Cherries"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.24342105263157895,
+              0.0375,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3092105263157895,
+              0.0325,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.375,
+              0.0325,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.4473684210526316,
+              0.0325,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5131578947368421,
+              0.0325,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5789473684210527,
+              0.0325,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.6513157894736842,
+              0.0375,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.7236842105263158,
+              0.0425,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7960526315789473,
+              0.0475,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.8618421052631579,
+              0.0575,
+              0.06578947368421052,
+              0.065
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.9210526315789473,
+              0.0675,
+              0.06578947368421052,
+              0.065
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-94",
+      "name": "Brentford",
+      "stadium": "Gtech Community Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/94/brentford/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/94.svg",
+      "crestSha256": "f785147e395b80f9f63f1d8015a70cc39978c208745a585fa5c8dd23aed68045",
+      "coord": [
+        -0.28899,
+        51.49077
+      ],
+      "coordSource": "https://mapcarta.com/W703196592",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Brentford",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Brentford",
+        "Brentford FC",
+        "Brentforda",
+        "Bees"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.16746074124883611,
+              0.2068552468770812,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.22775256332443455,
+              0.14977263472475155,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.29910744411050955,
+              0.10694924557401729,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3781425924348386,
+              0.08041525004793736,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.46111111111111114,
+              0.07142857142857142,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.5440796297873836,
+              0.08041525004793736,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6231147781117127,
+              0.10694924557401733,
+              0.07777777777777778,
+              0.08791208791208788
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6944696588977877,
+              0.14977263472475155,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7547614809733861,
+              0.2068552468770813,
+              0.07777777777777778,
+              0.08791208791208792
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.16052305448187099,
+              0.6896991021840183,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.20345994102290457,
+              0.7371633574943687,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.25382452337198375,
+              0.776849476135615,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3101955126305307,
+              0.8076375155365781,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.3709821190511068,
+              0.8286586369902034,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.43446894413623466,
+              0.8393196242885095,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.4988643891970987,
+              0.8393196242885095,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5623512142822266,
+              0.8286586369902034,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6231378207028027,
+              0.8076375155365781,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6795088099613495,
+              0.776849476135615,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7298733923104288,
+              0.7371633574943687,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7728102788514624,
+              0.6896991021840183,
+              0.06666666666666667,
+              0.07692307692307693
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.06111111111111111,
+              0.4642857142857143,
+              0.08888888888888889,
+              0.07142857142857142
+            ]
+          },
+          {
+            "char": "89",
+            "box": [
+              0.8416666666666667,
+              0.4642857142857143,
+              0.09444444444444444,
+              0.07142857142857142
+            ]
+          }
+        ]
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-36",
+      "name": "Brighton & Hove Albion",
+      "stadium": "American Express Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/36.svg",
+      "crestSha256": "4a101c7a33dd2b68d7eeb874e2d3a8a44a1b32a63fe9c3a592d8868dc434f53b",
+      "coord": [
+        -0.08371,
+        50.86154
+      ],
+      "coordSource": "https://mapcarta.com/30858394",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Brighton & Hove Albion",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Brighton & Hove Albion",
+        "Brighton and Hove Albion",
+        "Brighton",
+        "Brajton",
+        "Brajton Houv Albion",
+        "Brajton Albion",
+        "Brighton Hove Albion",
+        "Seagulls"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.1144428189116291,
+              0.23417817985484973,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.15668999855133733,
+              0.17961519127125267,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.20736327416986455,
+              0.13277329710831026,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.2650727387807188,
+              0.09493731416862555,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.3282354911984069,
+              0.06714503794472909,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3951190531136067,
+              0.05015877713726466,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.4638888888888889,
+              0.044444444444444446,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5326587246641711,
+              0.05015877713726466,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "&",
+            "box": [
+              0.5995422865793709,
+              0.06714503794472916,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.662705038997059,
+              0.09493731416862555,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.7204145036079133,
+              0.13277329710831026,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.7710877792264405,
+              0.17961519127125267,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.8133349588661487,
+              0.23417817985484982,
+              0.07222222222222222,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.321380495836527,
+              0.8415385919941285,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3772590177148225,
+              0.8575615003057524,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.4348236914955035,
+              0.8656516876082601,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4929540862822743,
+              0.8656516876082601,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5505187600629553,
+              0.8575615003057523,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6063972819412508,
+              0.8415385919941285,
+              0.07222222222222222,
+              0.08888888888888889
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-8",
+      "name": "Chelsea",
+      "stadium": "Stamford Bridge",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/8/chelsea/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/8.svg",
+      "crestSha256": "df2d05a2a2b7a83396dc408ef5b8afa1c61a70d92134a01d4ed366073a50c9f5",
+      "coord": [
+        -0.19103,
+        51.4817
+      ],
+      "coordSource": "https://mapcarta.com/26253814",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Chelsea",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Chelsea",
+        "Chelsea FC",
+        "Čelsi",
+        "Čelzi",
+        "Čelsea",
+        "Čelzi FC",
+        "Blues"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.18479861062601938,
+              0.13700505679978,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.2635556408674177,
+              0.08354878857168728,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.35271306956196563,
+              0.05021419192053682,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.44722222222222224,
+              0.03888888888888889,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5417313748824787,
+              0.05021419192053682,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6308888035770268,
+              0.08354878857168728,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.7096458338184252,
+              0.13700505679978,
+              0.10555555555555556,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.16478283457755785,
+              0.7207569449295363,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.20906576490312456,
+              0.7643427701332627,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2595644473315166,
+              0.8005447749106941,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.31506037956190647,
+              0.8284894270428778,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.3742144787141574,
+              0.847502439176531,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4355993925791772,
+              0.8571250389651993,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.49773394075415606,
+              0.8571250389651993,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.559118854619176,
+              0.847502439176531,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6182729537714269,
+              0.8284894270428778,
+              0.06666666666666675,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6737688860018167,
+              0.8005447749106941,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7242675684302089,
+              0.7643427701332627,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7685504987557755,
+              0.7207569449295363,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-9",
+      "name": "Coventry City",
+      "stadium": "Coventry Building Society Arena",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/9/coventry-city/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/9.svg",
+      "crestSha256": "24a0fdc400f20bb7a2c3b67742b4c72e81b67b24602a69b10b18a10edc03a733",
+      "coord": [
+        -1.49744,
+        52.44846
+      ],
+      "coordSource": "https://mapcarta.com/24922760",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Coventry City",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Coventry City",
+        "Coventry",
+        "Koventri",
+        "Koventri Siti",
+        "Coventry City FC",
+        "Sky Blues"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.16883116883116883,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.22314049586776866,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.2774498229043685,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.33175914994096795,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3860684769775678,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4403778040141676,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.49468713105076745,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.5489964580873673,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6033057851239667,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6576151121605666,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.7119244391971664,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.7662337662337663,
+              0.0425,
+              0.06493506493506493,
+              0.055
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.16233766233766234,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2184179456906729,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.27449822904368343,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.330578512396694,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.38665879574970496,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4427390791027155,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.49881936245572606,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5548996458087366,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6109799291617476,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6670602125147581,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7231404958677686,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7792207792207793,
+              0.9025,
+              0.06493506493506493,
+              0.065
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": true,
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-31",
+      "name": "Crystal Palace",
+      "stadium": "Selhurst Park",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/31/crystal-palace/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/31.svg",
+      "crestSha256": "e40fc09ca61fa76545c4bd0c99acc6fc7d3f7339ca1d5344a76dc68cb803be7f",
+      "coord": [
+        -0.08515,
+        51.39828
+      ],
+      "coordSource": "https://mapcarta.com/27637276",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Crystal Palace",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Crystal Palace",
+        "Kristal Palas",
+        "Kristal Palace",
+        "Kristal Peles",
+        "Crystal Palace FC",
+        "Palace",
+        "Eagles"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "C",
+            "box": [
+              0.20277777777777778,
+              0.7805555555555556,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.25277777777777777,
+              0.7805555555555556,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.2972222222222222,
+              0.7916666666666666,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3472222222222222,
+              0.8083333333333333,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.39166666666666666,
+              0.825,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4361111111111111,
+              0.8416666666666667,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.4861111111111111,
+              0.8527777777777777,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.5305555555555556,
+              0.8361111111111111,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.575,
+              0.8194444444444444,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6138888888888889,
+              0.8027777777777778,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6583333333333333,
+              0.7916666666666666,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.7027777777777777,
+              0.7805555555555556,
+              0.05,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7472222222222222,
+              0.775,
+              0.05,
+              0.06111111111111111
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-11",
+      "name": "Everton",
+      "stadium": "Hill Dickinson Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/11/everton/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/11.svg",
+      "crestSha256": "40a0fb8285317d6b3f3a34e9a6d9b0f2a5eb3226993e65a500748c4e9483decc",
+      "coord": [
+        -3.00271,
+        53.4249
+      ],
+      "coordSource": "https://mapcarta.com/W1367633428",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Everton",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Everton",
+        "Everton FC",
+        "Evrton",
+        "Toffees"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "E",
+            "box": [
+              0.26666666666666666,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.3333333333333333,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.4666666666666667,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5333333333333333,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6666666666666666,
+              0.5333333333333333,
+              0.07777777777777778,
+              0.12222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.14556611537168654,
+              0.6576171102979244,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.17221766426711535,
+              0.6916614439196758,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.20234201499946178,
+              0.7226750732337233,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.23559679336498093,
+              0.7503055170617677,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.2716040467111921,
+              0.7742387453591861,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.30995453950624907,
+              0.794202748280715,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.3502124044496232,
+              0.809970627671286,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.3919200962625167,
+              0.8213631758460912,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4346035918563877,
+              0.8282509123511075,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4777777777777778,
+              0.8305555555555556,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5209519636991679,
+              0.8282509123511075,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5636354592930388,
+              0.8213631758460912,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6053431511059324,
+              0.809970627671286,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.6456010160493065,
+              0.794202748280715,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6839515088443635,
+              0.7742387453591861,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.7199587621905746,
+              0.7503055170617677,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.7532135405560938,
+              0.7226750732337233,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7833378912884402,
+              0.6916614439196758,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.809989440183869,
+              0.6576171102979244,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1878",
+            "box": [
+              0.425,
+              0.6777777777777778,
+              0.15,
+              0.06666666666666667
+            ]
+          }
+        ]
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-54",
+      "name": "Fulham",
+      "stadium": "Craven Cottage",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/54/fulham/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/54.svg",
+      "crestSha256": "8686cfca58f1bd2243bc55bc96a5886d2850188efe83df1835003595aed75956",
+      "coord": [
+        -0.22153,
+        51.4749
+      ],
+      "coordSource": "https://mapcarta.com/24922768",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Fulham",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Fulham",
+        "Fulham FC",
+        "Fulam",
+        "Fulhem",
+        "Cottagers"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-88",
+      "name": "Hull City",
+      "stadium": "MKM Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/88/hull-city/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/88.svg",
+      "crestSha256": "eedc6ee0f255653ad2e9e5cfdbafae3fcae93fe7108438478f830f6904cf5668",
+      "coord": [
+        -0.36782,
+        53.74622
+      ],
+      "coordSource": "https://mapcarta.com/24922852",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Hull City",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Hull City",
+        "Hull",
+        "Hal City",
+        "Hal Siti",
+        "Hal",
+        "Hull City AFC",
+        "Tigers"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.2361111111111111,
+              0.10277777777777777,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.2916666666666667,
+              0.09166666666666666,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.3472222222222222,
+              0.08055555555555556,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.4083333333333333,
+              0.075,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.525,
+              0.075,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5861111111111111,
+              0.08055555555555556,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6416666666666667,
+              0.08611111111111111,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.6972222222222222,
+              0.09722222222222222,
+              0.07222222222222222,
+              0.09444444444444444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1904",
+            "box": [
+              0.4111111111111111,
+              0.7388888888888889,
+              0.17777777777777778,
+              0.1
+            ]
+          }
+        ]
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-40",
+      "name": "Ipswich Town",
+      "stadium": "Portman Road",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/40/ipswich-town/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/40.svg",
+      "crestSha256": "ad9bea65d13a4311d0f9a4e4a60e8ec9769ddd360968386e9fda2c03ae8b608a",
+      "coord": [
+        1.14529,
+        52.05493
+      ],
+      "coordSource": "https://mapcarta.com/27637768",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Ipswich Town",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Ipswich Town",
+        "Ipswich",
+        "Ipsvič",
+        "Ipsvič Taun",
+        "Ipswich Town FC",
+        "Ipswich FC",
+        "Tractor Boys"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "I",
+            "box": [
+              0.14779874213836477,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.21194968553459112,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.2761006289308175,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.34025157232704417,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4044025157232705,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.46855345911949686,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.5327044025157232,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5968553459119496,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6610062893081763,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.7251572327044026,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.789308176100629,
+              0.095,
+              0.06918238993710692,
+              0.06
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.18238993710691823,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2355631789594053,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.28873642081189266,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3419096626643797,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.39508290451686673,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4482561463693538,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5014293882218411,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5546026300743282,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6077758719268153,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.6609491137793027,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.7141223556317897,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.7672955974842768,
+              0.77,
+              0.06289308176100629,
+              0.05
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-2",
+      "name": "Leeds United",
+      "stadium": "Elland Road",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/2/leeds-united/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/2.svg",
+      "crestSha256": "55cf765eb2bd722f35a5fa5714a55f90912222d96dc9ef0c24ab7fbb33fa7c0c",
+      "coord": [
+        -1.57213,
+        53.77786
+      ],
+      "coordSource": "https://mapcarta.com/27637776",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Leeds United",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Leeds United",
+        "Leeds",
+        "Lids",
+        "Lids Junajted",
+        "Leeds Utd",
+        "Leeds United FC",
+        "LUFC",
+        "Whites"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-14",
+      "name": "Liverpool",
+      "stadium": "Anfield",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/14/liverpool/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges/14.svg",
+      "crestSha256": "f975e2d09c688779c3272f5ac770c1772c32475ea77c5fb5c5d39bddc7a1569d",
+      "coord": [
+        -2.9608,
+        53.43089
+      ],
+      "coordSource": "https://mapcarta.com/24922828",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Liverpool",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Liverpool",
+        "Liverpul",
+        "Liverpool FC",
+        "LFC",
+        "Reds",
+        "Liverpol"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-43",
+      "name": "Manchester City",
+      "stadium": "Etihad Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/43/manchester-city/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/43.svg",
+      "crestSha256": "5992dc73d3a29ef6d1e028a1658207b0b77e5afe9221fd14add86b03e3f54c42",
+      "coord": [
+        -2.2004,
+        53.48315
+      ],
+      "coordSource": "https://mapcarta.com/24922842",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Manchester City",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Manchester City",
+        "Man City",
+        "Man Siti",
+        "Mančester City",
+        "Mančester Siti",
+        "Mančester Citi",
+        "Mančester siti",
+        "Manchester C",
+        "MCFC",
+        "Citizens",
+        "Manchester City FC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.1310254218208671,
+              0.28883676398294145,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.18024376269733264,
+              0.215867572864539,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.24565295353989997,
+              0.15697287289564185,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.323367129330864,
+              0.11565151265378826,
+              0.09444444444444444,
+              0.09444444444444448
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.40876940377036325,
+              0.09435833412952259,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4967861517851923,
+              0.09435833412952259,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5821884262246916,
+              0.11565151265378826,
+              0.09444444444444444,
+              0.09444444444444448
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6599026020156556,
+              0.15697287289564185,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7253117928582229,
+              0.215867572864539,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.7745301337346885,
+              0.28883676398294145,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3611111111111111,
+              0.8305555555555556,
+              0.07777777777777778,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.43148148148148124,
+              0.8305555555555556,
+              0.07777777777777778,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5018518518518521,
+              0.8305555555555556,
+              0.07777777777777778,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.5722222222222222,
+              0.8305555555555556,
+              0.07777777777777778,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.08055555555555556,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "94",
+            "box": [
+              0.8361111111111111,
+              0.46944444444444444,
+              0.08333333333333333,
+              0.06111111111111111
+            ]
+          }
+        ]
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-1",
+      "name": "Manchester United",
+      "stadium": "Old Trafford",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/1/manchester-united/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/1.svg",
+      "crestSha256": "26a24cef1e79effd71f2ce571b5ac73a847916f53c4d50c60731f669dc32c004",
+      "coord": [
+        -2.29139,
+        53.46313
+      ],
+      "coordSource": "https://mapcarta.com/24922838",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Manchester United",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Manchester United",
+        "Man Utd",
+        "Man United",
+        "Man U",
+        "Mancester United",
+        "Mančester Junajted",
+        "Mančester United",
+        "Mančester Junajtid",
+        "Man Junajted",
+        "Man Juna",
+        "Man Utd FC",
+        "MUFC",
+        "Red Devils",
+        "Crveni vragovi",
+        "Manchester United FC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.11387938306028968,
+              0.26894139975986914,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.16800337203888932,
+              0.1993206414608968,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.2366847175018008,
+              0.14365733537561975,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.31634264820428426,
+              0.10485354413070727,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.40282411755483183,
+              0.08493234253548625,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4916203268896127,
+              0.08493234253548625,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5781017962401602,
+              0.10485354413070727,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6577597269426437,
+              0.14365733537561975,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7264410724055551,
+              0.1993206414608968,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.7805650613841548,
+              0.26894139975986914,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.22147968126948084,
+              0.7198280754837563,
+              0.10555555555555551,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3051331738564512,
+              0.7683679560705552,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.3987282124612773,
+              0.7935177233879217,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4957162319831671,
+              0.7935177233879217,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5893112705879933,
+              0.7683679560705552,
+              0.10555555555555547,
+              0.12087912087912088
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.6729647631749637,
+              0.7198280754837563,
+              0.10555555555555556,
+              0.12087912087912088
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-4",
+      "name": "Newcastle United",
+      "stadium": "St James’ Park",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/4/newcastle-united/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/4.svg",
+      "crestSha256": "e3f2b9ebc9aade4d599ac4ad30ddaa2a3d1a942f4185472562685a4e659fa9e0",
+      "coord": [
+        -1.62192,
+        54.97561
+      ],
+      "coordSource": "https://mapcarta.com/25585584",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Newcastle United",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Newcastle United",
+        "Newcastle",
+        "Newcastle Utd",
+        "Njukasl",
+        "Njukastl",
+        "Njukasl Junajted",
+        "Newcastle United FC",
+        "Magpies",
+        "Toon",
+        "Svrake"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.15,
+              0.8646408839779005,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.19444444444444445,
+              0.8756906077348067,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.24444444444444444,
+              0.8867403314917127,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.29444444444444445,
+              0.8922651933701657,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.34444444444444444,
+              0.8977900552486188,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.39444444444444443,
+              0.9033149171270718,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4444444444444444,
+              0.914364640883978,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.49444444444444446,
+              0.914364640883978,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5444444444444444,
+              0.914364640883978,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.5944444444444444,
+              0.9033149171270718,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6444444444444445,
+              0.8977900552486188,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6944444444444444,
+              0.8922651933701657,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.7444444444444445,
+              0.8812154696132597,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7944444444444444,
+              0.8701657458563536,
+              0.05555555555555555,
+              0.0718232044198895
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-17",
+      "name": "Nottingham Forest",
+      "stadium": "City Ground",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/17/nottingham-forest/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges/17.svg",
+      "crestSha256": "e41816f33ffd022687ce517d9dd42040e13b54b96d813754ae6376fe0b190e8c",
+      "coord": [
+        -1.13293,
+        52.93992
+      ],
+      "coordSource": "https://mapcarta.com/27637808",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Nottingham Forest",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Nottingham Forest",
+        "Nottingham",
+        "Notingem Forest",
+        "Notingam Forest",
+        "Notingam",
+        "Nottingham Forrest",
+        "Notingem",
+        "NFFC",
+        "Forest"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "F",
+            "box": [
+              0.28055555555555556,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.34944444444444434,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.4183333333333334,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.48722222222222217,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.5561111111111112,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.625,
+              0.8055555555555556,
+              0.07222222222222222,
+              0.14444444444444443
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-56",
+      "name": "Sunderland",
+      "stadium": "Stadium of Light",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/56/sunderland/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges-alt/56.svg",
+      "crestSha256": "1ed05c0fb1391f1dfcfe60440b17d1bd18f1b7c75d25dd72035946448b918992",
+      "coord": [
+        -1.38827,
+        54.91443
+      ],
+      "coordSource": "https://mapcarta.com/27637874",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Sunderland",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Sunderland",
+        "Sanderlend",
+        "Sanderland",
+        "Sunderland AFC",
+        "SAFC",
+        "Black Cats"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.28888888888888886,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.330246913580247,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.37160493827160507,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.4129629629629632,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4543209876543213,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.49567901234567874,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5370370370370369,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5783950617283949,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.619753086419753,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.6611111111111111,
+              0.7861111111111111,
+              0.044444444444444446,
+              0.07222222222222222
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3277777777777778,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3416666666666667,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.35555555555555557,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.36944444444444446,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.38333333333333336,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3972222222222222,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4111111111111111,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.425,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.4388888888888889,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.4527777777777778,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.4666666666666667,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5166666666666667,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.5297979797979798,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.542929292929293,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5560606060606063,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5691919191919195,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5823232323232326,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5954545454545451,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6085858585858583,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6217171717171716,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6348484848484848,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6479797979797979,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6611111111111111,
+              0.3138888888888889,
+              0.022222222222222223,
+              0.03888888888888889
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    },
+    {
+      "id": "en-6",
+      "name": "Tottenham Hotspur",
+      "stadium": "Tottenham Hotspur Stadium",
+      "stadiumSource": "https://www.premierleague.com/en/clubs/6/tottenham-hotspur/stadium",
+      "crestSource": "https://resources.premierleague.com/premierleague25/badges/6.svg",
+      "crestSha256": "c8a0623aeba5feffbcb56cb9d7603c949e00546095cee7a72d8042623673cb54",
+      "coord": [
+        -0.06627,
+        51.60415
+      ],
+      "coordSource": "https://mapcarta.com/W538300255",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "tier": 1,
+      "league": "Premier League",
+      "officialName": "Tottenham Hotspur",
+      "rosterSource": "https://www.premierleague.com/en/news/4365156",
+      "crestVerified": true,
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "answers": [
+        "Tottenham Hotspur",
+        "Tottenham",
+        "Totenhem",
+        "Totenham",
+        "Totenhem Hotspur",
+        "Tottenham Hotspurs",
+        "Spurs",
+        "Spurs FC",
+        "THFC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      },
+      "stadiumSameName": true,
+      "crestRender": {
+        "format": "svg",
+        "exportWidth": 480,
+        "renderer": "inkscape"
+      }
+    }
+  ]
+}
