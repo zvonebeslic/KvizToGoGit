@@ -1,0 +1,165 @@
+{
+  "status": "16 official Swedish 2027 roster and official crest URLs, pending stadium coordinate and mask review",
+  "clubs": [
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "AIK",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/AIK/lo739j5e-aik.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/aik"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "BK Häcken",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/BKH/lo70ljkw-bkh.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/bk-hacken"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Djurgården",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/DIF/lo8dlmz8-Djurgrden.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/djurgardens-if"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Falkenbergs FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/FFF/m4wm2mu1-FFF-logga-glow.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/falkenbergs-ff"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "GAIS",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/GAIS/lo72z1bx-gais.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/gais"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Hammarby",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/HAM/lopo2qqr-hammarby-2.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/hammarby-if"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IF Brommapojkarna",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IFBP/le8buz9z-BPlogoguldtransparent.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/if-brommapojkarna"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IF Elfsborg",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IFE/lo70p360-ife.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/if-elfsborg"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IFK Göteborg",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/GBG/lo8dlo50-ifkgoteborgfotboll.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ifk-goteborg"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IFK Norrköping",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/NOR/lo70rrkn-nor.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ifk-norrkoping"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "IK Sirius",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/IKS/lo70q4e1-iks.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/ik-sirius"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Kalmar FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/KFF/lg28qjru-kalmarff_2023_emblem.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/kalmar-ff"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Malmö FF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/MFF/lo70qypl-mff.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/malmo-ff"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Mjällby AIF",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/MAIF/lfsbc2d2-Mjallby.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/mjallby-aif"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Västerås SK",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/VSK/llcaaiyn-vsk.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/vasteras-sk"
+    },
+    {
+      "country": "SE",
+      "competitionCountry": "SE",
+      "tier": 1,
+      "league": "Allsvenskan",
+      "name": "Örgryte IS",
+      "rosterSource": "https://allsvenskan.se/nyheter/spelordningen-klar-for-allsvenskan-2027/",
+      "crestSource": "https://information-20ca4.kxcdn.com/teamImages/OIS/me1h9yq7-ois2026.png",
+      "crestSourcePage": "https://allsvenskan.se/lagen/orgryte-is"
+    }
+  ]
+}
