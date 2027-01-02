@@ -1,0 +1,3087 @@
+{
+  "status": "24 current official EFL League One crests and exact stadium coordinates, verified current stadium names",
+  "clubs": [
+    {
+      "id": "en-2623",
+      "name": "AFC Wimbledon",
+      "officialName": "AFC Wimbledon",
+      "shortName": "AFC Wimbledon",
+      "clubWebsite": "https://www.afcwimbledon.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t2623.png",
+      "stadium": "Cherry Red Records Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "ed086b2de11a6faa85dac59bfb5a3181ad9e65a3d68f1d5f7351d133392d94c3",
+      "coord": [
+        -0.18685,
+        51.43125
+      ],
+      "coordSource": "https://mapcarta.com/W845872683",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "AFC Wimbledon",
+        "Wimbledon",
+        "Vimbldon",
+        "Vimbldn",
+        "Vimbledon",
+        "Dons"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.3233333333333333,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.37833333333333335,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.43333333333333335,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.48833333333333334,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5433333333333333,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5983333333333334,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.6533333333333333,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.7083333333333334,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7633333333333333,
+              0.05,
+              0.06,
+              0.07333333333333333
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-37",
+      "name": "Barnsley",
+      "officialName": "Barnsley",
+      "shortName": "Barnsley",
+      "clubWebsite": "https://www.barnsleyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t37.png",
+      "stadium": "Oakwell Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "f9e6236023093300b2daaf136ffc78902c59b28c16e28a50f0b9590758f0ede4",
+      "coord": [
+        -1.46762,
+        53.55224
+      ],
+      "coordSource": "https://mapcarta.com/27636482",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Barnsley",
+        "Barnsli",
+        "Barnzli",
+        "Barnsley FC",
+        "Tykes"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.175,
+              0.10833333333333334,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.24166666666666667,
+              0.08055555555555556,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.3194444444444444,
+              0.058333333333333334,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.3861111111111111,
+              0.05277777777777778,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4638888888888889,
+              0.05277777777777778,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5416666666666666,
+              0.058333333333333334,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6138888888888889,
+              0.06388888888888888,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.6805555555555556,
+              0.08611111111111111,
+              0.07222222222222222,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1887",
+            "box": [
+              0.3972222222222222,
+              0.8222222222222222,
+              0.20555555555555555,
+              0.08888888888888889
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-92",
+      "name": "Blackpool",
+      "officialName": "Blackpool",
+      "shortName": "Blackpool",
+      "clubWebsite": "https://www.blackpoolfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t92.png",
+      "stadium": "Bloomfield Road",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "1a527f617dba5dffa5b486a89da312fbe83a7af32d5922a9f7fbb80e3b7f3353",
+      "coord": [
+        -3.04825,
+        53.80487
+      ],
+      "coordSource": "https://mapcarta.com/27636496",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Blackpool",
+        "Blekpul",
+        "Black Pool",
+        "Blekpool",
+        "Tangerines"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.04701525589912655,
+              0.2955028299661139,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.10717696010249224,
+              0.18584252362974812,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.1975296872779034,
+              0.09934860401452564,
+              0.13333333333333333,
+              0.12777777777777782
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.30970983798157664,
+              0.04402747580350671,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.43333333333333335,
+              0.025,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.55695682868509,
+              0.04402747580350671,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6691369793887633,
+              0.0993486040145256,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.7594897065641747,
+              0.18584252362974812,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.8196514107675398,
+              0.29550282996611393,
+              0.13333333333333333,
+              0.12777777777777777
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-55",
+      "name": "Bradford City",
+      "officialName": "Bradford City",
+      "shortName": "Bradford",
+      "clubWebsite": "https://www.bradfordcityafc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t55.png",
+      "stadium": "Mbanq Valley Parade",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "c29d5c0dfbd9e96c0b5a7211b358a90fc1fc0c0f94ad3d897cce0d7f4d7c8b8e",
+      "coord": [
+        -1.75933,
+        53.80433
+      ],
+      "coordSource": "https://mapcarta.com/27636536",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://mbanq.com/news/news-mbanq-valley-parade-signage-installed-for-bradford-citys-new-football-season.html",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Bradford City",
+        "Bradford",
+        "Bredford",
+        "Bredford Siti",
+        "Bradford City AFC",
+        "Bantams",
+        "The Bantams"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "T",
+            "box": [
+              0.2325107988782002,
+              0.860228632974479,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.2825636814603797,
+              0.8844011965355807,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.33501341044560795,
+              0.9028030935377117,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.3891971422637823,
+              0.915201766456905,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.4444301195494259,
+              0.9214405246718491,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5000143248950185,
+              0.9214405246718491,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5552473021806621,
+              0.915201766456905,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.6094310339988365,
+              0.9028030935377119,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.6618807629840647,
+              0.8844011965355807,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.7119336455662443,
+              0.860228632974479,
+              0.05555555555555555,
+              0.06666666666666667
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-2050",
+      "name": "Bromley",
+      "officialName": "Bromley FC",
+      "shortName": "Bromley",
+      "clubWebsite": "https://www.bromleyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t2050.png",
+      "stadium": "Copperjax Community Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "2a6f42d545ce5bb799d644c792753b80fa67f17b35f9f9f8a1a72dc6570ac473",
+      "coord": [
+        0.02111,
+        51.39009
+      ],
+      "coordSource": "https://mapcarta.com/W28477036",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://www.bromleyfc.co.uk/news/2027/january/01/it-s-matchday--happy-new-year-/",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Bromley",
+        "Bromli",
+        "Bromley FC",
+        "Ravens"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.05665620141986791,
+              0.5439012237465302,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.044446183771078215,
+              0.44564031650468217,
+              0.08888888888888889,
+              0.11111111111111119
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.05608433922697158,
+              0.3473100375436253,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.0908955463600642,
+              0.254614459003375,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.14686043088538364,
+              0.17293078791151906,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.22073250817974907,
+              0.10699743808618349,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.3082265096313765,
+              0.06063915799559491,
+              0.08888888888888889,
+              0.1111111111111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1892",
+            "box": [
+              0.6722222222222223,
+              0.7805555555555556,
+              0.18888888888888888,
+              0.09444444444444444
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-587",
+      "name": "Burton Albion",
+      "officialName": "Burton Albion",
+      "shortName": "Burton",
+      "clubWebsite": "https://www.burtonalbionfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t587.png",
+      "stadium": "Pirelli Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "269ffb5072c6210311254fa57ef3122256148a26d609a9beebe0f9a04228f4f1",
+      "coord": [
+        -1.62688,
+        52.82187
+      ],
+      "coordSource": "https://mapcarta.com/27636556",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Burton Albion",
+        "Burton",
+        "Barton Albion",
+        "Barton",
+        "Burton Albion FC",
+        "Brewers",
+        "The Brewers"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "B",
+            "box": [
+              0.07800906187563644,
+              0.6233086986954711,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.05496664417036072,
+              0.5520066828774441,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.04489133361051169,
+              0.47775428500006145,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.048100467151186876,
+              0.4028901952417755,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.06449296833819239,
+              0.32977236993048376,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.09355253086193645,
+              0.26070376418701174,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.13436388039583563,
+              0.19785979691376887,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.1856416025283339,
+              0.14321983272709574,
+              0.06666666666666667,
+              0.08333333333333337
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.2457706288097509,
+              0.09850483891218881,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.31285710574546405,
+              0.0651231809879257,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.38478804454047755,
+              0.04412626413123925,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.45929787283759094,
+              0.03617541760063479,
+              0.06666666666666667,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.13422089426562958,
+              0.7303203895046527,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.19360751666014897,
+              0.790402058083863,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.26364317516350994,
+              0.8376417062270475,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.3415965485352735,
+              0.8701970344952984,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.42442753250564413,
+              0.8867984173651513,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5089058008276892,
+              0.8867984173651513,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.5917367847980598,
+              0.8701970344952984,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6696901581698234,
+              0.8376417062270475,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.7397258166731844,
+              0.7904020580838629,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.7991124390677038,
+              0.7303203895046527,
+              0.06666666666666667,
+              0.07777777777777778
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      }
+    },
+    {
+      "id": "en-101",
+      "name": "Cambridge United",
+      "officialName": "Cambridge United",
+      "shortName": "Cambridge U",
+      "clubWebsite": "https://www.cambridge-united.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t101.png",
+      "stadium": "Cledara Abbey Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "62d5e9acc47d3ce5ef027fd89e4484244d21b3a2152b6c9d27daa2cdbf42270c",
+      "coord": [
+        0.15419,
+        52.21204
+      ],
+      "coordSource": "https://mapcarta.com/27636704",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://cdn.cambridgeunited.com/sites/default/files/2026-02/CUFC%20Local%20Plan%20Rep.pdf",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Cambridge United",
+        "Cambridge",
+        "Kembridž",
+        "Kembridž Junajted",
+        "Cambridge Utd",
+        "CUFC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-290",
+      "name": "Doncaster Rovers",
+      "officialName": "Doncaster Rovers",
+      "shortName": "Doncaster",
+      "clubWebsite": "https://www.doncasterroversfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t290.png",
+      "stadium": "The Eco-Power Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "3030ad81ffd788383b5e04207be6071f380bc55d59ccf0f514ebd54d882e86c0",
+      "coord": [
+        -1.11377,
+        53.50982
+      ],
+      "coordSource": "https://mapcarta.com/27637708",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Doncaster Rovers",
+        "Doncaster",
+        "Donkaster",
+        "Donkaster Rovers",
+        "Donkester",
+        "DRFC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-38",
+      "name": "Huddersfield Town",
+      "officialName": "Huddersfield Town",
+      "shortName": "Huddersfield",
+      "clubWebsite": "https://www.htafc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t38.png",
+      "stadium": "Accu Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "2930c13d9a5f568e2eaaa45966ddb7fc37965e60759c54022246ac555064d815",
+      "coord": [
+        -1.7681,
+        53.6543
+      ],
+      "coordSource": "https://mapcarta.com/27637764",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://www.htafc.com/news/2026/june/25/2026-27-men-s-first-team-fixtures-released-/",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Huddersfield Town",
+        "Huddersfield",
+        "Hadersfild",
+        "Hadersfild Taun",
+        "Hudersfild",
+        "Terriers"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "H",
+            "box": [
+              0.25833333333333336,
+              0.7416666666666667,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.2916666666666667,
+              0.7583333333333333,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.325,
+              0.7694444444444445,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.35833333333333334,
+              0.7805555555555556,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.39166666666666666,
+              0.7861111111111111,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.425,
+              0.7916666666666666,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4583333333333333,
+              0.7916666666666666,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.49166666666666664,
+              0.7972222222222223,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.525,
+              0.7916666666666666,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5583333333333333,
+              0.7861111111111111,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.5916666666666667,
+              0.7805555555555556,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.625,
+              0.7694444444444445,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6583333333333333,
+              0.7583333333333333,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6916666666666667,
+              0.7472222222222222,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.725,
+              0.7361111111111112,
+              0.03888888888888889,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7583333333333333,
+              0.7027777777777777,
+              0.03888888888888889,
+              0.05
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.41388888888888886,
+              0.6472222222222223,
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "char": "08",
+            "box": [
+              0.5361111111111111,
+              0.6472222222222223,
+              0.05,
+              0.05
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-13",
+      "name": "Leicester City",
+      "officialName": "Leicester City",
+      "shortName": "Leicester",
+      "clubWebsite": "https://www.lcfc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t13.png",
+      "stadium": "King Power Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "1ea5d1379f7619e5f38258a479a44c2659d9b5883fdf786218a7f597a43c253b",
+      "coord": [
+        -1.1423,
+        52.62043
+      ],
+      "coordSource": "https://mapcarta.com/27637780",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Leicester City",
+        "Leicester",
+        "Lester",
+        "Lester Siti",
+        "Leicester City FC",
+        "Foxes",
+        "Lisice"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.06424142938414105,
+              0.37969237535174927,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.0901381806576713,
+              0.29319120209588334,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.1352854250397052,
+              0.21499388100447195,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.19724926289967912,
+              0.14931604989817515,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.27268920769982025,
+              0.09969841765200632,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.35753827248905107,
+              0.068815883663402,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.44722222222222224,
+              0.058333333333333334,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5369061719553934,
+              0.068815883663402,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6217552367446242,
+              0.09969841765200632,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.6971951815447653,
+              0.14931604989817515,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.7591590194047393,
+              0.21499388100447195,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.8043062637867732,
+              0.29319120209588334,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.8302030150603034,
+              0.37969237535174927,
+              0.10555555555555556,
+              0.10555555555555556
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-85",
+      "name": "Leyton Orient",
+      "officialName": "Leyton Orient",
+      "shortName": "L Orient",
+      "clubWebsite": "https://www.leytonorient.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t85.png",
+      "stadium": "BetWright Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "0f70e8ae40283283bfcd41822ba9e4a95763dde2ce33cbf6e75eaa07db150b43",
+      "coord": [
+        -0.01266,
+        51.56011
+      ],
+      "coordSource": "https://mapcarta.com/27637782",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://www.leytonorient.com/club/betwright-stadium",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Leyton Orient",
+        "Lejton Orijent",
+        "Leyton",
+        "Lejton",
+        "Orient",
+        "Orijent",
+        "Os"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.2603138708724872,
+              0.10259649956192839,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.2962960409677938,
+              0.08105386016751671,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.33438877628468994,
+              0.06351118668477479,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3741490724538753,
+              0.050172493893356,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.41511453199244164,
+              0.041192905838256716,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.45680874181492753,
+              0.03667685179476716,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.498746813740628,
+              0.03667685179476716,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5404410235631139,
+              0.041192905838256716,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.5814064831016803,
+              0.050172493893356,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6211667792708656,
+              0.06351118668477479,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6592595145877618,
+              0.08105386016751671,
+              0.044444444444444446,
+              0.05
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6952416846830684,
+              0.10259649956192839,
+              0.044444444444444446,
+              0.05
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1881",
+            "box": [
+              0.42777777777777776,
+              0.7194444444444444,
+              0.14444444444444443,
+              0.06111111111111111
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-102",
+      "name": "Luton Town",
+      "officialName": "Luton Town",
+      "shortName": "Luton",
+      "clubWebsite": null,
+      "crestSource": "https://crests.gc.eflservices.co.uk/t102.png",
+      "stadium": "Kenilworth Road",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "4a57c0751befc21c818619818567873fc1697b67d3b1c685c25d6eea4f42fc4f",
+      "coord": [
+        -0.43167,
+        51.88421
+      ],
+      "coordSource": "https://mapcarta.com/27637790",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://www.lutontown.co.uk/news/2026/december/26/notes-from-the-boardroom/",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Luton Town",
+        "Luton",
+        "Luton Taun",
+        "Luton Town FC",
+        "Hatters"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "L",
+            "box": [
+              0.10457625234377145,
+              0.18388886077131006,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.17106331319575677,
+              0.11156174625697036,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.252503958441855,
+              0.056840841820516234,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.3443977650600396,
+              0.022750033352928713,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.44166666666666665,
+              0.0111731843575419,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5389355682732937,
+              0.022750033352928713,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6308293748914783,
+              0.056840841820516234,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.7122700201375766,
+              0.11156174625697036,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.7787570809895619,
+              0.18388886077131006,
+              0.11666666666666667,
+              0.1340782122905028
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1885",
+            "box": [
+              0.8361111111111111,
+              0.4581005586592179,
+              0.1638888888888889,
+              0.0782122905027933
+            ]
+          }
+        ],
+        "allowTransparentLetterMasks": true
+      }
+    },
+    {
+      "id": "en-22",
+      "name": "MK Dons",
+      "officialName": "Milton Keynes Dons",
+      "shortName": "MK Dons",
+      "clubWebsite": "https://www.mkdons.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t22.png",
+      "stadium": "Stadium MK",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "dd28c8428dd1166a3fae90f562ea54326659a5112ff807aa291de20bc85afaf1",
+      "coord": [
+        -0.73355,
+        52.00963
+      ],
+      "coordSource": "https://mapcarta.com/27358456",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Milton Keynes Dons",
+        "MK Dons",
+        "Milton Keynes",
+        "Milton Kejnz",
+        "Milton Kejnz Dons",
+        "Milton Dons"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "M",
+            "box": [
+              0.10023504146142419,
+              0.4089698629813094,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.11650452455439478,
+              0.3410284830498201,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.1453649094378736,
+              0.27740611770959667,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.18576847959435602,
+              0.22041244520362796,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.23624846706527136,
+              0.17211650280632473,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.2949723004247623,
+              0.1342715747092319,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.35980813249094523,
+              0.10825154266864559,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.42840223262383875,
+              0.09500101007308577,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.4982644340428279,
+              0.09500101007308577,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5668585341757214,
+              0.10825154266864559,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6316943662419043,
+              0.13427157470923182,
+              0.07333333333333343,
+              0.08
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.6904181996013953,
+              0.17211650280632473,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7408981870723107,
+              0.22041244520362796,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.781301757228793,
+              0.27740611770959667,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.8101621421122718,
+              0.3410284830498202,
+              0.07333333333333333,
+              0.08
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.8264316252052424,
+              0.40896986298130933,
+              0.07333333333333333,
+              0.08
+            ]
+          }
+        ],
+        "digits": []
+      },
+      "stadiumSameName": true
+    },
+    {
+      "id": "en-77",
+      "name": "Mansfield Town",
+      "officialName": "Mansfield Town",
+      "shortName": "Mansfield Town",
+      "clubWebsite": "https://www.mansfieldtown.net/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t77.png",
+      "stadium": "One Call Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "15c5730590070591a552aedad06c3c0a7c4399e0d28baaef82befe94c162c07e",
+      "coord": [
+        -1.20073,
+        53.13807
+      ],
+      "coordSource": "https://mapcarta.com/27637794",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Mansfield Town",
+        "Mansfield",
+        "Mensfild",
+        "Mensfild Taun",
+        "Mansfild",
+        "Stags"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-104",
+      "name": "Notts County",
+      "officialName": "Notts County",
+      "shortName": "Notts C",
+      "clubWebsite": "http://www.nottscountyfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t104.png",
+      "stadium": "Meadow Lane",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "8bc0ffa1048ec3f5306b5f52cc82cb093569e62e21bbb3b6646ebce2af6298f3",
+      "coord": [
+        -1.13718,
+        52.94268
+      ],
+      "coordSource": "https://mapcarta.com/27637810",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Notts County",
+        "Nots Kaunti",
+        "Notts",
+        "Notts Kaunti",
+        "Nottingham County",
+        "Magpies"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "N",
+            "box": [
+              0.21666666666666667,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2611111111111111,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.3055555555555556,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.35,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.39444444444444443,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.4388888888888889,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.48333333333333334,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.5277777777777778,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5722222222222222,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.6166666666666667,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.6611111111111111,
+              0.06388888888888888,
+              0.05555555555555555,
+              0.06111111111111111
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1862",
+            "box": [
+              0.41388888888888886,
+              0.5694444444444444,
+              0.17222222222222222,
+              0.06111111111111111
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-106",
+      "name": "Oxford United",
+      "officialName": "Oxford United",
+      "shortName": "Oxford U",
+      "clubWebsite": "https://www.oufc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t106.png",
+      "stadium": "Kassam Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "22853859217b8ad063fb20c1b2e46e2bb5b688fda1d92f91cc9c938cf5a3765a",
+      "coord": [
+        -1.20775,
+        51.7164
+      ],
+      "coordSource": "https://mapcarta.com/27637814",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Oxford United",
+        "Oxford",
+        "Oksford",
+        "Oksford Junajted",
+        "Oxford Utd",
+        "OUFC"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "O",
+            "box": [
+              0.15428571428571428,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "X",
+            "box": [
+              0.26971428571428596,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "F",
+            "box": [
+              0.385142857142857,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.5005714285714287,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6159999999999998,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.7314285714285714,
+              0.1175,
+              0.11428571428571428,
+              0.115
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.29428571428571426,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.36171428571428543,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.42914285714285727,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.49657142857142844,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.5640000000000003,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.6314285714285715,
+              0.25,
+              0.07428571428571429,
+              0.09
+            ]
+          }
+        ],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-73",
+      "name": "Peterborough United",
+      "officialName": "Peterborough United",
+      "shortName": "Peterborough",
+      "clubWebsite": "https://www.theposh.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t73.png",
+      "stadium": "Weston Homes Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "0675e069b6815c2fc5083e89ce93162d22a5d54229632c3a4a9faf88466a0866",
+      "coord": [
+        -0.2404,
+        52.56468
+      ],
+      "coordSource": "https://mapcarta.com/27637818",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Peterborough United",
+        "Peterborough",
+        "Piterboro",
+        "Piterborou",
+        "Piterboro Junajted",
+        "Peterborough Utd",
+        "Posh",
+        "The Posh"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "P",
+            "box": [
+              0.18333333333333332,
+              0.7888888888888889,
+              0.16666666666666666,
+              0.2111111111111111
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.32962962962962983,
+              0.7888888888888889,
+              0.16666666666666666,
+              0.2111111111111111
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.4759259259259257,
+              0.7888888888888889,
+              0.16666666666666666,
+              0.2111111111111111
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.6222222222222222,
+              0.7888888888888889,
+              0.16666666666666666,
+              0.2111111111111111
+            ]
+          }
+        ],
+        "digits": [],
+        "allowTransparentLetterMasks": true
+      }
+    },
+    {
+      "id": "en-76",
+      "name": "Plymouth Argyle",
+      "officialName": "Plymouth Argyle",
+      "shortName": "Plymouth",
+      "clubWebsite": "https://www.pafc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t76.png",
+      "stadium": "Home Park",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "0860ae9f518e89222e0269bbb362ffb8a464d0da35822eef942947a5d69c76e7",
+      "coord": [
+        -4.15085,
+        50.38813
+      ],
+      "coordSource": "https://mapcarta.com/27637822",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Plymouth Argyle",
+        "Plymouth",
+        "Plimut",
+        "Plimut Argajl",
+        "Plimut Argil",
+        "Argyle",
+        "PAFC",
+        "Pilgrims"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-108",
+      "name": "Reading",
+      "officialName": "Reading",
+      "shortName": "Reading",
+      "clubWebsite": "https://www.readingfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t108.png",
+      "stadium": "The Select Car Leasing Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "922854566cffc6a74f74697a5b222a7b1063ac70501ae68264ee9472ce921c68",
+      "coord": [
+        -0.98316,
+        51.42234
+      ],
+      "coordSource": "https://mapcarta.com/24922764",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Reading",
+        "Reding",
+        "Reading FC",
+        "Royals"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "R",
+            "box": [
+              0.06633194793300667,
+              0.5016744085030258,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.06431274689292339,
+              0.40913573494516164,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.08395206085776903,
+              0.3186825391824947,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.12416461821117628,
+              0.23531327921343817,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.18272826663176983,
+              0.16363495361665628,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.2564067695842228,
+              0.1076085180761492,
+              0.0875,
+              0.10625
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.34112864126542225,
+              0.07033000233955491,
+              0.0875,
+              0.10625
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1871",
+            "box": [
+              0.509375,
+              0.828125,
+              0.23125,
+              0.11875
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-19",
+      "name": "Sheffield Wednesday",
+      "officialName": "Sheffield Wednesday",
+      "shortName": "Sheffield Wed",
+      "clubWebsite": "https://www.swfc.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t19.png",
+      "stadium": "Hillsborough Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "ee1ca462792b6ec97af11e5a3f0000f927ea9b4ceb488141860e6fbc93c5c79b",
+      "coord": [
+        -1.50048,
+        53.41142
+      ],
+      "coordSource": "https://mapcarta.com/27637848",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Sheffield Wednesday",
+        "Sheff Wed",
+        "Šefild Venzdej",
+        "Šefild Wenzdej",
+        "Šefild Wednesday",
+        "SWFC",
+        "Owls"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [],
+        "digits": []
+      }
+    },
+    {
+      "id": "en-288",
+      "name": "Stevenage",
+      "officialName": "Stevenage",
+      "shortName": "Stevenage",
+      "clubWebsite": "https://www.stevenagefc.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t288.png",
+      "stadium": "The Lamex Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "14ff91b595f5e16a802b40376fee8386b33ba36b8df967a760bebf6798c64724",
+      "coord": [
+        -0.19348,
+        51.88971
+      ],
+      "coordSource": "https://mapcarta.com/27637866",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Stevenage",
+        "Stivenidž",
+        "Stivenedž",
+        "Stevenage FC",
+        "Boro"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.2229213300111174,
+              0.1590015121074572,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.27376121591157415,
+              0.11856164086293954,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.3313833211201632,
+              0.08856547150792203,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "V",
+            "box": [
+              0.3936702849001708,
+              0.07011523227606947,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.4583333333333333,
+              0.06388888888888888,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.5229963817664959,
+              0.07011523227606947,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5852833455465037,
+              0.08856547150792203,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.6429054507550922,
+              0.11856164086293954,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6937453366555493,
+              0.1590015121074572,
+              0.08333333333333333,
+              0.08333333333333333
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "19",
+            "box": [
+              0.10555555555555556,
+              0.4111111111111111,
+              0.08888888888888889,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "76",
+            "box": [
+              0.8,
+              0.4111111111111111,
+              0.08888888888888889,
+              0.06666666666666667
+            ]
+          },
+          {
+            "char": "1976 - 2026",
+            "box": [
+              0.22777777777777777,
+              0.8722222222222222,
+              0.5444444444444444,
+              0.12777777777777777
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-48",
+      "name": "Stockport County",
+      "officialName": "Stockport County",
+      "shortName": null,
+      "clubWebsite": "https://www.stockportcounty.com/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t48.png",
+      "stadium": "Edgeley Park",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "e663922d3596f745b2e043aaffc7cc3b5a5d5b95522b105d5fc71b9e8c1bc5fe",
+      "coord": [
+        -2.16645,
+        53.39967
+      ],
+      "coordSource": "https://mapcarta.com/27637868",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Stockport County",
+        "Stockport",
+        "Stokport",
+        "Stokport Kaunti",
+        "Hatters"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "S",
+            "box": [
+              0.15964842995058334,
+              0.18884292749178352,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.2209291504846356,
+              0.13366551888543748,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2923427685645455,
+              0.09243484726319638,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3707681663996614,
+              0.06695289082166546,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "K",
+            "box": [
+              0.4527777777777778,
+              0.058333333333333334,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "P",
+            "box": [
+              0.5347873891558941,
+              0.06695289082166546,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.6132127869910101,
+              0.09243484726319638,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.68462640507092,
+              0.13366551888543748,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.7459071256049722,
+              0.18884292749178383,
+              0.09444444444444444,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.20121828945871761,
+              0.759195555025369,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.2717786771973768,
+              0.8066101678638113,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "U",
+            "box": [
+              0.35076540508722726,
+              0.838042804496841,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.4346107839029489,
+              0.852073708947284,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5195276678469485,
+              0.848069130356399,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.6016805131514533,
+              0.8262099483766586,
+              0.08333333333333333,
+              0.09444444444444444
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "18",
+            "box": [
+              0.05277777777777778,
+              0.4666666666666667,
+              0.09444444444444444,
+              0.07777777777777778
+            ]
+          },
+          {
+            "char": "83",
+            "box": [
+              0.8527777777777777,
+              0.4666666666666667,
+              0.09444444444444444,
+              0.07777777777777778
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-111",
+      "name": "Wigan Athletic",
+      "officialName": "Wigan Athletic",
+      "shortName": "Wigan",
+      "clubWebsite": "https://www.wiganathletic.com",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t111.png",
+      "stadium": "The Brick Community Stadium",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "b38e0e153b53951df1661a801ad8867e7846c70c89128c5b933999eac05d9017",
+      "coord": [
+        -2.65401,
+        53.54773
+      ],
+      "coordSource": "https://mapcarta.com/27637890",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://wiganathletic.com/news/2026/december/30/Matchday-Information-Latics-v-bradford-city/",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Wigan Athletic",
+        "Wigan",
+        "Vigan",
+        "Vigan Atletik",
+        "Wigan FC",
+        "Latics"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.19169370734412358,
+              0.13820493878706405,
+              0.11666666666666667,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.3086588331511286,
+              0.07067509191659112,
+              0.11666666666666667,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "G",
+            "box": [
+              0.44166666666666665,
+              0.04722222222222222,
+              0.11666666666666667,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.5746745001822048,
+              0.07067509191659112,
+              0.11666666666666667,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.6916396259892098,
+              0.13820493878706405,
+              0.11666666666666667,
+              0.12777777777777777
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.16512781690033257,
+              0.703722287993118,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.23406064440894486,
+              0.7639470857100201,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "H",
+            "box": [
+              0.3153063174354852,
+              0.8061122559674547,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "L",
+            "box": [
+              0.40423221392623976,
+              0.8278135439865931,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.49576778607376026,
+              0.8278135439865931,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "T",
+            "box": [
+              0.5846936825645148,
+              0.8061122559674547,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "I",
+            "box": [
+              0.6659393555910551,
+              0.7639470857100201,
+              0.1,
+              0.10555555555555556
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.7348721830996681,
+              0.703722287993118,
+              0.1,
+              0.10555555555555556
+            ]
+          }
+        ],
+        "digits": [
+          {
+            "char": "1932",
+            "box": [
+              0.3888888888888889,
+              0.6972222222222222,
+              0.2222222222222222,
+              0.08333333333333333
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "en-112",
+      "name": "Wycombe Wanderers",
+      "officialName": "Wycombe Wanderers",
+      "shortName": "Wycombe",
+      "clubWebsite": "https://www.wycombewanderers.co.uk/",
+      "crestSource": "https://crests.gc.eflservices.co.uk/t112.png",
+      "stadium": "Adams Park",
+      "tier": 3,
+      "league": "EFL League One",
+      "rosterSource": "https://www.efl.com/how-to-watch/club-streaming/",
+      "dataSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "crestVerified": true,
+      "stadiumVerified": true,
+      "maskReviewed": true,
+      "crestSha256": "a07ad6aef6effe408db78425cce568bdb6fb1ca369d1e9ee6b253e679e90e49b",
+      "coord": [
+        -0.8002,
+        51.63077
+      ],
+      "coordSource": "https://mapcarta.com/27637892",
+      "country": "GB",
+      "competitionCountry": "GB",
+      "stadiumSource": "https://multi-club-matches.webapi.gc.eflservices.co.uk/v2/teams?competitionID=10,11,12&seasonID=2026",
+      "stadiumNameChecked": true,
+      "coordVerified": true,
+      "answers": [
+        "Wycombe Wanderers",
+        "Wycombe",
+        "Vikomb",
+        "Vajkomb",
+        "Vikomb Vonderers",
+        "Wycombe W",
+        "Chairboys"
+      ],
+      "mask": {
+        "reviewed": true,
+        "letters": [
+          {
+            "char": "W",
+            "box": [
+              0.20704202251909282,
+              0.15533572906675133,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "Y",
+            "box": [
+              0.2837081084237688,
+              0.1049116511296695,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "C",
+            "box": [
+              0.3699362427005925,
+              0.07352717689659646,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "O",
+            "box": [
+              0.46107784431137727,
+              0.06287425149700598,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "M",
+            "box": [
+              0.552219445922162,
+              0.07352717689659646,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "B",
+            "box": [
+              0.6384475801989856,
+              0.1049116511296695,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.7151136661036617,
+              0.15533572906675133,
+              0.08383233532934131,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "W",
+            "box": [
+              0.20778505441093667,
+              0.756352289189838,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "A",
+            "box": [
+              0.26499794202942883,
+              0.797729479994586,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "N",
+            "box": [
+              0.32866055590943144,
+              0.8282656556311032,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "D",
+            "box": [
+              0.39674087424387033,
+              0.8469861439799711,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.46706586826347307,
+              0.8532934131736527,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.5373908622830758,
+              0.8469861439799711,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "E",
+            "box": [
+              0.6054711806175147,
+              0.8282656556311032,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "R",
+            "box": [
+              0.6691337944975173,
+              0.797729479994586,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          },
+          {
+            "char": "S",
+            "box": [
+              0.7263466821160094,
+              0.756352289189838,
+              0.0718562874251497,
+              0.08982035928143713
+            ]
+          }
+        ],
+        "digits": []
+      }
+    }
+  ]
+}

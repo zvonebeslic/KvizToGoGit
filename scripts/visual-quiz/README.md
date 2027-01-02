@@ -2,8 +2,8 @@
 Python 3 + Pillow; Tesseract is optional for draft OCR. These are preparation
 tools, not browser dependencies. For each crest, use a current source image
 with provenance, record its source, dimensions and approved character boxes,
-and generate a masked WebP. Each letter gets its own solid black circular mask,
-digit boxes stay clear. OCR suggestions must be reviewed (curved, stylized,
+and generate a masked WebP. Only letters in a name or accepted answer get
+their own solid black circular mask; unrelated words and digits stay clear. OCR suggestions must be reviewed (curved, stylized,
 and rotated lettering is frequently missed by automated OCR). Reject uncertain
 annotations rather than publish a readable name or cover a digit. The quiz
 only loads prepared, masked images, so an unmasked image cannot flash during
@@ -43,3 +43,15 @@ User refinement 12:46: preserve standalone one/two-letter graphic monograms
 (e.g. Dinamo's d and Varaždin's V) and generic club-type initials (NK/FC/HNK);
 mask textual club names that give away the answer. Always preserve numerals.
 The HNL reviewed annotations were updated accordingly and re-rendered.
+
+User refinement 13:11: only cover the name or a word that is itself an
+accepted answer (including a revealing nickname). Leave mottoes, founding
+years, generic Football Club text and initials, and graphical monograms.
+If the text is an isolated glyph on a transparent background, a reviewed
+mask must be opaque over the transparent area so the glyph is not readable.
+
+Official English league sources: Premier League club profiles publish the
+current crest SVG and venue. EFL club-streaming public team data exposes the
+season 2026/27 roster and primary crest URLs for all 72 clubs. Its stadium
+fields are sometimes stale; check current official club fixture and sponsor
+announcements before approving the actual venue name.
