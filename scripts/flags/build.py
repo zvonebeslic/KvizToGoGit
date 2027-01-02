@@ -107,7 +107,7 @@ for code in codes:
  clean=re.sub(r'<!--[\s\S]*?-->','',raw).strip()
  (root/'zastave'/f'{code.lower()}.svg').write_text(clean)
  x,y=project(coord)
- d,b=mapped[code]; rows.append({'code':code.lower(),'name':hr,'nameEn':en,'answers':al,'capital':hr_cap,'capitalEn':capital,'point':[round(x,3),round(y,3)],'coord':coord,'bounds':b,**({'note':notes[code]} if code in notes else {})})
+ d,b=mapped[code]; rows.append({'code':code.lower(),'name':hr,'nameEn':en,'answers':al,'capital':hr_cap,'capitalEn':capital,'point':[round(x,3),round(y,3)],'coord':coord,'bounds':b,**({'sameNameCapital':True} if code.lower() in {'gt', 'tn', 'kw', 'pa', 'dz', 'lu', 'sg', 'dj', 'mc', 'sm', 'va', 'mx'} else {}),**({'note':notes[code]} if code in notes else {})})
 assert len(rows)==195 and len(mapped)==195
 (root/'data.json').write_text(json.dumps({'countries':rows,'world':world},ensure_ascii=False,separators=(',',':'))+'\n')
 print('countries',len(rows),'map bytes', (root/'data.json').stat().st_size,'flag bytes',sum(p.stat().st_size for p in (root/'zastave').glob('*.svg')))

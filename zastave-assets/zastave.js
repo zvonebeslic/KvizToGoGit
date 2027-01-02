@@ -30,16 +30,19 @@
       for(let j=1;j<=b.length;j++){const old=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old;}}
     return d[b.length];
   }
+  // Same length-based tolerance as the standard KvizToGo manual entry engine.
+  function allowedTyposByLength(len){if(len<=4)return 0;if(len<=7)return 1;if(len<=11)return 2;return 3;}
   function judge(raw, current, bank) {
     const value=norm(raw);if(!value)return {correct:false,exact:false};
     const exact=bank.filter(q=>q.answers.some(a=>norm(a)===value));
     if(exact.length)return {correct:exact.length===1&&exact[0].code===current.code,exact:exact.length===1&&exact[0].code===current.code};
-    if(value.length<5)return {correct:false,exact:false};
     let best=Infinity, matches=[];
     for(const q of bank){
       let score=Infinity;
-      for(const a of q.answers){const s=norm(a);if(s.length<5)continue;
-        const allowed=s.length>=12?2:1;
+      for(const a of q.answers){const s=norm(a),len=Math.max(s.length,value.length);
+        const allowed=allowedTyposByLength(len);
+        const words=t=>String(t).trim().split(/\s+/).filter(Boolean).length;
+        if(!allowed||len<5||words(raw)>words(a)+1)continue;
         if(Math.abs(s.length-value.length)>allowed)continue;
         const n=edit(value,s);if(n<=allowed)score=Math.min(score,n);
       }
@@ -54,7 +57,7 @@
     return copy;
   }
   // Export only pure functions for automated tests; UI still has no external dependency.
-  if(typeof module!=='undefined'&&module.exports)module.exports={norm,judge,shuffle};
+  if(typeof module!=='undefined'&&module.exports)module.exports={norm,judge,shuffle,allowedTyposByLength};
   if(!document.body.dataset.flagsBank)return;
 
   const svgNS='http://www.w3.org/2000/svg';
@@ -66,9 +69,9 @@
   const capital=q=>lang==='en'?q.capitalEn:q.capital;
   const question=()=>tx('Zastava koje države je na slici?','Which country’s flag is in the picture?');
   function getSeconds(){return Math.floor((elapsedMs+(activeSince===null?0:performance.now()-activeSince))/1000);}
-  function renderTime(){const s=getSeconds();$('elapsed').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+
   function resumeClock(){if(!started||complete||activeSince!==null||!document.hasFocus()||document.visibilityState!=='visible')return;activeSince=performance.now();if(!locked)questionSince=activeSince;}
-  function pauseClock(){const now=performance.now();if(activeSince!==null){elapsedMs+=Math.max(0,now-activeSince);activeSince=null;}if(questionSince!==null){questionMs+=Math.max(0,now-questionSince);questionSince=null;}renderTime();}
+  function pauseClock(){const now=performance.now();if(activeSince!==null){elapsedMs+=Math.max(0,now-activeSince);activeSince=null;}if(questionSince!==null){questionMs+=Math.max(0,now-questionSince);questionSince=null;}}
   function questionDuration(){return (questionMs+(questionSince===null?0:performance.now()-questionSince))/1000;}
   const flagURL=q=>'zastave-assets/zastave/'+q.code+'.svg';
   const imgCache=new Map();
@@ -101,9 +104,9 @@
     // Put the text on the side where it fits. A halo makes tiny countries visible.
     const right=x-view[0]<view[2]*.59,dy=y-view[1]<view[3]*.19?font*1.05:-font*.45;
     const label=svg('text',{x:x+(right?1:-1)*r*2.8,y:y+dy,'text-anchor':right?'start':'end','font-size':font,'stroke-width':3.2*scale,class:'map-label'});
-    label.textContent=capital(q);
+    label.textContent=q.sameNameCapital?tx('Isto ime','Same name'):capital(q);
     marker.replaceChildren(svg('circle',{cx:x,cy:y,r:r*2,'stroke-width':1.5*scale,class:'capital-pulse'}),svg('circle',{cx:x,cy:y,r,'stroke-width':1.2*scale,class:'capital-dot'}),label);
-    $('capital').textContent=(q.code==='nr'?tx('Upravno sjedište: ','Administrative seat: '):['ps','il'].includes(q.code)?tx('Proglašeni glavni grad: ','Declared capital: '):tx('Glavni grad: ','Capital: '))+capital(q);
+    $('capital').textContent=q.sameNameCapital?tx('Glavni grad ima isto ime','The capital has the same name'):(q.code==='nr'?tx('Upravno sjedište: ','Administrative seat: '):['ps','il'].includes(q.code)?tx('Proglašeni glavni grad: ','Declared capital: '):tx('Glavni grad: ','Capital: '))+capital(q);
     const small=!zoomed&&w<8&&h<5, detail=$('detail');
     detail.toggleAttribute('hidden',!small);
     if(small){
@@ -194,7 +197,7 @@
     finish(false);
     queue=shuffle(bank);index=correct=wrong=skipped=0;complete=false;summaryShown=false;started=true;elapsedMs=questionMs=0;questionSince=activeSince=null;tracker=window.KvizSpecialTracking?.create({mode:'zastave',topic:'Zastave država'});
     $('start').hidden=true;$('game').hidden=false;$('visuals').hidden=false;$('form').hidden=false;$('skip').hidden=false;$('history-list').replaceChildren();$('history').hidden=true;
-    $('next').hidden=true;delete $('next').dataset.retry;renderTime();resumeClock();void show();
+    $('next').hidden=true;delete $('next').dataset.retry;resumeClock();void show();
   }
   $('begin').addEventListener('click',restart);
   $('reset').addEventListener('click',()=>{if(!started||correct+wrong+skipped===0||window.confirm(tx('Započeti novi kviz?','Start a new quiz?')))restart();});
@@ -207,7 +210,7 @@
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){resumeClock();if(started&&!loading&&country())void tracker?.view(country().code,{start:false});}else{pauseClock();if(started)void tracker?.checkpoint(getSeconds());}});
   window.addEventListener('pagehide',event=>{if(event.persisted){pauseClock();if(started)void tracker?.checkpoint(getSeconds());}else finish(false);});
   window.addEventListener('pageshow',resumeClock);
-  setInterval(()=>{if(started){renderTime(); if(getSeconds()%15===0)void tracker?.checkpoint(getSeconds());}},1000);
+  setInterval(()=>{if(started){ if(getSeconds()%15===0)void tracker?.checkpoint(getSeconds());}},1000);
   async function load(){
     try{
       const response=await fetch(document.body.dataset.flagsBank);if(!response.ok)throw Error('HTTP '+response.status);
